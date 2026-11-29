@@ -209,7 +209,7 @@
     ],
     "first_seen": "2026-11-21",
     "intro": "FreeVideo 是一个面向消费级显卡的 MiniMax H3 本地推理引擎。它基于 OpenVDN 的 8 步 VDN-H3 模型，把显存、内存和磁盘统筹起来，根据你的硬件自动调整权重放置方式、计算精度和注意力算子，从而让普通电脑也能生成视频，而不必租用云端显卡，也不必升级机器。它以 ComfyUI 插件的形式工作，提供 Windows、macOS、Linux 三个平台的启动器：下载后选择一个已有的 ComfyUI 目录或新建一个，点击 Install & launch，浏览器里就会打开 FreeVideo 工作区，直接开始创作；工作区不满意还能切到节点视图精细调整。目前还支持 16 MP 图片生成、超过一分钟的长视频和 AI Agent 自动创作。",
-    "last_seen": "2026-11-25",
+    "last_seen": "2026-11-29",
     "streak_days": 1,
     "summary": "在现有消费级电脑上本地运行 MiniMax H3 视频生成的推理引擎，最低 8 GB 显存、16 GB 内存即可起步。"
   },
@@ -700,7 +700,7 @@
     ],
     "first_seen": "2026-11-17",
     "intro": "ECC 是一套面向 AI 编码代理的 harness 优化系统。它要解决的是：代理虽然能用，但每次都得重写提示、丢掉上下文、缺少安全边界。ECC 把技能（Skills）、直觉（Instincts）、记忆（Memory）、安全（Security）和“先调研后开发”的流程做成一层可安装的能力，并同时适配 Claude Code、Codex、Opencode、Cursor 等多种 harness。用法很轻：在 Claude Code 里跑引导式安装，或用原生插件命令装同一个 ecc@ecc 插件（两者别叠加）；另外还有 npm 包 ecc-universal、ecc-agentshield 和面向私有仓库的 GitHub App。项目为 MIT 许可，仓库本身永久免费。",
-    "last_seen": "2026-11-25",
+    "last_seen": "2026-11-29",
     "streak_days": 1,
     "summary": "给 AI 编码代理提速的 harness 优化系统，把技能、记忆与安全打包成可装插件。"
   },
@@ -1074,7 +1074,7 @@
     ],
     "first_seen": "2026-11-24",
     "intro": "CodeGraph 是一个预索引的代码知识图谱工具，专为 Claude Code、Cursor、Codex、Gemini、Copilot 等 AI 编码代理服务。它解决了代理在大型仓库中反复搜索、读取大量文件导致 token 消耗高、工具调用次数多的问题：提前把跨文件的符号、引用、路由关系建成图，代码变更时自动同步，代理通过 MCP 工具直接查询到「精准上下文」，而不是靠一次次 grep。安装只需一条命令，不依赖本机 Node.js，内置运行时，跨 Windows、macOS、Linux，数据 100% 留在本地。",
-    "last_seen": "2026-11-24",
+    "last_seen": "2026-11-29",
     "streak_days": 1,
     "summary": "为 AI 编码代理预建代码知识图谱，减少 token 与工具调用，完全本地运行"
   },
@@ -1210,7 +1210,7 @@
     ],
     "first_seen": "2026-11-21",
     "intro": "Pi 是一套可改造的 agent harness：它把多供应商 LLM 调用、agent 循环与状态管理、终端界面、编码 agent CLI 打包成一个 monorepo，你可以按自己的流程定制它，而不是迁就它的默认工作方式。它不自带 sub-agent、plan mode 这类功能，而是通过 extensions、skills、prompt 模板和主题来扩展，并能打成 Pi packages 经 npm 或 git 分享。使用上，用安装脚本或 npm 装上 CLI，在项目目录执行 pi，/login 接入供应商后即可派活；同时支持交互模式、print/JSON 自动化、RPC 控制和 TypeScript SDK 嵌入。",
-    "last_seen": "2026-11-25",
+    "last_seen": "2026-11-29",
     "streak_days": 1,
     "summary": "一个极简、可扩展的 TypeScript AI agent 工具箱，覆盖统一 LLM API、agent 运行时、TUI 和编码 CLI。"
   },
@@ -1419,7 +1419,7 @@
     ],
     "first_seen": "2026-11-05",
     "intro": "Spec Kit 是 GitHub 开源的一套工具包，用来给 AI 编码代理补上“流程”这一环：它不再只靠一句提示词就动手写代码，而是按规范推进、留下可追溯的产物。核心是 SDD（规范驱动开发），把一份规范贯穿到规划、实现和收敛阶段；另有修 bug 和评估想法两个扩展流程，也可以只用它的基础能力自行组装流程。安装 specify-cli 后用 specify init 建项目，在项目目录里启动你的编码代理即可开始。",
-    "last_seen": "2026-11-25",
+    "last_seen": "2026-11-29",
     "streak_days": 1,
     "summary": "为 AI 编程代理提供结构化流程、可复用模板与可记录产出的开源工具包"
   },
@@ -1470,7 +1470,7 @@
     ],
     "first_seen": "2026-11-17",
     "intro": "PaperOrchestra 是 Google Cloud AI Research 开源的多智能体写作框架，专门解决「研究做完了但论文写不动」的问题。你只需提供非结构化的前期材料（idea、实验日志），它就会像一支分工明确的小团队一样，依次完成大纲生成、文献检索与综述、分节撰写、内容打磨和图表绘制，最终输出符合目标会议模板、可直接投稿的 LaTeX 稿件。使用上先建 Conda 环境并配置 Semantic Scholar、OpenAI 或 Gemini 的 API Key，再通过 bash 脚本或 Python CLI 指定原始材料目录、LaTeX 模板目录和输出目录即可运行，还附带 Streamlit 交互 Demo。",
-    "last_seen": "2026-11-25",
+    "last_seen": "2026-11-29",
     "streak_days": 1,
     "summary": "Google 多智能体框架，把零散想法和实验日志自动变成投稿级 LaTeX 论文。"
   },
@@ -1734,6 +1734,23 @@
     "streak_days": 1,
     "summary": "只需一个域名，就能在 Cloudflare 上搭建属于自己的多用户邮箱平台的一站式开源方案。"
   },
+  "malisper/pgrust": {
+    "analyzed_at": "2026-11-29",
+    "audience": "想在现有 Postgres 数据上跑快速分析、又不愿改驱动和工具的团队与开发者。",
+    "features": [
+      "Gravity 查询引擎：向量化、push-based 且带 JIT 编译，专为分析型查询提速",
+      "与 Postgres 18 完全 wire 兼容并保持 SQL 方言兼容，现有驱动、ORM 与 psql 可直接复用",
+      "基于线程的并发模型，取代 Postgres 的进程模型",
+      "内置查询调度器，避免单个查询把整个数据库拖垮",
+      "自动内存管理器：一个按机器规格设定的内存预算统一覆盖 buffer pool、列式缓存和运行中的查询，内存紧张时由数据库自己决策，大幅降低被 OS OOM killer 杀掉的风险",
+      "分发方式齐全：自包含的 Linux/macOS 压缩包（含针对 Zen 3、Neoverse-V2 的调优构建）、可直接替换官方 postgres 镜像的 Docker 镜像，以及免安装的浏览器 WebAssembly 版"
+    ],
+    "first_seen": "2026-11-29",
+    "intro": "pgrust 是 Postgres 的直接替代品（drop-in replacement），在 wire 协议和 SQL 方言上都与 Postgres 18 兼容，现有驱动、ORM、psql 和周边工具都能原样使用。它要解决的是 Postgres 在分析型负载下查询慢，以及单个查询或内存耗尽拖垮整个实例的老问题——查询引擎、并发模型、调度和内存管理都被重新设计。上手很简单：下载自包含的发行包（里面自带 bin/postgres、bin/initdb、bin/psql，不需要预装 PostgreSQL），跑 initdb 建库再启动即可；也可以用 Docker Hub 上的 malisper/pgrust 镜像，或在浏览器里直接试用 WebAssembly 版本。",
+    "last_seen": "2026-11-29",
+    "streak_days": 1,
+    "summary": "用 Rust 重写的 Postgres 兼容数据库，专为加速分析型查询而设计。"
+  },
   "martin-olivier/airgorah": {
     "analyzed_at": "2026-11-15",
     "audience": "网络安全测试人员、渗透测试学习者，以及想审计自有 WiFi 强度的用户",
@@ -1949,7 +1966,7 @@
     ],
     "first_seen": "2026-11-17",
     "intro": "last30days 是一个可装进 Claude Code、Cursor、Copilot、Gemini CLI 等 50 多个 Agent Skills 宿主的搜索技能。它解决的核心问题是：Google 只聚合编辑和 SEO 内容，而 Reddit 评论、X 帖子、YouTube 逐字稿、TikTok 互动、Polymarket 赔率分散在各自的围墙花园里，没有哪个 AI 原生能同时搜到。你只需带上自己的 API key 或浏览器会话，用一句 /last30days <主题或人名> 就能并行检索十几个平台，按点赞、投票和真金白银的赔率打分，再由 agent 裁判合成一份有据可查的简报。零配置即可用 Reddit、HN、Polymarket、GitHub，跑一次向导 30 秒解锁其余源。",
-    "last_seen": "2026-11-25",
+    "last_seen": "2026-11-29",
     "streak_days": 1,
     "summary": "由 AI agent 驱动的跨平台搜索技能，汇总 Reddit、X、YouTube、HN 与 Polymarket 上的真实声音。"
   },
@@ -2129,7 +2146,7 @@
     ],
     "first_seen": "2026-11-02",
     "intro": "Heretic 是一个让普通开发者在自己的显卡上直接改造语言模型的工具。过去这类修改（例如去除审查）通常只有算力充足的大公司才能做，而 Heretic 不做昂贵的训练，而是利用一组数学方法，根据对比示例提示和对应的评分器来引导模型行为。安装后执行一条命令（如 heretic Qwen/Qwen3-4B-Instruct-2507）即可运行，默认行为是去除模型的拒绝回答倾向；在 RTX 3090 上处理 Qwen3-4B 大约需要 30-40 分钟，完成后可以选择保存模型、上传到 Hugging Face、直接对话测试或运行基准评测。",
-    "last_seen": "2026-11-24",
+    "last_seen": "2026-11-29",
     "streak_days": 1,
     "summary": "无需训练即可改造本地大模型，去掉拒答、减少废话和谄媚。"
   },
@@ -2365,7 +2382,7 @@
     ],
     "first_seen": "2026-11-11",
     "intro": "RustDesk 是一个用 Rust 编写的开源远程桌面应用，定位是 TeamViewer 的自托管替代品。它开箱即用、无需配置，安装后即可建立远程连接；同时把数据的控制权完全交给你：你可以使用官方提供的 rendezvous/relay 服务器，也可以按官方文档自建服务器，甚至参照 rustdesk-server-demo 写一个自己的中继服务。官方提供 Windows、macOS、Linux 的安装包与 nightly 构建，Android 可从 F-Droid 获取，Linux 上还有 Flathub 版本；如需进阶功能可选 RustDesk Server Pro。",
-    "last_seen": "2026-11-25",
+    "last_seen": "2026-11-29",
     "streak_days": 1,
     "summary": "用 Rust 编写的开源远程桌面，可自托管，是 TeamViewer 的开源替代品"
   },

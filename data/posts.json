@@ -89,6 +89,18 @@
     "last_seen": "2026-11-28",
     "summary": "bouncemarket 是一个围绕弹跳球实时走势的预测市场小游戏，登上 Hacker News 后获 367 分、124 条评论。"
   },
+  "hn:50669673": {
+    "analyzed_at": "2026-11-29",
+    "first_seen": "2026-11-29",
+    "last_seen": "2026-11-29",
+    "summary": "DragDropMath 是一个通过拖拽互动让人凭直觉学习数学的新工具，在 HN 上获得 171 分和 48 条评论。"
+  },
+  "hn:50681616": {
+    "analyzed_at": "2026-11-29",
+    "first_seen": "2026-11-29",
+    "last_seen": "2026-11-29",
+    "summary": "我制作了一个 SFO 机场的微型实时复刻版，在 Hacker News 上获 442 分、128 条评论。"
+  },
   "ph:1226465": {
     "analyzed_at": "2026-11-19",
     "first_seen": "2026-11-19",
@@ -119,6 +131,12 @@
     "last_seen": "2026-11-23",
     "summary": "Yoroll 让你无需游戏引擎即可构建可玩的故事。"
   },
+  "ph:1308474": {
+    "analyzed_at": "2026-11-29",
+    "first_seen": "2026-11-29",
+    "last_seen": "2026-11-29",
+    "summary": "DearDarling 是一款情侣通讯应用，内置双方共同好友 Pip。"
+  },
   "ph:1310799": {
     "analyzed_at": "2026-11-20",
     "first_seen": "2026-11-20",
@@ -142,6 +160,12 @@
     "first_seen": "2026-11-20",
     "last_seen": "2026-11-20",
     "summary": "Stripo Email Widgets 让你无需写代码，就能在下一封邮件里嵌入小游戏、测验或问卷。"
+  },
+  "ph:1313052": {
+    "analyzed_at": "2026-11-29",
+    "first_seen": "2026-11-29",
+    "last_seen": "2026-11-29",
+    "summary": "GrayPass 在产品发布：可在 AI 代理执行敏感操作前核验实际控制人身份。"
   },
   "ph:1314856": {
     "analyzed_at": "2026-11-21",
@@ -293,6 +317,12 @@
     "last_seen": "2026-11-25",
     "summary": "eluna 是一款面向伴侣的经期追踪工具，不只提示“何时”，更解释“为何”。"
   },
+  "ph:1326578": {
+    "analyzed_at": "2026-11-29",
+    "first_seen": "2026-11-29",
+    "last_seen": "2026-11-29",
+    "summary": "Product Hunt 今日发布产品 ro，官方介绍称其不会打扰用户。"
+  },
   "ph:1326649": {
     "analyzed_at": "2026-11-28",
     "first_seen": "2026-11-28",
@@ -365,6 +395,12 @@
     "last_seen": "2026-11-26",
     "summary": "Ottante 是一款在 Mac 上直接核查 AI 代理工作成果的新工具。"
   },
+  "ph:1330956": {
+    "analyzed_at": "2026-11-29",
+    "first_seen": "2026-11-29",
+    "last_seen": "2026-11-29",
+    "summary": "Bento 发布：把 GitHub 仓库变成可运行的课程和交互式地图。"
+  },
   "ph:1331434": {
     "analyzed_at": "2026-11-26",
     "first_seen": "2026-11-26",
@@ -382,6 +418,12 @@
     "first_seen": "2026-11-27",
     "last_seen": "2026-11-27",
     "summary": "RightFont 2026 今日在 Product Hunt 发布，主打“即刻找到合适字体”。"
+  },
+  "ph:1333847": {
+    "analyzed_at": "2026-11-29",
+    "first_seen": "2026-11-29",
+    "last_seen": "2026-11-29",
+    "summary": "RankTheSearch：帮你制作买家正在TikTok上搜索的帖子。"
   },
   "v2ex:1258346": {
     "analyzed_at": "2026-11-19",
@@ -674,5 +716,31 @@
     "first_seen": "2026-11-28",
     "last_seen": "2026-11-28",
     "summary": "独立开发者吐槽已写 robots.txt，爬虫仍把免费 Worker 刷到 8840 次超限。"
+  },
+  "v2ex:1260699": {
+    "analyzed_at": "2026-11-29",
+    "first_seen": "2026-11-29",
+    "last_seen": "2026-11-29",
+    "summary": "开发者推出 Yi（易）——170KB 的 Windows x64 原生自举编译器，与 AI 从零实现，达到字节级不动点。"
+  },
+  "v2ex:1260703": {
+    "first_seen": "2026-11-29",
+    "last_seen": "2026-11-29"
+  },
+  "v2ex:1260704": {
+    "analyzed_at": "2026-11-29",
+    "first_seen": "2026-11-29",
+    "last_seen": "2026-11-29",
+    "summary": "开发者做了一个浏览器猜词游戏 Middle Word Game，用二分法从17000个单词中找出答案。"
+  },
+  "v2ex:1260709": {
+    "first_seen": "2026-11-29",
+    "last_seen": "2026-11-29"
+  },
+  "v2ex:1260711": {
+    "analyzed_at": "2026-11-29",
+    "first_seen": "2026-11-29",
+    "last_seen": "2026-11-29",
+    "summary": "独立开发者分享了几个不联网、不抢权限的纯 Python 本地体检 Skill，并复盘 macOS 与中文 Win10 实测踩坑。"
   }
 }

@@ -17,225 +17,229 @@
 
 <!-- TRENDING:START -->
 
-# 🔥 GitHub 每日 Trending · 2026-11-28
+# 🔥 GitHub 每日 Trending · 2026-11-29
 
 > 数据来源：[github.com/trending](https://github.com/trending?since=daily) · 每天 08:00（北京时间）自动推送 · 共 10 个仓库
 > 🎨 [打开精美 HTML 报告](https://onclicklistener2048.github.io/github-trending-daily/)（推荐浏览器查看）
 
 ## 🏆 今日精选（详细介绍）
 
-### 1. [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) — ⭐ 26,489（今日 +1,608）
+### 1. [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) — ⭐ 77,006（今日 +513）
 
-> 装进 Claude Code 的漏洞赏金与外部红队技能包，83 个技能开箱即用
+> 由 AI agent 驱动的跨平台搜索技能，汇总 Reddit、X、YouTube、HN 与 Polymarket 上的真实声音。
 
-Claude-BugHunter 是一个可直接安装的 Claude Code 技能包：装一次，Claude 就从聊天机器人变成有经验的漏洞赏金研究员或红队操作员。它把方法论、58 个按漏洞类别整理的 hunt-* 技能、企业身份与基础设施攻击链、以及定级报告与证据脱敏流程分层堆叠起来；这些 hunt-* 技能源自 681 份公开 HackerOne 报告。使用时不用记技能名，直接用日常语言描述你在测什么，相关技能就会自动加载。支持通过插件市场一键安装，也可以用脚本复制安装，并能同时装进 OpenCode、Codex CLI 等其他 agent 工具。
+last30days 是一个可装进 Claude Code、Cursor、Copilot、Gemini CLI 等 50 多个 Agent Skills 宿主的搜索技能。它解决的核心问题是：Google 只聚合编辑和 SEO 内容，而 Reddit 评论、X 帖子、YouTube 逐字稿、TikTok 互动、Polymarket 赔率分散在各自的围墙花园里，没有哪个 AI 原生能同时搜到。你只需带上自己的 API key 或浏览器会话，用一句 /last30days <主题或人名> 就能并行检索十几个平台，按点赞、投票和真金白银的赔率打分，再由 agent 裁判合成一份有据可查的简报。零配置即可用 Reddit、HN、Polymarket、GitHub，跑一次向导 30 秒解锁其余源。
 
-- ✨ 83 个技能 + 15 个斜杠命令，按主题自动触发，无需按名称调用
-- ✨ 58 个 hunt-* 漏洞类别技能，整理自 681 份公开 HackerOne 报告，含检测模式、payload、绕过表和链式利用模板
-- ✨ bb-methodology 与 redteam-mindset 提供五阶段非线性工作流、批判性思维框架和红队操作纪律
-- ✨ 企业外围攻击矩阵：M365/Entra、Okta、vCenter、SSL-VPN、SharePoint、云 IAM 的 2024–2026 CVE 链与凭据后提权
-- ✨ triage-validation 七问门、VRT 感知定级、OOS 反驳话术、PII 脱敏与红队交付物
-- ✨ 插件市场一键安装或脚本复制安装，附带 hunt 接驳目录脚手架、cbh CLI 与 Burp MCP 集成，可同时装到多个 agent harness
-- 👥 适合谁：从事授权漏洞赏金、外部红队与 Web 应用安全测试的安全研究员
+- ✨ 一条命令 /last30days <主题> 并行检索 Reddit、X、YouTube、TikTok、Instagram Reels、Hacker News、Polymarket、GitHub、Digg 等多个平台
+- ✨ 按各平台真实互动信号（upvote、likes、播放量、Polymarket 资金赔率）排序打分，而不是按编辑推荐
+- ✨ 对搜索对象做人物尽调：近期推文、播客逐字稿、PR 合并速度、高星仓库与发布说明
+- ✨ YouTube 长视频逐字稿全文检索，提炼出最值得引用的几句话
+- ✨ Polymarket 市场赔率自动附在相关事件下方，并标注赔率变动幅度
+- ✨ 零配置开箱可用 Reddit、HN、Polymarket、GitHub、专利申请与招聘页面，向导 30 秒解锁 X、YouTube、TikTok、arXiv、Techmeme
+- 👥 适合谁：需要快速摸清某个话题或某个人近 30 天真实动态的开发者、创业者、销售与投资人。
 
-`Python` · Fork 2,708 · 🔗 [官网](https://elementalsouls.github.io/Claude-BugHunter/)
+`Python` · Fork 6,892
 
-### 2. [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) — ⭐ 13,674（今日 +311）
+### 2. [affaan-m/ECC](https://github.com/affaan-m/ECC) — ⭐ 312,626（今日 +700）
 
-> Google Stitch 官方 Agent Skills 库：让编码 Agent 直接操作设计稿与设计系统
+> 给 AI 编码代理提速的 harness 优化系统，把技能、记忆与安全打包成可装插件。
 
-这是 Google Labs 为 Stitch（Google 的 AI 界面设计工具）整理的一套 Agent Skills 和插件合集，遵循 Agent Skills 开放标准，因此能直接用在 Codex、Antigravity、Gemini CLI、Claude Code、Cursor、OpenCode 等编码 Agent 里。它要解决的是「设计和写代码各干各的、需要人工来回搬运」的问题：Agent 通过 Stitch MCP 服务器连上 Stitch 后，就能用自然语言生成界面、修改现有屏幕、批量产出设计变体，也能把已有的前端代码反向转成设计稿，或者从源码里抽出 DESIGN.md 设计系统再统一套用到所有屏幕上。安装方式按客户端分：Codex 通过插件市场，Claude Code 和 Cursor 用 npx plugins 安装，OpenCode 则需要手动拷贝 skill 目录并自行配置远程 MCP 条目。前提是先在 Agent 环境中完成 Stitch MCP 的注册和凭据配置。
+ECC 是一套面向 AI 编码代理的 harness 优化系统。它要解决的是：代理虽然能用，但每次都得重写提示、丢掉上下文、缺少安全边界。ECC 把技能（Skills）、直觉（Instincts）、记忆（Memory）、安全（Security）和“先调研后开发”的流程做成一层可安装的能力，并同时适配 Claude Code、Codex、Opencode、Cursor 等多种 harness。用法很轻：在 Claude Code 里跑引导式安装，或用原生插件命令装同一个 ecc@ecc 插件（两者别叠加）；另外还有 npm 包 ecc-universal、ecc-agentshield 和面向私有仓库的 GitHub App。项目为 MIT 许可，仓库本身永久免费。
 
-- ✨ 从文本或图片生成新界面，支持编辑已有屏幕、批量生成设计变体
-- ✨ 把 React、Vue 等前端代码转成 Stitch 设计稿（HTML 提取 + 设计系统 + 上传）
-- ✨ 从源码自动抽取 DESIGN.md 设计系统，并一键套用到全部屏幕
-- ✨ 管理 Stitch 设计系统，上传 DESIGN.md、应用主题
-- ✨ 提取自包含的静态 HTML，便于交付或迁移
-- ✨ 多客户端插件化安装：Codex 市场、Claude Code/Cursor 的 npx 安装、OpenCode 手动接入
-- 👥 适合谁：需要把 UI 设计稿与代码库打通的前端工程师、全栈开发者和设计工程师，尤其是已在 Claude Code、Cursor、Codex 等 Agent 中工作的人。
+- ✨ Skills 技能层：把常用工作流封装成代理可直接调用的技能，不用每次从零写提示
+- ✨ Instincts 直觉机制：让代理在合适场景自动触发既定行为，减少人工干预
+- ✨ Memory 记忆能力：在会话之间保留项目上下文，避免反复交代背景
+- ✨ Security 安全防护：通过 ecc-agentshield 为代理行为加一层安全检查
+- ✨ Research-first 开发流程：强调先调研、再动手的代理工作方式
+- ✨ 跨 harness 适配：同一套能力覆盖 Claude Code、Codex、Opencode、Cursor 等，并支持插件、npm 包与 GitHub App 多种安装方式
+- 👥 适合谁：使用 Claude Code、Cursor 等 AI 编码代理的个人开发者与团队。
 
-`TypeScript` · Fork 1,635 · 🔗 [官网](https://stitch.withgoogle.com/docs/mcp/setup)
+`JavaScript` · Fork 45,913 · 🔗 [官网](https://ecc.tools)
 
-### 3. [boykopovar/AnyPS5](https://github.com/boykopovar/AnyPS5) — ⭐ 62,931（今日 +753）
+### 3. [github/spec-kit](https://github.com/github/spec-kit) — ⭐ 152,781（今日 +516）
 
-> 把 PS5 可执行文件自动重链接为 Linux、Windows 原生程序的转换工具
+> 为 AI 编程代理提供结构化流程、可复用模板与可记录产出的开源工具包
 
-AnyPS5 是一个 C++ 编写的转换工具，目标是把 PS5 的可执行文件自动移植到 Linux 和 Windows 上运行。它的核心是 relinker（重链接器），会把 PS5 可执行文件转换成目标系统的原生格式，同时提供一套可动态链接的 system prx 系统库实现，不依赖模拟器，也不需要额外的运行时进程。项目还带有基于网页的转换器，文件全程留在本地设备上，不上传。官方提供了程序构建、架构说明、代码规范、技术债清单等文档，以及各游戏的兼容性讨论区。命令行遇到未支持状态会抛 C++ 异常；着色器重编译器在启用 SPIRV-Tools 的构建中可产出经过验证的 SPIR-V。仅含 relinker 的构建还能在 macOS（包括 Apple silicon）上运行。
+Spec Kit 是 GitHub 开源的一套工具包，用来给 AI 编码代理补上“流程”这一环：它不再只靠一句提示词就动手写代码，而是按规范推进、留下可追溯的产物。核心是 SDD（规范驱动开发），把一份规范贯穿到规划、实现和收敛阶段；另有修 bug 和评估想法两个扩展流程，也可以只用它的基础能力自行组装流程。安装 specify-cli 后用 specify init 建项目，在项目目录里启动你的编码代理即可开始。
 
-- ✨ 自动重链接：把 PS5 可执行文件转换为 Linux、Windows 原生可执行格式
-- ✨ 提供 system prx 系统库实现，支持动态链接，无需模拟器或独立运行时进程
-- ✨ 着色器重编译器输出 SPIR-V，并可用 Spirv-Tools 校验结果
-- ✨ 网页版转换器，所有文件处理都在本地设备完成，不上传服务器
-- ✨ 输入映射支持 SDL 手柄（含摇杆与扳机），键鼠可通过 anyps5-input.ini 配置
-- ✨ 仅含 relinker 的构建可在 macOS（含 Apple silicon）上运行
-- 👥 适合谁：对 PS5 软件互操作性、移植研究与软件保存感兴趣的开发者和研究人员
+- ✨ 规范驱动开发（SDD）：从一份规范出发，贯穿规划、实现到收敛，产出可追溯
+- ✨ Bug 修复流程：定位并评估成因、限定修复范围、记录验证结果
+- ✨ 想法评估流程：用证据支撑给出继续投入、先澄清或止损的判断
+- ✨ 多代理集成：连接并随时切换不同的 AI 编码代理
+- ✨ 扩展机制：新增命令、质量门禁或完整流程，并可挂接到代理生命周期事件与命令前后钩子
+- ✨ 预设与项目级覆盖：改造模板、命令、术语和方法论，满足组织或合规要求
+- 👥 适合谁：使用 AI 编码代理、希望用规范与流程约束开发过程的个人开发者和团队
 
-`C++` · Fork 6,143 · 🔗 [官网](https://boykopovar.github.io/AnyPS5/)
+`Python` · Fork 13,716 · 🔗 [官网](https://github.github.com/spec-kit/)
 
-### 4. [superdesigndev/treg](https://github.com/superdesigndev/treg) — ⭐ 9,826（今日 +282）
+### 4. [earendil-works/pi](https://github.com/earendil-works/pi) — ⭐ 124,593（今日 +233）
 
-> 面向 agent 的工具版 OpenRouter：一个 token 调用数千个按次计费的第三方 API
+> 一个极简、可扩展的 TypeScript AI agent 工具箱，覆盖统一 LLM API、agent 运行时、TUI 和编码 CLI。
 
-treg 把 agent 真正干活需要的工具集中到一个网关后面：SEO 与反链、社交与趋势、人物与公司信息补全、广告、抓取、图像视频生成，覆盖数千个端点，按次计费、最低一分钱起，不用去各家注册账号。它替团队持有 Semrush、Moz、Crunchbase、Apollo 这类订阅，让你按调用付费，而不是按席位买月费。装好 CLI 后执行 treg login，用 treg catalog search 按「要做什么」找工具，treg call 直接调用，treg balance 看这一单花了多少。你还可以把团队自己的 API 账号、OAuth、厂商 CLI 或 SKILL.md 注册进来，用自己的 key 调用且不计费。
+Pi 是一套可改造的 agent harness：它把多供应商 LLM 调用、agent 循环与状态管理、终端界面、编码 agent CLI 打包成一个 monorepo，你可以按自己的流程定制它，而不是迁就它的默认工作方式。它不自带 sub-agent、plan mode 这类功能，而是通过 extensions、skills、prompt 模板和主题来扩展，并能打成 Pi packages 经 npm 或 git 分享。使用上，用安装脚本或 npm 装上 CLI，在项目目录执行 pi，/login 接入供应商后即可派活；同时支持交互模式、print/JSON 自动化、RPC 控制和 TypeScript SDK 嵌入。
 
-- ✨ 策展目录覆盖数千个端点：SEO 与反链、社交趋势、人物与公司信息补全、广告、爬取、图像视频生成，按次计价，最低一分钱起
-- ✨ 无需向供应商注册：上游账号由 treg 持有，也支持无需 key 的公开路由；自有 key 永远优先于 treg 的 key，且这类调用从不计费
-- ✨ 三类自带工具统一注册：endpoint（base_url + 多个凭证绑定，一次请求可同时注入 OAuth bearer 和 developer-token 头）、CLI（stripe、gh、vercel 等二进制）、skill/bundle（SKILL.md + secrets + tools）
-- ✨ 代理只转发、不建模，并在服务端注入鉴权：上游 API 改动不会波及调用方，调用者永远拿不到密钥
-- ✨ 换 base URL 即可迁移：把 https://api.dataforseo.com/v3 换成 https://treg.to/call/dataforseo，已有客户端就能跑对应目录工具，目录未列出的路径一律 404、不做转发
-- ✨ strict_query 工具做严格参数校验：未声明、重复、超范围或类型不符的参数直接返回 400 catalog_parameter_invalid 并指明参数，且不计费
-- 👥 适合谁：把 agent 用于真实业务的开发者与团队，尤其是做增长、SEO、数据补全类 agent，且需要共享凭证、可自托管的人
+- ✨ 统一多供应商 LLM API，覆盖 OpenAI、Anthropic、Google 等
+- ✨ 带工具调用与状态管理的 agent 运行时
+- ✨ 差分渲染的终端 UI 库与交互式编码 agent CLI
+- ✨ 通过 extensions、skills、prompt 模板、themes 定制，并可打包成 Pi packages 分享
+- ✨ 多种使用形态：交互式、print/JSON 模式、RPC、TypeScript SDK
+- ✨ 提供容器化/沙箱方案（Gondolin 微虚拟机、Docker、OpenShell）补足权限边界
+- 👥 适合谁：想把 AI 编码 agent 改造成自己工作流的开发者、需要嵌入 agent 能力的工具作者与团队。
 
-`Python` · Fork 1,021 · 🔗 [官网](https://treg.to)
+`TypeScript` · Fork 16,111
 
-### 5. [anomalyco/opencode](https://github.com/anomalyco/opencode) — ⭐ 229,674（今日 +277）
+### 5. [p-e-w/heretic](https://github.com/p-e-w/heretic) — ⭐ 43,804（今日 +207）
 
-> 开源 AI 编码智能体，在终端里直接帮你写代码、查代码、跑命令。
+> 无需训练即可改造本地大模型，去掉拒答、减少废话和谄媚。
 
-OpenCode 是一个开源的 AI 编码智能体，官方定位就是「The open source coding agent」。它把 AI 助手放进你的终端：既能直接改代码、跑 bash 命令干开发活，也能切成只读模式，先摸清陌生代码库再动手。安装很轻，一条 curl 脚本或 npm、brew、pacman、mise、nix 都能装好，另外还提供处于 Beta 阶段的桌面应用（macOS、Windows、Linux）。想深入了解配置可以看官方文档，社区在 Discord 和 X 上。
+Heretic 是一个让普通开发者在自己的显卡上直接改造语言模型的工具。过去这类修改（例如去除审查）通常只有算力充足的大公司才能做，而 Heretic 不做昂贵的训练，而是利用一组数学方法，根据对比示例提示和对应的评分器来引导模型行为。安装后执行一条命令（如 heretic Qwen/Qwen3-4B-Instruct-2507）即可运行，默认行为是去除模型的拒绝回答倾向；在 RTX 3090 上处理 Qwen3-4B 大约需要 30-40 分钟，完成后可以选择保存模型、上传到 Hugging Face、直接对话测试或运行基准评测。
 
-- ✨ 终端 UI（TUI）形式的编码智能体，直接在命令行里工作
-- ✨ 内置 build 与 plan 两个 agent，用 Tab 键随时切换
-- ✨ plan 为只读模式：默认拒绝文件编辑，执行 bash 前先征求许可，适合探索陌生代码库
-- ✨ general 子代理用于复杂搜索和多步任务，可在消息中用 @general 调用
-- ✨ 安装方式覆盖 curl 脚本、npm/bun/pnpm/yarn、Homebrew、Arch 的 pacman 与 AUR、mise、Nix
-- ✨ 提供 Beta 桌面应用，支持 macOS（Apple Silicon/Intel）、Windows 和 Linux 的 deb/rpm/AppImage
-- 👥 适合谁：适合习惯在终端工作的开发者，尤其是需要 AI 辅助读代码、改代码、执行命令的人。
+- ✨ 去除审查、抑制拒答（默认行为）
+- ✨ 通过配置文件切换目标：减少废话、减少幽默、降低谄媚、调整情绪倾向
+- ✨ 支持通过插件自定义 scorer，控制优化目标
+- ✨ 支持多数稠密模型、多种 MoE 架构、多模态与混合模型
+- ✨ 支持 bitsandbytes 4-bit 动态量化，降低显存占用
+- ✨ 运行前自动测试硬件以确定最优批大小，完成后可保存、上传、对话测试或跑基准
+- 👥 适合谁：想在本地改造开源大模型行为、但缺乏大规模训练算力的开发者与爱好者。
 
-`TypeScript` · Fork 31,282 · 🔗 [官网](https://opencode.ai)
+`Python` · Fork 5,894 · 🔗 [官网](https://heretic-project.org)
 
-### 6. [jaywcjlove/awesome-mac](https://github.com/jaywcjlove/awesome-mac) — ⭐ 119,712（今日 +216）
+### 6. [colbymchenry/codegraph](https://github.com/colbymchenry/codegraph) — ⭐ 79,104（今日 +170）
 
-> 一份系统整理 macOS 优质软件的精选清单，按类别归纳，方便查找和使用。
+> 为 AI 编码代理预建代码知识图谱，减少 token 与工具调用，完全本地运行
 
-awesome-mac 是一个面向 Mac 用户的软件精选合集，目标是把散落在各处的优质 macOS 应用集中起来，并按类别系统化整理，解决“想找某个功能的 Mac 软件却不知道用什么好”的问题。它不是代码库，而是一份持续维护的清单：你可以直接在目录里按分类浏览，比如效率工具、开发工具、设计、系统增强等，快速定位到具体应用。遇到合适的项目，按清单里的链接前往官网或商店获取即可。适合当作日常查阅的 Mac 软件选型参考。
+CodeGraph 是一个预索引的代码知识图谱工具，专为 Claude Code、Cursor、Codex、Gemini、Copilot 等 AI 编码代理服务。它解决了代理在大型仓库中反复搜索、读取大量文件导致 token 消耗高、工具调用次数多的问题：提前把跨文件的符号、引用、路由关系建成图，代码变更时自动同步，代理通过 MCP 工具直接查询到「精准上下文」，而不是靠一次次 grep。安装只需一条命令，不依赖本机 Node.js，内置运行时，跨 Windows、macOS、Linux，数据 100% 留在本地。
 
-- ✨ 按类别系统整理 macOS 软件，便于按用途快速查找
-- ✨ 持续收录高质量 Mac 应用，形成可长期参考的清单
-- ✨ 覆盖效率、开发、设计、系统工具等多个方向
-- ✨ 每个条目提供应用名称与跳转链接，方便直接获取
-- ✨ 以 Markdown 清单形式维护，阅读和检索成本低
-- ✨ 由社区参与补充和更新，保持内容与时俱进
-- 👥 适合谁：适合所有 Mac 用户，尤其是想按类别发掘优质应用、需要软件选型参考的开发者与效率爱好者。
+- ✨ 预索引代码知识图谱，跨文件符号与引用关系开箱即查
+- ✨ 代码变更自动同步索引，无需手动重建
+- ✨ 通过 MCP 工具接入 Claude Code、Cursor、Codex、Gemini、Copilot 等十余种代理
+- ✨ 框架感知的路由识别，能追踪 Web 框架的请求路径
+- ✨ 支持 iOS、React Native、Expo 混合项目的跨语言桥接分析
+- ✨ 完全本地运行，带 CLI（index/status/upgrade）与库调用接口
+- 👥 适合谁：使用 AI 编码代理、维护中大型多语言仓库的开发者与团队
 
-`Swift` · Fork 10,708 · 🔗 [官网](https://git.io/macx)
+`TypeScript` · Fork 5,280 · 🔗 [官网](https://colbymchenry.github.io/codegraph/)
 
-### 7. [NYLLON-SOFTWARE/SignuDoc](https://github.com/NYLLON-SOFTWARE/SignuDoc) — ⭐ 3,599（今日 +197）
+### 7. [google-research/paper-orchestra](https://github.com/google-research/paper-orchestra) — ⭐ 6,801（今日 +162）
 
-> 开源电子签名平台，部署在自己的 Vercel 账号上，按席位零成本，文档与审计证据自持。
+> Google 多智能体框架，把零散想法和实验日志自动变成投稿级 LaTeX 论文。
 
-SignuDoc 是一个 MIT 协议的开源电子签名应用，用来替代 DocuSign 这类按席位收费的服务。它解决三个问题：席位费贵（15 人团队用 DocuSign 一年 5400~8100 美元）、信封额度受限、合同文件存放在第三方手里。用法很直接：点 Deploy 按钮，在免费的 Vercel、Neon、Resend 计划上自动建好数据库、文件存储和邮件服务；然后上传 PDF、拖放签署字段、按顺序添加签署人，系统发出签署链接，签署人无需注册账号即可在手机或电脑上输入或手绘签名，完成后所有各方拿到带 PAdES 密封和审计证书的最终 PDF。
+PaperOrchestra 是 Google Cloud AI Research 开源的多智能体写作框架，专门解决「研究做完了但论文写不动」的问题。你只需提供非结构化的前期材料（idea、实验日志），它就会像一支分工明确的小团队一样，依次完成大纲生成、文献检索与综述、分节撰写、内容打磨和图表绘制，最终输出符合目标会议模板、可直接投稿的 LaTeX 稿件。使用上先建 Conda 环境并配置 Semantic Scholar、OpenAI 或 Gemini 的 API Key，再通过 bash 脚本或 Python CLI 指定原始材料目录、LaTeX 模板目录和输出目录即可运行，还附带 Streamlit 交互 Demo。
 
-- ✨ 上传 PDF 后可视化放置签名、姓名、日期、文本、数字、复选框、下拉框、单选按钮等字段，每个字段可设必填或选填并绑定到指定签署人
-- ✨ 最多 25 名签署人，支持顺序签署或部分人同时签署，也可添加只接收成品的抄送人
-- ✨ 签署人免注册，通过邮件链接打开，在任意设备上输入或手绘签名；可先下载原文，也可填理由拒签并通知发起人
-- ✨ 身份核验：可要求签署人输入你线下告知的访问码，或由系统在打开链接时发送一次性验证码，审计证书记录核验方式、IP 和浏览器
-- ✨ 信封管理：卡片式仪表盘显示首页缩略图与状态（草稿、已发送、已完成、已拒绝、已作废、已过期），支持搜索和状态筛选，签署期限 3~90 天可中途修改，支持每 1/2/3/7 天自动提醒及手动催办
-- ✨ 发错邮箱可更正，旧链接失效、新地址收到新邀请；已完成信封可复制为新草稿（沿用文档、签署人和字段）；可存为模板
-- 👥 适合谁：需要频繁收发合同、又在意成本与数据归属的中小团队、律所、代理机构和自托管爱好者。
+- ✨ 多智能体流水线：大纲、文献综述、分节写作、内容精修、绘图各司其职，端到端产出论文
+- ✨ 自动文献综合：通过 Semantic Scholar 搜索、筛选并整合相关文献到正文中
+- ✨ 图表生成：可从代码生成实验 plot，并支持插入概念示意图
+- ✨ LaTeX 自动化：按 CVPR 等目标会议模板输出投稿级稿件，模板可自行扩展
+- ✨ 灵活输入：接受不受约束的 pre-writing 材料，如研究想法与实验日志
+- ✨ 可配置模型与交互 Demo：写作/反思智能体可分别指定 LLM，并提供 Streamlit 前端
+- 👥 适合谁：需要快速把实验结果整理成论文草稿的 AI 研究者、学生和工业界研究工程师。
 
-`TypeScript` · Fork 772
+`Python` · Fork 865 · 🔗 [官网](https://yiwen-song.github.io/paper_orchestra/)
 
-### 8. [lbjlaq/Antigravity-Manager](https://github.com/lbjlaq/Antigravity-Manager) — ⭐ 34,409（今日 +183）
+### 8. [rustdesk/rustdesk](https://github.com/rustdesk/rustdesk) — ⭐ 131,991（今日 +130）
 
-> 把多账号管理、协议转换与请求调度装进一个桌面端的本地 AI 中转站。
+> 用 Rust 编写的开源远程桌面，可自托管，是 TeamViewer 的开源替代品
 
-Antigravity Tools 是一款面向开发者和 AI 爱好者的桌面应用，核心思路是把多账号矩阵管理、协议转换和智能请求调度合到一起，在本地搭一个稳定、快速、低成本的 AI 中转站。它最实用的一点是能把常见的 Web Session（Google、Anthropic）转换成标准化的 API 接口，省掉不同供应商之间的协议差异，让你用统一的接口去调用。日常使用时，你在图形界面里集中看所有账号的配额健康度，由系统挑出当前最合适的账号一键切换，再配合请求调度把流量分摊到多个账号上。项目用 Tauri v2 + React 构建界面、Rust 写后端，属于安装即用的跨平台桌面程序，不必自己搭服务。
+RustDesk 是一个用 Rust 编写的开源远程桌面应用，定位是 TeamViewer 的自托管替代品。它开箱即用、无需配置，安装后即可建立远程连接；同时把数据的控制权完全交给你：你可以使用官方提供的 rendezvous/relay 服务器，也可以按官方文档自建服务器，甚至参照 rustdesk-server-demo 写一个自己的中继服务。官方提供 Windows、macOS、Linux 的安装包与 nightly 构建，Android 可从 F-Droid 获取，Linux 上还有 Flathub 版本；如需进阶功能可选 RustDesk Server Pro。
 
-- ✨ 智能账号面板：集中查看所有账号的健康状况，实时掌握 Gemini Pro、Gemini Flash、Claude 与 Gemini 图像生成的剩余配额
-- ✨ 智能推荐与一键切换：按配额冗余度实时算出“最佳账号”并推荐，支持一键切换，无需手动改配置
-- ✨ 当前账号快照：用可视化方式呈现活跃账号状态，切换前后一目了然
-- ✨ 协议转换：把 Google / Anthropic 的 Web Session 转成标准化 API 接口，抹平不同供应商之间的协议差异
-- ✨ 智能请求调度与多账号矩阵分发：按策略把请求分配到多个账号上，避免单一账号被打满
-- ✨ 本地 AI 中转站：以桌面应用形式在本地提供统一 API 入口，配合文档中的集成示例可直接接入现有工具链
-- 👥 适合谁：手里有多个 AI 账号、想把网页会话转成标准 API 并统一调度请求的开发者与 AI 爱好者。
+- ✨ 开箱即用的远程桌面连接，安装后无需额外配置即可使用
+- ✨ 支持自建 rendezvous/relay 服务器，数据完全由自己掌控
+- ✨ 可选用官方公共服务器，或基于 server-demo 自行实现中继服务端
+- ✨ 跨平台：Windows、macOS、Linux 桌面端，Android 可通过 F-Droid 安装，Linux 另有 Flathub 版本
+- ✨ 提供正式 release 与 nightly 构建，可直接下载二进制文件
+- ✨ 界面与文档支持数十种语言的社区翻译，含中文、日语、法语、德语、西班牙语等
+- 👥 适合谁：注重数据隐私、希望自托管远程桌面来替代 TeamViewer 的个人用户、IT 运维与企业团队
 
-`Rust` · Fork 3,610 · 🔗 [官网](https://lbjlaq.github.io/Antigravity-Manager/)
+`Rust` · Fork 21,389 · 🔗 [官网](https://rustdesk.com)
 
-### 9. [microsoft/markitdown](https://github.com/microsoft/markitdown) — ⭐ 198,798（今日 +167）
+### 9. [malisper/pgrust](https://github.com/malisper/pgrust) — ⭐ 6,264（今日 +98）
 
-> 微软出品的轻量 Python 工具，把各类文档转成适合 LLM 处理的 Markdown。
+> 用 Rust 重写的 Postgres 兼容数据库，专为加速分析型查询而设计。
 
-MarkItDown 是一个轻量级 Python 工具，用来把 PDF、Office 文档、图片、音频、HTML 等多种格式转换成 Markdown。它和 textract 定位相似，但重点是保留标题、列表、表格、链接等文档结构，方便喂给 LLM 和文本分析流水线。可以用命令行直接转换（markitdown file.pdf > out.md，支持 -o 和管道输入），也可以作为库调用。它更偏向给分析工具消费，而不是追求人类阅读级的高保真排版。
+pgrust 是 Postgres 的直接替代品（drop-in replacement），在 wire 协议和 SQL 方言上都与 Postgres 18 兼容，现有驱动、ORM、psql 和周边工具都能原样使用。它要解决的是 Postgres 在分析型负载下查询慢，以及单个查询或内存耗尽拖垮整个实例的老问题——查询引擎、并发模型、调度和内存管理都被重新设计。上手很简单：下载自包含的发行包（里面自带 bin/postgres、bin/initdb、bin/psql，不需要预装 PostgreSQL），跑 initdb 建库再启动即可；也可以用 Docker Hub 上的 malisper/pgrust 镜像，或在浏览器里直接试用 WebAssembly 版本。
 
-- ✨ 支持 PDF、Word、PowerPoint、Excel、EPub、HTML、CSV/JSON/XML、ZIP 等多种输入格式
-- ✨ 保留标题、列表、表格、链接等关键文档结构，而不是退化为纯文本
-- ✨ 图片可提取 EXIF 元数据并做描述，音频可提取元数据并转写（依赖托管服务）
-- ✨ 支持 YouTube URL 转录和 Outlook 邮件转换
-- ✨ 可选依赖按格式拆分安装（如 [pdf, docx, pptx]），也可用 [all] 一次装齐
-- ✨ 支持第三方插件，默认关闭，需用 --list-plugins / --use-plugins 管理，官方还提供 markitdown-ocr 插件为 PDF、DOCX、PPTX、XLSX 中的内嵌图片补充 OCR
-- 👥 适合谁：需要给 LLM 或文本分析流水线批量准备文档数据的 Python 开发者、数据工程师和 AI 应用团队。
+- ✨ Gravity 查询引擎：向量化、push-based 且带 JIT 编译，专为分析型查询提速
+- ✨ 与 Postgres 18 完全 wire 兼容并保持 SQL 方言兼容，现有驱动、ORM 与 psql 可直接复用
+- ✨ 基于线程的并发模型，取代 Postgres 的进程模型
+- ✨ 内置查询调度器，避免单个查询把整个数据库拖垮
+- ✨ 自动内存管理器：一个按机器规格设定的内存预算统一覆盖 buffer pool、列式缓存和运行中的查询，内存紧张时由数据库自己决策，大幅降低被 OS OOM killer 杀掉的风险
+- ✨ 分发方式齐全：自包含的 Linux/macOS 压缩包（含针对 Zen 3、Neoverse-V2 的调优构建）、可直接替换官方 postgres 镜像的 Docker 镜像，以及免安装的浏览器 WebAssembly 版
+- 👥 适合谁：想在现有 Postgres 数据上跑快速分析、又不愿改驱动和工具的团队与开发者。
 
-`Python` · Fork 15,109
+`Rust` · Fork 254 · 🔗 [官网](https://pgrust.com)
 
-### 10. [Imbad0202/academic-research-skills](https://github.com/Imbad0202/academic-research-skills) — ⭐ 58,896（今日 +162）
+### 10. [FlashML-org/FreeVideo](https://github.com/FlashML-org/FreeVideo) — ⭐ 5,273（今日 +96）
 
-> 一款 Claude Code 学术研究技能包，覆盖从调研到定稿的完整论文流程。
+> 在现有消费级电脑上本地运行 MiniMax H3 视频生成的推理引擎，最低 8 GB 显存、16 GB 内存即可起步。
 
-这是一套以 Claude Code 插件形式分发的学术研究技能集，把论文工作拆成 research → write → review → revise → finalize 五个阶段，每到一个阶段就停下来等你确认；它可以起草整篇论文，但选题、方法、数据解读和结论必须由你决定。它主要解决的事情包括：查找并核对文献、按格式整理引用、检查数据与逻辑是否一致，以及避免 AI 自己编造引用或结果。安装只需两条命令：先把插件市场加到本地环境，再安装插件；随后输入 /ars-plan，它就会用苏格拉底式提问帮你梳理论文结构。它也支持在 claude.ai 或 Claude Desktop 上安装，不过 hooks 和插件 agent 在纯聊天界面不会运行。
+FreeVideo 是一个面向消费级显卡的 MiniMax H3 本地推理引擎。它基于 OpenVDN 的 8 步 VDN-H3 模型，把显存、内存和磁盘统筹起来，根据你的硬件自动调整权重放置方式、计算精度和注意力算子，从而让普通电脑也能生成视频，而不必租用云端显卡，也不必升级机器。它以 ComfyUI 插件的形式工作，提供 Windows、macOS、Linux 三个平台的启动器：下载后选择一个已有的 ComfyUI 目录或新建一个，点击 Install & launch，浏览器里就会打开 FreeVideo 工作区，直接开始创作；工作区不满意还能切到节点视图精细调整。目前还支持 16 MP 图片生成、超过一分钟的长视频和 AI Agent 自动创作。
 
-- ✨ 五个阶段的流程（调研、写作、审稿、修改、定稿）在每阶段都会暂停并等待你确认，AI 担任副驾驶，不替你做出决定
-- ✨ /ars-plan 通过苏格拉底式对话逐步问出论文结构，另外提供可选的审稿人校准模式，用你给的 gold set 测量它自身的漏报率 FNR 和误报率 FPR
-- ✨ 引用可信链：使用 source provenance frontmatter 和三层引用定位锚点，为后续在论断层面进行审计打下基础
-- ✨ 可选开启的论断审计（设置 ARS_CLAIM_AUDIT=1）会按每个锚点回抓被引原文，判断原文是否真的支持该论断；五类 HIGH-WARN 由格式化终端的硬性校验统一拦截
-- ✨ Stage 2.5 与 Stage 4.5 设置完整性校验关卡，执行 7 条 AI 研究失败模式阻断清单（包括实施 bug、编造结果、方法论捏造、引用幻觉、框架锁死等）
-- ✨ Style Calibration 从你过去的作品学习并贴合你的行文风格，Writing Quality Check 识别机器味浓的句式，目标是提高质量，并不教你怎么掩盖使用 AI 的痕迹
-- 👥 适合谁：用 Claude Code 做文献综述、投稿论文的研究生与科研人员，也适合需要把控引用真实性的写作者。
+- ✨ 硬件自适应执行：根据 GPU 类型自动选择权重格式，GeForce 与 RTX 30 系列使用 int8，工作站与数据中心卡使用 FP8，并自动探测可用的注意力 kernel
+- ✨ 低显存推理：通过权重流式加载、异步预取和分块计算压低峰值内存，最低 8 GB 显存加 16 GB 内存即可推理
+- ✨ 多模态输入：支持文本提示词、首帧与尾帧，以及图像、视频、音频参考
+- ✨ ComfyUI 集成工作区：内置创作界面，支持两遍采样、批量生成和历史记录；切到节点视图可加 LoRA、自定义工作流
+- ✨ 一键部署启动器：自动安装 ComfyUI、运行环境和模型，可复用已有模型目录，支持离线安装，Windows 版有代码签名
+- ✨ 创作控制与复用：四档画质（Light、Medium、High、Max）可选，可先出半分辨率预览再决定是否完成，视频文件自带 prompt、seed 和设置，拖回 ComfyUI 画布即可还原
+- 👥 适合谁：想在本地用消费级显卡生成视频的创作者和 ComfyUI 用户，尤其是显存只有 8-12 GB、不想上云的个人开发者。
 
-`Python` · Fork 4,486 · 🔗 [官网](https://buymeacoffee.com/crucify020v)
+`Python` · Fork 741
 
 
 ## 🚀 Show HN 今日新品
 
-[bouncemarket – a live prediction market game for a bouncing ball](https://news.ycombinator.com/item?id=50667726) · ⬆️ 367 · 💬 124
+[I made a tiny live replica of SFO](https://news.ycombinator.com/item?id=50681616) · ⬆️ 442 · 💬 128
 
-> bouncemarket 是一个围绕弹跳球实时走势的预测市场小游戏，登上 Hacker News 后获 367 分、124 条评论。
+> 我制作了一个 SFO 机场的微型实时复刻版，在 Hacker News 上获 442 分、128 条评论。
+
+[DragDropMath – Learn math by feel](https://news.ycombinator.com/item?id=50669673) · ⬆️ 171 · 💬 48
+
+> DragDropMath 是一个通过拖拽互动让人凭直觉学习数学的新工具，在 HN 上获得 171 分和 48 条评论。
 
 
 ## 🧡 Product Hunt 今日榜
 
-[RetainIQ](https://www.producthunt.com/products/retainiq-2) · Product Hunt
+[ro](https://www.producthunt.com/products/ro) · Product Hunt
 
-> RetainIQ 帮你识别哪些
+> Product Hunt 今日发布产品 ro，官方介绍称其不会打扰用户。
 
-[Microsoft-Decision-1.1](https://www.producthunt.com/products/microsoft-decision-1-1) · Product Hunt
+[DearDarling](https://www.producthunt.com/products/deardarling) · Product Hunt
 
-> 微软决策模型 Microsoft-Decision-1.1 正式 GA，经过校准且速度提升 2 倍。
+> DearDarling 是一款情侣通讯应用，内置双方共同好友 Pip。
 
-[Slopie](https://www.producthunt.com/products/slopie) · Product Hunt
+[GrayPass](https://www.producthunt.com/products/graypass) · Product Hunt
 
-> Slopie 推出免费浏览器端 3D 地图，覆盖所有滑雪场。
+> GrayPass 在产品发布：可在 AI 代理执行敏感操作前核验实际控制人身份。
 
-[overads.io](https://www.producthunt.com/products/overads-io) · Product Hunt
+[Bento](https://www.producthunt.com/products/bento-11) · Product Hunt
 
-> overads.io 在 Product Hunt 发布，主打在你睡觉时也能自动运转的营销与 GTM 方案。
+> Bento 发布：把 GitHub 仓库变成可运行的课程和交互式地图。
 
-[Tano](https://www.producthunt.com/products/tano) · Product Hunt
+[RankTheSearch](https://www.producthunt.com/products/rankthesearch) · Product Hunt
 
-> Tano 是一款韩语词汇应用，能跳过你已经掌握的单词。
+> RankTheSearch：帮你制作买家正在TikTok上搜索的帖子。
 
 
 ## 🇨🇳 中文独立开发 · V2EX 分享创造
 
-[robots.txt 早写了，爬虫还是把我免费的 Worker 刷到 8840 次超限](https://www.v2ex.com/t/1260570) · 💬 4 回复
+[写了几个不联网、不抢权限的纯 Python 本地体检 Skill：macOS 与中文 Win10 实测踩坑复盘](https://www.v2ex.com/t/1260711) · 💬 0 回复
 
-> 独立开发者吐槽已写 robots.txt，爬虫仍把免费 Worker 刷到 8840 次超限。
+> 独立开发者分享了几个不联网、不抢权限的纯 Python 本地体检 Skill，并复盘 macOS 与中文 Win10 实测踩坑。
 
-[分享一个磁盘清理工具-黑五限时免费！](https://www.v2ex.com/t/1260569) · 💬 0 回复
+[给女儿朵朵做了个 3D 互动地球网站，能听各地音乐和双语导览，欢迎大家提建议](https://www.v2ex.com/t/1260709) · 💬 1 回复
 
-> V2EX 独立开发者分享一款磁盘清理工具，黑五期间限时免费领取。
+> 给女儿朵朵做了个 3D 互动地球网站，能听各地音乐和双语导览，欢迎大家提建议
 
-[做了一个 100% 本地的 Chrome 浏览记忆插件：关掉未读标签不怕忘，支持按正文关键词找回（无需账号）](https://www.v2ex.com/t/1260557) · 💬 0 回复
+[写了个浏览器猜词游戏 Middle Word Game，用二分法把答案从 17000 个单词里抓出来](https://www.v2ex.com/t/1260704) · 💬 0 回复
 
-> 独立开发者推出100%本地Chrome浏览记忆插件，关闭未读标签也不怕忘，可按正文关键词找回，且无需账号。
+> 开发者做了一个浏览器猜词游戏 Middle Word Game，用二分法从17000个单词中找出答案。
 
-[\[开源\] 受 Hermes 启发，做了个会记经验的 AI 浏览器插件](https://www.v2ex.com/t/1260543) · 💬 0 回复
+[我也 vibe 了个 Gacha！](https://www.v2ex.com/t/1260703) · 💬 0 回复
 
-> 一位开发者受 Hermes 启发，开源了一款能记录经验的 AI 浏览器插件。
+> 我也 vibe 了个 Gacha！
 
-[一个可以在浏览器里撸猫的游戏，不用养猫也能吸猫 🐈](https://www.v2ex.com/t/1260539) · 💬 0 回复
+[Yi (易)：简易、变易、不易——和 AI 一起从零实现的 Windows x64 原生自举编译器（170KB，字节级不动点）](https://www.v2ex.com/t/1260699) · 💬 3 回复
 
-> V2EX 开发者分享了一款浏览器撸猫游戏，不用养猫也能在线吸猫。
+> 开发者推出 Yi（易）——170KB 的 Windows x64 原生自举编译器，与 AI 从零实现，达到字节级不动点。
 
 ## 📋 完整榜单
 
@@ -243,16 +247,16 @@ MarkItDown 是一个轻量级 Python 工具，用来把 PDF、Office 文档、�
 
 | # | 仓库 | 一句话定位 | 语言 | ⭐ | 今日 |
 | --- | --- | --- | --- | --- | --- |
-| 1 | [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | 装进 Claude Code 的漏洞赏金与外部红队技能包，83 个技能开箱即用 | `Python` | 26,489 | +1,608 |
-| 2 | [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) | Google Stitch 官方 Agent Skills 库：让编码 Agent 直接操… | `TypeScript` | 13,674 | +311 |
-| 3 | [boykopovar/AnyPS5](https://github.com/boykopovar/AnyPS5) | 把 PS5 可执行文件自动重链接为 Linux、Windows 原生程序的转换工具 | `C++` | 62,931 | +753 |
-| 4 | [superdesigndev/treg](https://github.com/superdesigndev/treg) | 面向 agent 的工具版 OpenRouter：一个 token 调用数千个按次计费的第… | `Python` | 9,826 | +282 |
-| 5 | [anomalyco/opencode](https://github.com/anomalyco/opencode) | 开源 AI 编码智能体，在终端里直接帮你写代码、查代码、跑命令。 | `TypeScript` | 229,674 | +277 |
-| 6 | [jaywcjlove/awesome-mac](https://github.com/jaywcjlove/awesome-mac) | 一份系统整理 macOS 优质软件的精选清单，按类别归纳，方便查找和使用。 | `Swift` | 119,712 | +216 |
-| 7 | [NYLLON-SOFTWARE/SignuDoc](https://github.com/NYLLON-SOFTWARE/SignuDoc) | 开源电子签名平台，部署在自己的 Vercel 账号上，按席位零成本，文档与审计证据自持。 | `TypeScript` | 3,599 | +197 |
-| 8 | [lbjlaq/Antigravity-Manager](https://github.com/lbjlaq/Antigravity-Manager) | 把多账号管理、协议转换与请求调度装进一个桌面端的本地 AI 中转站。 | `Rust` | 34,409 | +183 |
-| 9 | [microsoft/markitdown](https://github.com/microsoft/markitdown) | 微软出品的轻量 Python 工具，把各类文档转成适合 LLM 处理的 Markdown。 | `Python` | 198,798 | +167 |
-| 10 | [Imbad0202/academic-research-skills](https://github.com/Imbad0202/academic-research-skills) | 一款 Claude Code 学术研究技能包，覆盖从调研到定稿的完整论文流程。 | `Python` | 58,896 | +162 |
+| 1 | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | 由 AI agent 驱动的跨平台搜索技能，汇总 Reddit、X、YouTube、HN … | `Python` | 77,006 | +513 |
+| 2 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | 给 AI 编码代理提速的 harness 优化系统，把技能、记忆与安全打包成可装插件。 | `JavaScript` | 312,626 | +700 |
+| 3 | [github/spec-kit](https://github.com/github/spec-kit) | 为 AI 编程代理提供结构化流程、可复用模板与可记录产出的开源工具包 | `Python` | 152,781 | +516 |
+| 4 | [earendil-works/pi](https://github.com/earendil-works/pi) | 一个极简、可扩展的 TypeScript AI agent 工具箱，覆盖统一 LLM AP… | `TypeScript` | 124,593 | +233 |
+| 5 | [p-e-w/heretic](https://github.com/p-e-w/heretic) | 无需训练即可改造本地大模型，去掉拒答、减少废话和谄媚。 | `Python` | 43,804 | +207 |
+| 6 | [colbymchenry/codegraph](https://github.com/colbymchenry/codegraph) | 为 AI 编码代理预建代码知识图谱，减少 token 与工具调用，完全本地运行 | `TypeScript` | 79,104 | +170 |
+| 7 | [google-research/paper-orchestra](https://github.com/google-research/paper-orchestra) | Google 多智能体框架，把零散想法和实验日志自动变成投稿级 LaTeX 论文。 | `Python` | 6,801 | +162 |
+| 8 | [rustdesk/rustdesk](https://github.com/rustdesk/rustdesk) | 用 Rust 编写的开源远程桌面，可自托管，是 TeamViewer 的开源替代品 | `Rust` | 131,991 | +130 |
+| 9 | [malisper/pgrust](https://github.com/malisper/pgrust) | 用 Rust 重写的 Postgres 兼容数据库，专为加速分析型查询而设计。 | `Rust` | 6,264 | +98 |
+| 10 | [FlashML-org/FreeVideo](https://github.com/FlashML-org/FreeVideo) | 在现有消费级电脑上本地运行 MiniMax H3 视频生成的推理引擎，最低 8 GB 显存… | `Python` | 5,273 | +96 |
 
 <!-- TRENDING:END -->
 
