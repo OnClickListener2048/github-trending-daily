@@ -68,7 +68,7 @@
   "hn:50638503": {
     "analyzed_at": "2026-11-26",
     "first_seen": "2026-11-26",
-    "last_seen": "2026-11-26",
+    "last_seen": "2026-11-30",
     "summary": "有人在浏览器中重新运行了 Nvidia 和 ATI 的旧技术演示，引发热议。"
   },
   "hn:50655868": {
@@ -94,6 +94,12 @@
     "first_seen": "2026-11-29",
     "last_seen": "2026-11-29",
     "summary": "DragDropMath 是一个通过拖拽互动让人凭直觉学习数学的新工具，在 HN 上获得 171 分和 48 条评论。"
+  },
+  "hn:50677091": {
+    "analyzed_at": "2026-11-30",
+    "first_seen": "2026-11-30",
+    "last_seen": "2026-11-30",
+    "summary": "Luciole Mono 是一款主打高可读性的终端字体，在 Hacker News 上获 183 分、73 条评论。"
   },
   "hn:50681616": {
     "analyzed_at": "2026-11-29",
@@ -257,6 +263,12 @@
     "last_seen": "2026-11-20",
     "summary": "Room AI 让你像和设计师"
   },
+  "ph:1321896": {
+    "analyzed_at": "2026-11-30",
+    "first_seen": "2026-11-30",
+    "last_seen": "2026-11-30",
+    "summary": "微软推出 MAI Cyber 2 Flash，低成本安全 AI，支持 100 万 token 上下文。"
+  },
   "ph:1322379": {
     "analyzed_at": "2026-11-20",
     "first_seen": "2026-11-20",
@@ -329,9 +341,21 @@
     "last_seen": "2026-11-28",
     "summary": "Tano 是一款韩语词汇应用，能跳过你已经掌握的单词。"
   },
+  "ph:1326785": {
+    "analyzed_at": "2026-11-30",
+    "first_seen": "2026-11-30",
+    "last_seen": "2026-11-30",
+    "summary": "Nobody Knows My App 在 Product Hunt 发布，主打“从应用到广告的最短路径”，帮开发者快速推广。"
+  },
   "ph:1327970": {
     "first_seen": "2026-11-24",
     "last_seen": "2026-11-24"
+  },
+  "ph:1328073": {
+    "analyzed_at": "2026-11-30",
+    "first_seen": "2026-11-30",
+    "last_seen": "2026-11-30",
+    "summary": "AEOsome 帮助商家让自家产品被 AI 推荐，今天在 Product Hunt 上线。"
   },
   "ph:1328122": {
     "analyzed_at": "2026-11-24",
@@ -401,6 +425,12 @@
     "last_seen": "2026-11-29",
     "summary": "Bento 发布：把 GitHub 仓库变成可运行的课程和交互式地图。"
   },
+  "ph:1331188": {
+    "analyzed_at": "2026-11-30",
+    "first_seen": "2026-11-30",
+    "last_seen": "2026-11-30",
+    "summary": "fastn：让 AI 智能体构建客户可自定义的集成方案。"
+  },
   "ph:1331434": {
     "analyzed_at": "2026-11-26",
     "first_seen": "2026-11-26",
@@ -418,6 +448,12 @@
     "first_seen": "2026-11-27",
     "last_seen": "2026-11-27",
     "summary": "RightFont 2026 今日在 Product Hunt 发布，主打“即刻找到合适字体”。"
+  },
+  "ph:1333378": {
+    "analyzed_at": "2026-11-30",
+    "first_seen": "2026-11-30",
+    "last_seen": "2026-11-30",
+    "summary": "Trophy 2.0 发布，为消费类应用提供 AI 生命周期营销代理，覆盖用户运营关键阶段。"
   },
   "ph:1333847": {
     "analyzed_at": "2026-11-29",
@@ -742,5 +778,33 @@
     "first_seen": "2026-11-29",
     "last_seen": "2026-11-29",
     "summary": "独立开发者分享了几个不联网、不抢权限的纯 Python 本地体检 Skill，并复盘 macOS 与中文 Win10 实测踩坑。"
+  },
+  "v2ex:1260977": {
+    "analyzed_at": "2026-11-30",
+    "first_seen": "2026-11-30",
+    "last_seen": "2026-11-30",
+    "summary": "ATO v2.4.0 发布，这是一款开源编程任务编排工具，支持跨设备、跨 Agent 调度。"
+  },
+  "v2ex:1260981": {
+    "analyzed_at": "2026-11-30",
+    "first_seen": "2026-11-30",
+    "last_seen": "2026-11-30",
+    "summary": "独立开发者在 V2EX 分享「宠物动态壁纸」作品，把宠物动画搬上电脑桌面。"
+  },
+  "v2ex:1260982": {
+    "analyzed_at": "2026-11-30",
+    "first_seen": "2026-11-30",
+    "last_seen": "2026-11-30",
+    "summary": "开发者推出 HotRadar，基于 Chrome 官方访问数据，做网站分析和新站工具。"
+  },
+  "v2ex:1260985": {
+    "first_seen": "2026-11-30",
+    "last_seen": "2026-11-30"
+  },
+  "v2ex:1260997": {
+    "analyzed_at": "2026-11-30",
+    "first_seen": "2026-11-30",
+    "last_seen": "2026-11-30",
+    "summary": "巧鹊药历1.3更新，优化了按“一周吃几天、一次吃几种药”提交用药记录的操作，更方便。"
   }
 }
