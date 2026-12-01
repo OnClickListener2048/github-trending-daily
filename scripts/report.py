@@ -225,7 +225,7 @@ def render_report(
 
     headline = (
         "> 数据来源：[github.com/trending](https://github.com/trending?since=daily) · "
-        f"每天 08:00（北京时间）自动推送 · 共 {len(repos)} 个仓库"
+        f"每天 08:30（北京时间）自动推送 · 共 {len(repos)} 个仓库"
     )
     if fill_count:
         headline += f"，另补充 {fill_count} 个榜单外 trending 新项目"
@@ -535,7 +535,7 @@ def render_html(
 <body>
 <header class="hero">
   <h1>🔥 GitHub 每日 Trending</h1>
-  <p class="date">{date_str} · 每天 08:00（北京时间）自动更新 · 共 {len(repos)} 个仓库{fill_note}</p>
+  <p class="date">{date_str} · 每天 08:30（北京时间）自动更新 · 共 {len(repos)} 个仓库{fill_note}</p>
   <p class="sub">数据来源 <a href="https://github.com/trending?since=daily" target="_blank" rel="noopener">github.com/trending</a></p>
   {cta}
 </header>
