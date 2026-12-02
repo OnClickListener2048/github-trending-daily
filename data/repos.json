@@ -666,7 +666,7 @@
     ],
     "first_seen": "2026-11-19",
     "intro": "Ghost-Downloader-3 是一个用 Python 编写、基于 Qt 的跨平台下载器，目标是把日常可能用到的下载场景全部收进一个应用里。它起源于帮一位 Bilibili 创作者管理资源的个人项目，如今已支持 Windows、macOS、Linux、Android 四个平台。它解决的问题很直接：以前下 HTTP 资源用一个工具、下 BT 用另一个、下视频又要装扩展或第三方软件，而它对 HTTP、Magnet/BT、FTP、M3U8、MPEG-DASH、eD2k 全都原生支持，还能直接解析 YouTube、Bilibili 的视频（可选清晰度、字幕、播放列表与多 P），并对 GitHub、HuggingFace 做镜像加速。除了图形界面，它还提供 ghd 命令行工具和兼容 aria2 的 RPC API，方便脚本化与第三方集成。",
-    "last_seen": "2026-11-27",
+    "last_seen": "2026-12-03",
     "streak_days": 1,
     "summary": "一个跨四大平台、通吃几乎所有下载协议的多合一开源下载器，专治网络差和资源分散。"
   },
@@ -717,7 +717,7 @@
     ],
     "first_seen": "2026-11-17",
     "intro": "ECC 是一套面向 AI 编码代理的 harness 优化系统。它要解决的是：代理虽然能用，但每次都得重写提示、丢掉上下文、缺少安全边界。ECC 把技能（Skills）、直觉（Instincts）、记忆（Memory）、安全（Security）和“先调研后开发”的流程做成一层可安装的能力，并同时适配 Claude Code、Codex、Opencode、Cursor 等多种 harness。用法很轻：在 Claude Code 里跑引导式安装，或用原生插件命令装同一个 ecc@ecc 插件（两者别叠加）；另外还有 npm 包 ecc-universal、ecc-agentshield 和面向私有仓库的 GitHub App。项目为 MIT 许可，仓库本身永久免费。",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-12-03",
     "streak_days": 1,
     "summary": "给 AI 编码代理提速的 harness 优化系统，把技能、记忆与安全打包成可装插件。"
   },
@@ -819,7 +819,7 @@
     ],
     "first_seen": "2026-11-20",
     "intro": "OpenCode 是一个开源的 AI 编码智能体，官方定位就是「The open source coding agent」。它把 AI 助手放进你的终端：既能直接改代码、跑 bash 命令干开发活，也能切成只读模式，先摸清陌生代码库再动手。安装很轻，一条 curl 脚本或 npm、brew、pacman、mise、nix 都能装好，另外还提供处于 Beta 阶段的桌面应用（macOS、Windows、Linux）。想深入了解配置可以看官方文档，社区在 Discord 和 X 上。",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-12-03",
     "streak_days": 1,
     "summary": "开源 AI 编码智能体，在终端里直接帮你写代码、查代码、跑命令。"
   },
@@ -1227,7 +1227,7 @@
     ],
     "first_seen": "2026-11-21",
     "intro": "Pi 是一套可改造的 agent harness：它把多供应商 LLM 调用、agent 循环与状态管理、终端界面、编码 agent CLI 打包成一个 monorepo，你可以按自己的流程定制它，而不是迁就它的默认工作方式。它不自带 sub-agent、plan mode 这类功能，而是通过 extensions、skills、prompt 模板和主题来扩展，并能打成 Pi packages 经 npm 或 git 分享。使用上，用安装脚本或 npm 装上 CLI，在项目目录执行 pi，/login 接入供应商后即可派活；同时支持交互模式、print/JSON 自动化、RPC 控制和 TypeScript SDK 嵌入。",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-12-03",
     "streak_days": 1,
     "summary": "一个极简、可扩展的 TypeScript AI agent 工具箱，覆盖统一 LLM API、agent 运行时、TUI 和编码 CLI。"
   },
@@ -1436,7 +1436,7 @@
     ],
     "first_seen": "2026-11-05",
     "intro": "Spec Kit 是 GitHub 开源的一套工具包，用来给 AI 编码代理补上“流程”这一环：它不再只靠一句提示词就动手写代码，而是按规范推进、留下可追溯的产物。核心是 SDD（规范驱动开发），把一份规范贯穿到规划、实现和收敛阶段；另有修 bug 和评估想法两个扩展流程，也可以只用它的基础能力自行组装流程。安装 specify-cli 后用 specify init 建项目，在项目目录里启动你的编码代理即可开始。",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-12-03",
     "streak_days": 1,
     "summary": "为 AI 编程代理提供结构化流程、可复用模板与可记录产出的开源工具包"
   },
@@ -1893,7 +1893,7 @@
     ],
     "first_seen": "2026-11-20",
     "intro": "MarkItDown 是一个轻量级 Python 工具，用来把 PDF、Office 文档、图片、音频、HTML 等多种格式转换成 Markdown。它和 textract 定位相似，但重点是保留标题、列表、表格、链接等文档结构，方便喂给 LLM 和文本分析流水线。可以用命令行直接转换（markitdown file.pdf > out.md，支持 -o 和管道输入），也可以作为库调用。它更偏向给分析工具消费，而不是追求人类阅读级的高保真排版。",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-12-03",
     "streak_days": 1,
     "summary": "微软出品的轻量 Python 工具，把各类文档转成适合 LLM 处理的 Markdown。"
   },
@@ -1983,7 +1983,7 @@
     ],
     "first_seen": "2026-11-17",
     "intro": "last30days 是一个可装进 Claude Code、Cursor、Copilot、Gemini CLI 等 50 多个 Agent Skills 宿主的搜索技能。它解决的核心问题是：Google 只聚合编辑和 SEO 内容，而 Reddit 评论、X 帖子、YouTube 逐字稿、TikTok 互动、Polymarket 赔率分散在各自的围墙花园里，没有哪个 AI 原生能同时搜到。你只需带上自己的 API key 或浏览器会话，用一句 /last30days <主题或人名> 就能并行检索十几个平台，按点赞、投票和真金白银的赔率打分，再由 agent 裁判合成一份有据可查的简报。零配置即可用 Reddit、HN、Polymarket、GitHub，跑一次向导 30 秒解锁其余源。",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-12-03",
     "streak_days": 1,
     "summary": "由 AI agent 驱动的跨平台搜索技能，汇总 Reddit、X、YouTube、HN 与 Polymarket 上的真实声音。"
   },
@@ -2163,7 +2163,7 @@
     ],
     "first_seen": "2026-11-02",
     "intro": "Heretic 是一个让普通开发者在自己的显卡上直接改造语言模型的工具。过去这类修改（例如去除审查）通常只有算力充足的大公司才能做，而 Heretic 不做昂贵的训练，而是利用一组数学方法，根据对比示例提示和对应的评分器来引导模型行为。安装后执行一条命令（如 heretic Qwen/Qwen3-4B-Instruct-2507）即可运行，默认行为是去除模型的拒绝回答倾向；在 RTX 3090 上处理 Qwen3-4B 大约需要 30-40 分钟，完成后可以选择保存模型、上传到 Hugging Face、直接对话测试或运行基准评测。",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-12-03",
     "streak_days": 1,
     "summary": "无需训练即可改造本地大模型，去掉拒答、减少废话和谄媚。"
   },
@@ -2399,7 +2399,7 @@
     ],
     "first_seen": "2026-11-11",
     "intro": "RustDesk 是一个用 Rust 编写的开源远程桌面应用，定位是 TeamViewer 的自托管替代品。它开箱即用、无需配置，安装后即可建立远程连接；同时把数据的控制权完全交给你：你可以使用官方提供的 rendezvous/relay 服务器，也可以按官方文档自建服务器，甚至参照 rustdesk-server-demo 写一个自己的中继服务。官方提供 Windows、macOS、Linux 的安装包与 nightly 构建，Android 可从 F-Droid 获取，Linux 上还有 Flathub 版本；如需进阶功能可选 RustDesk Server Pro。",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-12-03",
     "streak_days": 1,
     "summary": "用 Rust 编写的开源远程桌面，可自托管，是 TeamViewer 的开源替代品"
   },
@@ -2868,7 +2868,7 @@
     ],
     "first_seen": "2026-11-19",
     "intro": "AutoClip 是一款开源的 AI 视频剪辑桌面工具，解决的正是「长视频剪成短视频」这件费力的事：播客、访谈、课程动辄一两个小时，人工挑高光、卡字幕、套画幅、写文案，一条成片能耗掉大半天。它的用法很简单——贴一个视频链接，选好要发的平台，剩下的交给它：自动挑出值得剪的片段，配上分页字幕、封面和发布文案，直接出片。剪辑与渲染都在你自己的电脑上完成，软件本身免费，只有调用云端模型时按量计费。对自动结果不满意，还能进编辑器手动调整。",
-    "last_seen": "2026-11-27",
+    "last_seen": "2026-12-03",
     "streak_days": 1,
     "summary": "把播客、访谈、课程等长视频一键剪成适配全平台短视频的开源桌面工具。"
   }

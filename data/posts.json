@@ -104,14 +104,26 @@
   "hn:50681616": {
     "analyzed_at": "2026-11-29",
     "first_seen": "2026-11-29",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-12-03",
     "summary": "我制作了一个 SFO 机场的微型实时复刻版，在 Hacker News 上获 442 分、128 条评论。"
+  },
+  "hn:50690132": {
+    "analyzed_at": "2026-12-03",
+    "first_seen": "2026-12-03",
+    "last_seen": "2026-12-03",
+    "summary": "Show HN 新工具教你通过理解部件构成来学习日语汉字，已获184分、76条评论。"
   },
   "hn:50704595": {
     "analyzed_at": "2026-12-02",
     "first_seen": "2026-12-02",
     "last_seen": "2026-12-02",
     "summary": "Device 是一款面向 Mac、Windows 和 Linux 的免费开源数字音频工作站（DAW）。"
+  },
+  "hn:50713581": {
+    "analyzed_at": "2026-12-03",
+    "first_seen": "2026-12-03",
+    "last_seen": "2026-12-03",
+    "summary": "Show HN 新品：一款图形界面工具，"
   },
   "ph:1226465": {
     "analyzed_at": "2026-11-19",
@@ -359,6 +371,12 @@
     "last_seen": "2026-11-30",
     "summary": "Nobody Knows My App 在 Product Hunt 发布，主打“从应用到广告的最短路径”，帮开发者快速推广。"
   },
+  "ph:1327611": {
+    "analyzed_at": "2026-12-03",
+    "first_seen": "2026-12-03",
+    "last_seen": "2026-12-03",
+    "summary": "Keynod 让 AI 智能体调用你的 API 密钥，却始终无法查看密钥本身。"
+  },
   "ph:1327970": {
     "first_seen": "2026-11-24",
     "last_seen": "2026-11-24"
@@ -386,6 +404,12 @@
     "first_seen": "2026-11-24",
     "last_seen": "2026-11-24",
     "summary": "tday.com 让你向编码智能体索取任意功能的带旁白演示。"
+  },
+  "ph:1328304": {
+    "analyzed_at": "2026-12-03",
+    "first_seen": "2026-12-03",
+    "last_seen": "2026-12-03",
+    "summary": "Localhero.ai 今日发布，可帮助开发者快速让应用支持多语言。"
   },
   "ph:1328377": {
     "analyzed_at": "2026-12-02",
@@ -473,6 +497,18 @@
     "last_seen": "2026-11-27",
     "summary": "RightFont 2026 今日在 Product Hunt 发布，主打“即刻找到合适字体”。"
   },
+  "ph:1333286": {
+    "analyzed_at": "2026-12-03",
+    "first_seen": "2026-12-03",
+    "last_seen": "2026-12-03",
+    "summary": "Wellows 2.0 上线，助你在 ChatGPT 和 Google AI 中被引用并保持引用。"
+  },
+  "ph:1333314": {
+    "analyzed_at": "2026-12-03",
+    "first_seen": "2026-12-03",
+    "last_seen": "2026-12-03",
+    "summary": "Drippy 发布 Atelier，一款面向现代街头潮牌的 AI 驱动 3D 创意工作室。"
+  },
   "ph:1333378": {
     "analyzed_at": "2026-11-30",
     "first_seen": "2026-11-30",
@@ -496,6 +532,12 @@
     "first_seen": "2026-12-02",
     "last_seen": "2026-12-02",
     "summary": "Mistral Clipstral 是 Mistral 推出的 1.2B 开源多模态检索模型。"
+  },
+  "ph:1339122": {
+    "analyzed_at": "2026-12-03",
+    "first_seen": "2026-12-03",
+    "last_seen": "2026-12-03",
+    "summary": "HobCrew 在 Product Hunt 发布，提供现成 AI 团队，帮你处理日常事务。"
   },
   "v2ex:1258346": {
     "analyzed_at": "2026-11-19",
@@ -872,5 +914,33 @@
     "first_seen": "2026-12-02",
     "last_seen": "2026-12-02",
     "summary": "开发者做了个纯浏览器本地运行的 llms.txt 校验器，兼 AI 爬虫 robots.txt 生成器。"
+  },
+  "v2ex:1261728": {
+    "analyzed_at": "2026-12-03",
+    "first_seen": "2026-12-03",
+    "last_seen": "2026-12-03",
+    "summary": "开源工具 cospan 让 Codex、Claude Code 与 AGY 三个 AI 编程工具实现互相协作。"
+  },
+  "v2ex:1261734": {
+    "analyzed_at": "2026-12-03",
+    "first_seen": "2026-12-03",
+    "last_seen": "2026-12-03",
+    "summary": "独立开发者将 iOS 小工具「上次」2.2 的小组件重写为三套新样式，并分享更新。"
+  },
+  "v2ex:1261736": {
+    "analyzed_at": "2026-12-03",
+    "first_seen": "2026-12-03",
+    "last_seen": "2026-12-03",
+    "summary": "独立开发者做了个墨水屏换壁纸的网站 EinkFace。"
+  },
+  "v2ex:1261737": {
+    "analyzed_at": "2026-12-03",
+    "first_seen": "2026-12-03",
+    "last_seen": "2026-12-03",
+    "summary": "独立开发者用 AI 制作了一款涂鸦风格网页小游戏「涂鸦战场」，玩家可画兵打架，现邀请大家试玩。"
+  },
+  "v2ex:1261739": {
+    "first_seen": "2026-12-03",
+    "last_seen": "2026-12-03"
   }
 }
