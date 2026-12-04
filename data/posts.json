@@ -119,11 +119,29 @@
     "last_seen": "2026-12-02",
     "summary": "Device 是一款面向 Mac、Windows 和 Linux 的免费开源数字音频工作站（DAW）。"
   },
+  "hn:50706368": {
+    "analyzed_at": "2026-12-04",
+    "first_seen": "2026-12-04",
+    "last_seen": "2026-12-04",
+    "summary": "ArchLang 把平面图写成代码，可编译输出为 SVG、DXF 和 PDF。"
+  },
   "hn:50713581": {
     "analyzed_at": "2026-12-03",
     "first_seen": "2026-12-03",
     "last_seen": "2026-12-03",
     "summary": "Show HN 新品：一款图形界面工具，"
+  },
+  "hn:50735795": {
+    "analyzed_at": "2026-12-04",
+    "first_seen": "2026-12-04",
+    "last_seen": "2026-12-04",
+    "summary": "开源吉他练习工作室，支持分轨提取和 NAM 音色设备配置，获 Hacker News 175 分。"
+  },
+  "hn:50742379": {
+    "analyzed_at": "2026-12-04",
+    "first_seen": "2026-12-04",
+    "last_seen": "2026-12-04",
+    "summary": "Misa77 解压速度最高达 zstd 的 3 倍，且压缩率更优。"
   },
   "ph:1226465": {
     "analyzed_at": "2026-11-19",
@@ -335,6 +353,12 @@
     "last_seen": "2026-11-23",
     "summary": "Creavit Studio 4.0 登陆 Product Hunt，为 Mac 带来屏幕录制、iPhone 摄像头和电影级演示功能。"
   },
+  "ph:1324853": {
+    "analyzed_at": "2026-12-04",
+    "first_seen": "2026-12-04",
+    "last_seen": "2026-12-04",
+    "summary": "Wiro AI 推出拥有独立电脑的 AI 智能体，可替你完成外包出去的工作。"
+  },
   "ph:1325372": {
     "analyzed_at": "2026-11-24",
     "first_seen": "2026-11-24",
@@ -370,6 +394,12 @@
     "first_seen": "2026-11-30",
     "last_seen": "2026-11-30",
     "summary": "Nobody Knows My App 在 Product Hunt 发布，主打“从应用到广告的最短路径”，帮开发者快速推广。"
+  },
+  "ph:1327365": {
+    "analyzed_at": "2026-12-04",
+    "first_seen": "2026-12-04",
+    "last_seen": "2026-12-04",
+    "summary": "hiCreator 可将一个商品链接快速转化为已签约的达人营销活动。"
   },
   "ph:1327611": {
     "analyzed_at": "2026-12-03",
@@ -479,6 +509,12 @@
     "last_seen": "2026-11-26",
     "summary": "Pydantic 推出编码 agent Pax，其特色是连编码本身都作为插件实现。"
   },
+  "ph:1332042": {
+    "analyzed_at": "2026-12-04",
+    "first_seen": "2026-12-04",
+    "last_seen": "2026-12-04",
+    "summary": "Rook for Agent Assurance 发布，可在工作流、工具和操作中测试 AI 智能体。"
+  },
   "ph:1332215": {
     "analyzed_at": "2026-12-02",
     "first_seen": "2026-12-02",
@@ -533,11 +569,23 @@
     "last_seen": "2026-12-02",
     "summary": "Mistral Clipstral 是 Mistral 推出的 1.2B 开源多模态检索模型。"
   },
+  "ph:1337391": {
+    "analyzed_at": "2026-12-04",
+    "first_seen": "2026-12-04",
+    "last_seen": "2026-12-04",
+    "summary": "athletedata MCP 将 Garmin、WHOOP 等 40+ 应用接入 Claude"
+  },
   "ph:1339122": {
     "analyzed_at": "2026-12-03",
     "first_seen": "2026-12-03",
     "last_seen": "2026-12-03",
     "summary": "HobCrew 在 Product Hunt 发布，提供现成 AI 团队，帮你处理日常事务。"
+  },
+  "ph:1340066": {
+    "analyzed_at": "2026-12-04",
+    "first_seen": "2026-12-04",
+    "last_seen": "2026-12-04",
+    "summary": "Capstacker 推出高管与资深人才招聘服务，按成果付费。"
   },
   "v2ex:1258346": {
     "analyzed_at": "2026-11-19",
@@ -942,5 +990,33 @@
   "v2ex:1261739": {
     "first_seen": "2026-12-03",
     "last_seen": "2026-12-03"
+  },
+  "v2ex:1262041": {
+    "analyzed_at": "2026-12-04",
+    "first_seen": "2026-12-04",
+    "last_seen": "2026-12-04",
+    "summary": "中文独立开发者在 V2EX「分享创造」节点发布作品「画一条鱼」，分享自己的创作。"
+  },
+  "v2ex:1262043": {
+    "analyzed_at": "2026-12-04",
+    "first_seen": "2026-12-04",
+    "last_seen": "2026-12-04",
+    "summary": "独立开发者在 V2EX 分享创造节点发布 -1paper 手写笔记应用，主打手写笔记书写与记录体验。"
+  },
+  "v2ex:1262044": {
+    "analyzed_at": "2026-12-04",
+    "first_seen": "2026-12-04",
+    "last_seen": "2026-12-04",
+    "summary": "独立开发者发布"
+  },
+  "v2ex:1262047": {
+    "analyzed_at": "2026-12-04",
+    "first_seen": "2026-12-04",
+    "last_seen": "2026-12-04",
+    "summary": "MiniMax M4 发布后，因 MiniMax Code 无 Linux 客户端，开发者基于官方 Windows 安装包重新打包。"
+  },
+  "v2ex:1262048": {
+    "first_seen": "2026-12-04",
+    "last_seen": "2026-12-04"
   }
 }
