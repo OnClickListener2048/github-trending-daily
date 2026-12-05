@@ -143,6 +143,12 @@
     "last_seen": "2026-12-04",
     "summary": "Misa77 解压速度最高达 zstd 的 3 倍，且压缩率更优。"
   },
+  "hn:50762625": {
+    "analyzed_at": "2026-12-05",
+    "first_seen": "2026-12-05",
+    "last_seen": "2026-12-05",
+    "summary": "Weavon 用 9.3 MB Rust 实现 99.93% Pandoc 兼容，速度快 15–50 倍且无需 TeX 生成 PDF"
+  },
   "ph:1226465": {
     "analyzed_at": "2026-11-19",
     "first_seen": "2026-11-19",
@@ -178,6 +184,12 @@
     "first_seen": "2026-11-29",
     "last_seen": "2026-11-29",
     "summary": "DearDarling 是一款情侣通讯应用，内置双方共同好友 Pip。"
+  },
+  "ph:1310127": {
+    "analyzed_at": "2026-12-05",
+    "first_seen": "2026-12-05",
+    "last_seen": "2026-12-05",
+    "summary": "CybeDefend Open Source 发布，是可供编码代理运行的开源 Snyk 替代品。"
   },
   "ph:1310799": {
     "analyzed_at": "2026-11-20",
@@ -304,6 +316,12 @@
     "first_seen": "2026-11-30",
     "last_seen": "2026-11-30",
     "summary": "微软推出 MAI Cyber 2 Flash，低成本安全 AI，支持 100 万 token 上下文。"
+  },
+  "ph:1322148": {
+    "analyzed_at": "2026-12-05",
+    "first_seen": "2026-12-05",
+    "last_seen": "2026-12-05",
+    "summary": "Automono 可将 iPhone 中的每张照片自动打印成黑白实体照片。"
   },
   "ph:1322379": {
     "analyzed_at": "2026-11-20",
@@ -465,6 +483,12 @@
     "last_seen": "2026-11-25",
     "summary": "Qube 是一款可选择任意模型、面向所有人的 AI 智能体。"
   },
+  "ph:1329640": {
+    "analyzed_at": "2026-12-05",
+    "first_seen": "2026-12-05",
+    "last_seen": "2026-12-05",
+    "summary": "Wispr Flow 发布新语音模型 Canto-2，规模比 Canto-1 大十倍。"
+  },
   "ph:1330047": {
     "analyzed_at": "2026-11-25",
     "first_seen": "2026-11-25",
@@ -586,6 +610,18 @@
     "first_seen": "2026-12-04",
     "last_seen": "2026-12-04",
     "summary": "Capstacker 推出高管与资深人才招聘服务，按成果付费。"
+  },
+  "ph:1342138": {
+    "analyzed_at": "2026-12-05",
+    "first_seen": "2026-12-05",
+    "last_seen": "2026-12-05",
+    "summary": "Deskora 是一款为 Mac 桌面添加动态季节特效的新产品。"
+  },
+  "ph:1343589": {
+    "analyzed_at": "2026-12-05",
+    "first_seen": "2026-12-05",
+    "last_seen": "2026-12-05",
+    "summary": "Quantum Guard for Mac 今日发布，可帮你发现并修复 Mac 上的后量子安全缺口。"
   },
   "v2ex:1258346": {
     "analyzed_at": "2026-11-19",
@@ -1018,5 +1054,35 @@
   "v2ex:1262048": {
     "first_seen": "2026-12-04",
     "last_seen": "2026-12-04"
+  },
+  "v2ex:1262394": {
+    "analyzed_at": "2026-12-05",
+    "first_seen": "2026-12-05",
+    "last_seen": "2026-12-05",
+    "summary": "独立开发者历时三个多月开源 DeepSeek Harness / DSH 跨机协同插件 dsh-zen-remote 3.0。"
+  },
+  "v2ex:1262396": {
+    "analyzed_at": "2026-12-05",
+    "first_seen": "2026-12-05",
+    "last_seen": "2026-12-05",
+    "summary": "开发者因沉迷红果末世剧，自制了一款末世题材文字游戏。"
+  },
+  "v2ex:1262399": {
+    "analyzed_at": "2026-12-05",
+    "first_seen": "2026-12-05",
+    "last_seen": "2026-12-05",
+    "summary": "作者分享自写的 Web3 入门教程，招募未用过钱包的开发者试读并反馈。"
+  },
+  "v2ex:1262401": {
+    "analyzed_at": "2026-12-05",
+    "first_seen": "2026-12-05",
+    "last_seen": "2026-12-05",
+    "summary": "开发者用 Rust 和 GPUI 重写了 MQTT Explorer。"
+  },
+  "v2ex:1262405": {
+    "analyzed_at": "2026-12-05",
+    "first_seen": "2026-12-05",
+    "last_seen": "2026-12-05",
+    "summary": "开发者推出 BoltDisplay 工具，无需拆机或采集棒，即可将旧 5K iMac 变为 Mac 外接显示器，支持 5K 60Hz 与 4:4:4 清晰文字。"
   }
 }
