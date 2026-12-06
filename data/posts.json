@@ -116,7 +116,7 @@
   "hn:50704595": {
     "analyzed_at": "2026-12-02",
     "first_seen": "2026-12-02",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-06",
     "summary": "Device 是一款面向 Mac、Windows 和 Linux 的免费开源数字音频工作站（DAW）。"
   },
   "hn:50706368": {
@@ -166,6 +166,12 @@
     "first_seen": "2026-11-28",
     "last_seen": "2026-11-28",
     "summary": "overads.io 在 Product Hunt 发布，主打在你睡觉时也能自动运转的营销与 GTM 方案。"
+  },
+  "ph:1294053": {
+    "analyzed_at": "2026-12-06",
+    "first_seen": "2026-12-06",
+    "last_seen": "2026-12-06",
+    "summary": "Marsell 是一款让内容、营销和销售全自动运转的产品。"
   },
   "ph:1294141": {
     "analyzed_at": "2026-11-27",
@@ -323,6 +329,12 @@
     "last_seen": "2026-12-05",
     "summary": "Automono 可将 iPhone 中的每张照片自动打印成黑白实体照片。"
   },
+  "ph:1322203": {
+    "analyzed_at": "2026-12-06",
+    "first_seen": "2026-12-06",
+    "last_seen": "2026-12-06",
+    "summary": "Clipjack 可将 GTA VI 直播内容自动剪辑成玩家愿意回看的精彩片段。"
+  },
   "ph:1322379": {
     "analyzed_at": "2026-11-20",
     "first_seen": "2026-11-20",
@@ -376,6 +388,12 @@
     "first_seen": "2026-12-04",
     "last_seen": "2026-12-04",
     "summary": "Wiro AI 推出拥有独立电脑的 AI 智能体，可替你完成外包出去的工作。"
+  },
+  "ph:1325130": {
+    "analyzed_at": "2026-12-06",
+    "first_seen": "2026-12-06",
+    "last_seen": "2026-12-06",
+    "summary": "Product Hunt 新品 posy：说出你的感受，它便种出替你表达心意的花。"
   },
   "ph:1325372": {
     "analyzed_at": "2026-11-24",
@@ -581,6 +599,12 @@
     "last_seen": "2026-11-29",
     "summary": "RankTheSearch：帮你制作买家正在TikTok上搜索的帖子。"
   },
+  "ph:1335484": {
+    "analyzed_at": "2026-12-06",
+    "first_seen": "2026-12-06",
+    "last_seen": "2026-12-06",
+    "summary": "Hannes Free Music Tools 在 Product Hunt 发布，提供 8 款基于 Rust-WASM 的即时浏览器音乐工具。"
+  },
   "ph:1337046": {
     "analyzed_at": "2026-12-02",
     "first_seen": "2026-12-02",
@@ -616,6 +640,12 @@
     "first_seen": "2026-12-05",
     "last_seen": "2026-12-05",
     "summary": "Deskora 是一款为 Mac 桌面添加动态季节特效的新产品。"
+  },
+  "ph:1342905": {
+    "analyzed_at": "2026-12-06",
+    "first_seen": "2026-12-06",
+    "last_seen": "2026-12-06",
+    "summary": "Molmo 3 发布开源 4B/8B 视觉语言模型，支持 3D 定位。"
   },
   "ph:1343589": {
     "analyzed_at": "2026-12-05",
@@ -1084,5 +1114,33 @@
     "first_seen": "2026-12-05",
     "last_seen": "2026-12-05",
     "summary": "开发者推出 BoltDisplay 工具，无需拆机或采集棒，即可将旧 5K iMac 变为 Mac 外接显示器，支持 5K 60Hz 与 4:4:4 清晰文字。"
+  },
+  "v2ex:1262510": {
+    "analyzed_at": "2026-12-06",
+    "first_seen": "2026-12-06",
+    "last_seen": "2026-12-06",
+    "summary": "一位独立开发者分享感悟：做小游戏最怕突然想到点子就立刻动手，应先想清楚再行动。"
+  },
+  "v2ex:1262513": {
+    "analyzed_at": "2026-12-06",
+    "first_seen": "2026-12-06",
+    "last_seen": "2026-12-06",
+    "summary": "开发者分享了一款工具，可按关键字或正则过滤 V2EX 上不喜欢的帖子，如重置、封号、降智等。"
+  },
+  "v2ex:1262516": {
+    "first_seen": "2026-12-06",
+    "last_seen": "2026-12-06"
+  },
+  "v2ex:1262518": {
+    "analyzed_at": "2026-12-06",
+    "first_seen": "2026-12-06",
+    "last_seen": "2026-12-06",
+    "summary": "开源笔记 Quiet v0.7.0 发布：纯 Markdown 本地优先，支持 macOS 和 iOS，千条笔记滚动流畅，并可通过 Cloudflare R2 免费加密同步。"
+  },
+  "v2ex:1262524": {
+    "analyzed_at": "2026-12-06",
+    "first_seen": "2026-12-06",
+    "last_seen": "2026-12-06",
+    "summary": "开发者用 deepseek 打造了一款思维导图软件，并在 V2EX 分享创造节点发帖介绍。"
   }
 }
