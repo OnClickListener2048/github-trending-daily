@@ -128,7 +128,7 @@
   "hn:50713581": {
     "analyzed_at": "2026-12-03",
     "first_seen": "2026-12-03",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-07",
     "summary": "Show HN 新品：一款图形界面工具，"
   },
   "hn:50735795": {
@@ -635,6 +635,12 @@
     "last_seen": "2026-12-04",
     "summary": "Capstacker 推出高管与资深人才招聘服务，按成果付费。"
   },
+  "ph:1341842": {
+    "analyzed_at": "2026-12-07",
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "summary": "Featurebase 将面向客户的所有工具整合到一个平台，方便统一管理。"
+  },
   "ph:1342138": {
     "analyzed_at": "2026-12-05",
     "first_seen": "2026-12-05",
@@ -652,6 +658,30 @@
     "first_seen": "2026-12-05",
     "last_seen": "2026-12-05",
     "summary": "Quantum Guard for Mac 今日发布，可帮你发现并修复 Mac 上的后量子安全缺口。"
+  },
+  "ph:1346293": {
+    "analyzed_at": "2026-12-07",
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "summary": "Afterfault 发布 OpenBase，为 AI 智能体提供浏览器基础设施。"
+  },
+  "ph:1346337": {
+    "analyzed_at": "2026-12-07",
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "summary": "Virtual Audio Cable 今日在 Product Hunt 发布，支持在 Windows 应用间录制、路由和混合音频。"
+  },
+  "ph:1346519": {
+    "analyzed_at": "2026-12-07",
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "summary": "Opaline 为 Claude Code、Codex 和 Antigravity 提供本地分析功能。"
+  },
+  "ph:1346975": {
+    "analyzed_at": "2026-12-07",
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "summary": "HippO 让你在手机上随时调用工作站的 AI 编程代理。"
   },
   "v2ex:1258346": {
     "analyzed_at": "2026-11-19",
@@ -1142,5 +1172,31 @@
     "first_seen": "2026-12-06",
     "last_seen": "2026-12-06",
     "summary": "开发者用 deepseek 打造了一款思维导图软件，并在 V2EX 分享创造节点发帖介绍。"
+  },
+  "v2ex:1262785": {
+    "analyzed_at": "2026-12-07",
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "summary": "Hugo 博客通过国内加速实践，将移动端平均 LCP 从 1.3 秒降至 0.6 秒。"
+  },
+  "v2ex:1262798": {
+    "analyzed_at": "2026-12-07",
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "summary": "GitStride 是开源的原生 iOS/macOS GitHub Projects 客户端，支持项目条目随 PR 自动切换状态。"
+  },
+  "v2ex:1262800": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-07"
+  },
+  "v2ex:1262812": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-07"
+  },
+  "v2ex:1262818": {
+    "analyzed_at": "2026-12-07",
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "summary": "独立开发者发帖探讨：除了发朋友圈，还能去哪里找到第一批用户。"
   }
 }

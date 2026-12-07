@@ -315,6 +315,23 @@
     "streak_days": 1,
     "summary": "为任意软件生成 CLI 封装，让 AI Agent 直接调用它，成为原生工具。"
   },
+  "Hao0321/Editkin": {
+    "analyzed_at": "2026-12-07",
+    "audience": "想把 AI 代理接进自己剪辑流程的开发者、MCP 工具集成者，以及愿意读源码改工作流的视频创作者",
+    "features": [
+      "可编辑时间线与共享 EditGraph：素材拖入会吸附到剪辑锚点，片段可按帧微调",
+      "结构化 AI 命令：MCP 工具链支持 prepare、audit、apply、render 完整的 v4 计划流程，应用前会重新校验 Skill 契约是否变更",
+      "Video Autopilot Kit 联动：代理侧提供剪辑规则与公开设计参考，Editkin 只做编辑引擎",
+      "运动预设：带柔化外缘的可编辑浮动画框、竖屏透视环绕，以及主画面后方双竖屏面板场景，通过 2.5D 透视平面实现",
+      "浏览器构建：可导入媒体、预览、编辑时间线，导出 EditGraph JSON，适合发到 GitHub Pages 让人试界面",
+      "桌面端补齐自动流程：语音转录与媒体分析依赖本地 Whisper 与 FFmpeg，视频渲染也需桌面版"
+    ],
+    "first_seen": "2026-12-07",
+    "intro": "Editkin 是一个本地优先的视频编辑器，核心是一条可编辑的时间线、一份共享的 EditGraph 编辑图，以及供给 AI 工具调用的结构化命令。它解决的是“让 AI 参与剪辑但不夺走编辑权”的问题：Codex、Claude Code 等 MCP 兼容代理读取 Video Autopilot Kit 的剪辑规则，检查素材后用 Editkin 的本地 MCP 工具生成、审计、应用并渲染一份可继续手工修改的 v4 剪辑计划，引擎负责执行，决策仍交给代理和用户。仓库是社区源码版，内置中性预设与合成的彩条演示素材，不含维护者的私有素材包、模型权重与签名凭据。",
+    "last_seen": "2026-12-07",
+    "streak_days": 1,
+    "summary": "本地优先、时间线可编辑、用结构化命令驱动 AI 剪辑的开源视频编辑器"
+  },
   "Imbad0202/academic-research-skills": {
     "analyzed_at": "2026-11-11",
     "audience": "用 Claude Code 做文献综述、投稿论文的研究生与科研人员，也适合需要把控引用真实性的写作者。",
@@ -613,6 +630,23 @@
     "last_seen": "2026-11-13",
     "streak_days": 1,
     "summary": "Qwen 官方开源的终端 AI 编码智能体，同一套能力也覆盖 IDE、桌面、浏览器与聊天工具。"
+  },
+  "RinDig/icm-architect": {
+    "analyzed_at": "2026-12-07",
+    "audience": "使用 Claude Code、Codex、Cursor 等 agent 工具，想把流程或项目结构化为可读工作区的开发者",
+    "features": [
+      "Build 模式：从工作描述中提取阶段与检查点，自动搭建最小 ICM 工作区",
+      "Restructure 模式：审计现有文件夹或 repo，分类每个文件并给出待批准的迁移映射",
+      "三种基本构件（sequence 序列、shelf 架、catalog 目录）组合出 Pipeline、Record library、Knowledge bundle、Context map、System map 等可嵌套形态",
+      "每步以 check 收尾，由人、脚本或小模型把关，防止错误在下一步被放大",
+      "walk test 校验：无记忆的 agent 仅凭文件即可定位、行动并汇报状态",
+      "内置可选 Python 脚本：校验链接与输入路径、把工作区画成交互图、生成索引、核对引文与来源"
+    ],
+    "first_seen": "2026-12-07",
+    "intro": "icm-architect 是一个 Agent Skill，遵循开放的 Agent Skills 格式，在 Codex、Gemini CLI、Claude Code、Cursor 等任何读取 SKILL.md 的 agent 中都能用。它用结构代替编排代码：编号文件夹承载顺序，层级承载上下文范围，纯 markdown 承载状态，一个 agent 在正确时机读正确文件，就能完成过去需多 agent 框架才能做的事，人也能随时打开文件夹看到系统状态。它有两种模式：Build 从你对工作的描述中提取已有结构（阶段、检查点、稳定部分与每次运行部分），选出形态，并搭建最小工作区；Restructure 审计现有文件夹，把文件分类为 catalog、contract、factory、product、dead，找出引用关系，提出迁移方案，待批准后迁移并校验。装好后对 agent 说“ICM this”即可。",
+    "last_seen": "2026-12-07",
+    "streak_days": 1,
+    "summary": "ICM 架构技能：把流程、想法或问题设计成文件夹即架构的 agent 工作区"
   },
   "TauricResearch/TradingAgents": {
     "analyzed_at": "2026-12-05",
@@ -1214,6 +1248,23 @@
     "streak_days": 1,
     "summary": "开源全渠道客服平台，Intercom、Zendesk 的自托管替代方案。"
   },
+  "cheaper-inference/OmniRoute": {
+    "analyzed_at": "2026-12-07",
+    "audience": "想把多家免费额度叠起来用、又不想在几十个 SDK 和限流之间来回折腾的开发者",
+    "features": [
+      "单一 OpenAI 兼容 /v1 端点聚合 423 家提供商（66 家带免费额度、284 个免费模型），同时可挂自有付费 key 与自定义端点",
+      "智能路由 + 配额感知自动故障转移，某家打到上限就无缝切到下一家，支持 22 种路由策略",
+      "免费额度账本：323 条免费目录行、30 个公开配额池，dashboard 实时显示已用与剩余 token",
+      "提示压缩（RTK + Caveman 叠加）平均省约 89%（15–95%），让同样的配额撑更久",
+      "API key 本地加密存储，不经过第三方",
+      "npm、Docker、macOS/Windows/Linux 二进制多路安装，开箱接入 Claude Code、Codex、Cursor、Cline、Copilot"
+    ],
+    "first_seen": "2026-12-07",
+    "intro": "OmniRoute 是一个 OpenAI 兼容的 AI 网关：它把几十家提供商的免费额度、你自己的付费 key，以及任何自定义 OpenAI 兼容端点，统统收进一个 /v1 接口后面。手撸免费层要对接几十个 SDK、记住几十套限流规则，还完全不知道额度剩多少——它替你解决这些：每个请求自动选路，某家触限就切下一家，所有配额都被跟踪并显示在 dashboard 上。密钥在本机加密保存。用 npm、Docker 或桌面二进制几分钟跑起来，然后把 Claude Code、Codex、Cursor、Cline、Copilot 的 base URL 指过来即可。MIT 开源，目录数据不设付费墙。",
+    "last_seen": "2026-12-07",
+    "streak_days": 1,
+    "summary": "把423家AI提供商的免费额度聚合成一个OpenAI兼容端点的开源网关"
+  },
   "cloudflare/security-audit-skill": {
     "analyzed_at": "2026-11-08",
     "audience": "已有支持工具调用与并行子 Agent 的编码 Agent、想对代码库做系统化安全审计的开发者与安全团队",
@@ -1315,6 +1366,40 @@
     "last_seen": "2026-12-06",
     "streak_days": 1,
     "summary": "完全本地运行的 ElevenLabs 开源替代品，可克隆音色、设计声音、配音和转写，覆盖 646 种语言"
+  },
+  "dmtrKovalenko/fframes": {
+    "analyzed_at": "2026-12-07",
+    "audience": "想用代码或 AI 批量生产视频的开发者、动效工程师，以及要做发布片和技术演示的团队",
+    "features": [
+      "每一帧都是一个 SVG 树，用 svgr! 宏在 Rust 里直接声明画面元素与属性，所见即代码",
+      "timeline! 时间轴宏：按秒定义关键帧与 Easing 缓动，frame.animate 把时间映射成 transform 等属性",
+      "渲染速度是核心卖点，官方称在同类方案中行业最快、比 Remotion 快 30 倍以上",
+      "面向 AI agent 的工作流：用 npx skills add 安装技能后，让 agent 生成并迭代视频代码",
+      "对实时预览友好，改一行就能快速看到结果，适合高频调整构图与节奏",
+      "进阶能力齐全：AudioMap 音频映射（示例里做音频可视化、按节拍排布）、3D 动画（机械臂示例）、着色器与像素物体效果"
+    ],
+    "first_seen": "2026-12-07",
+    "intro": "fframes 是一个用代码渲染视频的框架，它不是让你手写几千行动画代码,而是把每帧画面抽象成一棵由 Rust 函数返回的 SVG 树，用 svgr! 宏声明式地写出来。它要解决的是程序化视频制作中迭代太慢的问题：给 AI agent 快速改代码的余地、给你可用的实时预览，以及官方称比 Remotion 快 30 倍以上的渲染速度。上手方式是先跑 npx skills add https://fframes.studio 给你的 AI agent 装上技能，然后描述想要的效果，再基于生成代码反复迭代。",
+    "last_seen": "2026-12-07",
+    "streak_days": 1,
+    "summary": "用 Rust 代码渲染视频的框架，主打 AI 友好、实时预览和极速渲染"
+  },
+  "donutbrowser/donutbrowser": {
+    "analyzed_at": "2026-12-07",
+    "audience": "需要在同一台机器上安全管理多个账号的运营、营销、测试人员，以及做浏览器自动化的开发者。",
+    "features": [
+      "无限浏览器 profile，每个 profile 拥有独立指纹、Cookie 与代理，账号之间互不牵连",
+      "指纹由 Chromium 分支 Wayfern 在引擎层设置，不依赖注入页面脚本",
+      "profile 列表实时展示启动状态、代理所在地区和实时流量",
+      "内置自动化与 AI Agent 支持，可用脚本驱动 profile 完成重复操作",
+      "覆盖 macOS、Windows、Linux 全平台，提供 dmg、exe、portable zip、deb、rpm、AppImage、Flatpak、Snap 多种安装包",
+      "支持 Homebrew、apt/dnf 软件源、Nix 安装，发布包附 SHA256SUMS.txt 校验，另有 main 分支 nightly 构建"
+    ],
+    "first_seen": "2026-12-07",
+    "intro": "Donut Browser 是一个跨 macOS、Windows、Linux 的开源反检测浏览器（AGPL-3.0）。它要解决的是同一台设备上的多个账号被网站关联、一封号就连带全灭的问题：每个账号跑在独立 profile 里，各自拥有独立的指纹、Cookie 和代理，对外表现为不同的设备。指纹由 Chromium 分支 Wayfern 直接在引擎层写入，而不是靠页面脚本伪造，因此更难被识破。日常用法就是新建 profile、配好代理、分别登录，profile 列表中能直接看到运行状态、代理位置和实时流量；同时提供自动化与 AI Agent 接入能力，方便脚本化批量操作。",
+    "last_seen": "2026-12-07",
+    "streak_days": 1,
+    "summary": "开源反检测浏览器，为每个账号提供独立指纹、Cookie 与代理的隔离环境。"
   },
   "dream-num/univer": {
     "analyzed_at": "2026-11-15",
@@ -1422,6 +1507,23 @@
     "first_seen": "2026-11-07",
     "last_seen": "2026-11-07",
     "streak_days": 1
+  },
+  "ethanplusai/sellbird": {
+    "analyzed_at": "2026-12-07",
+    "audience": "适合独立开发者、小团队创始人和需要自己做 B2B 冷启动的人；尤其适合要求数据留在本地、发送节奏由自己掌控的人。",
+    "features": [
+      "找公司：按你的客户画像搜索企业；数据来源可选 OpenStreetMap（免费）或你指定的付费数据源，付费搜索会先显示花费再执行",
+      "判断购买信号：读取每家公司的官网，找出你确认过的信号，比如没有在线预约、正在投广告、正在招聘某个岗位；这一步不调用模型、不产生费用",
+      "定位决策人并验证邮箱地址，避免把邮件发给错误的人或无效邮箱",
+      "为每个人单独撰写个性化冷邮件、发送并处理回复；默认全部进入待审批队列，不会自动发出",
+      "应用内包含 Today、Outbound、Inbound、People、Calendar、Numbers 和 Set up 七个板块，界面能适配手机，也能适配 agent 应用狭窄的侧边栏",
+      "可接入 Claude Code、Claude desktop 和 Codex，agent 使用受限的独立密钥，每次调用都有日志，并可一键切断；审批、发送、付费和恢复始终需要你手动点击"
+    ],
+    "first_seen": "2026-12-07",
+    "intro": "Sellbird（原 Harvey）是一个开源的对外销售外呼平台：它运行在你自己的机器上，直接使用你已有的 Claude 或 ChatGPT 订阅，不额外收取模型费用。它把一条完整的外呼流水线拆成可以单独执行的环节：找符合画像的公司、阅读官网判断购买信号、定位决策人、验证邮箱、逐封撰写个性化冷邮件、发送并处理回复。默认情况下，任何邮件都要经过你确认后才会发出。自 0.5 版起，它还能接入 Claude Code、Claude desktop 和 Codex：连接一次后，你在聊天里问一句“有什么需要我处理？”或“昨晚你做了什么？”，它就会用卡片汇报进展，点一下即可打开完整应用。",
+    "last_seen": "2026-12-07",
+    "streak_days": 1,
+    "summary": "跑在你 Claude 或 ChatGPT 订阅里的开源外呼平台，从找客户到回信全流程"
   },
   "every-app/open-seo": {
     "analyzed_at": "2026-11-11",
@@ -1779,6 +1881,23 @@
     "last_seen": "2026-11-28",
     "streak_days": 1,
     "summary": "一份系统整理 macOS 优质软件的精选清单，按类别归纳，方便查找和使用。"
+  },
+  "jesdga95/basalt": {
+    "analyzed_at": "2026-12-07",
+    "audience": "手里有 Blackwell 显卡或 DGX Spark、想在本地跑大 MoE 模型的开发者与研究者",
+    "features": [
+      "MoE 专家卸载：把 VRAM 装不下的专家权重放到系统内存，可配置多 GPU peer 模式",
+      "一份代码覆盖十余款模型：Qwen3.8-Flash-Next、DeepSeek-V4.1-Flash、Qwen4-35B-A3B、Gemma 4、GLM-5.3-Flash 等",
+      "服务端兼容 OpenAI 与 Anthropic API，自带 Web 前端，回复流式输出",
+      "长上下文：多数模型 262K 到 1M，Qwen3.8-Flash-Next 可借 YaRN 再拉长，KV cache 支持 int8",
+      "内置各模型的 drafter（MTP、DFlash 2、DSpark、DFly2 等）做投机解码加速",
+      "多平台支持：Linux x86-64、Windows x64、DGX Spark / GB10 的 Arm64，以及 RTX Spark 笔记本（Windows on Arm）"
+    ],
+    "first_seen": "2026-12-07",
+    "intro": "Basalt 是一个跑在自己机器上的大模型推理引擎，专为 NVIDIA Blackwell（sm_120）显卡调优。它解决的核心问题是：MoE 模型太大，显存装不下所有专家权重。Basalt 把放不进 VRAM 的专家留在系统内存里，显存够的话还能跨多张卡做 peer 模式。它支持 Qwen3.8-Flash-Next、DeepSeek-V4.1-Flash、Gemma 4、GLM-5.3-Flash 等十余款模型，服务端直接说 OpenAI 和 Anthropic 的 API，自带流式输出的 Web UI。用起来是先按 -DBASALT_MODELS 编译出需要的模型，从 Hugging Face 下载 .basalt 权重包，写一份 basalt_config.json 指定模型路径、GPU 编号和 kv 精度，然后 bin/basalt serve 起服务。",
+    "last_seen": "2026-12-07",
+    "streak_days": 1,
+    "summary": "为 NVIDIA Blackwell 优化的本地 LLM 推理引擎，能把 MoE 专家权重卸载到内存"
   },
   "jingyaogong/minimind": {
     "analyzed_at": "2026-11-18",
@@ -2208,6 +2327,23 @@
     "streak_days": 1,
     "summary": "可自托管或云端的 fair-code 工作流自动化平台，原生支持构建和运营 AI 智能体。"
   },
+  "nextlevelbuilder/ui-ux-pro-max-skill": {
+    "analyzed_at": "2026-12-07",
+    "audience": "适合用 AI 辅助写前端但苦于界面不够专业的开发者、独立开发者和快速做原型的团队。",
+    "features": [
+      "Design System Generator：根据项目需求自动推理并生成完整设计系统，含布局模式、配色、字体与组件规范",
+      "194 条设计推理规则，覆盖转化率优化、信任感营造、CTA 布局等实际设计决策",
+      "80 种可检索 UI 风格库，让 AI 能按产品调性挑选并落地统一视觉风格",
+      "面向多平台、多框架的 UI/UX 支持，不局限于单一前端技术栈",
+      "以 AI Skill 形式集成进开发流程，在编码时直接产出专业级界面，而非事后返工",
+      "通过 npm CLI 快速安装接入，并配有官方网站与多语言文档（含简体/繁体中文等十余种语言）"
+    ],
+    "first_seen": "2026-12-07",
+    "intro": "UI UX Pro Max 是一套提供给 AI 编程助手（如 Claude、Cursor 等支持 skills 的 Agent）使用的设计智能技能包。它解决的问题很直接：AI 会写代码，但做出来的界面常常难看、配色混乱、布局业余。这个项目内置了 194 条推理规则和 80 种可检索的 UI 风格，当你要做某个产品或页面时，AI 会基于这些规则推理出合适的设计系统——包括布局模式、配色、字体、组件规范和交互细节，而不只是凭感觉写 CSS。它支持多平台与多框架（Web、移动端等），通过 npm 包 ui-ux-pro-max-cli 安装接入，v2.0 的核心是 Design System Generator，能在几秒内根据项目需求生成一套完整、量身定制的设计方案。",
+    "last_seen": "2026-12-07",
+    "streak_days": 1,
+    "summary": "一个为 AI 编程助手注入设计智能的 Skills 工具，让 AI 生成的界面达到专业 UI/UX 水准。"
+  },
   "nginx/nginx": {
     "analyzed_at": "2026-11-19",
     "audience": "需要部署 Web 服务、反向代理或负载均衡的后端与运维开发者，以及想从源码构建定制 NGINX 的工程师",
@@ -2556,6 +2692,23 @@
     "streak_days": 1,
     "summary": "用于构建 Web 与原生用户界面的 JavaScript 库，让交互界面变得声明式、可组合。"
   },
+  "realidkroo/Mochy-Music": {
+    "analyzed_at": "2026-12-07",
+    "audience": "适合注重隐私与界面观感、想找开源替代品的 Android 用户与音乐爱好者。",
+    "features": [
+      "无需账号即可搜索、播放、查看歌词和下载",
+      "可登录同步 YouTube Music 资料库",
+      "支持从 Spotify、Apple Music 等平台导入歌单",
+      "开源且不收集用户数据，隐私友好",
+      "提供 arm64、Universal、F-Droid 多种构建，支持应用内更新提示",
+      "支持 Android 8.0 及以上，Android 7 可非官方运行"
+    ],
+    "first_seen": "2026-12-07",
+    "intro": "Mochy Music 是一款面向 Android 的开源音乐播放器，主打好看的界面和不追踪用户：README 明确写着它不收集你的数据，而且搜索、播放、歌词、下载这些核心功能都不需要登录账号。只有当你想把 YouTube Music 资料库同步过来，或从 Spotify、Apple Music 等平台导入歌单时，才需要登录。安装方式很直接：从 GitHub Releases 下载对应架构的 APK 安装包，覆盖安装即可升级且保留曲库；首次打开会走一遍引导，依次设置用户名、导入数据（可跳过）、进行模糊效果检查，之后就能开始听歌。应用内还会提示新版本，另有 F-Droid 变体，不带自更新权限和 Play 服务。项目处于 beta 阶段，作者坦承会有 bug 并欢迎反馈，完整文档在 mochy.fun/wiki。",
+    "last_seen": "2026-12-07",
+    "streak_days": 1,
+    "summary": "Mochy Music 是一款开源、不收集数据的现代 Android 音乐播放器，目前仍在公测。"
+  },
   "rohitg00/ai-engineering-from-scratch": {
     "analyzed_at": "2026-11-10",
     "audience": "想真正理解 AI 底层、愿意动手写代码的开发者，以及从后端或前端转向 AI 工程的工程师。",
@@ -2764,6 +2917,23 @@
     "last_seen": "2026-12-06",
     "streak_days": 1,
     "summary": "Orca 是一个 AI 编排器，让你用自己的订阅并行调度 Claude Code、Codex 等编码代理。"
+  },
+  "sudiptacmd/homedroid": {
+    "analyzed_at": "2026-12-07",
+    "audience": "想低成本自托管文件、影音和照片备份的个人玩家，手里有闲置安卓手机的人，以及需要轻量内网 Web 应用的小团队。",
+    "features": [
+      "应用模块化安装：在 Web 控制台或手机端一键部署 SSH、Caddy 网页托管、Jellyfin（支持硬件转码）、Immich 照片备份、qBittorrent、Home Assistant、Vaultwarden、Syncthing、aria2、Mosquitto MQTT 和 Minecraft Paper 服务器",
+      "Web 控制台统一管理：查看服务器健康与实时指标、浏览模块库、检查更新并批量逐个升级过期应用",
+      "把 USB 硬盘和 microSD 卡挂载成家庭 NAS，用于文档、照片和备份，局域网内直接访问",
+      "Direct Share 浏览器到浏览器的加密直传，支持来宾设备列表和大文件批量传输",
+      "Homedroid Desktop 桌面伴侣：把手机变成待机时钟、MacroPads 按键面板和无线摄像头（含 Windows 虚拟摄像头）",
+      "内置本地 AI 能力，以及 Tailscale 等网络方案的兼容处理，适配 Android 9 及以上、包括 32 位机型"
+    ],
+    "first_seen": "2026-12-07",
+    "intro": "Homedroid 是一个 Kotlin 写的安卓应用，让抽屉里吃灰的旧手机重新上岗：装上 APK、启动服务器、浏览器打开 Web 控制台，就得到一个 7x24 在线的家庭服务器。它解决的是「想自托管又不想让台式机常年开机」的问题——手机本身有 CPU、Wi-Fi 和存储，功耗却低得多。全程不需要 root，也不需要 Termux，应用内置了服务模块管理、更新检查和健康监控，USB 硬盘和 microSD 卡可以直接挂成 NAS 存储。",
+    "last_seen": "2026-12-07",
+    "streak_days": 1,
+    "summary": "一个 APK 把闲置安卓手机变成免 root 的家庭服务器，运行 Jellyfin、Immich、qBittorrent 等服务。"
   },
   "superdesigndev/treg": {
     "analyzed_at": "2026-11-22",

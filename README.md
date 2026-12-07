@@ -17,225 +17,225 @@
 
 <!-- TRENDING:START -->
 
-# 🔥 GitHub 每日 Trending · 2026-12-06
+# 🔥 GitHub 每日 Trending · 2026-12-07
 
 > 数据来源：[github.com/trending](https://github.com/trending?since=daily) · 每天 08:30（北京时间）自动推送 · 共 10 个仓库
 > 🎨 [打开精美 HTML 报告](https://onclicklistener2048.github.io/github-trending-daily/)（推荐浏览器查看）
 
 ## 🏆 今日精选（详细介绍）
 
-### 1. [jundot/omlx](https://github.com/jundot/omlx) — ⭐ 24,563（今日 +81）
+### 1. [jesdga95/basalt](https://github.com/jesdga95/basalt) — ⭐ 3,657（今日 +304）
 
-> 面向 Apple Silicon 的本地 LLM 推理服务，可从 macOS 菜单栏直接管理。
+> 为 NVIDIA Blackwell 优化的本地 LLM 推理引擎，能把 MoE 专家权重卸载到内存
 
-oMLX 是一个跑在 Mac 上的本地大模型推理服务器。它把 KV 缓存分成内存热层和 SSD 冷层，即使对话中途上下文发生变化，历史上下文依然保持缓存并可跨请求复用，让本地模型真正能支撑 Claude Code 这类工具做实际编码工作。你可以在菜单栏里常驻常用小模型、按需自动换入大模型、设置上下文上限；也可以直接用 omlx CLI 或 Homebrew 后台服务运行，对外提供 OpenAI 兼容接口，任何兼容客户端都能接上。
+Basalt 是一个跑在自己机器上的大模型推理引擎，专为 NVIDIA Blackwell（sm_120）显卡调优。它解决的核心问题是：MoE 模型太大，显存装不下所有专家权重。Basalt 把放不进 VRAM 的专家留在系统内存里，显存够的话还能跨多张卡做 peer 模式。它支持 Qwen3.8-Flash-Next、DeepSeek-V4.1-Flash、Gemma 4、GLM-5.3-Flash 等十余款模型，服务端直接说 OpenAI 和 Anthropic 的 API，自带流式输出的 Web UI。用起来是先按 -DBASALT_MODELS 编译出需要的模型，从 Hugging Face 下载 .basalt 权重包，写一份 basalt_config.json 指定模型路径、GPU 编号和 kv 精度，然后 bin/basalt serve 起服务。
 
-- ✨ 连续批处理（continuous batching），支持多请求并发推理
-- ✨ 分层 KV 缓存：内存热层 + SSD 冷层，上下文变化后历史内容仍可复用
-- ✨ 菜单栏管理：常驻常模型、按需自动切换、设置上下文上限
-- ✨ 自动发现模型目录中的 LLM、VLM、embedding 与 reranker 模型
-- ✨ OpenAI 兼容 API（localhost:8000/v1），另带内置聊天界面 /admin/chat
-- ✨ 多种安装形态：DMG 应用（内置自动更新与 omlx CLI shim）、Homebrew 后台服务、源码安装，可选 MCP 支持与原生自定义 kernel
-- 👥 适合谁：在 Apple Silicon Mac 上做本地 LLM 开发、需要长期常驻推理服务的开发者。
+- ✨ MoE 专家卸载：把 VRAM 装不下的专家权重放到系统内存，可配置多 GPU peer 模式
+- ✨ 一份代码覆盖十余款模型：Qwen3.8-Flash-Next、DeepSeek-V4.1-Flash、Qwen4-35B-A3B、Gemma 4、GLM-5.3-Flash 等
+- ✨ 服务端兼容 OpenAI 与 Anthropic API，自带 Web 前端，回复流式输出
+- ✨ 长上下文：多数模型 262K 到 1M，Qwen3.8-Flash-Next 可借 YaRN 再拉长，KV cache 支持 int8
+- ✨ 内置各模型的 drafter（MTP、DFlash 2、DSpark、DFly2 等）做投机解码加速
+- ✨ 多平台支持：Linux x86-64、Windows x64、DGX Spark / GB10 的 Arm64，以及 RTX Spark 笔记本（Windows on Arm）
+- 👥 适合谁：手里有 Blackwell 显卡或 DGX Spark、想在本地跑大 MoE 模型的开发者与研究者
 
-`Python` · Fork 2,363 · 🔗 [官网](https://omlx.ai)
+`C++` · Fork 689 · 🔗 [官网](https://basalt.jgulfo.com)
 
-### 2. [unslothai/unsloth](https://github.com/unslothai/unsloth) — ⭐ 81,350（今日 +181）
+### 2. [RinDig/icm-architect](https://github.com/RinDig/icm-architect) — ⭐ 7,728（今日 +2,723）
 
-> 一站式本地桌面应用，跑模型也能训模型，从推理到微调全包了
+> ICM 架构技能：把流程、想法或问题设计成文件夹即架构的 agent 工作区
 
-Unsloth 是一个本地桌面应用，把「跑模型」和「训模型」这两件事塞进同一个界面。以前想在自己电脑上试 Qwen4、DeepSeek-V4、Gemma 4 这类新模型，或者拿自己的数据微调一个 LoRA，得装一堆依赖、写脚本、和显存较劲；现在下载安装包点开就能用。它对硬件相当宽容：Windows、macOS、Linux 都支持，NVIDIA、AMD、Intel 显卡、CPU、Vulkan 后端乃至多卡环境都能跑。训练侧宣称比常规方案快 2 倍、省 70% 显存且不掉精度，覆盖 LoRA、QLoRA、全量微调、RL/GRPO/DPO 等玩法，训完可直接导出 GGUF、NVFP4、FP8 等格式部署。装完还能把本地模型接进 Claude Code、Codex 和 MCP，或者通过 OpenAI 兼容 API 对外服务。
+icm-architect 是一个 Agent Skill，遵循开放的 Agent Skills 格式，在 Codex、Gemini CLI、Claude Code、Cursor 等任何读取 SKILL.md 的 agent 中都能用。它用结构代替编排代码：编号文件夹承载顺序，层级承载上下文范围，纯 markdown 承载状态，一个 agent 在正确时机读正确文件，就能完成过去需多 agent 框架才能做的事，人也能随时打开文件夹看到系统状态。它有两种模式：Build 从你对工作的描述中提取已有结构（阶段、检查点、稳定部分与每次运行部分），选出形态，并搭建最小工作区；Restructure 审计现有文件夹，把文件分类为 catalog、contract、factory、product、dead，找出引用关系，提出迁移方案，待批准后迁移并校验。装好后对 agent 说“ICM this”即可。
 
-- ✨ 图形界面下运行与训练 LLM、扩散、TTS、embedding、语音等多种模型，支持 GGUF、MLX、NVFP4、FP8 格式
-- ✨ 微调提速 2 倍、显存省 70% 且不掉精度，涵盖 LoRA、QLoRA、全量微调、预训练、RL、GRPO、DPO
-- ✨ 把本地模型接入 Claude Code、Codex、MCP，支持工具调用与代码执行，还能操作桌面和浏览器、填表单、读 PDF
-- ✨ 内置私有无限的联网搜索、深度研究与 RAG，并用滚动上下文窗口做自动压缩
-- ✨ 一键导出 GGUF、NVFP4、FP8 等格式部署，也能用 OpenAI 兼容 API 对外提供模型服务
-- ✨ 通过局域网或 Cloudflare 加密 HTTPS 远程访问本地模型，并可为模型执行的命令设置沙箱限制文件访问
-- 👥 适合谁：想在自己电脑上低成本跑模型、做微调的开发者，以及需要数据不出本地的团队
+- ✨ Build 模式：从工作描述中提取阶段与检查点，自动搭建最小 ICM 工作区
+- ✨ Restructure 模式：审计现有文件夹或 repo，分类每个文件并给出待批准的迁移映射
+- ✨ 三种基本构件（sequence 序列、shelf 架、catalog 目录）组合出 Pipeline、Record library、Knowledge bundle、Context map、System map 等可嵌套形态
+- ✨ 每步以 check 收尾，由人、脚本或小模型把关，防止错误在下一步被放大
+- ✨ walk test 校验：无记忆的 agent 仅凭文件即可定位、行动并汇报状态
+- ✨ 内置可选 Python 脚本：校验链接与输入路径、把工作区画成交互图、生成索引、核对引文与来源
+- 👥 适合谁：使用 Claude Code、Codex、Cursor 等 agent 工具，想把流程或项目结构化为可读工作区的开发者
 
-`Python` · Fork 7,683 · 🔗 [官网](https://unsloth.ai)
+`Python` · Fork 699
 
-### 3. [Niko1221/Strata](https://github.com/Niko1221/Strata) — ⭐ 52,350（今日 +804）
+### 3. [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) — ⭐ 160,104（今日 +606）
 
-> 开源本地大模型运行引擎，一键安装即可在普通电脑上离线聊天、写代码、处理图片。
+> 一个为 AI 编程助手注入设计智能的 Skills 工具，让 AI 生成的界面达到专业 UI/UX 水准。
 
-Strata 是一个免费开源的本地 AI 推理引擎与桌面应用，目标很直接：不用云账号、不用联网、不买新硬件，就在自己电脑上跑起大模型。它提供 Windows、Linux、macOS 三端安装包，装好后选一个模型就能开始聊天，首次启动会自动下载匹配你显卡的推理引擎。硬件覆盖 Intel、AMD、Nvidia 和 Apple 芯片，官方还针对不同显存准备了 Compact、Balanced、Ultra 等多档模型包，小到 6 GiB 显卡或 16 GiB 内存的 Mac 也能起步。除此之外还有终端版本，方便接入自己喜欢的编码工具。
+UI UX Pro Max 是一套提供给 AI 编程助手（如 Claude、Cursor 等支持 skills 的 Agent）使用的设计智能技能包。它解决的问题很直接：AI 会写代码，但做出来的界面常常难看、配色混乱、布局业余。这个项目内置了 194 条推理规则和 80 种可检索的 UI 风格，当你要做某个产品或页面时，AI 会基于这些规则推理出合适的设计系统——包括布局模式、配色、字体、组件规范和交互细节，而不只是凭感觉写 CSS。它支持多平台与多框架（Web、移动端等），通过 npm 包 ui-ux-pro-max-cli 安装接入，v2.0 的核心是 Design System Generator，能在几秒内根据项目需求生成一套完整、量身定制的设计方案。
 
-- ✨ 跨平台一键安装：Windows、Linux、Mac 各有独立安装包，首次启动自动匹配显卡下载引擎
-- ✨ 全硬件支持：Intel、AMD、Nvidia 显卡与 Apple 芯片都能跑，不绑定单一厂商
-- ✨ 分档模型包：按显存和内存划分 Compact / Balanced / Ultra / SQ 系列，最低 6 GiB 显存或 4 GiB 显卡即可起步
-- ✨ 官方预打包模型：Qwen4-35B-A3B、Qwen3.8-Flash-Next、腾讯 Hy4-Flash、Inkling 2 Mini 等，托管在 Hugging Face 直接取用
-- ✨ 一体化桌面体验：聊天、文件与代码实时预览同窗口并列显示，支持本地图像处理
-- ✨ 终端版本与工具接入：偏好命令行的用户可用 strata 命令，接入自选的编码工具
-- 👥 适合谁：想在本地私密运行大模型的开发者、程序员和注重数据隐私的普通用户。
+- ✨ Design System Generator：根据项目需求自动推理并生成完整设计系统，含布局模式、配色、字体与组件规范
+- ✨ 194 条设计推理规则，覆盖转化率优化、信任感营造、CTA 布局等实际设计决策
+- ✨ 80 种可检索 UI 风格库，让 AI 能按产品调性挑选并落地统一视觉风格
+- ✨ 面向多平台、多框架的 UI/UX 支持，不局限于单一前端技术栈
+- ✨ 以 AI Skill 形式集成进开发流程，在编码时直接产出专业级界面，而非事后返工
+- ✨ 通过 npm CLI 快速安装接入，并配有官方网站与多语言文档（含简体/繁体中文等十余种语言）
+- 👥 适合谁：适合用 AI 辅助写前端但苦于界面不够专业的开发者、独立开发者和快速做原型的团队。
 
-`C++` · Fork 6,062
+`Python` · Fork 16,843 · 🔗 [官网](https://www.uupm.cc/)
 
-### 4. [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) — ⭐ 137,758（今日 +173）
+### 4. [dmtrKovalenko/fframes](https://github.com/dmtrKovalenko/fframes) — ⭐ 6,168（今日 +480）
 
-> 纯 C/C++ 实现的 LLM 与 VLM 推理引擎，无需额外依赖即可在多种硬件上本地运行大模型
+> 用 Rust 代码渲染视频的框架，主打 AI 友好、实时预览和极速渲染
 
-llama.cpp 的目标是让你以最小的配置成本，在从笔记本到服务器的各类硬件上运行大语言模型和视觉语言模型，并获得业界一流的性能。它用纯 C/C++ 实现，不依赖任何第三方库；支持 1.5 到 8 位整数量化，可显著降低内存占用并加速推理；还支持 CPU+GPU 混合推理，即使模型体积超过显存总量，也能把一部分计算放到 GPU 上加速。使用起来很简单：安装后，用 `llama cli -hf <模型仓库>` 即可直接从 Hugging Face 拉取并对话，或用 `llama serve` 启动一个兼容 OpenAI 接口的 API 服务（自带 Web UI）。
+fframes 是一个用代码渲染视频的框架，它不是让你手写几千行动画代码,而是把每帧画面抽象成一棵由 Rust 函数返回的 SVG 树，用 svgr! 宏声明式地写出来。它要解决的是程序化视频制作中迭代太慢的问题：给 AI agent 快速改代码的余地、给你可用的实时预览，以及官方称比 Remotion 快 30 倍以上的渲染速度。上手方式是先跑 npx skills add https://fframes.studio 给你的 AI agent 装上技能，然后描述想要的效果，再基于生成代码反复迭代。
 
-- ✨ 纯 C/C++ 实现，无第三方依赖，编译后即可离线运行
-- ✨ 支持 1.5/2/3/4/5/6/8 位整数量化，大幅降低内存占用并提升推理速度
-- ✨ 针对 Apple Silicon 深度优化（ARM NEON、Accelerate、Metal），并对 x86 提供 AVX/AVX2/AVX512/AMX 支持
-- ✨ 后端覆盖极广：CUDA、HIP（AMD）、MUSA（摩尔线程）、Vulkan、SYCL、CANN（昇腾）、OpenCL、WebGPU、Hexagon 等
-- ✨ CPU+GPU 混合推理，可运行超出总显存容量的大模型
-- ✨ 内置 llama-server，提供 OpenAI 兼容的 REST API 与自带 Web UI，并支持 VLM 多模态会话
-- 👥 适合谁：希望在本地或自有服务器上低成本部署大模型、又不想被复杂框架和 Python 依赖困扰的开发者与研究者
+- ✨ 每一帧都是一个 SVG 树，用 svgr! 宏在 Rust 里直接声明画面元素与属性，所见即代码
+- ✨ timeline! 时间轴宏：按秒定义关键帧与 Easing 缓动，frame.animate 把时间映射成 transform 等属性
+- ✨ 渲染速度是核心卖点，官方称在同类方案中行业最快、比 Remotion 快 30 倍以上
+- ✨ 面向 AI agent 的工作流：用 npx skills add 安装技能后，让 agent 生成并迭代视频代码
+- ✨ 对实时预览友好，改一行就能快速看到结果，适合高频调整构图与节奏
+- ✨ 进阶能力齐全：AudioMap 音频映射（示例里做音频可视化、按节拍排布）、3D 动画（机械臂示例）、着色器与像素物体效果
+- 👥 适合谁：想用代码或 AI 批量生产视频的开发者、动效工程师，以及要做发布片和技术演示的团队
 
-`C++` · Fork 26,695 · 🔗 [官网](https://llama.app)
+`Rust` · Fork 191 · 🔗 [官网](https://fframes.studio/)
 
-### 5. [Alishahryar1/free-claude-code](https://github.com/Alishahryar1/free-claude-code) — ⭐ 77,528（今日 +397）
+### 5. [sudiptacmd/homedroid](https://github.com/sudiptacmd/homedroid) — ⭐ 1,485（今日 +286）
 
-> 本地代理把 12 种编码 agent 接到 61 家模型供应商，每月可用 13 亿+ 免费 token
+> 一个 APK 把闲置安卓手机变成免 root 的家庭服务器，运行 Jellyfin、Immich、qBittorrent 等服务。
 
-Free Claude Code（FCC）是一个独立开源项目：它在本地启动一个代理，把 Claude Code、Codex、Pi、OpenCode、Cline、Aider 等 12 种编码 agent，连接到包括免费、付费、订阅和本地模型在内的 61 家供应商，官方称每月可用 13 亿以上免费 token。安装脚本一条命令完成，启动后在 Admin UI 里添加 API key、从下拉框选模型、点 Apply，就能继续用你熟悉的终端、IDE 或桌面客户端写代码，无需改动原有工作流。
+Homedroid 是一个 Kotlin 写的安卓应用，让抽屉里吃灰的旧手机重新上岗：装上 APK、启动服务器、浏览器打开 Web 控制台，就得到一个 7x24 在线的家庭服务器。它解决的是「想自托管又不想让台式机常年开机」的问题——手机本身有 CPU、Wi-Fi 和存储，功耗却低得多。全程不需要 root，也不需要 Termux，应用内置了服务模块管理、更新检查和健康监控，USB 硬盘和 microSD 卡可以直接挂成 NAS 存储。
 
-- ✨ 12 种 harness 与 61 家供应商可自由组合，在 Claude Code 里还能把 Fable、Opus、Sonnet、Haiku 分别路由到不同模型
-- ✨ 保留原生的流式输出、工具调用和交错思考，路由后不牺牲使用体验
-- ✨ 终端、桌面应用（Codex App、Claude Desktop、DeepSeek Desktop）、VS Code 与 JetBrains 插件、Discord 与 Telegram 手机端，以及浏览器原生 Code 会话皆可接入
-- ✨ Discord 与 Telegram 支持语音消息，可选本地 Whisper 或 NVIDIA NIM 转写
-- ✨ 借助 RTK 与 Headroom 最高降低 90% token 消耗
-- ✨ 面向供应商故障的可靠性设计：自动重试、可配置限流与并发、模型与供应商自动降级、多 API key 自动切换
-- 👥 适合谁：想低成本用编码 agent 的个人开发者，以及需要多模型冗余、手机或浏览器远程接入的团队
+- ✨ 应用模块化安装：在 Web 控制台或手机端一键部署 SSH、Caddy 网页托管、Jellyfin（支持硬件转码）、Immich 照片备份、qBittorrent、Home Assistant、Vaultwarden、Syncthing、aria2、Mosquitto MQTT 和 Minecraft Paper 服务器
+- ✨ Web 控制台统一管理：查看服务器健康与实时指标、浏览模块库、检查更新并批量逐个升级过期应用
+- ✨ 把 USB 硬盘和 microSD 卡挂载成家庭 NAS，用于文档、照片和备份，局域网内直接访问
+- ✨ Direct Share 浏览器到浏览器的加密直传，支持来宾设备列表和大文件批量传输
+- ✨ Homedroid Desktop 桌面伴侣：把手机变成待机时钟、MacroPads 按键面板和无线摄像头（含 Windows 虚拟摄像头）
+- ✨ 内置本地 AI 能力，以及 Tailscale 等网络方案的兼容处理，适配 Android 9 及以上、包括 32 位机型
+- 👥 适合谁：想低成本自托管文件、影音和照片备份的个人玩家，手里有闲置安卓手机的人，以及需要轻量内网 Web 应用的小团队。
 
-`Python` · Fork 12,114
+`Kotlin` · Fork 126 · 🔗 [官网](https://sudiptacmd.github.io/homedroid/)
 
-### 6. [figma/mcp-server-guide](https://github.com/figma/mcp-server-guide) — ⭐ 2,450（今日 +14）
+### 6. [realidkroo/Mochy-Music](https://github.com/realidkroo/Mochy-Music) — ⭐ 4,437（今日 +271）
 
-> 把 Figma 设计文件接入 AI 编码工作流的 MCP 服务配置指南。
+> Mochy Music 是一款开源、不收集数据的现代 Android 音乐播放器，目前仍在公测。
 
-这个仓库是 Figma 官方 MCP Server 的使用指南。它把 Figma 设计文件里的 frame、组件、变量和布局信息，直接提供给 Cursor、VS Code、Claude Code 里的 AI 编码代理，让生成的代码贴合你的设计系统与真实组件库。README 给出了各客户端的接入步骤、插件安装方式、速率限制说明，照做即可跑通。
+Mochy Music 是一款面向 Android 的开源音乐播放器，主打好看的界面和不追踪用户：README 明确写着它不收集你的数据，而且搜索、播放、歌词、下载这些核心功能都不需要登录账号。只有当你想把 YouTube Music 资料库同步过来，或从 Spotify、Apple Music 等平台导入歌单时，才需要登录。安装方式很直接：从 GitHub Releases 下载对应架构的 APK 安装包，覆盖安装即可升级且保留曲库；首次打开会走一遍引导，依次设置用户名、导入数据（可跳过）、进行模糊效果检查，之后就能开始听歌。应用内还会提示新版本，另有 F-Droid 变体，不带自更新权限和 Play 服务。项目处于 beta 阶段，作者坦承会有 bug 并欢迎反馈，完整文档在 mochy.fun/wiki。
 
-- ✨ 写回画布（仅远程服务器）：让 agent 直接在 Figma 文件里创建和修改 frame、组件、变量与 auto layout，以你的设计系统为唯一依据
-- ✨ 生成占位图：缺少可用素材时调用 generate_image 并提示消耗了 Figma AI 额度，额度不足时先询问再换其他图源
-- ✨ 从选中的 frame 生成代码：选中一个 Figma 画框就能转成代码，适合产品团队搭新流程或迭代功能
-- ✨ 提取设计上下文：把 variables、components 和布局数据拉进 IDE，服务设计系统与组件化开发
-- ✨ Code Connect：复用代码库中的真实组件，让 AI 生成的代码与现有代码库保持一致
-- ✨ 从网页生成 Figma 设计（灰度中）：让 AI 编码 agent 抓取、导入或转换网页为 Figma 设计
-- 👥 适合谁：使用 Cursor、VS Code 或 Claude Code，希望生成代码贴合 Figma 设计系统的前端与产品团队。
+- ✨ 无需账号即可搜索、播放、查看歌词和下载
+- ✨ 可登录同步 YouTube Music 资料库
+- ✨ 支持从 Spotify、Apple Music 等平台导入歌单
+- ✨ 开源且不收集用户数据，隐私友好
+- ✨ 提供 arm64、Universal、F-Droid 多种构建，支持应用内更新提示
+- ✨ 支持 Android 8.0 及以上，Android 7 可非官方运行
+- 👥 适合谁：适合注重隐私与界面观感、想找开源替代品的 Android 用户与音乐爱好者。
 
-`Python` · Fork 309 · 🔗 [官网](https://help.figma.com/hc/en-us/articles/32132100833559-Guide-to-the-Dev-Mode-MCP-Server)
+`Kotlin` · Fork 194 · 🔗 [官网](https://mochy.fun/)
 
-### 7. [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) — ⭐ 135,182（今日 +1,600）
+### 7. [Hao0321/Editkin](https://github.com/Hao0321/Editkin) — ⭐ 1,262（今日 +269）
 
-> 收录 134 份真实网站 DESIGN.md，让 AI 编码代理照着生成风格统一的 UI。
+> 本地优先、时间线可编辑、用结构化命令驱动 AI 剪辑的开源视频编辑器
 
-这是一个 DESIGN.md 合集：每份文件都是对某个知名网站或产品设计语言的纯文本解析，包含配色、字体、间距、组件规则等设计 token 与模式。它要解决的问题很具体——AI 编码代理写页面时经常“能跑但不好看、每次风格都不一样”。做法也简单：把对应的 DESIGN.md 复制到项目根目录，对代理说“照这个风格给我做一个页面”，任何支持读文件的 AI 编码代理（以及 Google Stitch）都能直接理解，无需 Figma 导出、JSON schema 或额外工具。README 用 AGENTS.md 管“怎么建”，DESIGN.md 管“长什么样”，二者分工清晰。
+Editkin 是一个本地优先的视频编辑器，核心是一条可编辑的时间线、一份共享的 EditGraph 编辑图，以及供给 AI 工具调用的结构化命令。它解决的是“让 AI 参与剪辑但不夺走编辑权”的问题：Codex、Claude Code 等 MCP 兼容代理读取 Video Autopilot Kit 的剪辑规则，检查素材后用 Editkin 的本地 MCP 工具生成、审计、应用并渲染一份可继续手工修改的 v4 剪辑计划，引擎负责执行，决策仍交给代理和用户。仓库是社区源码版，内置中性预设与合成的彩条演示素材，不含维护者的私有素材包、模型权重与签名凭据。
 
-- ✨ 收录 134 份 DESIGN.md，覆盖 OpenAI、Anthropic、Claude、Gemini、Perplexity、Midjourney、v0、LangChain 等热门产品
-- ✨ 每份文件包含真实设计分析：色彩与字体的具体取值、间距 token、组件形态与使用规则，而不是泛泛的风格描述
-- ✨ 纯 Markdown 格式，复制到项目根目录即可生效，无需任何解析工具或配置
-- ✨ 与 AGENTS.md 形成互补：一个定义工程规范，一个定义视觉语言
-- ✨ 支持按需请求特定网站的 DESIGN.md，包括仅交付给请求者的私有版本
-- ✨ 按 AI & LLM 平台等类别组织索引，每条附有一句话风格摘要，方便快速挑选
-- 👥 适合谁：用 Cursor、Claude Code 等 AI 代理写前端的前端与全栈开发者、独立 hacker，以及需要快速对齐视觉风格的 vibe coding 玩家。
+- ✨ 可编辑时间线与共享 EditGraph：素材拖入会吸附到剪辑锚点，片段可按帧微调
+- ✨ 结构化 AI 命令：MCP 工具链支持 prepare、audit、apply、render 完整的 v4 计划流程，应用前会重新校验 Skill 契约是否变更
+- ✨ Video Autopilot Kit 联动：代理侧提供剪辑规则与公开设计参考，Editkin 只做编辑引擎
+- ✨ 运动预设：带柔化外缘的可编辑浮动画框、竖屏透视环绕，以及主画面后方双竖屏面板场景，通过 2.5D 透视平面实现
+- ✨ 浏览器构建：可导入媒体、预览、编辑时间线，导出 EditGraph JSON，适合发到 GitHub Pages 让人试界面
+- ✨ 桌面端补齐自动流程：语音转录与媒体分析依赖本地 Whisper 与 FFmpeg，视频渲染也需桌面版
+- 👥 适合谁：想把 AI 代理接进自己剪辑流程的开发者、MCP 工具集成者，以及愿意读源码改工作流的视频创作者
 
-Fork 14,850 · 🔗 [官网](https://getdesign.md/design-md-pro)
+`TypeScript` · Fork 167
 
-### 8. [ArnasDon/wacrm](https://github.com/ArnasDon/wacrm) — ⭐ 3,352（今日 +167）
+### 8. [ethanplusai/sellbird](https://github.com/ethanplusai/sellbird) — ⭐ 8,823（今日 +242）
 
-> MIT 许可、可自托管的 WhatsApp 官方 API CRM 模板，Fork 即可自建
+> 跑在你 Claude 或 ChatGPT 订阅里的开源外呼平台，从找客户到回信全流程
 
-wacrm 是一个 MIT 许可的开源 WhatsApp CRM 模板，运行在官方 WhatsApp Business API 上。它本身就是要交付的产品：Fork 到自己的 GitHub，填好 Supabase 和 Meta 凭据，执行一条 npm run dev 就能跑起来，代码、数据库、域名和数据全归自己。它解决的是 Kommo、Trengo 这类托管型 WhatsApp CRM 按席位订阅收费、数据存放在厂商云上的问题——团队共用一个号码收消息、管理联系人、跑销售漏斗、发模板群发、搭无代码自动化，还能接自己的 OpenAI 或 Anthropic Key 做 AI 回复。技术栈（Next.js + Supabase + Tailwind）刻意选得保守，方便直接改代码定制。
+Sellbird（原 Harvey）是一个开源的对外销售外呼平台：它运行在你自己的机器上，直接使用你已有的 Claude 或 ChatGPT 订阅，不额外收取模型费用。它把一条完整的外呼流水线拆成可以单独执行的环节：找符合画像的公司、阅读官网判断购买信号、定位决策人、验证邮箱、逐封撰写个性化冷邮件、发送并处理回复。默认情况下，任何邮件都要经过你确认后才会发出。自 0.5 版起，它还能接入 Claude Code、Claude desktop 和 Codex：连接一次后，你在聊天里问一句“有什么需要我处理？”或“昨晚你做了什么？”，它就会用卡片汇报进展，点一下即可打开完整应用。
 
-- ✨ 共享收件箱：多个客服共用一个官方 WhatsApp 号码，支持会话分配、状态流转和内部备注
-- ✨ 联系人管理：标签、自定义字段、CSV 导入和自动去重
-- ✨ 销售漏斗：Kanban 看板管理商机，商机可直接关联到具体会话
-- ✨ 群发广播：使用 Meta 审核通过的模板，支持送达与已读追踪、逐收件人变量替换
-- ✨ 无代码自动化：由入站消息、新联系人、关键词或定时任务触发，可视化搭建条件分支、等待、打标签和 Webhook
-- ✨ AI 回复助手：自带 OpenAI 或 Anthropic Key（加密存储），收件箱一键生成草稿；接入知识库后可基于自有内容做混合检索问答，还支持有次数上限的自动回复与人工接管
-- 👥 适合谁：想自托管 WhatsApp 客服与销售系统的中小团队、独立开发者，以及在意数据主权和深度定制空间的公司
+- ✨ 找公司：按你的客户画像搜索企业；数据来源可选 OpenStreetMap（免费）或你指定的付费数据源，付费搜索会先显示花费再执行
+- ✨ 判断购买信号：读取每家公司的官网，找出你确认过的信号，比如没有在线预约、正在投广告、正在招聘某个岗位；这一步不调用模型、不产生费用
+- ✨ 定位决策人并验证邮箱地址，避免把邮件发给错误的人或无效邮箱
+- ✨ 为每个人单独撰写个性化冷邮件、发送并处理回复；默认全部进入待审批队列，不会自动发出
+- ✨ 应用内包含 Today、Outbound、Inbound、People、Calendar、Numbers 和 Set up 七个板块，界面能适配手机，也能适配 agent 应用狭窄的侧边栏
+- ✨ 可接入 Claude Code、Claude desktop 和 Codex，agent 使用受限的独立密钥，每次调用都有日志，并可一键切断；审批、发送、付费和恢复始终需要你手动点击
+- 👥 适合谁：适合独立开发者、小团队创始人和需要自己做 B2B 冷启动的人；尤其适合要求数据留在本地、发送节奏由自己掌控的人。
 
-`TypeScript` · Fork 7,374 · 🔗 [官网](https://wacrm.tech)
+`Python` · Fork 1,863 · 🔗 [官网](https://sellbird.ai)
 
-### 9. [stablyai/orca](https://github.com/stablyai/orca) — ⭐ 158,857（今日 +1,858）
+### 9. [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) — ⭐ 92,688（今日 +221）
 
-> Orca 是一个 AI 编排器，让你用自己的订阅并行调度 Claude Code、Codex 等编码代理。
+> 把423家AI提供商的免费额度聚合成一个OpenAI兼容端点的开源网关
 
-Orca 是一个 AI 编排器：把 Claude Code、Codex 等编码代理组织成一支“代理舰队”，每个代理跑在各自独立的 git worktree 里，互不干扰。它要解决的是代理能写代码、但没人管理它们的问题：任务怎么拆、多个代理怎么并行、结果怎么回收、人不在电脑前怎么办。你可以把大任务交给一个协调者代理，由它拆解并启动 worker 代理；同一段对话能在 Chat 界面和原生终端之间来回切换而不丢上下文；worktree 还能跑在 SSH 主机或云端 VM 上，合上笔记本代理照样干活。桌面端支持 macOS/Windows/Linux，另有 iOS 与 Android 移动端。
+OmniRoute 是一个 OpenAI 兼容的 AI 网关：它把几十家提供商的免费额度、你自己的付费 key，以及任何自定义 OpenAI 兼容端点，统统收进一个 /v1 接口后面。手撸免费层要对接几十个 SDK、记住几十套限流规则，还完全不知道额度剩多少——它替你解决这些：每个请求自动选路，某家触限就切下一家，所有配额都被跟踪并显示在 dashboard 上。密钥在本机加密保存。用 npm、Docker 或桌面二进制几分钟跑起来，然后把 Claude Code、Codex、Cursor、Cline、Copilot 的 base URL 指过来即可。MIT 开源，目录数据不设付费墙。
 
-- ✨ Chat 与终端双形态：同一个代理会话可在 Chat UI 和原生 CLI 之间自由切换，上下文不丢失
-- ✨ 代理编排：把大任务交给协调者代理，它自动拆分、在各自 workspace 启动 worker 代理并汇总结果
-- ✨ 并行 worktree：任务快速拆进互相隔离的环境，多个代理同时推进互不踩脚
-- ✨ 任意环境运行：配对 Remote Orca Server、在任意 SSH 主机上工作，或给单个 worktree 分配云 VM，笔记本休眠也不中断
-- ✨ 移动端伴随：iOS/Android App 在代理需要你时推送通知，直接在聊天里回复，人不在工位也能推动任务（比如让它开 PR）
-- ✨ 审查与 Git 集成：查看 diff、在具体改动行上留批注回传给代理，还能用 diff 起草 commit 与 PR，并把失败的检查或 PR 评论回抛给代理修
-- 👥 适合谁：同时推进多个 AI 编码任务的独立开发者与小团队，尤其是重度使用 Claude Code、Codex 的人。
+- ✨ 单一 OpenAI 兼容 /v1 端点聚合 423 家提供商（66 家带免费额度、284 个免费模型），同时可挂自有付费 key 与自定义端点
+- ✨ 智能路由 + 配额感知自动故障转移，某家打到上限就无缝切到下一家，支持 22 种路由策略
+- ✨ 免费额度账本：323 条免费目录行、30 个公开配额池，dashboard 实时显示已用与剩余 token
+- ✨ 提示压缩（RTK + Caveman 叠加）平均省约 89%（15–95%），让同样的配额撑更久
+- ✨ API key 本地加密存储，不经过第三方
+- ✨ npm、Docker、macOS/Windows/Linux 二进制多路安装，开箱接入 Claude Code、Codex、Cursor、Cline、Copilot
+- 👥 适合谁：想把多家免费额度叠起来用、又不想在几十个 SDK 和限流之间来回折腾的开发者
 
-`TypeScript` · Fork 10,249 · 🔗 [官网](https://orca.dev)
+`TypeScript` · Fork 14,619 · 🔗 [官网](https://omniroute.online)
 
-### 10. [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) — ⭐ 123,679（今日 +756）
+### 10. [donutbrowser/donutbrowser](https://github.com/donutbrowser/donutbrowser) — ⭐ 4,843（今日 +213）
 
-> 完全本地运行的 ElevenLabs 开源替代品，可克隆音色、设计声音、配音和转写，覆盖 646 种语言
+> 开源反检测浏览器，为每个账号提供独立指纹、Cookie 与代理的隔离环境。
 
-VoiceStudio 是一个完全运行在本地设备上的 AI 语音工作台，定位是 ElevenLabs 的开源替代方案。它把语音克隆、音色设计、视频配音、听写、转写和有声书旁白整合到一个应用里：音频素材不必上传云端，也不按字符计费，隐私和成本都掌握在自己手里。它支持 646 种语言，能在笔记本、台式机、服务器、手机和平板上运行，既有可直接下载的安装包，也能从源码自行构建；此外还提供 Pro 版和云端版。
+Donut Browser 是一个跨 macOS、Windows、Linux 的开源反检测浏览器（AGPL-3.0）。它要解决的是同一台设备上的多个账号被网站关联、一封号就连带全灭的问题：每个账号跑在独立 profile 里，各自拥有独立的指纹、Cookie 和代理，对外表现为不同的设备。指纹由 Chromium 分支 Wayfern 直接在引擎层写入，而不是靠页面脚本伪造，因此更难被识破。日常用法就是新建 profile、配好代理、分别登录，profile 列表中能直接看到运行状态、代理位置和实时流量；同时提供自动化与 AI Agent 接入能力，方便脚本化批量操作。
 
-- ✨ 语音克隆：用少量声音样本复刻音色，生成自然的旁白和对白
-- ✨ 音色设计（Voice Design）：不依赖现成样本，直接描述并生成全新音色
-- ✨ 视频配音：为视频生成或替换多语言配音
-- ✨ 听写与转写：语音实时转成文字，或把录音整理成可编辑文稿
-- ✨ 有声书制作：对长文本分章朗读并生成旁白
-- ✨ 646 种语言覆盖，同一套工作流可在电脑、服务器、手机和平板上跑，并内置模型管理
-- 👥 适合谁：内容创作者、播客与有声书制作者，以及看重隐私和离线部署的开发者与团队
+- ✨ 无限浏览器 profile，每个 profile 拥有独立指纹、Cookie 与代理，账号之间互不牵连
+- ✨ 指纹由 Chromium 分支 Wayfern 在引擎层设置，不依赖注入页面脚本
+- ✨ profile 列表实时展示启动状态、代理所在地区和实时流量
+- ✨ 内置自动化与 AI Agent 支持，可用脚本驱动 profile 完成重复操作
+- ✨ 覆盖 macOS、Windows、Linux 全平台，提供 dmg、exe、portable zip、deb、rpm、AppImage、Flatpak、Snap 多种安装包
+- ✨ 支持 Homebrew、apt/dnf 软件源、Nix 安装，发布包附 SHA256SUMS.txt 校验，另有 main 分支 nightly 构建
+- 👥 适合谁：需要在同一台机器上安全管理多个账号的运营、营销、测试人员，以及做浏览器自动化的开发者。
 
-`Python` · Fork 13,865 · 🔗 [官网](https://voicestudio.sh)
+`Rust` · Fork 527 · 🔗 [官网](https://donutbrowser.com)
 
 
 ## 🚀 Show HN 今日新品
 
-[Device, a free open-source DAW for Mac, Windows and Linux](https://news.ycombinator.com/item?id=50704595) · ⬆️ 208 · 💬 100
+[A GUI for polishing the text your coding agent writes](https://news.ycombinator.com/item?id=50713581) · ⬆️ 237 · 💬 102
 
-> Device 是一款面向 Mac、Windows 和 Linux 的免费开源数字音频工作站（DAW）。
+> Show HN 新品：一款图形界面工具，
 
 
 ## 🧡 Product Hunt 今日榜
 
-[Clipjack](https://www.producthunt.com/products/clipjack) · Product Hunt
+[Featurebase](https://www.producthunt.com/products/featurebase) · Product Hunt
 
-> Clipjack 可将 GTA VI 直播内容自动剪辑成玩家愿意回看的精彩片段。
+> Featurebase 将面向客户的所有工具整合到一个平台，方便统一管理。
 
-[Hannes Free Music Tools](https://www.producthunt.com/products/hannes-free-music-tools) · Product Hunt
+[HippO](https://www.producthunt.com/products/hippo-3) · Product Hunt
 
-> Hannes Free Music Tools 在 Product Hunt 发布，提供 8 款基于 Rust-WASM 的即时浏览器音乐工具。
+> HippO 让你在手机上随时调用工作站的 AI 编程代理。
 
-[posy](https://www.producthunt.com/products/posy-3) · Product Hunt
+[Opaline](https://www.producthunt.com/products/rudel) · Product Hunt
 
-> Product Hunt 新品 posy：说出你的感受，它便种出替你表达心意的花。
+> Opaline 为 Claude Code、Codex 和 Antigravity 提供本地分析功能。
 
-[Molmo 3](https://www.producthunt.com/products/allen-institute-of-artificial-intelligence) · Product Hunt
+[Virtual Audio Cable](https://www.producthunt.com/products/virtual-audio-cable) · Product Hunt
 
-> Molmo 3 发布开源 4B/8B 视觉语言模型，支持 3D 定位。
+> Virtual Audio Cable 今日在 Product Hunt 发布，支持在 Windows 应用间录制、路由和混合音频。
 
-[Marsell](https://www.producthunt.com/products/marsell) · Product Hunt
+[OpenBase by Afterfault](https://www.producthunt.com/products/openbase-by-afterfault) · Product Hunt
 
-> Marsell 是一款让内容、营销和销售全自动运转的产品。
+> Afterfault 发布 OpenBase，为 AI 智能体提供浏览器基础设施。
 
 
 ## 🇨🇳 中文独立开发 · V2EX 分享创造
 
-[用 deepseek 做了一个思维导图软件](https://www.v2ex.com/t/1262524) · 💬 0 回复
+[除了发朋友圈，独立开发者还能去哪找第一批用户？](https://www.v2ex.com/t/1262818) · 💬 0 回复
 
-> 开发者用 deepseek 打造了一款思维导图软件，并在 V2EX 分享创造节点发帖介绍。
+> 独立开发者发帖探讨：除了发朋友圈，还能去哪里找到第一批用户。
 
-[\[开源分享\] Quiet v0.7.0 – 纯 .md 本地优先笔记（macOS + iOS），千条随笔满帧滚动、Cloudflare R2 免费加密同步](https://www.v2ex.com/t/1262518) · 💬 0 回复
+[烧了百亿 token, 一行代码没写，我开源了一个前端监控平台 OpenRUM](https://www.v2ex.com/t/1262812) · 💬 0 回复
 
-> 开源笔记 Quiet v0.7.0 发布：纯 Markdown 本地优先，支持 macOS 和 iOS，千条笔记滚动流畅，并可通过 Cloudflare R2 免费加密同步。
+> 烧了百亿 token, 一行代码没写，我开源了一个前端监控平台 OpenRUM
 
-[小翻译 Loose Translation v0.0.3 在 reddit 里玩的翻译游戏，每个帖子一句话，大家来写怎么翻](https://www.v2ex.com/t/1262516) · 💬 0 回复
+[面向 AI 协作的原生自举语言 Qi：390 行 Python 种子直出 <1MB 双端编译器，0 GCC/LLVM/libc](https://www.v2ex.com/t/1262800) · 💬 0 回复
 
-> 小翻译 Loose Translation v0.0.3 在 reddit 里玩的翻译游戏，每个帖子一句话，大家来写怎么…
+> 面向 AI 协作的原生自举语言 Qi：390 行 Python 种子直出 <1MB 双端编译器，0 GCC/LLVM/l…
 
-[指定关键字或正则过滤 V2EX 上不喜欢的帖子，比如重置、封号、降智这种](https://www.v2ex.com/t/1262513) · 💬 1 回复
+[\[开源自荐\] GitStride: 开源的 Github Projects 原生 iOS/macOS 客户端，并增强 project item 随 pr 自动切换状态的能力](https://www.v2ex.com/t/1262798) · 💬 0 回复
 
-> 开发者分享了一款工具，可按关键字或正则过滤 V2EX 上不喜欢的帖子，如重置、封号、降智等。
+> GitStride 是开源的原生 iOS/macOS GitHub Projects 客户端，支持项目条目随 PR 自动切换状态。
 
-[做小游戏最怕的就是突然想到一个点子,然后咔咔就开始做](https://www.v2ex.com/t/1262510) · 💬 5 回复
+[Hugo 博客国内加速实践：移动端平均 LCP 从 1.3s 降到 0.6s](https://www.v2ex.com/t/1262785) · 💬 5 回复
 
-> 一位独立开发者分享感悟：做小游戏最怕突然想到点子就立刻动手，应先想清楚再行动。
+> Hugo 博客通过国内加速实践，将移动端平均 LCP 从 1.3 秒降至 0.6 秒。
 
 ## 📋 完整榜单
 
@@ -243,16 +243,16 @@ VoiceStudio 是一个完全运行在本地设备上的 AI 语音工作台，定�
 
 | # | 仓库 | 一句话定位 | 语言 | ⭐ | 今日 |
 | --- | --- | --- | --- | --- | --- |
-| 1 | [jundot/omlx](https://github.com/jundot/omlx) | 面向 Apple Silicon 的本地 LLM 推理服务，可从 macOS 菜单栏直接管… | `Python` | 24,563 | +81 |
-| 2 | [unslothai/unsloth](https://github.com/unslothai/unsloth) | 一站式本地桌面应用，跑模型也能训模型，从推理到微调全包了 | `Python` | 81,350 | +181 |
-| 3 | [Niko1221/Strata](https://github.com/Niko1221/Strata) | 开源本地大模型运行引擎，一键安装即可在普通电脑上离线聊天、写代码、处理图片。 | `C++` | 52,350 | +804 |
-| 4 | [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) | 纯 C/C++ 实现的 LLM 与 VLM 推理引擎，无需额外依赖即可在多种硬件上本地运行… | `C++` | 137,758 | +173 |
-| 5 | [Alishahryar1/free-claude-code](https://github.com/Alishahryar1/free-claude-code) | 本地代理把 12 种编码 agent 接到 61 家模型供应商，每月可用 13 亿+ 免费… | `Python` | 77,528 | +397 |
-| 6 | [figma/mcp-server-guide](https://github.com/figma/mcp-server-guide) | 把 Figma 设计文件接入 AI 编码工作流的 MCP 服务配置指南。 | `Python` | 2,450 | +14 |
-| 7 | [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) | 收录 134 份真实网站 DESIGN.md，让 AI 编码代理照着生成风格统一的 UI。 | — | 135,182 | +1,600 |
-| 8 | [ArnasDon/wacrm](https://github.com/ArnasDon/wacrm) | MIT 许可、可自托管的 WhatsApp 官方 API CRM 模板，Fork 即可自建 | `TypeScript` | 3,352 | +167 |
-| 9 | [stablyai/orca](https://github.com/stablyai/orca) | Orca 是一个 AI 编排器，让你用自己的订阅并行调度 Claude Code、Code… | `TypeScript` | 158,857 | +1,858 |
-| 10 | [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) | 完全本地运行的 ElevenLabs 开源替代品，可克隆音色、设计声音、配音和转写，覆盖 … | `Python` | 123,679 | +756 |
+| 1 | [jesdga95/basalt](https://github.com/jesdga95/basalt) | 为 NVIDIA Blackwell 优化的本地 LLM 推理引擎，能把 MoE 专家权重… | `C++` | 3,657 | +304 |
+| 2 | [RinDig/icm-architect](https://github.com/RinDig/icm-architect) | ICM 架构技能：把流程、想法或问题设计成文件夹即架构的 agent 工作区 | `Python` | 7,728 | +2,723 |
+| 3 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 一个为 AI 编程助手注入设计智能的 Skills 工具，让 AI 生成的界面达到专业 U… | `Python` | 160,104 | +606 |
+| 4 | [dmtrKovalenko/fframes](https://github.com/dmtrKovalenko/fframes) | 用 Rust 代码渲染视频的框架，主打 AI 友好、实时预览和极速渲染 | `Rust` | 6,168 | +480 |
+| 5 | [sudiptacmd/homedroid](https://github.com/sudiptacmd/homedroid) | 一个 APK 把闲置安卓手机变成免 root 的家庭服务器，运行 Jellyfin、Imm… | `Kotlin` | 1,485 | +286 |
+| 6 | [realidkroo/Mochy-Music](https://github.com/realidkroo/Mochy-Music) | Mochy Music 是一款开源、不收集数据的现代 Android 音乐播放器，目前仍在… | `Kotlin` | 4,437 | +271 |
+| 7 | [Hao0321/Editkin](https://github.com/Hao0321/Editkin) | 本地优先、时间线可编辑、用结构化命令驱动 AI 剪辑的开源视频编辑器 | `TypeScript` | 1,262 | +269 |
+| 8 | [ethanplusai/sellbird](https://github.com/ethanplusai/sellbird) | 跑在你 Claude 或 ChatGPT 订阅里的开源外呼平台，从找客户到回信全流程 | `Python` | 8,823 | +242 |
+| 9 | [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) | 把423家AI提供商的免费额度聚合成一个OpenAI兼容端点的开源网关 | `TypeScript` | 92,688 | +221 |
+| 10 | [donutbrowser/donutbrowser](https://github.com/donutbrowser/donutbrowser) | 开源反检测浏览器，为每个账号提供独立指纹、Cookie 与代理的隔离环境。 | `Rust` | 4,843 | +213 |
 
 <!-- TRENDING:END -->
 
