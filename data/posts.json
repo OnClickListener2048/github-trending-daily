@@ -134,13 +134,13 @@
   "hn:50735795": {
     "analyzed_at": "2026-12-04",
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-04",
+    "last_seen": "2026-12-08",
     "summary": "开源吉他练习工作室，支持分轨提取和 NAM 音色设备配置，获 Hacker News 175 分。"
   },
   "hn:50742379": {
     "analyzed_at": "2026-12-04",
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-04",
+    "last_seen": "2026-12-08",
     "summary": "Misa77 解压速度最高达 zstd 的 3 倍，且压缩率更优。"
   },
   "hn:50762625": {
@@ -148,6 +148,12 @@
     "first_seen": "2026-12-05",
     "last_seen": "2026-12-05",
     "summary": "Weavon 用 9.3 MB Rust 实现 99.93% Pandoc 兼容，速度快 15–50 倍且无需 TeX 生成 PDF"
+  },
+  "hn:50799160": {
+    "analyzed_at": "2026-12-08",
+    "first_seen": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "summary": "开发者在3美元的T恤上发现一条失效的微软网址，并把它注册了下来。"
   },
   "ph:1226465": {
     "analyzed_at": "2026-11-19",
@@ -635,11 +641,23 @@
     "last_seen": "2026-12-04",
     "summary": "Capstacker 推出高管与资深人才招聘服务，按成果付费。"
   },
+  "ph:1340784": {
+    "analyzed_at": "2026-12-08",
+    "first_seen": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "summary": "EnvKit 发布：面向 Windows、macOS 和 Linux 的免费本地开发环境栈。"
+  },
   "ph:1341842": {
     "analyzed_at": "2026-12-07",
     "first_seen": "2026-12-07",
     "last_seen": "2026-12-07",
     "summary": "Featurebase 将面向客户的所有工具整合到一个平台，方便统一管理。"
+  },
+  "ph:1341909": {
+    "analyzed_at": "2026-12-08",
+    "first_seen": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "summary": "Athletica 发布，面向混合型运动员提供恢复与训练支持。"
   },
   "ph:1342138": {
     "analyzed_at": "2026-12-05",
@@ -682,6 +700,24 @@
     "first_seen": "2026-12-07",
     "last_seen": "2026-12-07",
     "summary": "HippO 让你在手机上随时调用工作站的 AI 编程代理。"
+  },
+  "ph:1348010": {
+    "analyzed_at": "2026-12-08",
+    "first_seen": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "summary": "Product Hunt 今日上线 redu.cloud Sandboxes，一款开源的高性能沙箱工具。"
+  },
+  "ph:1348603": {
+    "analyzed_at": "2026-12-08",
+    "first_seen": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "summary": "Casco 推出的 Callhome 让你无需离开编码代理即可测试 webhook。"
+  },
+  "ph:1348678": {
+    "analyzed_at": "2026-12-08",
+    "first_seen": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "summary": "Magic Patterns 在 Product Hunt 发布 MagicOS，定位为 Claude Design 的替代方案。"
   },
   "v2ex:1258346": {
     "analyzed_at": "2026-11-19",
@@ -1198,5 +1234,31 @@
     "first_seen": "2026-12-07",
     "last_seen": "2026-12-07",
     "summary": "独立开发者发帖探讨：除了发朋友圈，还能去哪里找到第一批用户。"
+  },
+  "v2ex:1263136": {
+    "analyzed_at": "2026-12-08",
+    "first_seen": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "summary": "独立开发者开源了基于 Rust 和 GPUI 的本地文档与写作工作台 Gmark，邀请大家试用。"
+  },
+  "v2ex:1263140": {
+    "first_seen": "2026-12-08",
+    "last_seen": "2026-12-08"
+  },
+  "v2ex:1263143": {
+    "analyzed_at": "2026-12-08",
+    "first_seen": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "summary": "独立开发者发布小框架 hui：用 HTML/CSS/JS 编写桌面应用，由 GPUI 原生绘制且不内置浏览器，体积约 10 MB。"
+  },
+  "v2ex:1263147": {
+    "first_seen": "2026-12-08",
+    "last_seen": "2026-12-08"
+  },
+  "v2ex:1263149": {
+    "analyzed_at": "2026-12-08",
+    "first_seen": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "summary": "独立开发者将十多年的 Mac 老站重构成工具库，并免费上线 6 个 Mac 在线小工具。"
   }
 }

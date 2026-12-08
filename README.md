@@ -17,225 +17,233 @@
 
 <!-- TRENDING:START -->
 
-# 🔥 GitHub 每日 Trending · 2026-12-07
+# 🔥 GitHub 每日 Trending · 2026-12-08
 
 > 数据来源：[github.com/trending](https://github.com/trending?since=daily) · 每天 08:30（北京时间）自动推送 · 共 10 个仓库
 > 🎨 [打开精美 HTML 报告](https://onclicklistener2048.github.io/github-trending-daily/)（推荐浏览器查看）
 
 ## 🏆 今日精选（详细介绍）
 
-### 1. [jesdga95/basalt](https://github.com/jesdga95/basalt) — ⭐ 3,657（今日 +304）
+### 1. [helm/helm](https://github.com/helm/helm) — ⭐ 30,641（今日 +17）
 
-> 为 NVIDIA Blackwell 优化的本地 LLM 推理引擎，能把 MoE 专家权重卸载到内存
+> Helm 是 Kubernetes 的包管理器，用 Chart 打包、安装和升级应用，像 apt 或 homebrew 一样管理 K8s 资源。
 
-Basalt 是一个跑在自己机器上的大模型推理引擎，专为 NVIDIA Blackwell（sm_120）显卡调优。它解决的核心问题是：MoE 模型太大，显存装不下所有专家权重。Basalt 把放不进 VRAM 的专家留在系统内存里，显存够的话还能跨多张卡做 peer 模式。它支持 Qwen3.8-Flash-Next、DeepSeek-V4.1-Flash、Gemma 4、GLM-5.3-Flash 等十余款模型，服务端直接说 OpenAI 和 Anthropic 的 API，自带流式输出的 Web UI。用起来是先按 -DBASALT_MODELS 编译出需要的模型，从 Hugging Face 下载 .basalt 权重包，写一份 basalt_config.json 指定模型路径、GPU 编号和 kv 精度，然后 bin/basalt serve 起服务。
+Helm 是 CNCF 旗下的 Kubernetes 包管理工具，把一组预先配置好的 Kubernetes 资源打包成 Chart。Chart 至少包含一个描述文件 Chart.yaml 和若干模板，模板里写的就是 Kubernetes manifest。使用时 Helm 渲染模板并与 Kubernetes API 通信，完成安装、升级和回滚，让同一套应用在不同集群上可复现地部署。Chart 可以放在本地磁盘，也可以从远程仓库拉取，类似 Debian 或 RPM 包的用法；Helm 本身是单个二进制，能跑在笔记本、CI/CD 流水线或任何你需要的地方。当前稳定版是 v4（main 分支），v3 进入维护模式，在 dev-v3 分支上继续提供缺陷修复和安全修复。
 
-- ✨ MoE 专家卸载：把 VRAM 装不下的专家权重放到系统内存，可配置多 GPU peer 模式
-- ✨ 一份代码覆盖十余款模型：Qwen3.8-Flash-Next、DeepSeek-V4.1-Flash、Qwen4-35B-A3B、Gemma 4、GLM-5.3-Flash 等
-- ✨ 服务端兼容 OpenAI 与 Anthropic API，自带 Web 前端，回复流式输出
-- ✨ 长上下文：多数模型 262K 到 1M，Qwen3.8-Flash-Next 可借 YaRN 再拉长，KV cache 支持 int8
-- ✨ 内置各模型的 drafter（MTP、DFlash 2、DSpark、DFly2 等）做投机解码加速
-- ✨ 多平台支持：Linux x86-64、Windows x64、DGX Spark / GB10 的 Arm64，以及 RTX Spark 笔记本（Windows on Arm）
-- 👥 适合谁：手里有 Blackwell 显卡或 DGX Spark、想在本地跑大 MoE 模型的开发者与研究者
+- ✨ 用 Chart 打包 Kubernetes 资源，一个 Chart.yaml 加一组模板即可描述完整应用
+- ✨ 从 Artifact Hub 等 Chart 仓库查找并安装现成的流行软件
+- ✨ 把自己的应用发布成 Chart 分享给他人使用
+- ✨ 模板渲染加版本化发布，为 Kubernetes 应用生成可复现的构建
+- ✨ 管理 release 的安装、升级与回滚，智能维护 manifest 文件
+- ✨ 跨环境运行：本地开发机、CI/CD 流水线均可执行同一套 Helm 命令
+- 👥 适合谁：需要在 Kubernetes 上部署、分发和版本化管理应用的开发者、运维与平台工程师。
 
-`C++` · Fork 689 · 🔗 [官网](https://basalt.jgulfo.com)
+`Go` · Fork 7,966 · 🔗 [官网](https://helm.sh)
 
-### 2. [RinDig/icm-architect](https://github.com/RinDig/icm-architect) — ⭐ 7,728（今日 +2,723）
+### 2. [ruvnet/ruflo](https://github.com/ruvnet/ruflo) — ⭐ 83,165（今日 +135）
 
-> ICM 架构技能：把流程、想法或问题设计成文件夹即架构的 agent 工作区
+> 面向 Claude Code 与 Codex 的智能体元框架，支持多智能体蜂群协作与自适应记忆。
 
-icm-architect 是一个 Agent Skill，遵循开放的 Agent Skills 格式，在 Codex、Gemini CLI、Claude Code、Cursor 等任何读取 SKILL.md 的 agent 中都能用。它用结构代替编排代码：编号文件夹承载顺序，层级承载上下文范围，纯 markdown 承载状态，一个 agent 在正确时机读正确文件，就能完成过去需多 agent 框架才能做的事，人也能随时打开文件夹看到系统状态。它有两种模式：Build 从你对工作的描述中提取已有结构（阶段、检查点、稳定部分与每次运行部分），选出形态，并搭建最小工作区；Restructure 审计现有文件夹，把文件分类为 catalog、contract、factory、product、dead，找出引用关系，提出迁移方案，待批准后迁移并校验。装好后对 agent 说“ICM this”即可。
+ruflo 是一个 TypeScript 写的「智能体元框架」（agent meta-harness），主要服务于 Claude Code 和 Codex 这类 AI 编程工具。它要解决的问题是：AI 编程助手默认只能单打独斗，缺少长期记忆、任务编排和团队协作能力。在项目目录里执行 npx ruflo@latest init，它会向工程注入一整套智能体、hooks、记忆系统和 MCP 服务器，Claude Code 下次启动即可直接调用。之后你可以用自然语言下达任务，例如让一个 swarm 审查仓库、找出最危险的模块、补上测试并总结改动，再通过 Mission Control 查看每次运行的细节。除 Claude Code 外，Codex 以及其他 MCP 客户端也能接入，只需把它们指向 npx -y ruflo@latest mcp start 即可。
 
-- ✨ Build 模式：从工作描述中提取阶段与检查点，自动搭建最小 ICM 工作区
-- ✨ Restructure 模式：审计现有文件夹或 repo，分类每个文件并给出待批准的迁移映射
-- ✨ 三种基本构件（sequence 序列、shelf 架、catalog 目录）组合出 Pipeline、Record library、Knowledge bundle、Context map、System map 等可嵌套形态
-- ✨ 每步以 check 收尾，由人、脚本或小模型把关，防止错误在下一步被放大
-- ✨ walk test 校验：无记忆的 agent 仅凭文件即可定位、行动并汇报状态
-- ✨ 内置可选 Python 脚本：校验链接与输入路径、把工作区画成交互图、生成索引、核对引文与来源
-- 👥 适合谁：使用 Claude Code、Codex、Cursor 等 agent 工具，想把流程或项目结构化为可读工作区的开发者
+- ✨ 多智能体蜂群：通过 swarm 把复杂任务拆给多个智能体并行协作完成
+- ✨ 自适应记忆系统：为项目持久保存上下文，让智能体跨会话记住历史
+- ✨ 完整运行时注入：init 一次性写入 98 个智能体、60+ 命令、30 个技能、hooks 与 MCP 服务器
+- ✨ Mission Control：可视化查看任务运行过程、智能体分工与执行证据
+- ✨ 多客户端接入：官方插件覆盖 Claude Code、Codex、ChatGPT，其他 MCP 客户端同样可连
+- ✨ 两个安装路径：轻量插件方式零文件侵入，或 CLI 全量安装获得完整能力
+- 👥 适合谁：使用 Claude Code、Codex 等 AI 编程工具的开发者，尤其是需要多智能体协作与长期项目记忆的团队。
 
-`Python` · Fork 699
+`TypeScript` · Fork 9,815 · 🔗 [官网](https://cognitum.one/ruPro)
 
-### 3. [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) — ⭐ 160,104（今日 +606）
+### 3. [prettier/prettier](https://github.com/prettier/prettier) — ⭐ 52,523（今日 +17）
 
-> 一个为 AI 编程助手注入设计智能的 Skills 工具，让 AI 生成的界面达到专业 UI/UX 水准。
+> Prettier 是一个有明确主见的代码格式化工具，自动统一代码风格，省去争论。
 
-UI UX Pro Max 是一套提供给 AI 编程助手（如 Claude、Cursor 等支持 skills 的 Agent）使用的设计智能技能包。它解决的问题很直接：AI 会写代码，但做出来的界面常常难看、配色混乱、布局业余。这个项目内置了 194 条推理规则和 80 种可检索的 UI 风格，当你要做某个产品或页面时，AI 会基于这些规则推理出合适的设计系统——包括布局模式、配色、字体、组件规范和交互细节，而不只是凭感觉写 CSS。它支持多平台与多框架（Web、移动端等），通过 npm 包 ui-ux-pro-max-cli 安装接入，v2.0 的核心是 Design System Generator，能在几秒内根据项目需求生成一套完整、量身定制的设计方案。
+Prettier 是一个有明确主见的代码格式化工具。它会解析你的代码，再按自己的一套规则重新输出，并会自动考虑最大行宽、在需要时折行，所以你不用再手动调整换行和缩进。它主要解决团队里代码风格不统一、代码评审时反复争论格式的问题：只要保存时、提交前或 CI 里跑一遍 Prettier，全仓库风格就会自动统一。它支持 JavaScript、TypeScript、JSX、CSS、HTML、Vue、Angular、GraphQL、Markdown、YAML 等众多语言，还能用插件扩展。你可以把它集成到编辑器、pre-commit 钩子或 CI 中，也可以用 CLI、API 和在线 Playground 调用。
 
-- ✨ Design System Generator：根据项目需求自动推理并生成完整设计系统，含布局模式、配色、字体与组件规范
-- ✨ 194 条设计推理规则，覆盖转化率优化、信任感营造、CTA 布局等实际设计决策
-- ✨ 80 种可检索 UI 风格库，让 AI 能按产品调性挑选并落地统一视觉风格
-- ✨ 面向多平台、多框架的 UI/UX 支持，不局限于单一前端技术栈
-- ✨ 以 AI Skill 形式集成进开发流程，在编码时直接产出专业级界面，而非事后返工
-- ✨ 通过 npm CLI 快速安装接入，并配有官方网站与多语言文档（含简体/繁体中文等十余种语言）
-- 👥 适合谁：适合用 AI 辅助写前端但苦于界面不够专业的开发者、独立开发者和快速做原型的团队。
+- ✨ 按固定规则解析并重新打印代码，自动处理行宽与折行
+- ✨ 覆盖 JavaScript、TypeScript、Flow、JSX、JSON 等前端语言
+- ✨ 支持 CSS、SCSS、Less 样式文件格式化
+- ✨ 支持 HTML、Vue、Angular 模板格式化
+- ✨ 支持 GraphQL、Markdown、YAML 等非代码文件
+- ✨ 可集成编辑器保存时格式化、pre-commit 钩子与 CI 检查
+- 👥 适合谁：适合个人开发者与团队，尤其是多人协作、使用 JS/TS 及前端技术栈、希望统一代码风格的项目。
 
-`Python` · Fork 16,843 · 🔗 [官网](https://www.uupm.cc/)
+`JavaScript` · Fork 5,077 · 🔗 [官网](https://prettier.io)
 
-### 4. [dmtrKovalenko/fframes](https://github.com/dmtrKovalenko/fframes) — ⭐ 6,168（今日 +480）
+### 4. [fluxcd/flux2](https://github.com/fluxcd/flux2) — ⭐ 8,594（今日 +5）
 
-> 用 Rust 代码渲染视频的框架，主打 AI 友好、实时预览和极速渲染
+> Kubernetes 上的 GitOps 持续交付工具，让集群自动与 Git、OCI 等配置源保持同步。
 
-fframes 是一个用代码渲染视频的框架，它不是让你手写几千行动画代码,而是把每帧画面抽象成一棵由 Rust 函数返回的 SVG 树，用 svgr! 宏声明式地写出来。它要解决的是程序化视频制作中迭代太慢的问题：给 AI agent 快速改代码的余地、给你可用的实时预览，以及官方称比 Remotion 快 30 倍以上的渲染速度。上手方式是先跑 npx skills add https://fframes.studio 给你的 AI agent 装上技能，然后描述想要的效果，再基于生成代码反复迭代。
+Flux v2 是一个让 Kubernetes 集群持续与配置源保持同步的工具：只要 Git 仓库或 OCI 制品里出现新代码，它就会自动把变更部署到集群，免去手工 kubectl apply。它完全基于 Kubernetes 的 API 扩展机制构建，用一组自定义资源（CRD）和控制器来描述“从哪里取配置、怎么渲染、怎么发布、怎么通知”，因此天然支持多租户和任意数量的 Git 仓库，也能与 Prometheus 等生态组件配合。使用方式通常是先用 CLI 引导（bootstrap）把 Flux 装进集群并接管仓库，之后所有变更都通过提交配置来驱动。
 
-- ✨ 每一帧都是一个 SVG 树，用 svgr! 宏在 Rust 里直接声明画面元素与属性，所见即代码
-- ✨ timeline! 时间轴宏：按秒定义关键帧与 Easing 缓动，frame.animate 把时间映射成 transform 等属性
-- ✨ 渲染速度是核心卖点，官方称在同类方案中行业最快、比 Remotion 快 30 倍以上
-- ✨ 面向 AI agent 的工作流：用 npx skills add 安装技能后，让 agent 生成并迭代视频代码
-- ✨ 对实时预览友好，改一行就能快速看到结果，适合高频调整构图与节奏
-- ✨ 进阶能力齐全：AudioMap 音频映射（示例里做音频可视化、按节拍排布）、3D 动画（机械臂示例）、着色器与像素物体效果
-- 👥 适合谁：想用代码或 AI 批量生产视频的开发者、动效工程师，以及要做发布片和技术演示的团队
+- ✨ Source 控制器：把 GitRepository、OCIRepository、HelmRepository、HelmChart、Bucket 等统一抽象为可被下游消费的配置源
+- ✨ Kustomize 控制器：通过 Kustomization CRD 对拉取到的清单做 Kustomize 构建并应用到集群，支持依赖顺序与按目录分权
+- ✨ Helm 控制器：用 HelmRelease CRD 声明式管理 Helm 发布，包括版本、值覆盖与升级策略
+- ✨ 通知控制器：Provider、Alert、Receiver 三类 CRD，把同步与发布事件推送到外部系统，并支持从外部触发协调
+- ✨ 镜像自动化：ImageRepository、ImagePolicy、ImageUpdateAutomation 组合起来，自动发现新镜像 tag 并把更新写回 Git
+- ✨ 可组合的 GitOps Toolkit：每个控制器都是独立 API，可单独使用，也可在其上自建持续交付系统或扩展 Flux 自身能力
+- 👥 适合谁：负责 Kubernetes 集群交付的平台工程师、SRE 与 DevOps 团队。
 
-`Rust` · Fork 191 · 🔗 [官网](https://fframes.studio/)
+`Go` · Fork 841 · 🔗 [官网](https://fluxcd.io)
 
-### 5. [sudiptacmd/homedroid](https://github.com/sudiptacmd/homedroid) — ⭐ 1,485（今日 +286）
+### 5. [rohitg00/ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) — ⭐ 82,121（今日 +219）
 
-> 一个 APK 把闲置安卓手机变成免 root 的家庭服务器，运行 Jellyfin、Immich、qBittorrent 等服务。
+> 542 节开源课程，带你从零实现模型内部、检索管线和智能体运行时，边写代码边学 AI 工程。
 
-Homedroid 是一个 Kotlin 写的安卓应用，让抽屉里吃灰的旧手机重新上岗：装上 APK、启动服务器、浏览器打开 Web 控制台，就得到一个 7x24 在线的家庭服务器。它解决的是「想自托管又不想让台式机常年开机」的问题——手机本身有 CPU、Wi-Fi 和存储，功耗却低得多。全程不需要 root，也不需要 Termux，应用内置了服务模块管理、更新检查和健康监控，USB 硬盘和 microSD 卡可以直接挂成 NAS 存储。
+这是一个免费的 MIT 开源 AI 工程课程仓库，目标是让你不止于调包，而是真的把东西造出来：亲手实现模型内部机制、检索管线、智能体运行时，跑测试、排查失败原因，并把代码和评测结果留成自己的作品。全站共 542 节课、20 个阶段，覆盖 Python、TypeScript、Rust、Julia、Go。你可以直接在官网按课时学习，也可以配合编码智能体跟练，或者把仓库拉到本地跑代码。官网提供三条学习路线（模型基础、LLM 系统、智能体与交付），并配有交互式实验和项目挑战，学完就能上手做真实项目。
 
-- ✨ 应用模块化安装：在 Web 控制台或手机端一键部署 SSH、Caddy 网页托管、Jellyfin（支持硬件转码）、Immich 照片备份、qBittorrent、Home Assistant、Vaultwarden、Syncthing、aria2、Mosquitto MQTT 和 Minecraft Paper 服务器
-- ✨ Web 控制台统一管理：查看服务器健康与实时指标、浏览模块库、检查更新并批量逐个升级过期应用
-- ✨ 把 USB 硬盘和 microSD 卡挂载成家庭 NAS，用于文档、照片和备份，局域网内直接访问
-- ✨ Direct Share 浏览器到浏览器的加密直传，支持来宾设备列表和大文件批量传输
-- ✨ Homedroid Desktop 桌面伴侣：把手机变成待机时钟、MacroPads 按键面板和无线摄像头（含 Windows 虚拟摄像头）
-- ✨ 内置本地 AI 能力，以及 Tailscale 等网络方案的兼容处理，适配 Android 9 及以上、包括 32 位机型
-- 👥 适合谁：想低成本自托管文件、影音和照片备份的个人玩家，手里有闲置安卓手机的人，以及需要轻量内网 Web 应用的小团队。
+- ✨ 完整课程体系：542 节课分成 20 个阶段，从开发环境搭建一路走到智能体工程与交付
+- ✨ 三条学习路线：模型基础、LLM 系统（从提示工程起步）、智能体与交付（从智能体循环起步），可按职业方向选择
+- ✨ 动手实现核心组件：模型内部、检索管线、智能体运行时都要自己写，而不是只调用现成 API
+- ✨ 交互式实验：例如梯度下降可视化，20 个起点在二次损失上迭代，实时展示位置与平均损失变化
+- ✨ 项目挑战与评测留存：写完要测试、检查失败案例，并把代码和评测结果保留下来作为作品
+- ✨ 多语言代码示例（Python、TypeScript、Rust、Julia、Go）与 30 多种语言的 README 翻译
+- 👥 适合谁：想真正理解 AI 底层、愿意动手写代码的开发者，以及从后端或前端转向 AI 工程的工程师。
 
-`Kotlin` · Fork 126 · 🔗 [官网](https://sudiptacmd.github.io/homedroid/)
+`Python` · Fork 14,831 · 🔗 [官网](https://aiengineeringfromscratch.com)
 
-### 6. [realidkroo/Mochy-Music](https://github.com/realidkroo/Mochy-Music) — ⭐ 4,437（今日 +271）
+### 6. [elastic/elasticsearch](https://github.com/elastic/elasticsearch) — ⭐ 78,997（今日 +40）
 
-> Mochy Music 是一款开源、不收集数据的现代 Android 音乐播放器，目前仍在公测。
+> 分布式搜索与分析引擎、可扩展数据存储和向量数据库，针对生产级负载优化速度与相关性。
 
-Mochy Music 是一款面向 Android 的开源音乐播放器，主打好看的界面和不追踪用户：README 明确写着它不收集你的数据，而且搜索、播放、歌词、下载这些核心功能都不需要登录账号。只有当你想把 YouTube Music 资料库同步过来，或从 Spotify、Apple Music 等平台导入歌单时，才需要登录。安装方式很直接：从 GitHub Releases 下载对应架构的 APK 安装包，覆盖安装即可升级且保留曲库；首次打开会走一遍引导，依次设置用户名、导入数据（可跳过）、进行模糊效果检查，之后就能开始听歌。应用内还会提示新版本，另有 F-Droid 变体，不带自更新权限和 Play 服务。项目处于 beta 阶段，作者坦承会有 bug 并欢迎反馈，完整文档在 mochy.fun/wiki。
+Elasticsearch 是 Elastic 开源栈的底座，一个分布式搜索与分析引擎，同时也是可扩展的数据存储和向量数据库。它解决的是在海量数据上做近实时检索的问题：既能做全文搜索，也能做向量检索，还能接入生成式 AI 应用。典型场景包括 RAG、向量搜索、全文搜索、日志、指标、APM 和安全日志分析。使用方式很直接：通过 REST API 或官方多语言客户端收发请求，用 curl 也能直接建索引、写数据。想快速上手可运行 start-local 脚本，在 Docker 里一键拉起 Elasticsearch 和 Kibana（仅限本地开发测试，带一个月全功能试用授权）；生产环境则推荐用 Elastic Cloud 托管部署，或自行下载安装。
 
-- ✨ 无需账号即可搜索、播放、查看歌词和下载
-- ✨ 可登录同步 YouTube Music 资料库
-- ✨ 支持从 Spotify、Apple Music 等平台导入歌单
-- ✨ 开源且不收集用户数据，隐私友好
-- ✨ 提供 arm64、Universal、F-Droid 多种构建，支持应用内更新提示
-- ✨ 支持 Android 8.0 及以上，Android 7 可非官方运行
-- 👥 适合谁：适合注重隐私与界面观感、想找开源替代品的 Android 用户与音乐爱好者。
+- ✨ 近实时全文搜索，可在大规模数据集上快速返回相关结果
+- ✨ 向量搜索能力，支持 RAG 等生成式 AI 应用集成
+- ✨ 兼具可扩展数据存储角色，统一承载多种数据形态
+- ✨ 覆盖日志、指标、APM、安全日志等可观测性与安全分析场景
+- ✨ 完整 REST API 与官方多语言客户端，curl 也可直接调用
+- ✨ start-local 脚本一键在 Docker 中启动 Elasticsearch 与 Kibana，并在 .env 中生成 API Key 和 elastic 用户密码
+- 👥 适合谁：需要在生产环境做搜索、向量检索、日志与指标分析的后端开发、数据工程师和 SRE。
 
-`Kotlin` · Fork 194 · 🔗 [官网](https://mochy.fun/)
+`Java` · Fork 26,135 · 🔗 [官网](https://www.elastic.co/products/elasticsearch)
 
-### 7. [Hao0321/Editkin](https://github.com/Hao0321/Editkin) — ⭐ 1,262（今日 +269）
+### 7. [nodejs/node](https://github.com/nodejs/node) — ⭐ 123,669（今日 +79）
 
-> 本地优先、时间线可编辑、用结构化命令驱动 AI 剪辑的开源视频编辑器
+> 跨平台开源 JavaScript 运行时，让 JS 脱离浏览器在服务端运行
 
-Editkin 是一个本地优先的视频编辑器，核心是一条可编辑的时间线、一份共享的 EditGraph 编辑图，以及供给 AI 工具调用的结构化命令。它解决的是“让 AI 参与剪辑但不夺走编辑权”的问题：Codex、Claude Code 等 MCP 兼容代理读取 Video Autopilot Kit 的剪辑规则，检查素材后用 Editkin 的本地 MCP 工具生成、审计、应用并渲染一份可继续手工修改的 v4 剪辑计划，引擎负责执行，决策仍交给代理和用户。仓库是社区源码版，内置中性预设与合成的彩条演示素材，不含维护者的私有素材包、模型权重与签名凭据。
+Node.js 是一个开源、跨平台的 JavaScript 运行时环境，把 JavaScript 从浏览器里解放出来，可以直接在服务器和本机跑。它解决的核心问题是：让前端开发者用同一门语言写后端、命令行工具和自动化脚本，不必再学一套新语言。日常使用很简单——到官网下载对应系统的安装包或二进制，或用包管理器装好后直接执行 node 命令运行脚本；需要尝鲜可以用 Nightly 构建，追求稳定则选 LTS 版本。项目采用开放治理模型，由 OpenJS Foundation 支持，遵循语义化版本，并有明确的贡献指南和行为准则。
 
-- ✨ 可编辑时间线与共享 EditGraph：素材拖入会吸附到剪辑锚点，片段可按帧微调
-- ✨ 结构化 AI 命令：MCP 工具链支持 prepare、audit、apply、render 完整的 v4 计划流程，应用前会重新校验 Skill 契约是否变更
-- ✨ Video Autopilot Kit 联动：代理侧提供剪辑规则与公开设计参考，Editkin 只做编辑引擎
-- ✨ 运动预设：带柔化外缘的可编辑浮动画框、竖屏透视环绕，以及主画面后方双竖屏面板场景，通过 2.5D 透视平面实现
-- ✨ 浏览器构建：可导入媒体、预览、编辑时间线，导出 EditGraph JSON，适合发到 GitHub Pages 让人试界面
-- ✨ 桌面端补齐自动流程：语音转录与媒体分析依赖本地 Whisper 与 FFmpeg，视频渲染也需桌面版
-- 👥 适合谁：想把 AI 代理接进自己剪辑流程的开发者、MCP 工具集成者，以及愿意读源码改工作流的视频创作者
+- ✨ 跨平台 JavaScript 运行时，支持在服务端和本机执行 JS
+- ✨ 清晰的版本发布体系：Alpha、Current、LTS、Nightly 四条线路
+- ✨ LTS 提供自首个 Current 版起共 36 个月的支持周期，主打稳定与安全
+- ✨ 官方提供二进制、安装包和源码包下载，另有每日 Nightly 构建
+- ✨ 发布文件附带 SHA 校验和与 PGP 签名，可用官方 keyring 验证完整性
+- ✨ 完善的 API 文档，按版本分别提供，历史版本文档也可查
+- 👥 适合谁：需要用 JavaScript 写服务端、命令行工具或自动化脚本的开发者，以及关注运行时选型和 LTS 稳定性的团队。
 
-`TypeScript` · Fork 167
+`JavaScript` · Fork 37,963 · 🔗 [官网](https://nodejs.org)
 
-### 8. [ethanplusai/sellbird](https://github.com/ethanplusai/sellbird) — ⭐ 8,823（今日 +242）
+### 8. [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) — ⭐ 12,349（今日 +1,026）
 
-> 跑在你 Claude 或 ChatGPT 订阅里的开源外呼平台，从找客户到回信全流程
+> 开源推理引擎，把模型分散到 GPU、内存和 SSD，让普通 Mac 和 PC 也能跑大模型
 
-Sellbird（原 Harvey）是一个开源的对外销售外呼平台：它运行在你自己的机器上，直接使用你已有的 Claude 或 ChatGPT 订阅，不额外收取模型费用。它把一条完整的外呼流水线拆成可以单独执行的环节：找符合画像的公司、阅读官网判断购买信号、定位决策人、验证邮箱、逐封撰写个性化冷邮件、发送并处理回复。默认情况下，任何邮件都要经过你确认后才会发出。自 0.5 版起，它还能接入 Claude Code、Claude desktop 和 Codex：连接一次后，你在聊天里问一句“有什么需要我处理？”或“昨晚你做了什么？”，它就会用卡片汇报进展，点一下即可打开完整应用。
+Magnitude 是一个开源推理引擎，目标是把原本只有高端工作站才跑得动的大模型搬到日常电脑上。它把模型按专家分层放进 GPU 显存、系统内存和 NVMe SSD，并在生成每个 token 前预测、预取马上要用到的专家，所以显存装不下整个模型也能跑。安装包覆盖 macOS、Windows、Linux，也支持纯 CLI 和 Docker 部署；装好之后一鍵接入你已经在用的 agent 就能开始。
 
-- ✨ 找公司：按你的客户画像搜索企业；数据来源可选 OpenStreetMap（免费）或你指定的付费数据源，付费搜索会先显示花费再执行
-- ✨ 判断购买信号：读取每家公司的官网，找出你确认过的信号，比如没有在线预约、正在投广告、正在招聘某个岗位；这一步不调用模型、不产生费用
-- ✨ 定位决策人并验证邮箱地址，避免把邮件发给错误的人或无效邮箱
-- ✨ 为每个人单独撰写个性化冷邮件、发送并处理回复；默认全部进入待审批队列，不会自动发出
-- ✨ 应用内包含 Today、Outbound、Inbound、People、Calendar、Numbers 和 Set up 七个板块，界面能适配手机，也能适配 agent 应用狭窄的侧边栏
-- ✨ 可接入 Claude Code、Claude desktop 和 Codex，agent 使用受限的独立密钥，每次调用都有日志，并可一键切断；审批、发送、付费和恢复始终需要你手动点击
-- 👥 适合谁：适合独立开发者、小团队创始人和需要自己做 B2B 冷启动的人；尤其适合要求数据留在本地、发送节奏由自己掌控的人。
+- ✨ 分层流式加载：共享层和热点专家放显存，次热专家放内存，其余放 SSD，按 token 预取上层
+- ✨ 下载模型时在你实际使用的芯片上自动编译调优 kernel，并为每个模型配好最合适的投机解码 drafter
+- ✨ 开箱即用：自动识别你的机器配置并推荐能跑的模型，不需要手写 flag 或手动调参
+- ✨ 为并发 agent 设计，支持弹性 KV 显存和共享 prefix cache
+- ✨ 一键对接 Pi、OpenCode、Hermes、Codex 等已有 agent
+- ✨ 跨硬件跨平台：Apple Silicon、NVIDIA、AMD、Intel 或纯 CPU，macOS/Linux/Windows，桌面应用、headless CLI、Docker 任选
+- 👥 适合谁：想在本地跑开源大模型的个人开发者、agent 用户，以及手上只有普通 Mac 或 PC 的人
 
-`Python` · Fork 1,863 · 🔗 [官网](https://sellbird.ai)
+`Rust` · Fork 1,028 · 🔗 [官网](https://magnitude.dev)
 
-### 9. [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) — ⭐ 92,688（今日 +221）
+### 9. [rancher/rancher](https://github.com/rancher/rancher) — ⭐ 26,127（今日 +2）
 
-> 把423家AI提供商的免费额度聚合成一个OpenAI兼容端点的开源网关
+> 开源容器管理平台，让企业在任何环境轻松运行和管理 Kubernetes
 
-OmniRoute 是一个 OpenAI 兼容的 AI 网关：它把几十家提供商的免费额度、你自己的付费 key，以及任何自定义 OpenAI 兼容端点，统统收进一个 /v1 接口后面。手撸免费层要对接几十个 SDK、记住几十套限流规则，还完全不知道额度剩多少——它替你解决这些：每个请求自动选路，某家触限就切下一家，所有配额都被跟踪并显示在 dashboard 上。密钥在本机加密保存。用 npm、Docker 或桌面二进制几分钟跑起来，然后把 Claude Code、Codex、Cursor、Cline、Copilot 的 base URL 指过来即可。MIT 开源，目录数据不设付费墙。
+Rancher 是 SUSE 出品、面向生产环境部署容器的开源容器管理平台。它要解决的核心问题是：Kubernetes 虽然强大，但在不同基础设施上安装、运维和统一管理却相当麻烦。Rancher 让你在任意环境运行 Kubernetes，满足企业 IT 的合规与运维要求，同时让 DevOps 团队自主管理集群。上手很快：用一条 docker run 命令启动容器，浏览器打开 https://localhost 即可进入管理界面，安装与升级的完整选项见官方文档。当前稳定版为 v2.16.0，镜像为 rancher/rancher:v2.16.0 或 rancher/rancher:stable，也可在 AWS Marketplace 获取 EKS 版本。该项目为元仓库，包含大部分 Rancher 代码库，构建与打包方式可参考 docs/build.md 自定义。
 
-- ✨ 单一 OpenAI 兼容 /v1 端点聚合 423 家提供商（66 家带免费额度、284 个免费模型），同时可挂自有付费 key 与自定义端点
-- ✨ 智能路由 + 配额感知自动故障转移，某家打到上限就无缝切到下一家，支持 22 种路由策略
-- ✨ 免费额度账本：323 条免费目录行、30 个公开配额池，dashboard 实时显示已用与剩余 token
-- ✨ 提示压缩（RTK + Caveman 叠加）平均省约 89%（15–95%），让同样的配额撑更久
-- ✨ API key 本地加密存储，不经过第三方
-- ✨ npm、Docker、macOS/Windows/Linux 二进制多路安装，开箱接入 Claude Code、Codex、Cursor、Cline、Copilot
-- 👥 适合谁：想把多家免费额度叠起来用、又不想在几十个 SDK 和限流之间来回折腾的开发者
+- ✨ 一条 docker run 命令即可启动并访问 Web 管理界面
+- ✨ 在多种基础设施上统一安装和运行 Kubernetes
+- ✨ 面向生产环境的容器管理，满足企业 IT 要求
+- ✨ 为 DevOps 团队提供自助式集群管理能力
+- ✨ 支持通过 AWS Marketplace 获取面向 EKS 的 SUSE Rancher
+- ✨ 提供版本发布说明、论坛公告与 RSS 订阅等升级渠道
+- 👥 适合谁：在生产环境部署容器的企业 IT 与运维团队、平台工程师及 DevOps 团队
 
-`TypeScript` · Fork 14,619 · 🔗 [官网](https://omniroute.online)
+`Go` · Fork 3,253 · 🔗 [官网](http://rancher.com)
 
-### 10. [donutbrowser/donutbrowser](https://github.com/donutbrowser/donutbrowser) — ⭐ 4,843（今日 +213）
+### 10. [goharbor/harbor](https://github.com/goharbor/harbor) — ⭐ 29,881（今日 +22）
 
-> 开源反检测浏览器，为每个账号提供独立指纹、Cookie 与代理的隔离环境。
+> CNCF 毕业的云原生镜像仓库，为容器镜像和 OCI 制品提供安全存储、扫描与签名。
 
-Donut Browser 是一个跨 macOS、Windows、Linux 的开源反检测浏览器（AGPL-3.0）。它要解决的是同一台设备上的多个账号被网站关联、一封号就连带全灭的问题：每个账号跑在独立 profile 里，各自拥有独立的指纹、Cookie 和代理，对外表现为不同的设备。指纹由 Chromium 分支 Wayfern 直接在引擎层写入，而不是靠页面脚本伪造，因此更难被识破。日常用法就是新建 profile、配好代理、分别登录，profile 列表中能直接看到运行状态、代理位置和实时流量；同时提供自动化与 AI Agent 接入能力，方便脚本化批量操作。
+Harbor 是 CNCF 毕业的开源云原生 registry 项目，它在 Docker Distribution 的基础上补齐了企业真正需要的那层能力：安全、身份和管理。它解决的核心问题是，让镜像仓库不再只是一个“能 push/pull 的存储”，而是能按项目做权限隔离、按策略在多个仓库间同步、定期扫描漏洞并按策略阻止有风险的镜像被部署。你可以用 Docker Compose 或 Helm Chart 部署，把 registry 放在离构建和运行环境更近的地方以提升传输效率，再通过 RESTful API 和内置 Swagger UI 与外部系统集成。
 
-- ✨ 无限浏览器 profile，每个 profile 拥有独立指纹、Cookie 与代理，账号之间互不牵连
-- ✨ 指纹由 Chromium 分支 Wayfern 在引擎层设置，不依赖注入页面脚本
-- ✨ profile 列表实时展示启动状态、代理所在地区和实时流量
-- ✨ 内置自动化与 AI Agent 支持，可用脚本驱动 profile 完成重复操作
-- ✨ 覆盖 macOS、Windows、Linux 全平台，提供 dmg、exe、portable zip、deb、rpm、AppImage、Flatpak、Snap 多种安装包
-- ✨ 支持 Homebrew、apt/dnf 软件源、Nix 安装，发布包附 SHA256SUMS.txt 校验，另有 main 分支 nightly 构建
-- 👥 适合谁：需要在同一台机器上安全管理多个账号的运营、营销、测试人员，以及做浏览器自动化的开发者。
+- ✨ 云原生 registry：同时托管容器镜像和 Helm Chart
+- ✨ 基于项目的角色访问控制（RBAC），细粒度管理镜像与 Chart 权限
+- ✨ 基于策略的复制：按仓库、tag、标签过滤同步，失败自动重试，支持负载均衡、高可用与多云多数据中心
+- ✨ 漏洞扫描：定期扫描镜像，并用策略检查阻止有漏洞的镜像被部署
+- ✨ LDAP/AD 与 OIDC 集成，支持导入 LDAP 组授权和单点登录
+- ✨ 镜像删除与垃圾回收，定期清理悬空 manifest 和未引用 blob 释放空间
+- 👥 适合谁：需要自建企业级镜像仓库、做多集群镜像分发或对镜像安全合规有要求的平台与 DevOps 团队。
 
-`Rust` · Fork 527 · 🔗 [官网](https://donutbrowser.com)
+`Go` · Fork 5,467 · 🔗 [官网](https://goharbor.io)
 
 
 ## 🚀 Show HN 今日新品
 
-[A GUI for polishing the text your coding agent writes](https://news.ycombinator.com/item?id=50713581) · ⬆️ 237 · 💬 102
+[I found a dead Microsoft URL on a $3 shirt and registered it](https://news.ycombinator.com/item?id=50799160) · ⬆️ 370 · 💬 83
 
-> Show HN 新品：一款图形界面工具，
+> 开发者在3美元的T恤上发现一条失效的微软网址，并把它注册了下来。
+
+[misa77 – Up to 3x faster decompression than zstd, with better ratios](https://news.ycombinator.com/item?id=50742379) · ⬆️ 290 · 💬 96
+
+> Misa77 解压速度最高达 zstd 的 3 倍，且压缩率更优。
+
+[Open-source guitar practice studio with stem extraction and NAM rigs](https://news.ycombinator.com/item?id=50735795) · ⬆️ 189 · 💬 61
+
+> 开源吉他练习工作室，支持分轨提取和 NAM 音色设备配置，获 Hacker News 175 分。
 
 
 ## 🧡 Product Hunt 今日榜
 
-[Featurebase](https://www.producthunt.com/products/featurebase) · Product Hunt
+[Callhome by Casco](https://www.producthunt.com/products/callhome-by-casco) · Product Hunt
 
-> Featurebase 将面向客户的所有工具整合到一个平台，方便统一管理。
+> Casco 推出的 Callhome 让你无需离开编码代理即可测试 webhook。
 
-[HippO](https://www.producthunt.com/products/hippo-3) · Product Hunt
+[redu.cloud Sandboxes](https://www.producthunt.com/products/redu-cloud) · Product Hunt
 
-> HippO 让你在手机上随时调用工作站的 AI 编程代理。
+> Product Hunt 今日上线 redu.cloud Sandboxes，一款开源的高性能沙箱工具。
 
-[Opaline](https://www.producthunt.com/products/rudel) · Product Hunt
+[EnvKit](https://www.producthunt.com/products/envkit) · Product Hunt
 
-> Opaline 为 Claude Code、Codex 和 Antigravity 提供本地分析功能。
+> EnvKit 发布：面向 Windows、macOS 和 Linux 的免费本地开发环境栈。
 
-[Virtual Audio Cable](https://www.producthunt.com/products/virtual-audio-cable) · Product Hunt
+[Athletica](https://www.producthunt.com/products/athletica-3) · Product Hunt
 
-> Virtual Audio Cable 今日在 Product Hunt 发布，支持在 Windows 应用间录制、路由和混合音频。
+> Athletica 发布，面向混合型运动员提供恢复与训练支持。
 
-[OpenBase by Afterfault](https://www.producthunt.com/products/openbase-by-afterfault) · Product Hunt
+[MagicOS by Magic Patterns](https://www.producthunt.com/products/magicpatterns) · Product Hunt
 
-> Afterfault 发布 OpenBase，为 AI 智能体提供浏览器基础设施。
+> Magic Patterns 在 Product Hunt 发布 MagicOS，定位为 Claude Design 的替代方案。
 
 
 ## 🇨🇳 中文独立开发 · V2EX 分享创造
 
-[除了发朋友圈，独立开发者还能去哪找第一批用户？](https://www.v2ex.com/t/1262818) · 💬 0 回复
+[花了几天把十多年的 Mac 老站重构成了工具库，顺手给 Mac 玩家做了 6 个免费在线小工具](https://www.v2ex.com/t/1263149) · 💬 0 回复
 
-> 独立开发者发帖探讨：除了发朋友圈，还能去哪里找到第一批用户。
+> 独立开发者将十多年的 Mac 老站重构成工具库，并免费上线 6 个 Mac 在线小工具。
 
-[烧了百亿 token, 一行代码没写，我开源了一个前端监控平台 OpenRUM](https://www.v2ex.com/t/1262812) · 💬 0 回复
+[AI 邮件自动化开发记录：终于跑通了人工审批后的 Gmail 真实发送](https://www.v2ex.com/t/1263147) · 💬 0 回复
 
-> 烧了百亿 token, 一行代码没写，我开源了一个前端监控平台 OpenRUM
+> AI 邮件自动化开发记录：终于跑通了人工审批后的 Gmail 真实发送
 
-[面向 AI 协作的原生自举语言 Qi：390 行 Python 种子直出 <1MB 双端编译器，0 GCC/LLVM/libc](https://www.v2ex.com/t/1262800) · 💬 0 回复
+[做了个小框架 hui：用 HTML/CSS/JS 写桌面应用，GPUI 原生绘制，不内置浏览器（约 10 MB）](https://www.v2ex.com/t/1263143) · 💬 1 回复
 
-> 面向 AI 协作的原生自举语言 Qi：390 行 Python 种子直出 <1MB 双端编译器，0 GCC/LLVM/l…
+> 独立开发者发布小框架 hui：用 HTML/CSS/JS 编写桌面应用，由 GPUI 原生绘制且不内置浏览器，体积约 10 MB。
 
-[\[开源自荐\] GitStride: 开源的 Github Projects 原生 iOS/macOS 客户端，并增强 project item 随 pr 自动切换状态的能力](https://www.v2ex.com/t/1262798) · 💬 0 回复
+[高并发下的卡密与虚拟账本设计——AES 盲索引、DECIMAL 精度与并发 CAS 防超扣](https://www.v2ex.com/t/1263140) · 💬 0 回复
 
-> GitStride 是开源的原生 iOS/macOS GitHub Projects 客户端，支持项目条目随 PR 自动切换状态。
+> 高并发下的卡密与虚拟账本设计——AES 盲索引、DECIMAL 精度与并发 CAS 防超扣
 
-[Hugo 博客国内加速实践：移动端平均 LCP 从 1.3s 降到 0.6s](https://www.v2ex.com/t/1262785) · 💬 5 回复
+[开源了一个 Rust + GPUI 本地文档与写作工作台 Gmark，请大家帮忙看看](https://www.v2ex.com/t/1263136) · 💬 0 回复
 
-> Hugo 博客通过国内加速实践，将移动端平均 LCP 从 1.3 秒降至 0.6 秒。
+> 独立开发者开源了基于 Rust 和 GPUI 的本地文档与写作工作台 Gmark，邀请大家试用。
 
 ## 📋 完整榜单
 
@@ -243,16 +251,16 @@ Donut Browser 是一个跨 macOS、Windows、Linux 的开源反检测浏览器�
 
 | # | 仓库 | 一句话定位 | 语言 | ⭐ | 今日 |
 | --- | --- | --- | --- | --- | --- |
-| 1 | [jesdga95/basalt](https://github.com/jesdga95/basalt) | 为 NVIDIA Blackwell 优化的本地 LLM 推理引擎，能把 MoE 专家权重… | `C++` | 3,657 | +304 |
-| 2 | [RinDig/icm-architect](https://github.com/RinDig/icm-architect) | ICM 架构技能：把流程、想法或问题设计成文件夹即架构的 agent 工作区 | `Python` | 7,728 | +2,723 |
-| 3 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 一个为 AI 编程助手注入设计智能的 Skills 工具，让 AI 生成的界面达到专业 U… | `Python` | 160,104 | +606 |
-| 4 | [dmtrKovalenko/fframes](https://github.com/dmtrKovalenko/fframes) | 用 Rust 代码渲染视频的框架，主打 AI 友好、实时预览和极速渲染 | `Rust` | 6,168 | +480 |
-| 5 | [sudiptacmd/homedroid](https://github.com/sudiptacmd/homedroid) | 一个 APK 把闲置安卓手机变成免 root 的家庭服务器，运行 Jellyfin、Imm… | `Kotlin` | 1,485 | +286 |
-| 6 | [realidkroo/Mochy-Music](https://github.com/realidkroo/Mochy-Music) | Mochy Music 是一款开源、不收集数据的现代 Android 音乐播放器，目前仍在… | `Kotlin` | 4,437 | +271 |
-| 7 | [Hao0321/Editkin](https://github.com/Hao0321/Editkin) | 本地优先、时间线可编辑、用结构化命令驱动 AI 剪辑的开源视频编辑器 | `TypeScript` | 1,262 | +269 |
-| 8 | [ethanplusai/sellbird](https://github.com/ethanplusai/sellbird) | 跑在你 Claude 或 ChatGPT 订阅里的开源外呼平台，从找客户到回信全流程 | `Python` | 8,823 | +242 |
-| 9 | [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) | 把423家AI提供商的免费额度聚合成一个OpenAI兼容端点的开源网关 | `TypeScript` | 92,688 | +221 |
-| 10 | [donutbrowser/donutbrowser](https://github.com/donutbrowser/donutbrowser) | 开源反检测浏览器，为每个账号提供独立指纹、Cookie 与代理的隔离环境。 | `Rust` | 4,843 | +213 |
+| 1 | [helm/helm](https://github.com/helm/helm) | Helm 是 Kubernetes 的包管理器，用 Chart 打包、安装和升级应用，像 … | `Go` | 30,641 | +17 |
+| 2 | [ruvnet/ruflo](https://github.com/ruvnet/ruflo) | 面向 Claude Code 与 Codex 的智能体元框架，支持多智能体蜂群协作与自适应… | `TypeScript` | 83,165 | +135 |
+| 3 | [prettier/prettier](https://github.com/prettier/prettier) | Prettier 是一个有明确主见的代码格式化工具，自动统一代码风格，省去争论。 | `JavaScript` | 52,523 | +17 |
+| 4 | [fluxcd/flux2](https://github.com/fluxcd/flux2) | Kubernetes 上的 GitOps 持续交付工具，让集群自动与 Git、OCI 等配… | `Go` | 8,594 | +5 |
+| 5 | [rohitg00/ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) | 542 节开源课程，带你从零实现模型内部、检索管线和智能体运行时，边写代码边学 AI 工程… | `Python` | 82,121 | +219 |
+| 6 | [elastic/elasticsearch](https://github.com/elastic/elasticsearch) | 分布式搜索与分析引擎、可扩展数据存储和向量数据库，针对生产级负载优化速度与相关性。 | `Java` | 78,997 | +40 |
+| 7 | [nodejs/node](https://github.com/nodejs/node) | 跨平台开源 JavaScript 运行时，让 JS 脱离浏览器在服务端运行 | `JavaScript` | 123,669 | +79 |
+| 8 | [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) | 开源推理引擎，把模型分散到 GPU、内存和 SSD，让普通 Mac 和 PC 也能跑大模型 | `Rust` | 12,349 | +1,026 |
+| 9 | [rancher/rancher](https://github.com/rancher/rancher) | 开源容器管理平台，让企业在任何环境轻松运行和管理 Kubernetes | `Go` | 26,127 | +2 |
+| 10 | [goharbor/harbor](https://github.com/goharbor/harbor) | CNCF 毕业的云原生镜像仓库，为容器镜像和 OCI 制品提供安全存储、扫描与签名。 | `Go` | 29,881 | +22 |
 
 <!-- TRENDING:END -->
 
