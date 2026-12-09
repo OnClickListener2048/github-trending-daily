@@ -63,7 +63,7 @@
     ],
     "first_seen": "2026-12-05",
     "intro": "Decepticon 是一个开源的自主红队 Agent：它把攻击性安全作业从“跑个 nmap 再写份报告”推进到可持续编排的自动化流程。它要解决的核心问题是，红队工具链太零散、环境搭建太重、上下文中断后无法继续。安装只需执行一条 curl 脚本（Windows 用 PowerShell 或 WSL2），随后用 decepticon onboard 向导选好模型供应商、填入 API Key 与模型配置，就能进入终端 CLI 开始作业。默认启动会拉起核心管理平面，专家级工作负载（BloodHound CE、Sliver C2、REA/Ghidra 等）由编排器按需调起。CLI 里用 / 浏览命令、Tab 补全，支持 Red 与 Blue 模式切换、Plan 模式、会话保存与恢复；不想自建也可以用官方云端版。",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-09",
     "streak_days": 1,
     "summary": "面向红队的自主 AI 攻击代理，用一条命令拉起 Docker 全套环境，在终端 CLI 直接开打。"
   },
@@ -97,7 +97,7 @@
     ],
     "first_seen": "2026-11-14",
     "intro": "chrome-devtools-mcp 是 Google 官方推出的 MCP 服务器兼 CLI 工具，让你的编码 agent（Claude、Cursor、Copilot、Antigravity 等）直接控制和检查一个正在运行的 Chrome。它解决的是 AI 写前端代码时“看不见浏览器里发生了什么”的问题：agent 可以录制性能 trace、分析网络请求、截图、读取带 source map 的 console 报错，并借助 puppeteer 可靠地执行操作、自动等待结果。接入只需在 MCP 客户端配置里加一行 npx 启动命令，无需 MCP 时也能用 chrome-devtools CLI 在终端里导航页面、截图。",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-09",
     "streak_days": 1,
     "summary": "把 Chrome DevTools 的调试与性能分析能力接入 AI 编程助手，让 agent 能操控真实浏览器。"
   },
@@ -614,6 +614,23 @@
     "streak_days": 1,
     "summary": "无分词器的端到端TTS系统，支持30种语言、音色设计与高保真克隆"
   },
+  "PurpleDoubleD/locally-uncensored": {
+    "analyzed_at": "2026-12-09",
+    "audience": "想在自己电脑上跑 AI、但不想碰命令行和 Docker 的普通用户与开发者，从尝鲜到日常使用都合适。",
+    "features": [
+      "一体化工作台：聊天、图像、视频生成和编程智能体在同一个应用、同一个窗口内切换，不用在多个工具间来回倒腾",
+      "对话里直接出图：在聊天窗口中生成图片，创作页面统一管理图像与视频结果，带画廊视图",
+      "编程智能体先给 diff：修改代码前先展示差异供你审阅，确认后再落地，避免它闷头改文件",
+      "Agent 模式自动干活：把多步任务交给智能体执行，减少手动串联操作",
+      "零运维的本地部署：无需 Docker、终端或配置文件，安装包双击即用，Windows 走签名的自动更新通道",
+      "可选云端兜底：显卡带不动大模型时用 Cloud 开关把任务交给托管 GPU，按信用包或月订阅计费，本地模式保持免费"
+    ],
+    "first_seen": "2026-12-09",
+    "intro": "Locally Uncensored 是面向桌面的本地 AI 一体化应用：聊天、图像生成、视频生成和一个能读写代码的编程智能体都在同一个窗口里完成。它解决的是本地跑模型门槛太高的问题——不用 Docker、不用命令行、不用手写配置文件，装好安装包、选个模型就能用。本地模式下数据全在自己机器上，无需账号。Windows 10/11 有签名自动更新通道，Linux 提供 AppImage、deb、rpm，macOS 与 Android 处于 Beta。显卡不够用时可以打开 Cloud 开关，把大模型放到托管 GPU 上跑，本地模式始终免费。",
+    "last_seen": "2026-12-09",
+    "streak_days": 1,
+    "summary": "一个免费开源的桌面本地 AI 工作室，把聊天、图像、视频和编程智能体打包进一个应用。"
+  },
   "QwenLM/qwen-code": {
     "analyzed_at": "2026-11-13",
     "audience": "习惯在终端里工作的开发者、需要私有化或自选模型的团队，以及想把 AI 编码助手接入 IDE、桌面和 IM 工作流的人。",
@@ -823,6 +840,23 @@
     "streak_days": 1,
     "summary": "一个跨四大平台、通吃几乎所有下载协议的多合一开源下载器，专治网络差和资源分散。"
   },
+  "XiaomingX/ai-money-maker-handbook": {
+    "analyzed_at": "2026-12-09",
+    "audience": "想用AI做副业赚外快的程序员、独立开发者和内容创作者，以及找方向的初创成员。",
+    "features": [
+      "AI副业方案合集：按技术、自媒体、图片、文案、音频、直播等方向分类整理可执行思路",
+      "稳健起步方法论：给出“做内容搞流量、卖铲子、花时间试错、做资产”四条建议和一条自媒体流量策略",
+      "已验证的技术赚钱方案：套壳站、API聚合、发卡站、模型训练、行业垂直SaaS等具体玩法",
+      "自媒体变现玩法：AI脚本视频、视频变幻、视频翻译搬运，以及AI图片、文案、音频、直播等细分副业",
+      "资源与案例索引：跨境出海技术栈、独立开发者项目、AI导航站点数据集、Qwen提示语大全等外部资源",
+      "系列文章汇总：程序员副业赚钱宝典和0-1岁初创公司合伙人系列，提供从案例到创业基础知识的延伸阅读"
+    ],
+    "first_seen": "2026-12-09",
+    "intro": "它不是一门课，而是一个持续收录AI副业方案的“博物馆”：告诉你如何用AI做内容、卖工具、接服务、做SaaS，也给出已验证的套壳站、API聚合、发卡站等玩法。README先讲四条稳妥原则和一条自媒体流量策略，再按技术、自媒体、图片、文案、音频、直播分类列出可执行方向，并附资源清单和程序员的副业案例文章，方便你按兴趣顺藤摸瓜。",
+    "last_seen": "2026-12-09",
+    "streak_days": 1,
+    "summary": "一份把AI副业赚钱思路、案例与工具整理成册的开源手册，从选题到变现都有参考路径。"
+  },
   "ZhuLinsen/daily_stock_analysis": {
     "analyzed_at": "2026-11-10",
     "audience": "适合跟踪 A股、港股、美股等多市场的个人投资者，以及想低成本搭自选股日报的开发者。",
@@ -870,7 +904,7 @@
     ],
     "first_seen": "2026-11-17",
     "intro": "ECC 是一套面向 AI 编码代理的 harness 优化系统。它要解决的是：代理虽然能用，但每次都得重写提示、丢掉上下文、缺少安全边界。ECC 把技能（Skills）、直觉（Instincts）、记忆（Memory）、安全（Security）和“先调研后开发”的流程做成一层可安装的能力，并同时适配 Claude Code、Codex、Opencode、Cursor 等多种 harness。用法很轻：在 Claude Code 里跑引导式安装，或用原生插件命令装同一个 ecc@ecc 插件（两者别叠加）；另外还有 npm 包 ecc-universal、ecc-agentshield 和面向私有仓库的 GitHub App。项目为 MIT 许可，仓库本身永久免费。",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-09",
     "streak_days": 1,
     "summary": "给 AI 编码代理提速的 harness 优化系统，把技能、记忆与安全打包成可装插件。"
   },
@@ -1610,6 +1644,23 @@
     "streak_days": 1,
     "summary": "把任意网页和文档转成 LLM 可用的干净数据，并提供搜索、抓取、交互和 550+ 数据源的一站式知识基础设施。"
   },
+  "flectar/mail": {
+    "analyzed_at": "2026-12-09",
+    "audience": "适合在意启动速度与内存占用的开发者、长期挂着客户端的重度邮件用户，以及喜欢开源原生工具的人。",
+    "features": [
+      "原生 Rust 界面，启动即入收件箱，空闲私有内存约 20 MB（含代码与库约 105 MB）",
+      "邮件、日历、联系人统一管理，无需在多个应用间切换",
+      "本地优先存储，离线也能阅读已同步的邮件和日程",
+      "兼容 Gmail、Outlook/Microsoft 365 及 IMAP、POP3、SMTP、JMAP、CalDAV、CardDAV",
+      "隐私默认设置：远程图片默认拦截，防止追踪像素回传阅读状态",
+      "安全架构：邮件不在 WebView 中打开，由 Rust 原生管线渲染 HTML/CSS 且不执行脚本"
+    ],
+    "first_seen": "2026-12-09",
+    "intro": "Flectar Mail 是一个用 Rust 原生实现、不靠浏览器内核包装的邮件客户端，把邮件、日历和联系人整合在一处。它要解决的是常见 Web 邮件客户端启动慢、常驻内存高的问题：本地优先的数据存储让收件箱瞬间打开，断网也能查看已同步的邮件和日程；邮件 HTML 不在 WebView 里打开，而是由 Rust 原生管线渲染，因此不会执行邮件里的脚本。它支持 Gmail、Outlook/Microsoft 365 以及标准 IMAP、POP3、SMTP、JMAP、CalDAV、CardDAV 账户，覆盖 Windows、macOS、Linux、Android 和 iOS，以 AGPLv3 开源发布。",
+    "last_seen": "2026-12-09",
+    "streak_days": 1,
+    "summary": "用 Rust 从零构建的原生邮件客户端，启动瞬间完成，空闲时私有内存约 20 MB。"
+  },
   "floci-io/floci": {
     "analyzed_at": "2026-11-05",
     "audience": "需要在本地和 CI 中跑真实 AWS 依赖的后端开发、DevOps 与测试工程师",
@@ -1882,6 +1933,23 @@
     "streak_days": 1,
     "summary": "一个可自托管的 Google Workspace 替代品，为自定义域名提供邮箱、日历、网盘、预约和 AI 代理。"
   },
+  "hindsightai/hindsight": {
+    "analyzed_at": "2026-12-09",
+    "audience": "需要为 Agent 构建长期记忆与学习能力的 AI 开发者、初创团队及企业工程团队。",
+    "features": [
+      "以 retain / recall / reflect 三个核心操作组织记忆读写与反思",
+      "区分多种记忆类型，并支持 observations 观察沉淀",
+      "提供 mental models & pages 与 decision models，让记忆结构化为可复用认知",
+      "memory banks 记忆库隔离，适配多用户、多 Agent 场景",
+      "LongMemEval 长期记忆基准 SOTA，成绩经第三方独立复现",
+      "Docker 一键部署或 Python 内嵌免服务运行，25+ LLM 提供商与 MCP/编码 Agent 集成"
+    ],
+    "first_seen": "2026-12-09",
+    "intro": "Hindsight 是一个面向 Agent 的记忆系统，目标是让智能体具备长期记忆，并在此基础上不断学习，而不是仅能回放聊天历史。README 指出，它规避了 RAG 和知识图谱在长期记忆任务上的短板，并在 LongMemEval 基准上达到 SOTA；相关成绩由弗吉尼亚理工 Sanghani 人工智能与数据分析中心和《华盛顿邮报》独立复现。接入方式灵活：你可以通过 Docker 一键启动服务（数据存入本地卷，也可对接外部 PostgreSQL 或 Oracle），也可以使用 Python 内嵌模式，无需单独起服务；客户端覆盖 Python 与 NPM，还提供两行代码即可套用的 LLM Wrapper、各类框架集成、编码 Agent 技能包和 MCP Server。它支持 25+ LLM 提供商，包括本地 Ollama、LM Studio，以及直接用 ChatGPT Plus、Claude Pro、Cursor、GitHub Copilot 订阅而无需 API Key。",
+    "last_seen": "2026-12-09",
+    "streak_days": 1,
+    "summary": "Hindsight：不只记住对话、还能持续学习的 Agent 长期记忆系统，MIT 开源。"
+  },
   "homeassistant-ai/ha-mcp": {
     "analyzed_at": "2026-11-10",
     "audience": "用 Home Assistant 搭建智能家居、希望让 AI 代劳配置与自动化的玩家和自建用户",
@@ -2073,6 +2141,23 @@
     "last_seen": "2026-11-03",
     "streak_days": 2,
     "summary": "基于 PyTorch 的可微分计算机视觉库，把 1200+ 图像处理与几何视觉算子做成可批量、可求导的 GPU 模块。"
+  },
+  "langbot-app/LangBot": {
+    "analyzed_at": "2026-12-09",
+    "audience": "想把大模型快速落地到 IM 场景的开发者、创业团队与企业 IT/运维团队。",
+    "features": [
+      "AI 对话与 Agent 能力：支持多轮对话、工具调用、多模态输入和流式输出，内置 RAG 知识库，并深度对接 Dify、Coze、n8n、Langflow、Deerflow 等外部编排平台。",
+      "工作流（Beta）：在可视化画布上编排固定步骤，可由消息、命令、定时任务、平台事件或 webhook 触发，串起分类、模型/Agent/API 调用、数据存储与回复；用一句话描述需求，Workspace 助手即可自动生成、测试并启用。",
+      "全平台 IM 覆盖：Discord、Telegram、Slack、LINE、QQ、微信、企业微信、飞书、钉钉、KOOK 共用一套代码。",
+      "生产级治理能力：访问控制、速率限制、敏感词过滤、完整监控与异常处理，可直接承载企业场景。",
+      "插件生态与扩展性：数百个插件、事件驱动架构、组件扩展，支持 MCP 协议，并提供插件市场。",
+      "Web 管理面板与多流水线：在浏览器里完成配置、管理与监控，无需编辑 YAML；不同业务场景可并行运行多条流水线。"
+    ],
+    "first_seen": "2026-12-09",
+    "intro": "LangBot 是一个开源的生产级平台，用来构建接入即时通讯的 AI 机器人。它解决的核心问题是：模型能力再强，也得落到团队每天在用的聊天工具里，而各家 IM 的接口、鉴权、限流、运维方式都不同。LangBot 用一套代码抹平这些差异，覆盖 Discord、Telegram、Slack、LINE、QQ、微信、企业微信、飞书、钉钉、KOOK，并内置知识库、插件体系与可视化工作流。部署方式包括一行安装脚本、Docker Compose、Zeabur/Railway 一键上云和官方托管云，装完打开 localhost:5300，在 Web 面板里配好模型和机器人就能跑，不需要手写 YAML。",
+    "last_seen": "2026-12-09",
+    "streak_days": 1,
+    "summary": "开源生产级平台，把大模型接入主流 IM，可视化编排 Agent、知识库与插件。"
   },
   "lbjlaq/Antigravity-Manager": {
     "analyzed_at": "2026-11-24",
@@ -2343,6 +2428,23 @@
     "last_seen": "2026-12-02",
     "streak_days": 1,
     "summary": "一套开源的 App Store 与 Google Play 上架合规手册，外加提交前的自动扫描守卫。"
+  },
+  "mksglu/context-mode": {
+    "analyzed_at": "2026-12-09",
+    "audience": "日常用 Claude Code、Codex、Gemini CLI 等代理做开发，常被长输出占满上下文的工程师",
+    "features": [
+      "本地沙箱执行工具调用，完整输出保存在本机 SQLite 索引中，不进入上下文窗口",
+      "SQLite FTS5 全文检索，代理按需检索并取回所需片段，而不是整段读入",
+      "Code Mode：代理写一小段脚本处理数据，只有脚本打印的内容才进入上下文",
+      "一次完整调试会话从 281,261 字节压缩到 3,266 字节，约 70K token 降到约 817 token",
+      "压缩后恢复：44 万字节的会话记录可压缩成约 2KB 的块继续接力",
+      "零遥测、数据全部留在本机，装完可离线运行，覆盖 11 种编码代理和 9 个 MCP 工具"
+    ],
+    "first_seen": "2026-12-09",
+    "intro": "编码代理读文件、跑命令、抓网页时，所有原始输出都会被放进上下文窗口，很快就会占满。Context Mode 是一个免费、本地运行的插件，它把这些操作放进本地沙箱执行，完整输出留在你机器上的 SQLite 索引里，只把代理真正需要的那部分返回给它。安装时选择你使用的代理（Claude Code、Codex、Gemini CLI、Copilot CLI 等 11 种），装好后就能像平时一样工作。插件零遥测，数据都在 ~/.context-mode 下按项目分库，装完即可离线使用。README 给出的基准显示，在 36 条原始输出超过 10KB 的记录上，回复体积中位数比原始输出小 99.4%。",
+    "last_seen": "2026-12-09",
+    "streak_days": 1,
+    "summary": "把工具输出挡在上下文窗口之外的免费本地插件，支持 11 种编码代理"
   },
   "mpv-player/mpv": {
     "analyzed_at": "2026-11-07",
@@ -3296,6 +3398,23 @@
     "last_seen": "2026-11-18",
     "streak_days": 1,
     "summary": "基于 Claude Skills 的个人投资者交易流程工具箱，把市场复盘、风险管理和交易记录整理成可执行的工作流。"
+  },
+  "tt-a1i/archify": {
+    "analyzed_at": "2026-12-09",
+    "audience": "适合用 AI Agent 写代码的开发者、需要讲清系统架构的技术负责人，以及要分享 PR 变更和方案思路的工程团队",
+    "features": [
+      "10 种图表类型，覆盖流程、架构、思维导图等多种表达需求",
+      "单页问答（Explainer）：结论先行，每问一屏，混排表格、步骤、图表、代码和校验过的示意图",
+      "架构诊断（Architecture Diagnosis）：读取仓库并给出有源码依据的架构分析与问题发现",
+      "Story 故事化讲解，可导出 1080p 视频",
+      "PR/MR 走查：对真实 Pull Request 生成可交互的讲解页面",
+      "对话式迭代：用自然语言继续增删节点、高亮路径、切换明暗主题"
+    ],
+    "first_seen": "2026-12-09",
+    "intro": "Archify 是一个开源的 Agent Skill，可以安装在 Claude Code、Codex CLI、Cursor、OpenCode 等 AI 编程助手中使用。它解决的问题是：想法、系统架构和代码库通常只用文字说明，既不直观也不方便分享。安装后，你只要用自然语言向 AI Agent 描述需求，例如“画一个 Web 请求流程：浏览器调用 API，API 查 Redis，缓存未命中则查 PostgreSQL 并回填缓存”，Archify 就会生成可在浏览器中探索、修改和分享的交互式 HTML。你也可以让它直接阅读仓库代码，生成有源码依据的架构图；或者把一个开放性问题做成结论先行的单页问答。生成的图表支持继续对话式修改，例如添加认证、高亮某条路径、切换主题。",
+    "last_seen": "2026-12-09",
+    "streak_days": 1,
+    "summary": "把任意想法、计划或代码库变成可交互可视化图表的 AI Agent 技能"
   },
   "unslothai/unsloth": {
     "analyzed_at": "2026-12-06",
