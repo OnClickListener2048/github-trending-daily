@@ -155,6 +155,16 @@
     "last_seen": "2026-12-09",
     "summary": "Hacker News 热帖《德国恩尼格玛密码机完整操作指南》获 173 分、19 条评论。"
   },
+  "hn:50792969": {
+    "first_seen": "2026-12-10",
+    "last_seen": "2026-12-10"
+  },
+  "hn:50798894": {
+    "analyzed_at": "2026-12-10",
+    "first_seen": "2026-12-10",
+    "last_seen": "2026-12-10",
+    "summary": "Show HN 新品：一张地图显示你的存款在全球哪些地方能支撑一辈子，获127分、101条评论。"
+  },
   "hn:50799160": {
     "analyzed_at": "2026-12-08",
     "first_seen": "2026-12-08",
@@ -647,6 +657,12 @@
     "last_seen": "2026-12-04",
     "summary": "athletedata MCP 将 Garmin、WHOOP 等 40+ 应用接入 Claude"
   },
+  "ph:1338534": {
+    "analyzed_at": "2026-12-10",
+    "first_seen": "2026-12-10",
+    "last_seen": "2026-12-10",
+    "summary": "Nawtara 是一款支持四分音的音符扫描工具，可识别乐谱。"
+  },
   "ph:1339122": {
     "analyzed_at": "2026-12-03",
     "first_seen": "2026-12-03",
@@ -731,6 +747,12 @@
     "last_seen": "2026-12-07",
     "summary": "HippO 让你在手机上随时调用工作站的 AI 编程代理。"
   },
+  "ph:1348003": {
+    "analyzed_at": "2026-12-10",
+    "first_seen": "2026-12-10",
+    "last_seen": "2026-12-10",
+    "summary": "Ownfeed 2.0 推出聚合信息流，汇集 Reddit 与 X 上需要你产品的帖子。"
+  },
   "ph:1348010": {
     "analyzed_at": "2026-12-08",
     "first_seen": "2026-12-08",
@@ -760,6 +782,24 @@
     "first_seen": "2026-12-09",
     "last_seen": "2026-12-09",
     "summary": "Solid：让企业自主化程度最大化，用 AI 代理自动运行业务流程。"
+  },
+  "ph:1352288": {
+    "analyzed_at": "2026-12-10",
+    "first_seen": "2026-12-10",
+    "last_seen": "2026-12-10",
+    "summary": "Recap 发布开源会话回放工具，可直接运行在你自己的 Supabase 上。"
+  },
+  "ph:1352678": {
+    "analyzed_at": "2026-12-10",
+    "first_seen": "2026-12-10",
+    "last_seen": "2026-12-10",
+    "summary": "Tavus PAL Portal 是一款能对话、倾听并点单的现场 AI 自助终端。"
+  },
+  "ph:1353406": {
+    "analyzed_at": "2026-12-10",
+    "first_seen": "2026-12-10",
+    "last_seen": "2026-12-10",
+    "summary": "Writesonic 推出 AI Search Console，追踪 ChatGPT 中的提及到转化。"
   },
   "v2ex:1258346": {
     "analyzed_at": "2026-11-19",
@@ -1332,5 +1372,31 @@
     "first_seen": "2026-12-09",
     "last_seen": "2026-12-09",
     "summary": "「游戏领航师」让你现有的 AI 助理读懂 Steam 游戏，陪你一起玩。"
+  },
+  "v2ex:1263722": {
+    "analyzed_at": "2026-12-10",
+    "first_seen": "2026-12-10",
+    "last_seen": "2026-12-10",
+    "summary": "开发者嫌各家 AI 套餐价格太绕，做了实时查价站 LLMWorth，并附零 Key MCP。"
+  },
+  "v2ex:1263723": {
+    "analyzed_at": "2026-12-10",
+    "first_seen": "2026-12-10",
+    "last_seen": "2026-12-10",
+    "summary": "开发者根据 banana 3.0 的特性制作了一款编辑器，并在 V2EX 发帖分享。"
+  },
+  "v2ex:1263727": {
+    "analyzed_at": "2026-12-10",
+    "first_seen": "2026-12-10",
+    "last_seen": "2026-12-10",
+    "summary": "独立开发者在 V2EX 分享自制舒压小游戏，适合摸鱼时玩。"
+  },
+  "v2ex:1263730": {
+    "first_seen": "2026-12-10",
+    "last_seen": "2026-12-10"
+  },
+  "v2ex:1263736": {
+    "first_seen": "2026-12-10",
+    "last_seen": "2026-12-10"
   }
 }
