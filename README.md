@@ -17,229 +17,225 @@
 
 <!-- TRENDING:START -->
 
-# 🔥 GitHub 每日 Trending · 2026-12-10
+# 🔥 GitHub 每日 Trending · 2026-12-11
 
 > 数据来源：[github.com/trending](https://github.com/trending?since=daily) · 每天 08:30（北京时间）自动推送 · 共 10 个仓库
 > 🎨 [打开精美 HTML 报告](https://onclicklistener2048.github.io/github-trending-daily/)（推荐浏览器查看）
 
 ## 🏆 今日精选（详细介绍）
 
-### 1. [forcedotcom/sf-skills](https://github.com/forcedotcom/sf-skills) — ⭐ 1,266（今日 +4）
+### 1. [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) — ⭐ 84,693（今日 +453）
 
-> Salesforce 官方精选 AI Agent 技能库，让 AI 编程工具直接生成并部署 Salesforce 应用。
+> 把编码 Agent 变成安全审计员的多阶段审计技能，输出可机器校验的漏洞结论
 
-sf-skills 是 Salesforce 官方与社区共同维护的技能（skills）与插件库，把构建 Salesforce 应用所需的领域知识封装成 AI 可直接执行的技能包，覆盖 Apex、Flow、SOQL、LWC、Lightning 应用、UI Bundle、自定义对象与字段、权限集等。它解决的是通用 AI 编码助手不懂 Salesforce 平台规范的问题：装上技能后，AI 就能从一句自然语言需求出发，按平台最佳实践生成代码并部署到 org。使用时可按客户端选择入口：Agentforce Vibes 自动安装更新；Claude Code 和 Codex 走 Salesforce Development 插件；Cursor、OpenCode 等工具用 npx skills add 装独立技能。
+这是一个装进编码 Agent 的安全审计技能：让 Agent 依次执行侦察、按覆盖清单狩猎、候选验证、结构化输出、独立复核、中立报告六个阶段，解决人工审计容易漏掉攻击面、结论不可复现的问题。用 npx skills add 安装后，直接对 Agent 说"security audit this codebase"即可触发，审计产物写入 findings.json 与 REPORT.md。它是 Cloudflare 漏洞挖掘 harness 的单仓库起点。
 
-- ✨ 覆盖 Apex、Flow、SOQL、LWC、Lightning 应用、UI Bundle、对象与字段、权限集等平台开发场景的技能集合
-- ✨ builder 插件在技能之外打包 agents、hooks、commands 和 MCP server，让客户端一次加载完整能力
-- ✨ 提供官方插件市场清单（marketplace.json），列出可用插件、描述与源码路径
-- ✨ 打通从自然语言需求到应用部署的完整工作流，README 附带 30~35 秒的终端实录演示
-- ✨ 多客户端支持：Agentforce Vibes 自动安装，Claude Code / Codex 用插件，Cursor 等用 npx skills add 装独立技能
-- ✨ samples 目录同步现成示例应用（如 React UI Bundle 模板），可直接参考或改造
-- 👥 适合谁：适合 Salesforce 开发者、ISV 和咨询顾问，尤其是已用 Claude Code、Codex、Cursor 等 AI 工具写代码的团队。
+- ✨ 六阶段编排：侦察产出 architecture.md 与覆盖账本，再依次狩猎、验证、输出、复核、报告
+- ✨ 覆盖账本 coverage-ledger.json 驱动狩猎，并用覆盖批评者找出未审区域，避免漏审
+- ✨ 每个候选漏洞交给全新的验证 Agent 尝试证伪，结论分为 confirmed、needs_validation、rejected 三态
+- ✨ findings.json 对照 report-schema.json 校验，附带零依赖校验脚本 validate-findings.cjs 与 validate-coverage-ledger.cjs
+- ✨ Phase 5 独立记录复核，被替换的结论必须再经一名独立验证者确认
+- ✨ 十余份攻击类提示词库，覆盖内存安全与二进制、LLM 提示注入、Web 协议与认证、客户端、供应链、云与部署、RPC 消息、资源耗尽、数据隔离、桌面移动端本地 IPC
+- 👥 适合谁：已有支持工具调用与并行子 Agent 的编码 Agent、想对代码库做系统化安全审计的开发者与安全团队
 
-`Python` · Fork 425
+`JavaScript` · Fork 5,827
 
-### 2. [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) — ⭐ 269,963（今日 +376）
+### 2. [KKKKhazix/khazix-skills](https://github.com/KKKKhazix/khazix-skills) — ⭐ 23,374（今日 +175）
 
-> 自带学习闭环、能自我进化的 AI agent，可跑在云端，通过 Telegram 等随时对话。
+> 数字生命卡兹克开源的7个AI Skills合集，遵循Agent Skills标准，40+ Agent可用
 
-Hermes Agent 是 Nous Research 打造的开源 AI agent，最大特点是有内置的「学习闭环」：完成复杂任务后自动总结出技能，使用中不断自我改进，主动提醒自己沉淀知识，还能检索自己过去的会话记录，并借助 Honcho 建立对你的长期理解。它不绑定在你的笔记本上——可以跑在 5 美元 VPS、GPU 集群或按需唤醒的 serverless 环境里，环境空闲时休眠、几乎不花钱，你则可以从 Telegram 等平台远程指挥它。模型不锁定，用 hermes model 一条命令就能在 Nous Portal、OpenRouter、OpenAI 或自建端点之间切换，无需改代码。
+这是博主卡兹克把自己每天在用的一套AI Skill开源出来的合集——每个Skill都是Agent能直接加载的结构化指令集，遵循agentskills.io开放标准，Claude Code、Codex、Cursor、Kimi Code等40多个Agent都能装。7个Skill分别解决多模型协作、目标定义、磁盘清理、AI资讯获取、项目文档对齐、深度调研、公众号长文写作这些具体场景，都是作者在自己项目里跑通、确认省事之后才搬出来的。安装很简单，在支持Skills的工具里说一句“帮我安装这个skill”加上目录地址，Agent会自己clone到正确位置；也可以当成一个插件整体安装并跟随版本更新。
 
-- ✨ 完整 TUI 终端界面：多行编辑、斜杠命令自动补全、会话历史、中断后重定向、流式工具输出
-- ✨ 单一网关接入 Telegram、Discord、Slack、WhatsApp、Signal 和 CLI，支持语音转写与跨平台会话连续
-- ✨ 闭环学习：自主创建技能并在使用中自我改进，FTS5 会话检索配 LLM 摘要实现跨会话记忆，Honcho 用户建模，兼容 agentskills.io 标准
-- ✨ 内置 cron 定时任务，用自然语言定义日报、夜间备份、每周审计，结果可推送到任意平台
-- ✨ 可派生隔离子 agent 并行处理任务，也可用 Python 脚本通过 RPC 调用工具，把多步流水线压缩成零上下文开销的一轮
-- ✨ 六种终端后端（本地、Docker、SSH、Modal、Daytona、Vercel Sandbox）外加插件后端，Daytona 与 Modal 支持空闲休眠、按需唤醒；并提供批量轨迹生成与压缩，方便训练下一代工具调用模型
-- 👥 适合谁：想让 AI agent 长期驻留云端、跨 IM 平台随时使唤，并看重记忆与自我进化能力的开发者。
+- ✨ agent-cast：让当前AI助手随时叫电脑上装的其他AI（内置15个工具自动识别）一起独立出方案、挑毛病、分活干、审改动
+- ✨ leader：把一句模糊想法逼问成一份带七问心法（目的、完成态、证据、反作弊、地界、取舍、未知）的目标任务书，交给/goal跑几小时
+- ✨ storage-analyzer：一句话扫描Mac/Windows/Linux整机磁盘，三色分级给清理决策，在网页上一键移废纸篓
+- ✨ aihot：让Agent一句话拿到aihot.news每天的AI HOT日报和全部AI动态，无需API Key
+- ✨ neat-freak：干完活跑一下/neat，自动对齐项目文档、CLAUDE.md和Agent记忆，并审计规则有没有被执行
+- ✨ hv-analysis：丢给它一个产品/公司/概念，产出万字PDF研究报告；khazix-writer则用卡兹克本人的口吻和节奏写公众号长文
+- 👥 适合谁：日常用Claude Code、Codex等Agent写代码、做调研、写内容的开发者与内容创作者
 
-`Python` · Fork 61,641 · 🔗 [官网](https://hermesagent.com)
+`Python` · Fork 2,459
 
-### 3. [zed-industries/gpui](https://github.com/zed-industries/gpui) — ⭐ 4,176（今日 +918）
+### 3. [MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI) — ⭐ 9,973（今日 +24）
 
-> Zed 团队出品的 GPU 加速 Rust UI 框架，融合即时与保留模式，原生跨平台还能跑进浏览器。
+> 能在自己电脑上、甚至完全离线运行的 Python AI Agent 框架，MIT 开源。
 
-GPUI 是 Zed 和 Delta 的创造者开源的 Rust UI 框架，Apache-2.0 免费使用。它想解决的是「用 Rust 写出既有原生性能、又不牺牲开发体验的界面」这件事：直接调用各平台图形接口（Metal、DirectX 11、wgpu、WebAssembly）以 120fps 绘制，布局用 Flexbox，样式写成读起来像 Tailwind 的 Rust 方法链（间距、颜色、边框、hover 状态）。视图是声明式的但状态是显式的——更新一个普通 Rust 结构体、调用 cx.notify()，GPUI 就画下一帧，没有虚拟 DOM 也没有 hooks。它已在 Zed 和 Delta 的桌面与 Web 版本中逐毫秒验证。需要注意的是项目仍处于 1.0 之前，API 会随 Zed 和 Delta 一起演进，可能出现破坏性变更；也不承诺 MSRV，跟踪最新 stable。上手可从 gpui.rs 的 Get Started 开始，或直接 cargo run -p gpui --example hello_world 跑官方示例。
+PraisonAI 是一个 Python 智能体框架，解决的核心问题是：很多团队（银行、保险、医院等强监管行业）不能把数据和提示词发到外部云模型上。它让你用同一套 Agent 代码，既接 OpenAI 等云端模型，也接本机 Ollama、vLLM、LM Studio 上的开源模型，配好模型名和 base_url 即可，无需 API Key，断网也能跑。它不是单一库而是一组包：praisonaiagents 是轻量核心（Agent、团队、工作流、记忆、工具），另有 Bot（把 agent 部署到 Telegram、Discord、Slack、WhatsApp）、Code（终端里读写代码的 agent）、MCP（在 Cursor、Claude Desktop 中调用你的工具）、Train（用自有 GPU 微调模型）。三行代码即可起步。
 
-- ✨ GPU 加速直绘：对接 Metal、DirectX 11、wgpu 与 WebAssembly，目标 120fps
-- ✨ Flexbox 布局 + 类 Tailwind 的 Rust 方法链样式，支持间距、颜色、边框和 hover 状态
-- ✨ 声明式视图配显式状态：改普通 Rust 结构体后 cx.notify() 即触发重绘，无虚拟 DOM、无 hooks
-- ✨ 一份代码跑 macOS、Windows、Linux，也可通过 WebAssembly 在浏览器运行，iOS 支持为实验性
-- ✨ 经过生产验证：Zed 与 Delta 的桌面和 Web 版本日常依赖它
-- ✨ 官方可运行示例覆盖布局、文本输入、虚拟化列表、自定义着色器、菜单和 AccessKit 无障碍
-- 👥 适合谁：想用 Rust 打造高性能桌面或 Web 界面的开发者，尤其是做编辑器、IDE 这类复杂交互应用的团队。
+- ✨ Agent 核心：pip install praisonaiagents，三行代码创建 Agent 并 start() 执行任务，支持团队协作、工作流、记忆和工具
+- ✨ 完全离线运行：model="ollama/llama3.2" 走本机 Ollama，无 API Key、无网络；也支持 vLLM 的 hosted_vllm/ 与 lm_studio/，可指定 base_url 连局域网机器
+- ✨ Bot：把 agent 接到 Telegram、Discord、Slack、WhatsApp 上 7×24 小时常驻，一条 praisonai-bot onboard 完成配置
+- ✨ Code：装在终端的编程 agent，可直接读取并修改你的代码库
+- ✨ MCP：praisonai-mcp connect cursor，把自家 agent 和工具注册进 Cursor、Claude Desktop 等 MCP 客户端
+- ✨ Train：在自己的 GPU 上微调开源模型，并基于历史运行记录训练 agent
+- 👥 适合谁：强监管行业的团队（银行、保险、医院），以及想把 AI 跑在自己电脑上、不愿数据出本机的开发者。
 
-`Rust` · Fork 101 · 🔗 [官网](https://gpui.rs/)
+`Python` · Fork 1,723 · 🔗 [官网](https://praison.ai)
 
-### 4. [koala73/worldmonitor](https://github.com/koala73/worldmonitor) — ⭐ 92,071（今日 +104）
+### 4. [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) — ⭐ 209,019（今日 +645）
 
-> 开源实时全球情报仪表盘，聚合地缘政治、冲突、航运、市场与国别风险。
+> 给 AI 编程助手加上“最懒资深开发”的思维，让它少写代码但不少写安全。
 
-World Monitor 是一个开源的实时全球情报平台，把 AI 驱动的新闻聚合、地缘政治监控和基础设施追踪整合进同一个态势感知界面，帮你在信息过载时快速看清世界上正在发生什么。它以多种形态交付：直接打开 worldmonitor.app 网页版（另有 tech、finance、commodity、energy、happy 等主题变体），下载 Windows/macOS/Linux 桌面客户端，或在终端里跑 npx worldmonitor 看实时面板；同时也提供 REST API 与 MCP server，方便把情报数据接入自己的应用或 AI 工作流。开发者可以用 npm、pip、gem、go get 安装对应语言的 SDK，把全球事件与风险数据当成结构化数据源来用。
+Ponytail 是一个给 AI 编程 Agent 使用的技能包（skill），相当于把团队里那位扎马尾、话不多、五十行变一行的老工程师装进你的 Agent。它要解决的是 AI 编码助手常见的过度工程：为了一个日期选择器手搓 335 行日历，或者随手引入新依赖。Ponytail 让 Agent 先看仓库里已有什么、平台已自带什么，只写任务真正需要的那部分。它的原则不是“最少 token”，而是绝不砍掉校验、错误处理、安全与可访问性——代码小是因为必要，不是因为高尔夫式删减。README 给出的对照基准显示：代码量 -53%、耗时 -41%、成本 -26%、token -45%，同时 98% 的风险逻辑带测试（不用时为 68%），还附有 20 个 Agent 的兼容说明。
 
-- ✨ 实时全球情报仪表盘，统一呈现新闻、地缘政治与基础设施动态
-- ✨ AI 驱动的新闻聚合，从海量信源中提炼关键事件
-- ✨ 地缘政治与冲突监控，跟踪热点地区局势变化
-- ✨ 航运咽喉要道（chokepoints）追踪，关注全球物流关键节点
-- ✨ 金融市场与大宗商品行情监控，含 finance、commodity、energy 等主题变体
-- ✨ 国别风险评估，按国家维度查看风险状况
-- 👥 适合谁：关注地缘政治与全球市场的分析师、研究人员、交易员，以及需要把实时全球情报接入自有系统或 AI 工作流的开发者。
+- ✨ 懒人式复用优先：先检查仓库现有组件和浏览器原生能力，10 行替代手搓的 335 行日期选择器
+- ✨ 克制引入依赖：不为一件事装一个库，能拼装现有能力就不新增包
+- ✨ 不牺牲正确性：校验、错误处理、安全、可访问性一律保留，只删冗余
+- ✨ 自带测试倾向：基准中 98% 的风险逻辑附带测试，Agent 自写测试能拦住 66% 的注入 bug（对照组 46%）
+- ✨ 可量化的收益：官方基准 39 个任务（含真实 FastAPI + React 仓库），代码 -53%、时间 -41%、成本 -26%、token -45%
+- ✨ 安全任务全通过：SQL 注入、路径穿越、伪造 token、限流、畸形 CSV、缓存 6 类场景 30 次运行全数通过
+- 👥 适合谁：日常用 AI Agent 写业务代码、受够了过度工程和多余依赖的开发者与团队。
 
-`TypeScript` · Fork 14,418 · 🔗 [官网](https://www.worldmonitor.app)
+`JavaScript` · Fork 12,171 · 🔗 [官网](https://ponytail.dev)
 
-### 5. [MiniMax-AI/minimax-code](https://github.com/MiniMax-AI/minimax-code) — ⭐ 2,844（今日 +200）
+### 5. [weave-os/router](https://github.com/weave-os/router) — ⭐ 5,901（今日 +65）
 
-> 开源 agentic 编程 harness 与本地运行时，终端 TUI、CLI、SDK、ACP 多面可用
+> 把每个请求路由到合适模型的代理，兼容 Anthropic、OpenAI、Gemini 三家接口
 
-MiniMax Code（mcode，v0.8.5）把交互式终端编程智能体和一套进程内 agentic runtime 打包在一起，是一个开源智能体编程 harness 与本地运行时。它主要解决成本与注意力问题；技术报告称在 230 个任务的对比中，它以比 Claude Code 少 57% 的 token 达到同级质量。你可以用 MiniMax 账号 / Token Plan，也可以自带 OpenAI、Anthropic、Gemini 的 API key，然后在交互终端、CI 流水线、Node.js / Python 应用或 ACP 编辑器里使用同一套运行时。
+Weave Router 是一个模型路由代理：客户端把请求打到它的端点，它按请求内容从已启用的模型里挑一个再转发给上游厂商。它兼容 Anthropic、OpenAI、Gemini 的接口，支持流式输出、工具调用和图片输入，所以既能接 Claude Code、Codex、Copilot、Cursor 这类编码工具，也能接你自己的应用。托管版跑一条 npx 命令就能完成配置，也可以用 Docker 自托管，官方称每次路由判定在 50ms 以内。
 
-- ✨ Bunny 协调器（预览）：常驻的“AI 主管”主对话，由 SQLite 工作状态账本支撑，支持分段压缩、并行 Spaces（/space）、委派 Assignments 和交付物浏览器（/library）
-- ✨ 默认开启的 PTC 工具编排（run_code）：智能体在嵌入式 QuickJS WebAssembly worker 里写沙箱 JavaScript，批量并行 read / grep / glob / web_fetch，并在本地过滤大输出，只把紧凑结果送回模型上下文；支持会话级 store / load 与可复用脚本，可用 --no-ptc 退回逐次直调
-- ✨ 缓存友好的上下文工程：按 token 预算自动压缩，支持 compactionTriggerAt、独立 compaction.model 与 BYOK prompt-cache 前缀复用，压缩后仍保留可直接复制的命令和被排除的死路；配合 /context、/compact、/fork、/rewind 随时查看和重塑历史
-- ✨ 同一运行时多面暴露：交互式终端 TUI（mcode）、无头 CI 运行器（mcode exec 与 exec review）、官方 TypeScript 与 Python SDK、ACP 编辑器服务器
-- ✨ 模型与扩展开放：MiniMax Token Plan 或 4 协议 BYOK（OpenAI、Anthropic、Gemini）、多模态媒体预算、远程 MCP OAuth 与 tool_search、Plugin V1 + Hooks
-- ✨ 长任务可靠性与隔离：统一重试预算会遵循 Retry-After 与限流重置头，可恢复中断的流、检测重复循环，并提供 OS 级沙箱与无头 Chrome 的 run_script
-- 👥 适合谁：需要在终端、CI 或自有应用中运行编程智能体的开发者，以及对 token 成本敏感的团队。
+- ✨ 按请求挑模型：用 HMM 分类器策略在每个请求上判定路由分组，官方说法是判定耗时低于 50ms，业务代码不用改就能换模型
+- ✨ 一条命令接入编码工具：npx @weave-os/router 支持 --claude / --codex / --copilot / --opencode / --pi，自动改写工具配置，还能用 on/off/--uninstall 随时切回原厂商
+- ✨ 同时兼容三家协议：暴露 /v1/messages、/v1/chat/completions、/v1beta/models 和 /v1/route，支持流式、工具调用、视觉输入
+- ✨ 托管与自托管双模式：托管版发 rk_ 路由密钥；自托管用 Docker 加 Postgres 起全套，make full-setup 会自动建库、生成密钥并引导配置 Claude Code，仪表盘在 /ui
+- ✨ 密钥隔离与 BYOK：厂商密钥留在 .env.local 或以加密形式存进 Postgres，客户端只用 rk_ 路由密钥认证；不设管理员密码时仍可推理，只是后台管理被关掉
+- ✨ 可观测与第三方接入：支持 OpenTelemetry 追踪；FreeHand 走 openai-responses provider 接入，Cursor 则用 Override OpenAI Base URL 加自定义模型名 weave-auto
+- 👥 适合谁：用 Claude Code、Codex、Cursor 等工具的开发者，以及要给自研 Agent 做多模型路由和降本的团队
 
-`TypeScript` · Fork 355 · 🔗 [官网](https://code.minimax.cn/about)
+`Go` · Fork 301 · 🔗 [官网](https://weaveos.com/products/router)
 
-### 6. [stablyai/orca](https://github.com/stablyai/orca) — ⭐ 171,881（今日 +3,020）
+### 6. [PathOfBuildingCommunity/PathOfBuilding-PoE2](https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2) — ⭐ 2,055（今日 +12）
 
-> Orca 是一个 AI 编排器，让你用自己的订阅并行调度 Claude Code、Codex 等编码代理。
+> 《流放之路2》离线BD规划器，算清DPS、防御与天赋树的社区工具。
 
-Orca 是一个 AI 编排器：把 Claude Code、Codex 等编码代理组织成一支“代理舰队”，每个代理跑在各自独立的 git worktree 里，互不干扰。它要解决的是代理能写代码、但没人管理它们的问题：任务怎么拆、多个代理怎么并行、结果怎么回收、人不在电脑前怎么办。你可以把大任务交给一个协调者代理，由它拆解并启动 worker 代理；同一段对话能在 Chat 界面和原生终端之间来回切换而不丢上下文；worktree 还能跑在 SSH 主机或云端 VM 上，合上笔记本代理照样干活。桌面端支持 macOS/Windows/Linux，另有 iOS 与 Android 移动端。
+Path of Building 2 Community 是《流放之路2》的离线角色构建（BD）规划器，用于在游戏外提前设计、验证和优化角色。它把天赋树、技能宝石、装备放进同一个模型里，实时计算伤害与生存能力。使用时可直接粘贴游戏内复制的装备文本，导入官网或 PoEPlanner 的天赋链接，也可以从已有角色导入整套配置；随后在侧边栏查看属性概览，或进入详细计算页看每一项数值的来源。想分享给别人时，生成一个分享码即可。支持哪些词缀会以蓝色标注，未支持的显示为红色，方便判断计算结果的可信范围。
 
-- ✨ Chat 与终端双形态：同一个代理会话可在 Chat UI 和原生 CLI 之间自由切换，上下文不丢失
-- ✨ 代理编排：把大任务交给协调者代理，它自动拆分、在各自 workspace 启动 worker 代理并汇总结果
-- ✨ 并行 worktree：任务快速拆进互相隔离的环境，多个代理同时推进互不踩脚
-- ✨ 任意环境运行：配对 Remote Orca Server、在任意 SSH 主机上工作，或给单个 worktree 分配云 VM，笔记本休眠也不中断
-- ✨ 移动端伴随：iOS/Android App 在代理需要你时推送通知，直接在聊天里回复，人不在工位也能推动任务（比如让它开 PR）
-- ✨ 审查与 Git 集成：查看 diff、在具体改动行上留批注回传给代理，还能用 diff 起草 commit 与 PR，并把失败的检查或 PR 评论回抛给代理修
-- 👥 适合谁：同时推进多个 AI 编码任务的独立开发者与小团队，尤其是重度使用 Claude Code、Codex 的人。
+- ✨ 完整的攻防计算：技能DPS、持续伤害、生命/魔力/护盾、光环增益、诅咒、怪物抗性、魔力保留，并提供详细计算明细
+- ✨ 天赋树规划器：支持珠宝（含范围转换与永恒珠宝）、按住 Shift 悬停路径后一键分配整段节点，并实时显示每个节点对角色数值的影响
+- ✨ 技能规划：任意数量的主技能与辅助技能，辅助类光环/诅咒/增益可开关，自动套用装备上的插槽宝石与装备授予的辅助宝石
+- ✨ 装备规划：粘贴游戏内物品文本导入、自动为未腐化物品加品质、可搜索全部暗金（含联赛专属与旧版变体）并自选词缀数值
+- ✨ 装备制作与稀有模板：从基础物品类型出发选前后缀、添加自定义/大师/精华词缀，或用稀有物品模板近似目标装备
+- ✨ 导入与分享：从现有角色导入天赋/装备/技能，支持官网与 PoEPlanner 天赋链接（含 PoEURL 短链），生成分享码，内置自动更新
+- 👥 适合谁：适合《流放之路2》玩家，尤其是想提前规划BD、比较装备提升、研究机制数值的开发者型玩家。
 
-`TypeScript` · Fork 11,034 · 🔗 [官网](https://orca.dev)
+`Lua` · Fork 587
 
-### 7. [pingdotgg/t3code](https://github.com/pingdotgg/t3code) — ⭐ 95,456（今日 +1,243）
+### 7. [xtool-org/xtool](https://github.com/xtool-org/xtool) — ⭐ 17,268（今日 +531）
 
-> T3 Code 是 agent 控制台，可用手机、网页或桌面端远程操控本机上的编码智能体。
+> 在 Linux、Windows、macOS 上用 SwiftPM 构建和部署 iOS 应用的开源 Xcode 替代品。
 
-T3 Code 是一个「agent harness 控制面」：它自己不训练模型，而是接管你电脑上已经装好并登录的编码智能体，让你在 iOS、Android、网页和 Electron 桌面端统一查看和控制它们运行。它解决的是 agent 只能在单机终端里跑、离开工位就断线的问题，并沿用你已有的 Claude Code、Codex、Cursor 等订阅，不必另买 API key。装一行 curl 脚本或 npx t3@latest 即可试用；运行 t3 会启动服务并打开本地 Web 应用，t3 service install 能让它常驻后台，再从手机远程接入。
+xtool 用开放标准复刻了 Xcode 的核心能力，让没有 Mac 的开发者也能开发 iOS 应用。它能把 SwiftPM 包直接构建成 iOS App，完成签名与安装，并以编程方式对接 Apple Developer Services。使用时先用 setup、auth、sdk 配置环境，再用 new 创建项目、dev 构建运行，通过 devices/install/launch 等子命令操作真机。除 CLI 外，还可把 XKit 或 XToolSupport 作为 SwiftPM 依赖引入自己的项目，复用其设备通信与开发者服务能力。
 
-- ✨ 一个界面统管本机多个编码智能体：Claude Code、Codex、Cursor、Grok Build、OpenCode、Antigravity、fx
-- ✨ iOS、Android、Web、Electron 桌面四端覆盖，支持从手机或另一台机器远程访问
-- ✨ 复用你已有的订阅和 CLI 登录状态，前提是这些工具已在本机安装并认证
-- ✨ 安装轻量：一行 curl / PowerShell 脚本，或 npx t3@latest 免安装试用，t3 update 升级
-- ✨ 可注册为后台服务常驻运行，并支持通过 MCP 让外部 agent 接入
-- ✨ 提供权限模式、键盘快捷键、项目设置、外观偏好和多账号切换等细粒度控制
-- 👥 适合谁：已经在用 Claude Code、Codex 等命令行 agent 写代码，并希望多端或远程操控它们的开发者。
+- ✨ 把 SwiftPM 包直接构建成 iOS 应用
+- ✨ 对 iOS 应用进行签名并安装到设备
+- ✨ 以编程方式对接 Apple Developer Services
+- ✨ 跨平台运行：Linux、WSL/Windows、macOS
+- ✨ 提供 new、dev、devices、install、launch、uninstall 等完整 CLI 子命令
+- ✨ 可作为 Swift Package 引入（XKit、XToolSupport），在自己的 App 中复用其能力
+- 👥 适合谁：需要在非 macOS 环境开发 iOS 应用，或想把 iOS 构建、签名、装包流程脚本化、自动化的开发者。
 
-`TypeScript` · Fork 16,276 · 🔗 [官网](https://t3.codes)
+`Swift` · Fork 1,152 · 🔗 [官网](https://xtool.sh)
 
-### 8. [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) — ⭐ 159,372（今日 +464）
+### 8. [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) — ⭐ 37,680（今日 +1,370）
 
-> 用 /graphify 把代码库和多源文档变成可查询的知识图谱
+> 自托管、模型无关的自主渗透测试平台，每个发现都带可验证证据。
 
-Graphify 是一个面向 AI 编程助手的 /graphify 技能，支持 Claude Code、Cursor、Codex 和 Gemini CLI。输入 /graphify 后，它会把项目的代码、文档、SQL schema、配置、PDF 和图片解析成一张知识图谱，让你用查询代替用 grep 翻文件。代码部分完全在本地运行，用 tree-sitter 做确定性 AST 解析，不调用 LLM，源码也不会离开本机；文档、PDF 才走模型做语义补全。每条边都标注 EXTRACTED 或 INFERRED，区分源码中明写的连接和推断出的连接；不用向量库，直接遍历真实图来找出路径、解释概念。
+ARTEX 是一个自托管的 LLM 驱动渗透测试平台，它不只是给扫描器套一层聊天界面：规划器把目标拆成意图，worker 用真实工具执行，结果回写到资产图与探索图两张关联图谱中。所有发现都绑定抓取到的请求与响应作为证据，自主行动则受范围规则、审批门和预算约束。用 Docker Compose 三条命令即可启动，接入自己的 Anthropic/OpenAI 兼容端点或本地 Ollama。
 
-- ✨ 用一条 /graphify 命令，把代码、文档、SQL schema、配置、PDF、图片和视频统一映射成一张知识图谱
-- ✨ 代码解析完全在本地完成：用 tree-sitter AST 做确定性解析，不调用 LLM，源码不出本机
-- ✨ 每条边都带来源标注：EXTRACTED 表示源码中明写，INFERRED 表示由 graphify 推断，可以判断可信度
-- ✨ 不使用 embedding 和向量库，而是遍历真实图来回答问题、追踪两点间路径、解释单个概念
-- ✨ 以技能形式接入 Claude Code、Cursor、Codex、Gemini CLI，直接装进现有 AI 编程助手的对话流程
-- ✨ 图谱作为可复用上下文跨会话保留，让 agent 和人类共享同一份代码库理解
-- 👥 适合谁：需要在大型代码库里追踪依赖、给 AI 助手提供长期上下文的开发者和团队
+- ✨ 闭环自主探索：目标分解、意图派发、worker 执行与结果回写形成循环，持续推进直到目标被证明，而不是停留在对话
+- ✨ 双图谱审计轨迹：共享资产图记录目标上存在什么，每任务探索图记录尝试过什么、产出了什么、为什么，两者用锚点关联
+- ✨ 带证据的发现：录制式 MITM 代理与浏览器扩展捕获真实流量，发现、证据引用和复测都绑定到具体的请求与响应
+- ✨ 自主但有刹车：人工在环审批、argv 前缀规则、范围与拒绝门、token 和轮次预算、目标噪声治理，以及对工具输出的提示注入隔离
+- ✨ 自托管且模型无关：单个 Go 二进制内嵌 Next.js 界面，配 PostgreSQL，可接自己的 Anthropic/OpenAI 兼容端点或本地 Ollama
+- ✨ 多模型 worker 轮换：按 LLM 配置链顺序把 worker 意图轮流分配到不同 provider，支持并发执行、故障转移与排除已耗尽配置
+- 👥 适合谁：安全团队、渗透测试人员与红队，以及希望把自动化渗透测试跑在自己基础设施上的开发者。
 
-`Python` · Fork 15,360 · 🔗 [官网](graphify.com)
+`Go` · Fork 13,620
 
-### 9. [nightly-labs/openbot](https://github.com/nightly-labs/openbot) — ⭐ 15,954（今日 +390）
+### 9. [jesdga95/basalt](https://github.com/jesdga95/basalt) — ⭐ 5,976（今日 +557）
 
-> 本地优先的桌面工作台，让多个 AI 编程代理各占一个工作区长期协作。
+> 为 NVIDIA Blackwell 优化的本地 LLM 推理引擎，能把 MoE 专家权重卸载到内存
 
-OpenBot 是一个本地优先的桌面应用，把 Codex、Claude、Grok 等主流 AI 编程代理集中到同一个工作台里。每个代理拥有独立的工作区和会话上下文，可以长时间持续干活，而不是一次性对话。它解决的是多代理并行协作混乱、上下文丢失、任务排队难管理的问题：内置 FIFO 任务队列、文件传输、内嵌浏览器和代理之间的消息往来，还支持共享频道里一个任务负责人带明确委派的协作模式。安装方式是直接下载 macOS、Windows 或 Linux 安装包，首次启动确认权限后即可使用。
+Basalt 是一个跑在自己机器上的大模型推理引擎，专为 NVIDIA Blackwell（sm_120）显卡调优。它解决的核心问题是：MoE 模型太大，显存装不下所有专家权重。Basalt 把放不进 VRAM 的专家留在系统内存里，显存够的话还能跨多张卡做 peer 模式。它支持 Qwen3.8-Flash-Next、DeepSeek-V4.1-Flash、Gemma 4、GLM-5.3-Flash 等十余款模型，服务端直接说 OpenAI 和 Anthropic 的 API，自带流式输出的 Web UI。用起来是先按 -DBASALT_MODELS 编译出需要的模型，从 Hugging Face 下载 .basalt 权重包，写一份 basalt_config.json 指定模型路径、GPU 编号和 kv 精度，然后 bin/basalt serve 起服务。
 
-- ✨ 多代理持久会话：每个代理都有独立工作区和长期上下文，可同时运行 Codex、Claude、Grok、Gemini、Copilot 等多种代理
-- ✨ FIFO 消息队列：支持暂停、恢复和取消，并且崩溃后仍然安全保留
-- ✨ 代理间协作：代理之间可以发消息、回复、表情回应、传图片和文件，也支持共享频道里一个任务负责人带明确委派的协作
-- ✨ 内嵌持久浏览器：代理可以打开、检查并控制页面
-- ✨ 上下文监控与自动压缩：长对话超出模型窗口前自动压缩
-- ✨ 自定义模型接入：支持 OpenAI 兼容端点、自定义 ACP 代理，并自动检测 Ollama、LM Studio 等本地模型服务
-- 👥 适合谁：需要同时调度多个 AI 编程代理、希望数据留在本地的开发者与团队。
+- ✨ MoE 专家卸载：把 VRAM 装不下的专家权重放到系统内存，可配置多 GPU peer 模式
+- ✨ 一份代码覆盖十余款模型：Qwen3.8-Flash-Next、DeepSeek-V4.1-Flash、Qwen4-35B-A3B、Gemma 4、GLM-5.3-Flash 等
+- ✨ 服务端兼容 OpenAI 与 Anthropic API，自带 Web 前端，回复流式输出
+- ✨ 长上下文：多数模型 262K 到 1M，Qwen3.8-Flash-Next 可借 YaRN 再拉长，KV cache 支持 int8
+- ✨ 内置各模型的 drafter（MTP、DFlash 2、DSpark、DFly2 等）做投机解码加速
+- ✨ 多平台支持：Linux x86-64、Windows x64、DGX Spark / GB10 的 Arm64，以及 RTX Spark 笔记本（Windows on Arm）
+- 👥 适合谁：手里有 Blackwell 显卡或 DGX Spark、想在本地跑大 MoE 模型的开发者与研究者
 
-`TypeScript` · Fork 1,555 · 🔗 [官网](https://openbot.run/)
+`C++` · Fork 1,087 · 🔗 [官网](https://basalt.jgulfo.com)
 
-### 10. [THU-MAIC/OpenMAIC](https://github.com/THU-MAIC/OpenMAIC) — ⭐ 46,661（今日 +289）
+### 10. [usemoss/moss](https://github.com/usemoss/moss) — ⭐ 4,421（今日 +516）
 
-> 一键开启多智能体互动课堂，让 AI 教师团把课程内容变成沉浸式学习体验。
+> 面向实时与长时运行智能体的低延迟 LLM 推理网关，内置检索能力
 
-OpenMAIC 是清华 MAIC 团队开源的「多智能体互动课堂」。它要解决的问题很具体：在线课程往往只有视频和文档，缺少老师答疑、同学讨论和动手环节。OpenMAIC 把一门课拆成课程页面、讲解视频、AI 教师与学习者角色，让多个智能体在同一个课堂里讲课、答疑、带项目；你只需一键就能进入沉浸式学习。项目自带在线 Demo，也支持本地部署：克隆后用 Next.js 启动，接入自己的模型 Key 即可；课堂可直接使用，也可编辑成自己的课程。相关成果已发表于 JCST'26，采用 MIT 协议。
+Moss 是一个带检索能力的低延迟 LLM 推理服务，主要用来解决实时对话和长时间运行的智能体需要又快又稳地访问外部知识的问题。它提供 OpenAI 兼容的 /v1/responses 接口，让你既可以直接用 curl，也可以用 Python 和 Node SDK 调用；如果你已经在用 OpenAI SDK，只需要换掉 base URL 和密钥。调用时在 indexes 参数里指定 Moss 索引，网关会先检索该索引，再让模型作答，从而把回答限定在你的数据范围内。项目里的 examples/inference 目录提供可直接运行的 recipe，包括流式输出、检索问答和评测。
 
-- ✨ 多智能体课堂：多位 AI 角色在同一课堂中分别承担讲授、答疑、讨论等职责，形成可交互的沉浸式上课体验，而不是单向播放视频
-- ✨ 课堂工作台：首页即工作台，课程内容与对话并排展示，支持全屏课堂模式用于学习和编辑，并适配手机端
-- ✨ PBL v3 项目式学习：AI 导师带学习者按里程碑一步步做出可运行的项目，并配有项目讲解板和引导式导师陪伴
-- ✨ 课程级撤销：手动编辑和 Agent 运行结果都能整体回退，方便反复调整课程内容
-- ✨ 视频导出：支持将课程渲染导出为视频，可选择开启 PostgreSQL 持久化导出队列（RENDER_DURABLE_QUEUE）来避免任务丢失
-- ✨ 语音能力：工作台支持语音听写，内置 MiniMax 语音管理，并可接入 FunASR 做本地语音识别
-- 👥 适合谁：想把课程做成 AI 互动课堂的教师和课程创作者，以及需要自建教学 Agent 平台的开发者。
+- ✨ OpenAI 兼容的 responses 接口，现有 OpenAI 客户端只需改 base URL 和密钥
+- ✨ 内置检索：请求中通过 indexes 参数指定索引，网关会在模型作答前先搜索该索引
+- ✨ 回答以检索到的数据为依据，并可限制只能依据提供的事实作答，缺少答案就明确表示不知道
+- ✨ 提供官方 Python（pip install moss）和 Node（@moss-js/moss）SDK，支持流式输出
+- ✨ 附有可运行的示例 recipe，含 quickstart、grounded-answer、eval 与 OpenAI 迁移示例
+- ✨ moss/fastlane-1 模型在 CALLM 对话式 AI 基准上排名第一，中位首 token 延迟约 242ms
+- 👥 适合谁：构建实时语音助手、客服机器人和长时间运行智能体的开发者
 
-`TypeScript` · Fork 7,143
+`Python` · Fork 1,667 · 🔗 [官网](https://moss.dev)
 
 
 ## 🚀 Show HN 今日新品
 
-[Low-Poly Version of Helsinki](https://news.ycombinator.com/item?id=50792969) · ⬆️ 154 · 💬 49
+[Clx 0.6 – Lua native compiler passes Lua 5.5.1 test suite](https://news.ycombinator.com/item?id=50782864) · ⬆️ 99 · 💬 33
 
-> Low-Poly Version of Helsinki
-
-[A map of where your savings would last a lifetime](https://news.ycombinator.com/item?id=50798894) · ⬆️ 127 · 💬 101
-
-> Show HN 新品：一张地图显示你的存款在全球哪些地方能支撑一辈子，获127分、101条评论。
+> Clx 0.6 发布：这款 Lua 原生编译器已通过 Lua 5.5.1 测试套件。
 
 
 ## 🧡 Product Hunt 今日榜
 
-[Recap](https://www.producthunt.com/products/recap-10) · Product Hunt
+[Vibe Kids](https://www.producthunt.com/products/vibe-kids) · Product Hunt
 
-> Recap 发布开源会话回放工具，可直接运行在你自己的 Supabase 上。
+> Vibe coding for kids: make games & teach AI, 5-12 year olds
 
-[Tavus PAL Portal](https://www.producthunt.com/products/tavus) · Product Hunt
+[Texthyper](https://www.producthunt.com/products/texthyper) · Product Hunt
 
-> Tavus PAL Portal 是一款能对话、倾听并点单的现场 AI 自助终端。
+> Texthyper 是一款以高亮标注为核心的开源稍后阅读应用，现已发布。
 
-[Nawtara](https://www.producthunt.com/products/nawtara) · Product Hunt
+[Claude Explore](https://www.producthunt.com/products/claude-explore) · Product Hunt
 
-> Nawtara 是一款支持四分音的音符扫描工具，可识别乐谱。
+> Claude Explore 上线，支持发现、改编并分享人们用 Claude 创作的内容。
 
-[AI Search Console by Writesonic](https://www.producthunt.com/products/writesonic-2) · Product Hunt
+[Koyal TTS by Plivo](https://www.producthunt.com/products/plivo) · Product Hunt
 
-> Writesonic 推出 AI Search Console，追踪 ChatGPT 中的提及到转化。
+> TTS for voice agents native in 14+ languages all <200ms
 
-[Ownfeed 2.0](https://www.producthunt.com/products/ownfeed) · Product Hunt
+[Behavly](https://www.producthunt.com/products/behavly-2) · Product Hunt
 
-> Ownfeed 2.0 推出聚合信息流，汇集 Reddit 与 X 上需要你产品的帖子。
+> Behavly 是一款面向 SaaS 的智能体驱动分析与生命周期邮件工具。
 
 
 ## 🇨🇳 中文独立开发 · V2EX 分享创造
 
-[做了个澳门全境 0.25m 八向绘本立体地图，支持 45° 旋转和 22 处地标漫游](https://www.v2ex.com/t/1263736) · 💬 0 回复
+[给之前做的「12 分钟说出 100 位名人」小游戏补了男性版和 500+ 答案复盘库，顺便聊聊实测里大家最容易卡壳的盲区](https://www.v2ex.com/t/1264019) · 💬 0 回复
 
-> 做了个澳门全境 0.25m 八向绘本立体地图，支持 45° 旋转和 22 处地标漫游
+> 独立开发者给「12 分钟说出 100 位名人」小游戏补男性版和 500+ 答案复盘库，并分享实测易卡壳盲区。
 
-[做了两个免安装的免费网页小工具 + 开源 6 大行业评论区问价词库（小红书 / 抖音运营避坑）](https://www.v2ex.com/t/1263730) · 💬 0 回复
+[MacBook Air 莫名掉电差点走售后，查出是通知中心小组件卡死——顺手写了个 2.6MB 的开源电池休眠诊断工具](https://www.v2ex.com/t/1264017) · 💬 0 回复
 
-> 做了两个免安装的免费网页小工具 + 开源 6 大行业评论区问价词库（小红书 / 抖音运营避坑）
+> V2EX 开发者因 MacBook Air 异常掉电，排查后发现是通知中心小组件卡死，随后写了一个 2.6MB 的开源电池休眠诊断工具。
 
-[分享我自己制作的舒压小游戏，适合摸鱼的时候玩](https://www.v2ex.com/t/1263727) · 💬 0 回复
+[我也做了一个爆火的网站](https://www.v2ex.com/t/1264015) · 💬 0 回复
 
-> 独立开发者在 V2EX 分享自制舒压小游戏，适合摸鱼时玩。
+> 一位中文独立开发者在V2EX分享自己跟风做的一个爆火网站作品，但原帖没给出产品名和具体功能。
 
-[根据 banana 3.0 的特性做了一个编辑器](https://www.v2ex.com/t/1263723) · 💬 0 回复
+[邀请大家体验《回笺》App](https://www.v2ex.com/t/1264012) · 💬 0 回复
 
-> 开发者根据 banana 3.0 的特性制作了一款编辑器，并在 V2EX 发帖分享。
+> 独立开发者在V2EX分享新作《回笺》App，邀请大家上手体验
 
-[自己写代码老被各家 AI 套餐价格绕晕，干脆做了个实时查价站 + 零 Key MCP（LLMWorth）](https://www.v2ex.com/t/1263722) · 💬 0 回复
+[我做了一个可以手搓妹子的桌面端软件，轻松打造你的后宫](https://www.v2ex.com/t/1264010) · 💬 0 回复
 
-> 开发者嫌各家 AI 套餐价格太绕，做了实时查价站 LLMWorth，并附零 Key MCP。
+> 我做了一个可以手搓妹子的桌面端软件，轻松打造你的后宫
 
 ## 📋 完整榜单
 
@@ -247,16 +243,16 @@ OpenMAIC 是清华 MAIC 团队开源的「多智能体互动课堂」。它要�
 
 | # | 仓库 | 一句话定位 | 语言 | ⭐ | 今日 |
 | --- | --- | --- | --- | --- | --- |
-| 1 | [forcedotcom/sf-skills](https://github.com/forcedotcom/sf-skills) | Salesforce 官方精选 AI Agent 技能库，让 AI 编程工具直接生成并部署… | `Python` | 1,266 | +4 |
-| 2 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 自带学习闭环、能自我进化的 AI agent，可跑在云端，通过 Telegram 等随时对… | `Python` | 269,963 | +376 |
-| 3 | [zed-industries/gpui](https://github.com/zed-industries/gpui) | Zed 团队出品的 GPU 加速 Rust UI 框架，融合即时与保留模式，原生跨平台还能… | `Rust` | 4,176 | +918 |
-| 4 | [koala73/worldmonitor](https://github.com/koala73/worldmonitor) | 开源实时全球情报仪表盘，聚合地缘政治、冲突、航运、市场与国别风险。 | `TypeScript` | 92,071 | +104 |
-| 5 | [MiniMax-AI/minimax-code](https://github.com/MiniMax-AI/minimax-code) | 开源 agentic 编程 harness 与本地运行时，终端 TUI、CLI、SDK、A… | `TypeScript` | 2,844 | +200 |
-| 6 | [stablyai/orca](https://github.com/stablyai/orca) | Orca 是一个 AI 编排器，让你用自己的订阅并行调度 Claude Code、Code… | `TypeScript` | 171,881 | +3,020 |
-| 7 | [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | T3 Code 是 agent 控制台，可用手机、网页或桌面端远程操控本机上的编码智能体。 | `TypeScript` | 95,456 | +1,243 |
-| 8 | [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | 用 /graphify 把代码库和多源文档变成可查询的知识图谱 | `Python` | 159,372 | +464 |
-| 9 | [nightly-labs/openbot](https://github.com/nightly-labs/openbot) | 本地优先的桌面工作台，让多个 AI 编程代理各占一个工作区长期协作。 | `TypeScript` | 15,954 | +390 |
-| 10 | [THU-MAIC/OpenMAIC](https://github.com/THU-MAIC/OpenMAIC) | 一键开启多智能体互动课堂，让 AI 教师团把课程内容变成沉浸式学习体验。 | `TypeScript` | 46,661 | +289 |
+| 1 | [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | 把编码 Agent 变成安全审计员的多阶段审计技能，输出可机器校验的漏洞结论 | `JavaScript` | 84,693 | +453 |
+| 2 | [KKKKhazix/khazix-skills](https://github.com/KKKKhazix/khazix-skills) | 数字生命卡兹克开源的7个AI Skills合集，遵循Agent Skills标准，40+ … | `Python` | 23,374 | +175 |
+| 3 | [MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI) | 能在自己电脑上、甚至完全离线运行的 Python AI Agent 框架，MIT 开源。 | `Python` | 9,973 | +24 |
+| 4 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | 给 AI 编程助手加上“最懒资深开发”的思维，让它少写代码但不少写安全。 | `JavaScript` | 209,019 | +645 |
+| 5 | [weave-os/router](https://github.com/weave-os/router) | 把每个请求路由到合适模型的代理，兼容 Anthropic、OpenAI、Gemini 三家… | `Go` | 5,901 | +65 |
+| 6 | [PathOfBuildingCommunity/PathOfBuilding-PoE2](https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2) | 《流放之路2》离线BD规划器，算清DPS、防御与天赋树的社区工具。 | `Lua` | 2,055 | +12 |
+| 7 | [xtool-org/xtool](https://github.com/xtool-org/xtool) | 在 Linux、Windows、macOS 上用 SwiftPM 构建和部署 iOS 应用… | `Swift` | 17,268 | +531 |
+| 8 | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | 自托管、模型无关的自主渗透测试平台，每个发现都带可验证证据。 | `Go` | 37,680 | +1,370 |
+| 9 | [jesdga95/basalt](https://github.com/jesdga95/basalt) | 为 NVIDIA Blackwell 优化的本地 LLM 推理引擎，能把 MoE 专家权重… | `C++` | 5,976 | +557 |
+| 10 | [usemoss/moss](https://github.com/usemoss/moss) | 面向实时与长时运行智能体的低延迟 LLM 推理网关，内置检索能力 | `Python` | 4,421 | +516 |
 
 <!-- TRENDING:END -->
 

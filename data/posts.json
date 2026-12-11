@@ -149,6 +149,12 @@
     "last_seen": "2026-12-09",
     "summary": "Weavon 用 9.3 MB Rust 实现 99.93% Pandoc 兼容，速度快 15–50 倍且无需 TeX 生成 PDF"
   },
+  "hn:50782864": {
+    "analyzed_at": "2026-12-11",
+    "first_seen": "2026-12-11",
+    "last_seen": "2026-12-11",
+    "summary": "Clx 0.6 发布：这款 Lua 原生编译器已通过 Lua 5.5.1 测试套件。"
+  },
   "hn:50788058": {
     "analyzed_at": "2026-12-09",
     "first_seen": "2026-12-09",
@@ -783,6 +789,10 @@
     "last_seen": "2026-12-09",
     "summary": "Solid：让企业自主化程度最大化，用 AI 代理自动运行业务流程。"
   },
+  "ph:1351358": {
+    "first_seen": "2026-12-11",
+    "last_seen": "2026-12-11"
+  },
   "ph:1352288": {
     "analyzed_at": "2026-12-10",
     "first_seen": "2026-12-10",
@@ -795,11 +805,33 @@
     "last_seen": "2026-12-10",
     "summary": "Tavus PAL Portal 是一款能对话、倾听并点单的现场 AI 自助终端。"
   },
+  "ph:1352871": {
+    "analyzed_at": "2026-12-11",
+    "first_seen": "2026-12-11",
+    "last_seen": "2026-12-11",
+    "summary": "Claude Explore 上线，支持发现、改编并分享人们用 Claude 创作的内容。"
+  },
   "ph:1353406": {
     "analyzed_at": "2026-12-10",
     "first_seen": "2026-12-10",
     "last_seen": "2026-12-10",
     "summary": "Writesonic 推出 AI Search Console，追踪 ChatGPT 中的提及到转化。"
+  },
+  "ph:1354505": {
+    "analyzed_at": "2026-12-11",
+    "first_seen": "2026-12-11",
+    "last_seen": "2026-12-11",
+    "summary": "Texthyper 是一款以高亮标注为核心的开源稍后阅读应用，现已发布。"
+  },
+  "ph:1354573": {
+    "analyzed_at": "2026-12-11",
+    "first_seen": "2026-12-11",
+    "last_seen": "2026-12-11",
+    "summary": "Behavly 是一款面向 SaaS 的智能体驱动分析与生命周期邮件工具。"
+  },
+  "ph:1354818": {
+    "first_seen": "2026-12-11",
+    "last_seen": "2026-12-11"
   },
   "v2ex:1258346": {
     "analyzed_at": "2026-11-19",
@@ -1398,5 +1430,33 @@
   "v2ex:1263736": {
     "first_seen": "2026-12-10",
     "last_seen": "2026-12-10"
+  },
+  "v2ex:1264010": {
+    "first_seen": "2026-12-11",
+    "last_seen": "2026-12-11"
+  },
+  "v2ex:1264012": {
+    "analyzed_at": "2026-12-11",
+    "first_seen": "2026-12-11",
+    "last_seen": "2026-12-11",
+    "summary": "独立开发者在V2EX分享新作《回笺》App，邀请大家上手体验"
+  },
+  "v2ex:1264015": {
+    "analyzed_at": "2026-12-11",
+    "first_seen": "2026-12-11",
+    "last_seen": "2026-12-11",
+    "summary": "一位中文独立开发者在V2EX分享自己跟风做的一个爆火网站作品，但原帖没给出产品名和具体功能。"
+  },
+  "v2ex:1264017": {
+    "analyzed_at": "2026-12-11",
+    "first_seen": "2026-12-11",
+    "last_seen": "2026-12-11",
+    "summary": "V2EX 开发者因 MacBook Air 异常掉电，排查后发现是通知中心小组件卡死，随后写了一个 2.6MB 的开源电池休眠诊断工具。"
+  },
+  "v2ex:1264019": {
+    "analyzed_at": "2026-12-11",
+    "first_seen": "2026-12-11",
+    "last_seen": "2026-12-11",
+    "summary": "独立开发者给「12 分钟说出 100 位名人」小游戏补男性版和 500+ 答案复盘库，并分享实测易卡壳盲区。"
   }
 }
