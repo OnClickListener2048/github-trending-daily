@@ -180,7 +180,7 @@
   "hn:50807506": {
     "analyzed_at": "2026-12-09",
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-13",
     "summary": "Hacker News 热帖展示用高斯泼溅技术重建的 Blue Morpho Didius 蝴蝶，获 180 分、31 条评论。"
   },
   "hn:50838363": {
@@ -189,11 +189,27 @@
     "last_seen": "2026-12-12",
     "summary": "一位开发者在 Show HN 分享为孩子自制的复古游戏机，获 319 分、80 条评论热议。"
   },
+  "hn:50864434": {
+    "first_seen": "2026-12-13",
+    "last_seen": "2026-12-13"
+  },
+  "hn:50865101": {
+    "analyzed_at": "2026-12-13",
+    "first_seen": "2026-12-13",
+    "last_seen": "2026-12-13",
+    "summary": "Show HN 发布 No Slop UI，主打拒绝 AI 生成粗糙感的界面设计，获 182 分、126 条评论热议。"
+  },
   "ph:1226465": {
     "analyzed_at": "2026-11-19",
     "first_seen": "2026-11-19",
     "last_seen": "2026-11-19",
     "summary": "Ableten Hybrid AI Travel Planner 发布，让团队成员在同一张地图上协同规划行程。"
+  },
+  "ph:1261658": {
+    "analyzed_at": "2026-12-13",
+    "first_seen": "2026-12-13",
+    "last_seen": "2026-12-13",
+    "summary": "Sitepeel 发布：可复制任意网站的设计、字体、配色和素材资源。"
   },
   "ph:1285780": {
     "analyzed_at": "2026-11-23",
@@ -236,6 +252,12 @@
     "first_seen": "2026-11-29",
     "last_seen": "2026-11-29",
     "summary": "DearDarling 是一款情侣通讯应用，内置双方共同好友 Pip。"
+  },
+  "ph:1309269": {
+    "analyzed_at": "2026-12-13",
+    "first_seen": "2026-12-13",
+    "last_seen": "2026-12-13",
+    "summary": "SoftSync 是一款面向增长的一体化 AI 客户关系管理（CRM）工具，今天在 Product Hunt 发布。"
   },
   "ph:1310127": {
     "analyzed_at": "2026-12-05",
@@ -657,6 +679,12 @@
     "last_seen": "2026-12-06",
     "summary": "Hannes Free Music Tools 在 Product Hunt 发布，提供 8 款基于 Rust-WASM 的即时浏览器音乐工具。"
   },
+  "ph:1335728": {
+    "analyzed_at": "2026-12-13",
+    "first_seen": "2026-12-13",
+    "last_seen": "2026-12-13",
+    "summary": "Nimbra 是一款快速的原生电子邮件客户端，支持 Mac、Windows 和 Linux。"
+  },
   "ph:1337046": {
     "analyzed_at": "2026-12-02",
     "first_seen": "2026-12-02",
@@ -716,6 +744,12 @@
     "first_seen": "2026-12-05",
     "last_seen": "2026-12-05",
     "summary": "Deskora 是一款为 Mac 桌面添加动态季节特效的新产品。"
+  },
+  "ph:1342214": {
+    "analyzed_at": "2026-12-13",
+    "first_seen": "2026-12-13",
+    "last_seen": "2026-12-13",
+    "summary": "谷歌发布开源健康AI模型MedGemma 2，可在手机上直接运行。"
   },
   "ph:1342905": {
     "analyzed_at": "2026-12-06",
@@ -868,6 +902,12 @@
     "first_seen": "2026-12-12",
     "last_seen": "2026-12-12",
     "summary": "OpenAI 发布旗舰模型 GPT-6.3 Astra，可看、可听，并能连续工作数小时。"
+  },
+  "ph:1357281": {
+    "analyzed_at": "2026-12-13",
+    "first_seen": "2026-12-13",
+    "last_seen": "2026-12-13",
+    "summary": "CabinCRM 是一款运行在 Mac 上的简洁 CRM 工具，采用一次付费买断制。"
   },
   "v2ex:1258346": {
     "analyzed_at": "2026-11-19",
@@ -1520,5 +1560,33 @@
   "v2ex:1264193": {
     "first_seen": "2026-12-12",
     "last_seen": "2026-12-12"
+  },
+  "v2ex:1264338": {
+    "analyzed_at": "2026-12-13",
+    "first_seen": "2026-12-13",
+    "last_seen": "2026-12-13",
+    "summary": "独立开发者发布 Mirror Hub，用手机远程控制真机或模拟器，补齐 AI Coding 开发 App 的最后验收环节。"
+  },
+  "v2ex:1264345": {
+    "analyzed_at": "2026-12-13",
+    "first_seen": "2026-12-13",
+    "last_seen": "2026-12-13",
+    "summary": "独立开发者发帖回应社区关于“智能组织”功能的讨论，阐述自己的设计思路。"
+  },
+  "v2ex:1264346": {
+    "analyzed_at": "2026-12-13",
+    "first_seen": "2026-12-13",
+    "last_seen": "2026-12-13",
+    "summary": "独立开发者推出"
+  },
+  "v2ex:1264347": {
+    "analyzed_at": "2026-12-13",
+    "first_seen": "2026-12-13",
+    "last_seen": "2026-12-13",
+    "summary": "独立开发者分享了一款基于 decision API 制作的垃圾内容过滤器，用于自动识别并拦截垃圾信息。"
+  },
+  "v2ex:1264350": {
+    "first_seen": "2026-12-13",
+    "last_seen": "2026-12-13"
   }
 }

@@ -17,229 +17,233 @@
 
 <!-- TRENDING:START -->
 
-# 🔥 GitHub 每日 Trending · 2026-12-12
+# 🔥 GitHub 每日 Trending · 2026-12-13
 
 > 数据来源：[github.com/trending](https://github.com/trending?since=daily) · 每天 08:30（北京时间）自动推送 · 共 10 个仓库
 > 🎨 [打开精美 HTML 报告](https://onclicklistener2048.github.io/github-trending-daily/)（推荐浏览器查看）
 
 ## 🏆 今日精选（详细介绍）
 
-### 1. [CopilotKit/OpenBot](https://github.com/CopilotKit/OpenBot) — ⭐ 15,367（今日 +223）
+### 1. [mksglu/context-mode](https://github.com/mksglu/context-mode) — ⭐ 38,495（今日 +1,067）
 
-> 一个可自托管的 AI 同事工作空间，每个 Bot 拥有独立浏览器、文件与工具，兼容任意 AG-UI 智能体。
+> 把工具输出挡在上下文窗口之外的免费本地插件，支持 11 种编码代理
 
-OpenBot 是 CopilotKit（AG-UI 协议作者）开源的模块化 AI 同事工作台。它给每个 Bot 一台自己的“电脑”：浏览器、文件和工具，让 AI 真正动手完成任务，而不是只回一段文字。关键在于：每个动作在执行前先被决定、执行后被记录，敏感操作会停下来等你批准，你也可以随时接管。模型可选 OpenAI、Claude、Gemini 或任意 OpenAI 兼容端点，已有智能体可通过 AG-UI 接入。上手很简单：Mac/Windows 安装包双击即用，内置前端加 Docker 后端，无需终端；团队场景可跑 Kubernetes 或等 Business 版。
+编码代理读文件、跑命令、抓网页时，所有原始输出都会被放进上下文窗口，很快就会占满。Context Mode 是一个免费、本地运行的插件，它把这些操作放进本地沙箱执行，完整输出留在你机器上的 SQLite 索引里，只把代理真正需要的那部分返回给它。安装时选择你使用的代理（Claude Code、Codex、Gemini CLI、Copilot CLI 等 11 种），装好后就能像平时一样工作。插件零遥测，数据都在 ~/.context-mode 下按项目分库，装完即可离线使用。README 给出的基准显示，在 36 条原始输出超过 10KB 的记录上，回复体积中位数比原始输出小 99.4%。
 
-- ✨ 每个 Bot 拥有独立的浏览器、文件系统和工具，像真人同事一样操作电脑
-- ✨ 动作执行前先规划决策、执行后全程留痕记录，支持审批与人工接管
-- ✨ 模型自由选择：OpenAI、Claude、Gemini 或自托管 OpenAI 兼容端点
-- ✨ 通过 AG-UI 协议接入你已有的智能体，不同技术栈的 agent 可同处一个工作区
-- ✨ 桌面端一键安装（Apple silicon / Intel Mac、Windows x64），内置 Docker 后端，无需开发者工具
-- ✨ 支持从源码运行与 Kubernetes 部署，数据与基础设施完全自持
-- 👥 适合谁：需要让 AI 真正动手干活、又要求权限审批与审计留痕的开发者、技术团队和注重数据自主的企业。
+- ✨ 本地沙箱执行工具调用，完整输出保存在本机 SQLite 索引中，不进入上下文窗口
+- ✨ SQLite FTS5 全文检索，代理按需检索并取回所需片段，而不是整段读入
+- ✨ Code Mode：代理写一小段脚本处理数据，只有脚本打印的内容才进入上下文
+- ✨ 一次完整调试会话从 281,261 字节压缩到 3,266 字节，约 70K token 降到约 817 token
+- ✨ 压缩后恢复：44 万字节的会话记录可压缩成约 2KB 的块继续接力
+- ✨ 零遥测、数据全部留在本机，装完可离线运行，覆盖 11 种编码代理和 9 个 MCP 工具
+- 👥 适合谁：日常用 Claude Code、Codex、Gemini CLI 等代理做开发，常被长输出占满上下文的工程师
 
-`TypeScript` · Fork 1,990 · 🔗 [官网](https://open.bot)
+`JavaScript` · Fork 2,751 · 🔗 [官网](https://contextmode.ai)
 
-### 2. [twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park) — ⭐ 9,315（今日 +1,638）
+### 2. [KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon) — ⭐ 53,144（今日 +78）
 
-> 聚合并子、里番、JAV、音声、小说与游戏的跨平台成人内容客户端
+> 自主式 AI 渗透测试工具：先读源码找攻击路径，再用真实漏洞利用验证 Web 应用与 API 漏洞。
 
-HentaiPark 是一个 18+ 的第三方内容聚合客户端，自己不托管资源，把分散在多个站点的本子、里番、JAV、视频、小说、音声和游戏收进一个界面。找内容可在「发现」按分类浏览或跨站搜索，粘贴链接、番号也能直达作品；看到一半退出，下次从「继续看」接着读，新章节在「收藏 → 更新」里等；需要登录或代理的站点在「我的 → 站点 / 网络」配置。目前只有 Android 手机版经过真机打磨、适合日常使用，平板、iOS、Windows 和 Web 端仍处于原型验证阶段。
+Shannon 是 Keygraph 开源的自主 AI 渗透测试代理，用来补上“一年一次渗透测试、其余 364 天裸奔上线”的空档。它会先分析你 Web 应用及其后端 API 的源码，推断可能的攻击向量，然后借助浏览器自动化和命令行工具，对运行中的应用发起真实攻击，验证漏洞是否真的可利用。它坚持“没有可用的漏洞利用，就不写进报告”，因此报告里的每一条都带有可复现的 PoC，而不是一堆待人工核实的告警。使用上很轻：在命令行里跑 npx @keygraph/shannon@latest，交互式启动器会带你完成配置并跑完第一次渗透测试。
 
-- ✨ 跨站检索：按二次元/三次元与媒体类型筛选多站搜索，粘贴链接或番号直达作品，另可浏览本子、里番与 JAV 榜单、用图片反搜作品线索
-- ✨ 阅读与观看：吃瓜图文与视频、漫画滚动/翻页/双页阅读、视频选集倍速与续播、小说书签标注与朗读
-- ✨ 收藏与追更：分组整理收藏、保留阅读进度、查看新章节，订阅作者、频道与关键词
-- ✨ 离线与导出：下载漫画、视频、音声、小说、帖子附件和游戏资源，导入导出 CBZ，已完成图集章节导出 PDF
-- ✨ 翻译与过滤：翻译标题、章节名、简介、标签、评论、正文、文本字幕和弹幕，并按标签屏蔽不想看的内容
-- ✨ 隐私与备份：应用锁、无痕浏览、封面模糊及部分平台防截屏，备份收藏、进度、订阅与设置
-- 👥 适合谁：想在手机上集中找资源、追更和离线保存的成年用户，目前以 Android 手机为主
+- ✨ 源码分析驱动的攻击路径识别：先读代码推断攻击向量，再决定打哪里，而不是盲目扫描
+- ✨ 真实漏洞利用验证：用浏览器自动化和命令行工具对运行中的应用与 API 发起实际攻击，拿到 PoC 才算数
+- ✨ 只报告可复现漏洞：没有可用 exploit 的发现不会进最终报告，显著减少误报噪音
+- ✨ 本地命令行运行的完整开源代理：一条 npx 命令启动，交互式引导完成配置和首次渗透测试
+- ✨ CI/CD 集成：提供 GitHub Actions 等方式，可以把渗透测试挂到每次构建或发布上
+- ✨ 灵活的模型与部署选项：支持自带密钥（BYOK）、自托管，并可直接扫描 Git worktree，还能为慢速模型端点调整扫描限制、在开扫前检查 OpenAI 访问权限
+- 👥 适合谁：适合频繁迭代 Web 应用与 API 的开发团队、安全工程师和需要持续做渗透测试的 DevSecOps 团队。
 
-`TypeScript` · Fork 975
+`TypeScript` · Fork 6,314 · 🔗 [官网](https://keygraph.io/)
 
-### 3. [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) — ⭐ 18,096（今日 +1,422）
+### 3. [AlexsJones/llmfit](https://github.com/AlexsJones/llmfit) — ⭐ 40,014（今日 +193）
 
-> 开源推理引擎，把模型分散到 GPU、内存和 SSD，让普通 Mac 和 PC 也能跑大模型
+> 检测你的 CPU、GPU 与内存，用一条命令告诉你硬件能跑哪些开源大模型
 
-Magnitude 是一个开源推理引擎，目标是把原本只有高端工作站才跑得动的大模型搬到日常电脑上。它把模型按专家分层放进 GPU 显存、系统内存和 NVMe SSD，并在生成每个 token 前预测、预取马上要用到的专家，所以显存装不下整个模型也能跑。安装包覆盖 macOS、Windows、Linux，也支持纯 CLI 和 Docker 部署；装好之后一鍵接入你已经在用的 agent 就能开始。
+llmfit 是一个 Rust 写的终端工具，专门回答「我这台机器到底能跑哪个开源大模型」。它自动识别 CPU 核心、系统内存、独显与集显、VRAM 以及统一内存架构（NVIDIA CUDA、Apple Silicon、AMD ROCm、Intel OneAPI），再结合模型参数量、上下文长度和量化格式（GGUF、AWQ、GPTQ、EXL2）推算显存占用与 tok/s，按质量、速度、匹配度、上下文四个维度打分排序。默认进入交互式 TUI，也提供经典 CLI、Web 面板和 REST API。
 
-- ✨ 分层流式加载：共享层和热点专家放显存，次热专家放内存，其余放 SSD，按 token 预取上层
-- ✨ 下载模型时在你实际使用的芯片上自动编译调优 kernel，并为每个模型配好最合适的投机解码 drafter
-- ✨ 开箱即用：自动识别你的机器配置并推荐能跑的模型，不需要手写 flag 或手动调参
-- ✨ 为并发 agent 设计，支持弹性 KV 显存和共享 prefix cache
-- ✨ 一键对接 Pi、OpenCode、Hermes、Codex 等已有 agent
-- ✨ 跨硬件跨平台：Apple Silicon、NVIDIA、AMD、Intel 或纯 CPU，macOS/Linux/Windows，桌面应用、headless CLI、Docker 任选
-- 👥 适合谁：想在本地跑开源大模型的个人开发者、agent 用户，以及手上只有普通 Mac 或 PC 的人
+- ✨ 硬件自动探测：识别 CPU 核心数、系统内存、可用的独立显卡与集成显卡、VRAM 及统一内存架构（NVIDIA CUDA、Apple Silicon、AMD ROCm、Intel OneAPI）
+- ✨ 模型兼容性引擎：按参数量、上下文长度与 GGUF/AWQ/GPTQ/EXL2 量化格式推算显存占用和吞吐，从质量、速度、匹配度、上下文四个维度给每个模型打分
+- ✨ 交互式 TUI 与 Web 面板：零依赖的终端界面开箱即用，另附功能更全的 Web Dashboard，并暴露 /api/v1/system、/api/v1/models 等 JSON 接口，方便接入编排器与自动化部署流水线
+- ✨ 集群模式：指向 Kubernetes 集群（llmfit cluster init --kubernetes）、Ray dashboard 或手写的 cluster.toml，针对当前空闲 GPU 为模型家族的 vLLM 可服务变体排名，展示张量并行、流水线并行布局会占用哪些卡，并估算并发会话数
+- ✨ 实测基准与社区回传：下载并服务模型后测出真实 tok/s，结果先落地本地并替换表格里的估算值，还能直接从 TUI 以 PR 形式贡献回项目，让别人在相同硬件上直接看到实测数字
+- ✨ 多卡与运行时适配：支持多 GPU、MoE 架构、动态量化选择和速度估算，兼容 Ollama、llama.cpp、MLX、Docker Model Runner、LM Studio 等本地运行时，覆盖 macOS、Linux 与 Windows
+- 👥 适合谁：在本地跑开源模型的开发者，以及需要做模型选型和多卡、集群部署规划的工程师
 
-`Rust` · Fork 1,535 · 🔗 [官网](https://magnitude.dev)
+`Rust` · Fork 2,661
 
-### 4. [Ray-lea/Argus](https://github.com/Ray-lea/Argus) — ⭐ 15,655（今日 +1,408）
+### 4. [shiyu-coder/Kronos](https://github.com/shiyu-coder/Kronos) — ⭐ 48,910（今日 +65）
 
-> 用 Rust 与 GPUI 重写的 Windows 任务管理器，启动快、信息全，还能回看 30 天资源历史。
+> 首个开源金融K线基础模型，预训练覆盖45+全球交易所，可做K线序列预测。
 
-Argus 是面向 Windows 10/11 的现代任务管理器，直接调用系统原生接口，界面用 GPUI Kit 原生组件搭建，图表随屏幕刷新率连续流动。它针对系统任务管理器的几处不足：打开慢、切换页面和排序卡顿、性能曲线只看得到最近 60 秒、CPU 温度和磁盘健康都没有，查文件占用还得另开资源监视器。在 Argus 里，进程排序几乎没有等待感，顶部曲线同时给出最近一分钟的 CPU、内存、磁盘、网络与 GPU 负载，资源历史默认保留 30 天，可翻回任意时刻看当时哪个进程最吃资源。从 Releases 下载安装包，或到官网在线体验。
+Kronos是专门针对金融市场K线序列（OHLCV）预训练的decoder-only基础模型家族，不同于通用时间序列模型，它针对金融数据的高噪声特性做了专门设计：先用专用tokenizer把连续多维K线数据量化成分层离散token，再在这些token上预训练自回归Transformer，从而作为一个统一模型服务多种量化任务。使用上，加载Hugging Face上的tokenizer和模型后，用KronosPredictor几行代码即可完成预处理、归一化、预测与反归一化，得到未来K线预测；项目还提供微调脚本，便于适配自有任务。
 
-- ✨ 页面切换与排序 28–52 ms，冷启动约 739 ms，电脑繁忙时差距更明显
-- ✨ 默认保留 30 天资源占用历史，可回看任意时刻最忙的进程
-- ✨ 进程页顶部曲线实时展示最近一分钟 CPU、内存、磁盘、网络与 GPU 负载，随刷新率连续流动
-- ✨ 硬件读数更全：CPU 温度（需开启内核传感器）与功耗、磁盘健康与 SMART 属性
-- ✨ 内置排查工具：文件占用、端口与连接、资源泄漏提示，不必再借助资源监视器
-- ✨ 原生支持 Windows 10/11 的 x64 与 ARM64，界面提供十余种语言，并有官网在线体验
-- 👥 适合谁：适合 Windows 10/11 用户、开发者和需要排障的运维人员，尤其是嫌系统任务管理器慢、信息少的人。
+- ✨ 首个开源的金融K线（candlestick）基础模型，预训练数据来自45+全球交易所
+- ✨ 分层离散tokenizer将连续多维OHLCV K线量化成token，再由自回归Transformer建模
+- ✨ KronosPredictor封装预处理、归一化、预测和反归一化，几行代码完成预测
+- ✨ 提供Kronos-mini、small、base、large多种规格模型，参数从4.1M到499.2M，按算力需求选择
+- ✨ 模型权重托管在Hugging Face Hub，可直接from_pretrained加载
+- ✨ 提供微调脚本，可将Kronos适配到自己的量化任务
+- 👥 适合谁：量化研究者、金融时序预测开发者，以及想把K线基础模型微调到自己任务的人。
 
-`Rust` · Fork 517 · 🔗 [官网](https://argustask.com)
+`Python` · Fork 8,110
 
-### 5. [realidkroo/Mochy-Music](https://github.com/realidkroo/Mochy-Music) — ⭐ 6,708（今日 +442）
+### 5. [antoniaci/blackbird](https://github.com/antoniaci/blackbird) — ⭐ 10,597（今日 +61）
 
-> Mochy Music 是一款开源、不收集数据的现代 Android 音乐播放器，目前仍在公测。
+> 一款 OSINT 命令行工具，能用用户名和邮箱在 600 多个社交平台批量反查账号，顺带生成 AI 画像。
 
-Mochy Music 是一款面向 Android 的开源音乐播放器，主打好看的界面和不追踪用户：README 明确写着它不收集你的数据，而且搜索、播放、歌词、下载这些核心功能都不需要登录账号。只有当你想把 YouTube Music 资料库同步过来，或从 Spotify、Apple Music 等平台导入歌单时，才需要登录。安装方式很直接：从 GitHub Releases 下载对应架构的 APK 安装包，覆盖安装即可升级且保留曲库；首次打开会走一遍引导，依次设置用户名、导入数据（可跳过）、进行模糊效果检查，之后就能开始听歌。应用内还会提示新版本，另有 F-Droid 变体，不带自更新权限和 Play 服务。项目处于 beta 阶段，作者坦承会有 bug 并欢迎反馈，完整文档在 mochy.fun/wiki。
+Blackbird 是一个 Python 写的命令行 OSINT 工具，解决的问题很直接：手上只有一个用户名或邮箱，想知道这个人在哪些社交平台注册过。它集成了 WhatsMyName 社区维护的 600 多个站点清单来做反向用户名搜索，误报率低，结果质量比较可靠。用法也简单，装完依赖后一条命令就能跑，例如 python blackbird.py --username johndoe 或 --email johndoe@example.com；加上 --pdf 可以把结果导出成排版好的 PDF 或 CSV，方便整理进报告。它还内置了一个免费的 AI 分析引擎，会根据账号命中的站点，给出这个用户的行为和技术画像，而且只把站点名称发给服务端，不上传敏感数据，AI 结论也会一并写进 PDF 导出。
 
-- ✨ 无需账号即可搜索、播放、查看歌词和下载
-- ✨ 可登录同步 YouTube Music 资料库
-- ✨ 支持从 Spotify、Apple Music 等平台导入歌单
-- ✨ 开源且不收集用户数据，隐私友好
-- ✨ 提供 arm64、Universal、F-Droid 多种构建，支持应用内更新提示
-- ✨ 支持 Android 8.0 及以上，Android 7 可非官方运行
-- 👥 适合谁：适合注重隐私与界面观感、想找开源替代品的 Android 用户与音乐爱好者。
+- ✨ 用户名反查：基于 WhatsMyName 的 600+ 平台清单做账号搜索
+- ✨ 邮箱反查：用邮箱地址在社交网络上匹配注册账号
+- ✨ 免费 AI 画像：根据命中的站点分析用户的行为与技术特征，仅上传站点名
+- ✨ 一键导出 PDF/CSV，AI 分析结果也会写进 PDF 报告
+- ✨ 智能过滤，降低误报，提升结果可用性
+- ✨ 支持 --setup-ai 生成 API Key，OTinstaller 第三方安装方式
+- 👥 适合谁：适合做 OSINT 调查、安全研究、渗透测试前期信息收集的人员，以及需要核查账号归属的安全从业者。
 
-`Kotlin` · Fork 250 · 🔗 [官网](https://mochy.fun/)
+`Python` · Fork 1,580 · 🔗 [官网](https://p1ngul1n0.gitbook.io/blackbird/)
 
-### 6. [jub0t/Concat](https://github.com/jub0t/Concat) — ⭐ 26,707（今日 +379）
+### 6. [abhinavxd/libredesk](https://github.com/abhinavxd/libredesk) — ⭐ 3,868（今日 +169）
 
-> 免费开源的跨平台视频编辑器，CapCut 替代品，所有处理（含 AI）都在本地完成。
+> 单二进制自托管的开源客服台，统一处理邮件、在线聊天和 WhatsApp。
 
-Concat 是一个用 Rust 编写的免费开源视频编辑器，支持 macOS、Windows、Linux 和 Android。它想解决的是同类剪辑工具常见的限制：导出带水印、必须注册账号、订阅付费、素材要上传云端处理。Concat 把这些限制全部去掉：不加水印、不用登录、没有付费墙，字幕、语音分离、抠像等 AI 模型只需在设置里一次性下载，之后完全离线运行，视频文件始终留在本地磁盘上。日常剪辑所需的多轨剪切、关键帧、动画、特效、字幕、配音、4K 导出都内置其中，适合做短视频、教程、播客切片等。除图形界面外，还提供 MCP 服务器和 JSON-RPC API，让 AI 代理和脚本也能调用它剪视频。
+LibreDesk 是一个开源、自托管的客服系统，定位为 Intercom、Zendesk、Chatwoot 的轻量替代品。它把邮件、网站实时聊天和 WhatsApp 会话收进同一个共享收件箱，团队可以用标签、自定义状态、团队和搜索来分派与跟进。除工单处理外，它还提供可搜索的多语言帮助中心、基于知识库的 AI 助手和坐席 Copilot，以及自动化规则、宏、按坐席容量自动分配、SLA、CSAT 与报表。部署很直接：Railway 一键、Docker Compose 或下载二进制，初始化 Postgres、设置 System 用户密码后访问 9000 端口即可。
 
-- ✨ 自动生成字幕：按你说话的语言在本机识别，可设置样式并直接落到时间线
-- ✨ 语音分离：从音乐或噪声环境中提取人声，也能把伴奏、人声分别调整到各自音量
-- ✨ 语音克隆与文本转语音：使用免费的本地音色，或凭几秒录音克隆任意音色（桌面端）
-- ✨ 背景移除、绿幕抠像与蒙版：自动抠出人物和物体，每个片段可叠加多个蒙版并各自设置模式和关键帧
-- ✨ 关键帧动画与特效：位置、缩放、旋转、透明度、音量及特效参数均可打关键帧，内置曲线编辑器；提供 100+ 特效、滤镜、转场和 25 种音效
-- ✨ 面向机器的接口：内置 MCP 服务器（concat --mcp）和 JSON-RPC API，可被 AI 代理或脚本调用完成剪辑
-- 👥 适合谁：做 TikTok/Reels/Shorts、YouTube 视频、教程录屏和播客切片的创作者，以及希望用脚本或 AI 代理自动剪视频的开发者。
+- ✨ 共享收件箱统一接入邮件、网站实时聊天和通过 Meta Cloud API 连接的 WhatsApp，并可添加网站聊天组件。
+- ✨ 提供可搜索的多语言帮助中心，AI 助手能基于知识库回答在线聊天问题，必要时转接人工坐席。
+- ✨ 坐席 Copilot 可在收件箱内起草回复、总结对话和查找答案，减少切换工具。
+- ✨ 用团队、标签、自定义状态、自定义属性和 snoozing 组织会话，并支持搜索。
+- ✨ 自动化规则可打标签、分配和路由会话；宏可一步发送保存的回复并执行会话操作；支持按坐席容量自动分配。
+- ✨ 支持 SLA 响应目标与违约预警、CSAT 评分和响应时长/解决率/坐席活动分析；另有角色权限、Google/Microsoft/OIDC 单点登录、活动日志、API 和 webhooks。
+- 👥 适合谁：需要自托管客服台的中小团队、初创公司，以及重视数据控制权的运维和支持团队。
 
-`Rust` · Fork 3,311 · 🔗 [官网](https://concatapp.com)
+`Go` · Fork 440 · 🔗 [官网](https://libredesk.io)
 
-### 7. [serhii-londar/open-source-mac-os-apps](https://github.com/serhii-londar/open-source-mac-os-apps) — ⭐ 52,267（今日 +350）
+### 7. [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) — ⭐ 101,342（今日 +2,142）
 
-> 一份收录 1418 款开源 macOS 应用的精选清单，覆盖 53 个分类
+> 用 HTML/CSS/JS 写视频、再渲染成 MP4 的开源 AI 视频编辑器，专为 AI 编码代理设计。
 
-这是一个由社区维护的 macOS 开源应用索引，把 1418 款免费开源软件按 53 个分类整理好，从 AI、音频、浏览器一路到终端和窗口管理都有。每个条目都给出 GitHub 仓库链接、一句话说明和主要开发语言，方便按需检索，也方便判断技术栈。它解决的问题很直接：macOS 上究竟有哪些值得用的开源软件、去哪儿找。同时它也是一个对新手友好的贡献入口，配有 CONTRIBUTING.md 流程和 Telegram 频道，持续推送新增和热门应用，你还可以把自己发现或开发的项目提进去。
+HyperFrames 是 HeyGen 开源的 AI 视频编辑器：用 HTML、CSS、JavaScript、媒体素材和可定位动画描述画面，最终确定性渲染为 MP4，无需 React。它解决的核心问题是——视频编辑通常离不开复杂时间轴软件，AI 代理也无法直接理解工程文件；而在这里，视频就是代码，你可以让 Claude Code、Codex、Cursor 直接改写某一帧上的文字、加快剪辑节奏或更换字幕。它提供四种使用方式：浏览器里的 Studio（免安装、免费 HeyGen 账号登录）、Mac/Windows/Linux 桌面应用、通过 skills 接入你自己的编码代理，以及直接调用 hyperframes CLI。
 
-- ✨ 收录 1418 款应用、划分 53 个分类，每条包含 GitHub 链接、一句话简介和开发语言标签
-- ✨ 覆盖 AI、音频、备份、区块链、浏览器、聊天、加密货币、数据库、下载器、图形、IDE、菜单栏、笔记、播放器、安全、终端、VPN、壁纸、窗口管理等大类
-- ✨ 开发工具再细分为 Git、JSON 解析、Web 开发、iOS/macOS 等子类，编辑器细分 CSV、JSON、Markdown、TeX、文本
-- ✨ 统计主流语言分布：Swift 793、TypeScript 236、Rust 206、JavaScript 145、Objective-C 102，原生与跨平台应用兼收
-- ✨ 提供 GitHub Pages 网页版与 Telegram 频道，持续推送新上架和热门应用
-- ✨ 开放的 CONTRIBUTING.md 贡献流程，任何人都能提交自己发现或开发的开源应用
-- 👥 适合谁：刚换到 Mac、想找免费开源替代软件的开发者，以及想找项目练手、首次贡献开源的新手
+- ✨ 四种入口：浏览器 Studio、桌面应用、AI 编码代理 skills、命令行 CLI
+- ✨ 用 HTML/CSS/JS 加媒体素材和可定位动画组合画面，确定性渲染为 MP4
+- ✨ 自然语言编辑：请求加大标题、加快剪辑或换字幕时，只改对应局部而非整体重做
+- ✨ 支持自带素材剪辑，也支持复刻参考视频
+- ✨ 内置 HyperFrames agent，可在 Studio 中免写代码完成制作与修改
+- ✨ 提供组件目录（Catalog）、示例库（Showcase）和快速上手文档
+- 👥 适合谁：前端开发者、AI 编码代理用户，以及想用代码或自然语言做视频、不愿学传统剪辑软件的创作者。
 
-`JavaScript` · Fork 3,712 · 🔗 [官网](https://serhii-londar.github.io/open-source-mac-os-apps/)
+`TypeScript` · Fork 9,632 · 🔗 [官网](https://hyperframes.studio)
 
-### 8. [aquamarine5/ChaoxingSignFaker](https://github.com/aquamarine5/ChaoxingSignFaker) — ⭐ 1,775（今日 +310）
+### 8. [hindsightai/hindsight](https://github.com/hindsightai/hindsight) — ⭐ 72,330（今日 +1,198）
 
-> 一个开源的安卓应用，用于伪造学习通（超星）各类签到活动，被称为“随地大小签”。
+> Hindsight：不只记住对话、还能持续学习的 Agent 长期记忆系统，MIT 开源。
 
-ChaoxingSignFaker（随地大小签）是一个用 Kotlin 开发的 Android 应用，专门解决学习通签到形式太多、手动逐项操作麻烦的问题。装上它并登录账号后，你可以在应用内完成点击签到、位置签到、拍照签到、二维码签到、手势码与签到码签到、人脸识别签到，以及签到结束后的签退。它还支持一台设备登录并管理多个账号，从而给其他人代签；不过，签到码和手势码本身仍需要你自己拿到。项目要求 Android 8.0 及以上，不支持 iOS 与鸿蒙，采用 AGPLv3.0 许可，作者明确反对换皮、二次分发和商业化。
+Hindsight 是一个面向 Agent 的记忆系统，目标是让智能体具备长期记忆，并在此基础上不断学习，而不是仅能回放聊天历史。README 指出，它规避了 RAG 和知识图谱在长期记忆任务上的短板，并在 LongMemEval 基准上达到 SOTA；相关成绩由弗吉尼亚理工 Sanghani 人工智能与数据分析中心和《华盛顿邮报》独立复现。接入方式灵活：你可以通过 Docker 一键启动服务（数据存入本地卷，也可对接外部 PostgreSQL 或 Oracle），也可以使用 Python 内嵌模式，无需单独起服务；客户端覆盖 Python 与 NPM，还提供两行代码即可套用的 LLM Wrapper、各类框架集成、编码 Agent 技能包和 MCP Server。它支持 25+ LLM 提供商，包括本地 Ollama、LM Studio，以及直接用 ChatGPT Plus、Claude Pro、Cursor、GitHub Copilot 订阅而无需 API Key。
 
-- ✨ 在单台设备上登录多个账号，并通过扫码或链接添加账号，从而为他人签到
-- ✨ 可自定义当前位置，以完成位置签到
-- ✨ 可从图库选择照片，以完成拍照签到
-- ✨ 二维码签到：由一台现场设备扫码，理论上可为任意数量的用户完成签到
-- ✨ 自动处理带滑动验证码的签到，并支持签到之后发布的签退
-- ✨ 支持点击签到、手势签到、签到码签到、从群聊获取签到、自动获取人脸照片完成人脸识别签到，以及学习通校园定制版的签到
-- 👥 适合谁：需要频繁应对学习通各种签到形式的学生，以及想用一台安卓手机帮同学代签的人。
+- ✨ 以 retain / recall / reflect 三个核心操作组织记忆读写与反思
+- ✨ 区分多种记忆类型，并支持 observations 观察沉淀
+- ✨ 提供 mental models & pages 与 decision models，让记忆结构化为可复用认知
+- ✨ memory banks 记忆库隔离，适配多用户、多 Agent 场景
+- ✨ LongMemEval 长期记忆基准 SOTA，成绩经第三方独立复现
+- ✨ Docker 一键部署或 Python 内嵌免服务运行，25+ LLM 提供商与 MCP/编码 Agent 集成
+- 👥 适合谁：需要为 Agent 构建长期记忆与学习能力的 AI 开发者、初创团队及企业工程团队。
 
-`Kotlin` · Fork 125 · 🔗 [官网](http://cdn.aquamarine5.fun)
+`Python` · Fork 9,063 · 🔗 [官网](https://hindsight.ai/oss)
 
-### 9. [sudiptacmd/homedroid](https://github.com/sudiptacmd/homedroid) — ⭐ 3,012（今日 +293）
+### 9. [tt-a1i/archify](https://github.com/tt-a1i/archify) — ⭐ 109,338（今日 +945）
 
-> 一个 APK 把闲置安卓手机变成免 root 的家庭服务器，运行 Jellyfin、Immich、qBittorrent 等服务。
+> 把任意想法、计划或代码库变成可交互可视化图表的 AI Agent 技能
 
-Homedroid 是一个 Kotlin 写的安卓应用，让抽屉里吃灰的旧手机重新上岗：装上 APK、启动服务器、浏览器打开 Web 控制台，就得到一个 7x24 在线的家庭服务器。它解决的是「想自托管又不想让台式机常年开机」的问题——手机本身有 CPU、Wi-Fi 和存储，功耗却低得多。全程不需要 root，也不需要 Termux，应用内置了服务模块管理、更新检查和健康监控，USB 硬盘和 microSD 卡可以直接挂成 NAS 存储。
+Archify 是一个开源的 Agent Skill，可以安装在 Claude Code、Codex CLI、Cursor、OpenCode 等 AI 编程助手中使用。它解决的问题是：想法、系统架构和代码库通常只用文字说明，既不直观也不方便分享。安装后，你只要用自然语言向 AI Agent 描述需求，例如“画一个 Web 请求流程：浏览器调用 API，API 查 Redis，缓存未命中则查 PostgreSQL 并回填缓存”，Archify 就会生成可在浏览器中探索、修改和分享的交互式 HTML。你也可以让它直接阅读仓库代码，生成有源码依据的架构图；或者把一个开放性问题做成结论先行的单页问答。生成的图表支持继续对话式修改，例如添加认证、高亮某条路径、切换主题。
 
-- ✨ 应用模块化安装：在 Web 控制台或手机端一键部署 SSH、Caddy 网页托管、Jellyfin（支持硬件转码）、Immich 照片备份、qBittorrent、Home Assistant、Vaultwarden、Syncthing、aria2、Mosquitto MQTT 和 Minecraft Paper 服务器
-- ✨ Web 控制台统一管理：查看服务器健康与实时指标、浏览模块库、检查更新并批量逐个升级过期应用
-- ✨ 把 USB 硬盘和 microSD 卡挂载成家庭 NAS，用于文档、照片和备份，局域网内直接访问
-- ✨ Direct Share 浏览器到浏览器的加密直传，支持来宾设备列表和大文件批量传输
-- ✨ Homedroid Desktop 桌面伴侣：把手机变成待机时钟、MacroPads 按键面板和无线摄像头（含 Windows 虚拟摄像头）
-- ✨ 内置本地 AI 能力，以及 Tailscale 等网络方案的兼容处理，适配 Android 9 及以上、包括 32 位机型
-- 👥 适合谁：想低成本自托管文件、影音和照片备份的个人玩家，手里有闲置安卓手机的人，以及需要轻量内网 Web 应用的小团队。
+- ✨ 10 种图表类型，覆盖流程、架构、思维导图等多种表达需求
+- ✨ 单页问答（Explainer）：结论先行，每问一屏，混排表格、步骤、图表、代码和校验过的示意图
+- ✨ 架构诊断（Architecture Diagnosis）：读取仓库并给出有源码依据的架构分析与问题发现
+- ✨ Story 故事化讲解，可导出 1080p 视频
+- ✨ PR/MR 走查：对真实 Pull Request 生成可交互的讲解页面
+- ✨ 对话式迭代：用自然语言继续增删节点、高亮路径、切换明暗主题
+- 👥 适合谁：适合用 AI Agent 写代码的开发者、需要讲清系统架构的技术负责人，以及要分享 PR 变更和方案思路的工程团队
 
-`Kotlin` · Fork 253 · 🔗 [官网](https://sudiptacmd.github.io/homedroid/)
+`JavaScript` · Fork 7,545 · 🔗 [官网](https://archify.si)
 
-### 10. [spin311/epic-free-games-claim](https://github.com/spin311/epic-free-games-claim) — ⭐ 991（今日 +262）
+### 10. [langbot-app/LangBot](https://github.com/langbot-app/LangBot) — ⭐ 24,309（今日 +813）
 
-> 浏览器扩展，定时自动领取五大平台的免费游戏，无需服务器
+> 开源生产级平台，把大模型接入主流 IM，可视化编排 Agent、知识库与插件。
 
-Free Game Claimer 是一个 Chrome / Firefox 扩展，用来解决「免费游戏限时、总是忘记领」的问题：它按照你设定的周期自动检查 Epic Games Store、Steam、GOG、IndieGala 和 Prime Gaming，把你已登录账号能领的免费游戏直接加进库。使用门槛很低，不用装 Node 或 Docker，不用跑服务器：只要在同一个浏览器里登录各商店，打开弹窗勾选商店和检查频率即可，安装 30 分钟后会首次运行。它复用浏览器现有登录会话，不接触密码，没有统计和跟踪，设置只存在本地。
+LangBot 是一个开源的生产级平台，用来构建接入即时通讯的 AI 机器人。它解决的核心问题是：模型能力再强，也得落到团队每天在用的聊天工具里，而各家 IM 的接口、鉴权、限流、运维方式都不同。LangBot 用一套代码抹平这些差异，覆盖 Discord、Telegram、Slack、LINE、QQ、微信、企业微信、飞书、钉钉、KOOK，并内置知识库、插件体系与可视化工作流。部署方式包括一行安装脚本、Docker Compose、Zeabur/Railway 一键上云和官方托管云，装完打开 localhost:5300，在 Web 面板里配好模型和机器人就能跑，不需要手写 YAML。
 
-- ✨ 灵活的检查计划：浏览器启动时检查，或每 1 / 6 / 12 小时、每天指定时间检查一次，也可在弹窗里点「立即领取」马上跑一遍
-- ✨ Epic Games Store：领取每周免费游戏、100% 折扣促销，以及 Android / iOS 免费手游（iOS 仅限欧盟地区）
-- ✨ Steam：领取 free-to-keep 游戏，并可按最低好评率过滤，避免把评价太差的游戏塞进库
-- ✨ GOG 赠送游戏与 IndieGala 免费品，还会替你转每日 Wheel of Fortune，转盘赢到的 Steam key 自动激活
-- ✨ Prime Gaming：领取 offers，并自动把兑换码在 Amazon Games、Epic、GOG、Microsoft Store 或 Legacy Games 上兑换（需 Amazon Prime）
-- ✨ 列出当前与即将上线的免费游戏并按商店筛选；未能自动兑换的码会留在弹窗里供复制，同时显示各商店登录状态、解释报错，可直接从弹窗向 GitHub 提交问题反馈
-- 👥 适合谁：同时在多个平台领免费游戏、不想每天手动逐个点开的玩家
+- ✨ AI 对话与 Agent 能力：支持多轮对话、工具调用、多模态输入和流式输出，内置 RAG 知识库，并深度对接 Dify、Coze、n8n、Langflow、Deerflow 等外部编排平台。
+- ✨ 工作流（Beta）：在可视化画布上编排固定步骤，可由消息、命令、定时任务、平台事件或 webhook 触发，串起分类、模型/Agent/API 调用、数据存储与回复；用一句话描述需求，Workspace 助手即可自动生成、测试并启用。
+- ✨ 全平台 IM 覆盖：Discord、Telegram、Slack、LINE、QQ、微信、企业微信、飞书、钉钉、KOOK 共用一套代码。
+- ✨ 生产级治理能力：访问控制、速率限制、敏感词过滤、完整监控与异常处理，可直接承载企业场景。
+- ✨ 插件生态与扩展性：数百个插件、事件驱动架构、组件扩展，支持 MCP 协议，并提供插件市场。
+- ✨ Web 管理面板与多流水线：在浏览器里完成配置、管理与监控，无需编辑 YAML；不同业务场景可并行运行多条流水线。
+- 👥 适合谁：想把大模型快速落地到 IM 场景的开发者、创业团队与企业 IT/运维团队。
 
-`TypeScript` · Fork 49
+`Python` · Fork 2,538 · 🔗 [官网](https://space.langbot.app/cloud)
 
 
 ## 🚀 Show HN 今日新品
 
-[I found a dead Microsoft URL on a $3 shirt and registered it](https://news.ycombinator.com/item?id=50799160) · ⬆️ 552 · 💬 114
+[Building a peer to peer "internet"](https://news.ycombinator.com/item?id=50864434) · ⬆️ 229 · 💬 138
 
-> 开发者在3美元的T恤上发现一条失效的微软网址，并把它注册了下来。
+> Building a peer to peer "internet"
 
-[I built a retro game console for my kids](https://news.ycombinator.com/item?id=50838363) · ⬆️ 319 · 💬 80
+[Gaussian Splat of a Blue Morpho Didius](https://news.ycombinator.com/item?id=50807506) · ⬆️ 198 · 💬 33
 
-> 一位开发者在 Show HN 分享为孩子自制的复古游戏机，获 319 分、80 条评论热议。
+> Hacker News 热帖展示用高斯泼溅技术重建的 Blue Morpho Didius 蝴蝶，获 180 分、31 条评论。
+
+[No Slop UI](https://news.ycombinator.com/item?id=50865101) · ⬆️ 182 · 💬 126
+
+> Show HN 发布 No Slop UI，主打拒绝 AI 生成粗糙感的界面设计，获 182 分、126 条评论热议。
 
 
 ## 🧡 Product Hunt 今日榜
 
-[SoloRiff](https://www.producthunt.com/products/soloriff) · Product Hunt
+[SoftSync](https://www.producthunt.com/products/softsync) · Product Hunt
 
-> SoloRiff 是一款 AI 销售代理，能寻找客户、进行产品演示并促成成交。
+> SoftSync 是一款面向增长的一体化 AI 客户关系管理（CRM）工具，今天在 Product Hunt 发布。
 
-[Wenya](https://www.producthunt.com/products/wenya) · Product Hunt
+[Sitepeel](https://www.producthunt.com/products/sitepeel) · Product Hunt
 
-> Wenya 让你直接在聊天中找出所有人都合适的时间。
+> Sitepeel 发布：可复制任意网站的设计、字体、配色和素材资源。
 
-[Tabifai](https://www.producthunt.com/products/tabifai) · Product Hunt
+[CabinCRM](https://www.producthunt.com/products/cabincrm) · Product Hunt
 
-> Tabifai 发布：AI 能自动构建并修复网页爬虫，简化数据采集流程。
+> CabinCRM 是一款运行在 Mac 上的简洁 CRM 工具，采用一次付费买断制。
 
-[GPT-6.3 Astra](https://www.producthunt.com/products/openai) · Product Hunt
+[Google MedGemma 2](https://www.producthunt.com/products/google) · Product Hunt
 
-> OpenAI 发布旗舰模型 GPT-6.3 Astra，可看、可听，并能连续工作数小时。
+> 谷歌发布开源健康AI模型MedGemma 2，可在手机上直接运行。
 
-[Pocket Clear](https://www.producthunt.com/products/pocket-clear-2) · Product Hunt
+[Nimbra](https://www.producthunt.com/products/nimbra) · Product Hunt
 
-> Pocket Clear 登上 Product Hunt，主打 5 秒快速记账的极简支出追踪工具。
+> Nimbra 是一款快速的原生电子邮件客户端，支持 Mac、Windows 和 Linux。
 
 
 ## 🇨🇳 中文独立开发 · V2EX 分享创造
 
-[做了个小工具：看清照片里哪段隐藏数据让 Instagram 打上「AI info」标签，并在浏览器里清掉](https://www.v2ex.com/t/1264193) · 💬 0 回复
+[做了一个零广告免登录的法律速算与法考刷题桌面网页版，支持微信扫码和小程序云同步](https://www.v2ex.com/t/1264350) · 💬 1 回复
 
-> 做了个小工具：看清照片里哪段隐藏数据让 Instagram 打上「AI info」标签，并在浏览器里清掉
+> 做了一个零广告免登录的法律速算与法考刷题桌面网页版，支持微信扫码和小程序云同步
 
-[分享一个开源的 AutoCAD 风格 CAD 工具，支持浏览器在线使用和 AI Agent 自动化](https://www.v2ex.com/t/1264192) · 💬 0 回复
+[基于 decision API 做了一个垃圾内容过滤器](https://www.v2ex.com/t/1264347) · 💬 0 回复
 
-> 开发者分享开源 AutoCAD 风格 CAD 工具，支持浏览器在线使用与 AI Agent 自动化。
+> 独立开发者分享了一款基于 decision API 制作的垃圾内容过滤器，用于自动识别并拦截垃圾信息。
 
-[群晖 NAS 勒索：强口令+RAID+本地备份全失效之后，我把家里网络重构成微缩企业级](https://www.v2ex.com/t/1264175) · 💬 3 回复
+[独立开发了一个跑在 iPhone 上的 AI Agent，支持本地 Linux 、SSH、Skills、插件和生成式 UI](https://www.v2ex.com/t/1264346) · 💬 0 回复
 
-> 群晖 NAS 勒索：强口令+RAID+本地备份全失效之后，我把家里网络重构成微缩企业级
+> 独立开发者推出
 
-[找副业 - 副业平台大全](https://www.v2ex.com/t/1264166) · 💬 0 回复
+[对于大家提的智能组织，我是这样看的](https://www.v2ex.com/t/1264345) · 💬 0 回复
 
-> 独立开发者整理发布「找副业」副业平台大全，汇总各类副业渠道与资源。
+> 独立开发者发帖回应社区关于“智能组织”功能的讨论，阐述自己的设计思路。
 
-[一款产品反馈、路线图与客户支持工具 Featureship](https://www.v2ex.com/t/1264165) · 💬 0 回复
+[\[首发+送码\] Mirror Hub：用手机远程控真机/模拟器，补齐 AI Coding 开发 App 的最后一步验收](https://www.v2ex.com/t/1264338) · 💬 8 回复
 
-> 独立开发者推出 Featureship，一款集产品反馈、路线图与客户支持于一体的工具。
+> 独立开发者发布 Mirror Hub，用手机远程控制真机或模拟器，补齐 AI Coding 开发 App 的最后验收环节。
 
 ## 📋 完整榜单
 
@@ -247,16 +251,16 @@ Free Game Claimer 是一个 Chrome / Firefox 扩展，用来解决「免费游�
 
 | # | 仓库 | 一句话定位 | 语言 | ⭐ | 今日 |
 | --- | --- | --- | --- | --- | --- |
-| 1 | [CopilotKit/OpenBot](https://github.com/CopilotKit/OpenBot) | 一个可自托管的 AI 同事工作空间，每个 Bot 拥有独立浏览器、文件与工具，兼容任意 A… | `TypeScript` | 15,367 | +223 |
-| 2 | [twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park) | 聚合并子、里番、JAV、音声、小说与游戏的跨平台成人内容客户端 | `TypeScript` | 9,315 | +1,638 |
-| 3 | [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) | 开源推理引擎，把模型分散到 GPU、内存和 SSD，让普通 Mac 和 PC 也能跑大模型 | `Rust` | 18,096 | +1,422 |
-| 4 | [Ray-lea/Argus](https://github.com/Ray-lea/Argus) | 用 Rust 与 GPUI 重写的 Windows 任务管理器，启动快、信息全，还能回看 … | `Rust` | 15,655 | +1,408 |
-| 5 | [realidkroo/Mochy-Music](https://github.com/realidkroo/Mochy-Music) | Mochy Music 是一款开源、不收集数据的现代 Android 音乐播放器，目前仍在… | `Kotlin` | 6,708 | +442 |
-| 6 | [jub0t/Concat](https://github.com/jub0t/Concat) | 免费开源的跨平台视频编辑器，CapCut 替代品，所有处理（含 AI）都在本地完成。 | `Rust` | 26,707 | +379 |
-| 7 | [serhii-londar/open-source-mac-os-apps](https://github.com/serhii-londar/open-source-mac-os-apps) | 一份收录 1418 款开源 macOS 应用的精选清单，覆盖 53 个分类 | `JavaScript` | 52,267 | +350 |
-| 8 | [aquamarine5/ChaoxingSignFaker](https://github.com/aquamarine5/ChaoxingSignFaker) | 一个开源的安卓应用，用于伪造学习通（超星）各类签到活动，被称为“随地大小签”。 | `Kotlin` | 1,775 | +310 |
-| 9 | [sudiptacmd/homedroid](https://github.com/sudiptacmd/homedroid) | 一个 APK 把闲置安卓手机变成免 root 的家庭服务器，运行 Jellyfin、Imm… | `Kotlin` | 3,012 | +293 |
-| 10 | [spin311/epic-free-games-claim](https://github.com/spin311/epic-free-games-claim) | 浏览器扩展，定时自动领取五大平台的免费游戏，无需服务器 | `TypeScript` | 991 | +262 |
+| 1 | [mksglu/context-mode](https://github.com/mksglu/context-mode) | 把工具输出挡在上下文窗口之外的免费本地插件，支持 11 种编码代理 | `JavaScript` | 38,495 | +1,067 |
+| 2 | [KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon) | 自主式 AI 渗透测试工具：先读源码找攻击路径，再用真实漏洞利用验证 Web 应用与 AP… | `TypeScript` | 53,144 | +78 |
+| 3 | [AlexsJones/llmfit](https://github.com/AlexsJones/llmfit) | 检测你的 CPU、GPU 与内存，用一条命令告诉你硬件能跑哪些开源大模型 | `Rust` | 40,014 | +193 |
+| 4 | [shiyu-coder/Kronos](https://github.com/shiyu-coder/Kronos) | 首个开源金融K线基础模型，预训练覆盖45+全球交易所，可做K线序列预测。 | `Python` | 48,910 | +65 |
+| 5 | [antoniaci/blackbird](https://github.com/antoniaci/blackbird) | 一款 OSINT 命令行工具，能用用户名和邮箱在 600 多个社交平台批量反查账号，顺带生… | `Python` | 10,597 | +61 |
+| 6 | [abhinavxd/libredesk](https://github.com/abhinavxd/libredesk) | 单二进制自托管的开源客服台，统一处理邮件、在线聊天和 WhatsApp。 | `Go` | 3,868 | +169 |
+| 7 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | 用 HTML/CSS/JS 写视频、再渲染成 MP4 的开源 AI 视频编辑器，专为 AI… | `TypeScript` | 101,342 | +2,142 |
+| 8 | [hindsightai/hindsight](https://github.com/hindsightai/hindsight) | Hindsight：不只记住对话、还能持续学习的 Agent 长期记忆系统，MIT 开源。 | `Python` | 72,330 | +1,198 |
+| 9 | [tt-a1i/archify](https://github.com/tt-a1i/archify) | 把任意想法、计划或代码库变成可交互可视化图表的 AI Agent 技能 | `JavaScript` | 109,338 | +945 |
+| 10 | [langbot-app/LangBot](https://github.com/langbot-app/LangBot) | 开源生产级平台，把大模型接入主流 IM，可视化编排 Agent、知识库与插件。 | `Python` | 24,309 | +813 |
 
 <!-- TRENDING:END -->
 
