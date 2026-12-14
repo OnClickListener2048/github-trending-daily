@@ -189,6 +189,12 @@
     "last_seen": "2026-12-12",
     "summary": "一位开发者在 Show HN 分享为孩子自制的复古游戏机，获 319 分、80 条评论热议。"
   },
+  "hn:50854572": {
+    "analyzed_at": "2026-12-14",
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "summary": "Show HN 上一款逻辑解谜游戏：用镜子和传送门引导激光，获145分、90条评论。"
+  },
   "hn:50864434": {
     "first_seen": "2026-12-13",
     "last_seen": "2026-12-13"
@@ -198,6 +204,12 @@
     "first_seen": "2026-12-13",
     "last_seen": "2026-12-13",
     "summary": "Show HN 发布 No Slop UI，主打拒绝 AI 生成粗糙感的界面设计，获 182 分、126 条评论热议。"
+  },
+  "hn:50868134": {
+    "analyzed_at": "2026-12-14",
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "summary": "开发者通过直接向传感器 I²C 总线写入数据，修复宜家被锁定的空气监测仪。"
   },
   "ph:1226465": {
     "analyzed_at": "2026-11-19",
@@ -869,6 +881,12 @@
     "last_seen": "2026-12-11",
     "summary": "Claude Explore 上线，支持发现、改编并分享人们用 Claude 创作的内容。"
   },
+  "ph:1353210": {
+    "analyzed_at": "2026-12-14",
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "summary": "Monid 推出免费社交 API，可免费抓取 TikTok、YouTube 和 Reddit 数据。"
+  },
   "ph:1353406": {
     "analyzed_at": "2026-12-10",
     "first_seen": "2026-12-10",
@@ -908,6 +926,30 @@
     "first_seen": "2026-12-13",
     "last_seen": "2026-12-13",
     "summary": "CabinCRM 是一款运行在 Mac 上的简洁 CRM 工具，采用一次付费买断制。"
+  },
+  "ph:1359227": {
+    "analyzed_at": "2026-12-14",
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "summary": "PixVerse V7：面向快速精准生产的旗舰级AI视频模型"
+  },
+  "ph:1359874": {
+    "analyzed_at": "2026-12-14",
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "summary": "Searchlight：一个能搜索 Mac 应用、文件，以及 Codex 和 Claude 对话记录的工具。"
+  },
+  "ph:1359970": {
+    "analyzed_at": "2026-12-14",
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "summary": "Workout Notes: Gym Tracker Log：便捷的健身训练记录工具，还能用语音引导你完成整套训练流程。"
+  },
+  "ph:1360081": {
+    "analyzed_at": "2026-12-14",
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "summary": "Enio 是一款能在你电脑上直接执行操作的本地 AI 智能体。"
   },
   "v2ex:1258346": {
     "analyzed_at": "2026-11-19",
@@ -1588,5 +1630,33 @@
   "v2ex:1264350": {
     "first_seen": "2026-12-13",
     "last_seen": "2026-12-13"
+  },
+  "v2ex:1264670": {
+    "analyzed_at": "2026-12-14",
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "summary": "中文独立开发者在 V2EX 分享自制的 Watchtower 轻量级替代品。"
+  },
+  "v2ex:1264671": {
+    "analyzed_at": "2026-12-14",
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "summary": "独立开发者推出面向海外的免费 AI 12 季个人色彩分析工具，支持本地实时虚拟试色，向 V 友求挑刺。"
+  },
+  "v2ex:1264676": {
+    "analyzed_at": "2026-12-14",
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "summary": "独立开发者发布蜜蜂主题番茄钟，提供 iOS、Android、macOS、Windows、Linux 五个平台原生版本。"
+  },
+  "v2ex:1264678": {
+    "analyzed_at": "2026-12-14",
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "summary": "独立开发者分享了一个免费网站，可用来预测小孩未来的长相，帖子发布在 V2EX 的分享创造节点上。"
+  },
+  "v2ex:1264683": {
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14"
   }
 }

@@ -17,233 +17,229 @@
 
 <!-- TRENDING:START -->
 
-# 🔥 GitHub 每日 Trending · 2026-12-13
+# 🔥 GitHub 每日 Trending · 2026-12-14
 
 > 数据来源：[github.com/trending](https://github.com/trending?since=daily) · 每天 08:30（北京时间）自动推送 · 共 10 个仓库
 > 🎨 [打开精美 HTML 报告](https://onclicklistener2048.github.io/github-trending-daily/)（推荐浏览器查看）
 
 ## 🏆 今日精选（详细介绍）
 
-### 1. [mksglu/context-mode](https://github.com/mksglu/context-mode) — ⭐ 38,495（今日 +1,067）
+### 1. [horizon-rust/horizon](https://github.com/horizon-rust/horizon) — ⭐ 12,404（今日 +131）
 
-> 把工具输出挡在上下文窗口之外的免费本地插件，支持 11 种编码代理
+> 用 Rust 从零重写的 Minecraft 26.3 客户端与服务器，可直接玩原版存档和联机服务器。
 
-编码代理读文件、跑命令、抓网页时，所有原始输出都会被放进上下文窗口，很快就会占满。Context Mode 是一个免费、本地运行的插件，它把这些操作放进本地沙箱执行，完整输出留在你机器上的 SQLite 索引里，只把代理真正需要的那部分返回给它。安装时选择你使用的代理（Claude Code、Codex、Gemini CLI、Copilot CLI 等 11 种），装好后就能像平时一样工作。插件零遥测，数据都在 ~/.context-mode 下按项目分库，装完即可离线使用。README 给出的基准显示，在 36 条原始输出超过 10KB 的记录上，回复体积中位数比原始输出小 99.4%。
+Horizon 是把 Minecraft: Java Edition 26.3 用 Rust 从零重写的一体化项目：既能当客户端玩原版生存、创造、硬核，也自带服务端。它解决的是 Java 版启动慢、帧率低、内存占用高的问题——官方测试中，相比装了 Sodium、Lithium、FerriteCore、ImmediatelyFast 的 Java 版，启动快 3.5 倍、FPS 高 38%。你现有的存档可以直接打开，也能连原版服务器、局域网联机，或用邀请码把世界分享给朋友，还可以自己架服。注意：它不附带任何 Minecraft 文件，需要你自备正版 Java 版 26.3 并先启动一次，支持 Windows（x64/ARM64）、macOS 12+、Linux x86-64。
 
-- ✨ 本地沙箱执行工具调用，完整输出保存在本机 SQLite 索引中，不进入上下文窗口
-- ✨ SQLite FTS5 全文检索，代理按需检索并取回所需片段，而不是整段读入
-- ✨ Code Mode：代理写一小段脚本处理数据，只有脚本打印的内容才进入上下文
-- ✨ 一次完整调试会话从 281,261 字节压缩到 3,266 字节，约 70K token 降到约 817 token
-- ✨ 压缩后恢复：44 万字节的会话记录可压缩成约 2KB 的块继续接力
-- ✨ 零遥测、数据全部留在本机，装完可离线运行，覆盖 11 种编码代理和 9 个 MCP 工具
-- 👥 适合谁：日常用 Claude Code、Codex、Gemini CLI 等代理做开发，常被长输出占满上下文的工程师
+- ✨ 原版兼容：生存、创造、硬核模式与全部维度，地形、生物、村民、红石保持一致，现有存档原样打开
+- ✨ 多人联机：可进入原版和 Horizon 服务器、局域网联机，或用邀请码邀请朋友，也支持自行托管服务器
+- ✨ 模组与光影：自带模组系统，已有缩放、小地图等模组，支持光影包，并提供把 Java 模组移植到 Rust 的模组 API
+- ✨ 性能提升：启动速度是装齐 Sodium 等优化模组的 Java 版的 3.5 倍，帧率高 38%，官方公布了多机benchmark
+- ✨ 超越原版：视距最远 1024 区块、HDR、手柄支持、画质预设与动态光源
+- ✨ 专用服务器：面向高性能、低内存占用和近乎瞬时启动设计的服务端软件，附服务器端基准测试
+- 👥 适合谁：想更流畅地玩原版 Minecraft 的玩家、服主，以及想用 Rust 写模组的开发者。
 
-`JavaScript` · Fork 2,751 · 🔗 [官网](https://contextmode.ai)
+`Rust` · Fork 2,437 · 🔗 [官网](https://playhorizon.dev)
 
-### 2. [KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon) — ⭐ 53,144（今日 +78）
+### 2. [openai/skills](https://github.com/openai/skills) — ⭐ 29,695（今日 +99）
 
-> 自主式 AI 渗透测试工具：先读源码找攻击路径，再用真实漏洞利用验证 Web 应用与 API 漏洞。
+> Codex 官方 Agent Skills 目录仓库，现已废弃并迁移至 OpenAI Plugins 仓库
 
-Shannon 是 Keygraph 开源的自主 AI 渗透测试代理，用来补上“一年一次渗透测试、其余 364 天裸奔上线”的空档。它会先分析你 Web 应用及其后端 API 的源码，推断可能的攻击向量，然后借助浏览器自动化和命令行工具，对运行中的应用发起真实攻击，验证漏洞是否真的可利用。它坚持“没有可用的漏洞利用，就不写进报告”，因此报告里的每一条都带有可复现的 PoC，而不是一堆待人工核实的告警。使用上很轻：在命令行里跑 npx @keygraph/shannon@latest，交互式启动器会带你完成配置并跑完第一次渗透测试。
+这是 Codex 官方的 Agent Skills 目录仓库，用于整理和分发可复用的技能包。所谓技能，就是文件夹形式的指令、脚本和资源；AI agent 可以发现这些技能，并用它们完成特定任务，从而实现“写一次、到处可用”。仓库按 .system（自动安装）、.curated（精选）和 .experimental（实验）三类组织技能，并借助 Codex 内置的 $skill-installer，按名称、文件夹或 GitHub 目录 URL 安装技能，重启 Codex 后生效。需要注意，该仓库已被标记为 deprecated，官方已把当前示例和技能提交指引移到了 OpenAI Plugins 仓库及 Build plugins 指南。
 
-- ✨ 源码分析驱动的攻击路径识别：先读代码推断攻击向量，再决定打哪里，而不是盲目扫描
-- ✨ 真实漏洞利用验证：用浏览器自动化和命令行工具对运行中的应用与 API 发起实际攻击，拿到 PoC 才算数
-- ✨ 只报告可复现漏洞：没有可用 exploit 的发现不会进最终报告，显著减少误报噪音
-- ✨ 本地命令行运行的完整开源代理：一条 npx 命令启动，交互式引导完成配置和首次渗透测试
-- ✨ CI/CD 集成：提供 GitHub Actions 等方式，可以把渗透测试挂到每次构建或发布上
-- ✨ 灵活的模型与部署选项：支持自带密钥（BYOK）、自托管，并可直接扫描 Git worktree，还能为慢速模型端点调整扫描限制、在开扫前检查 OpenAI 访问权限
-- 👥 适合谁：适合频繁迭代 Web 应用与 API 的开发团队、安全工程师和需要持续做渗透测试的 DevSecOps 团队。
+- ✨ 技能分为 .system、.curated、.experimental 三类目录，分级管理，便于使用与分发
+- ✨ .system 目录下的技能会在最新版 Codex 中自动安装，无需手动操作
+- ✨ 在 Codex 内通过 $skill-installer 按技能名安装精选技能，默认从 skills/.curated 读取
+- ✨ 实验性技能可以指定文件夹名安装，也可以直接提供 GitHub 目录 URL 安装
+- ✨ 技能采用“一个技能对应一个文件夹”的打包形式，包含指令、脚本与资源，可跨项目复用
+- ✨ 每个技能目录自带 LICENSE.txt，可单独查看该技能自身的许可条款
+- 👥 适合谁：原本面向使用 Codex 的团队和个人；现已废弃，建议改用 OpenAI Plugins 仓库
 
-`TypeScript` · Fork 6,314 · 🔗 [官网](https://keygraph.io/)
+`Python` · Fork 2,154
 
-### 3. [AlexsJones/llmfit](https://github.com/AlexsJones/llmfit) — ⭐ 40,014（今日 +193）
+### 3. [Alishahryar1/free-claude-code](https://github.com/Alishahryar1/free-claude-code) — ⭐ 79,707（今日 +500）
 
-> 检测你的 CPU、GPU 与内存，用一条命令告诉你硬件能跑哪些开源大模型
+> 本地代理把 12 种编码 agent 接到 61 家模型供应商，每月可用 13 亿+ 免费 token
 
-llmfit 是一个 Rust 写的终端工具，专门回答「我这台机器到底能跑哪个开源大模型」。它自动识别 CPU 核心、系统内存、独显与集显、VRAM 以及统一内存架构（NVIDIA CUDA、Apple Silicon、AMD ROCm、Intel OneAPI），再结合模型参数量、上下文长度和量化格式（GGUF、AWQ、GPTQ、EXL2）推算显存占用与 tok/s，按质量、速度、匹配度、上下文四个维度打分排序。默认进入交互式 TUI，也提供经典 CLI、Web 面板和 REST API。
+Free Claude Code（FCC）是一个独立开源项目：它在本地启动一个代理，把 Claude Code、Codex、Pi、OpenCode、Cline、Aider 等 12 种编码 agent，连接到包括免费、付费、订阅和本地模型在内的 61 家供应商，官方称每月可用 13 亿以上免费 token。安装脚本一条命令完成，启动后在 Admin UI 里添加 API key、从下拉框选模型、点 Apply，就能继续用你熟悉的终端、IDE 或桌面客户端写代码，无需改动原有工作流。
 
-- ✨ 硬件自动探测：识别 CPU 核心数、系统内存、可用的独立显卡与集成显卡、VRAM 及统一内存架构（NVIDIA CUDA、Apple Silicon、AMD ROCm、Intel OneAPI）
-- ✨ 模型兼容性引擎：按参数量、上下文长度与 GGUF/AWQ/GPTQ/EXL2 量化格式推算显存占用和吞吐，从质量、速度、匹配度、上下文四个维度给每个模型打分
-- ✨ 交互式 TUI 与 Web 面板：零依赖的终端界面开箱即用，另附功能更全的 Web Dashboard，并暴露 /api/v1/system、/api/v1/models 等 JSON 接口，方便接入编排器与自动化部署流水线
-- ✨ 集群模式：指向 Kubernetes 集群（llmfit cluster init --kubernetes）、Ray dashboard 或手写的 cluster.toml，针对当前空闲 GPU 为模型家族的 vLLM 可服务变体排名，展示张量并行、流水线并行布局会占用哪些卡，并估算并发会话数
-- ✨ 实测基准与社区回传：下载并服务模型后测出真实 tok/s，结果先落地本地并替换表格里的估算值，还能直接从 TUI 以 PR 形式贡献回项目，让别人在相同硬件上直接看到实测数字
-- ✨ 多卡与运行时适配：支持多 GPU、MoE 架构、动态量化选择和速度估算，兼容 Ollama、llama.cpp、MLX、Docker Model Runner、LM Studio 等本地运行时，覆盖 macOS、Linux 与 Windows
-- 👥 适合谁：在本地跑开源模型的开发者，以及需要做模型选型和多卡、集群部署规划的工程师
+- ✨ 12 种 harness 与 61 家供应商可自由组合，在 Claude Code 里还能把 Fable、Opus、Sonnet、Haiku 分别路由到不同模型
+- ✨ 保留原生的流式输出、工具调用和交错思考，路由后不牺牲使用体验
+- ✨ 终端、桌面应用（Codex App、Claude Desktop、DeepSeek Desktop）、VS Code 与 JetBrains 插件、Discord 与 Telegram 手机端，以及浏览器原生 Code 会话皆可接入
+- ✨ Discord 与 Telegram 支持语音消息，可选本地 Whisper 或 NVIDIA NIM 转写
+- ✨ 借助 RTK 与 Headroom 最高降低 90% token 消耗
+- ✨ 面向供应商故障的可靠性设计：自动重试、可配置限流与并发、模型与供应商自动降级、多 API key 自动切换
+- 👥 适合谁：想低成本用编码 agent 的个人开发者，以及需要多模型冗余、手机或浏览器远程接入的团队
 
-`Rust` · Fork 2,661
+`Python` · Fork 12,383
 
-### 4. [shiyu-coder/Kronos](https://github.com/shiyu-coder/Kronos) — ⭐ 48,910（今日 +65）
+### 4. [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) — ⭐ 272,056（今日 +676）
 
-> 首个开源金融K线基础模型，预训练覆盖45+全球交易所，可做K线序列预测。
+> 自带学习闭环、能自我进化的 AI agent，可跑在云端，通过 Telegram 等随时对话。
 
-Kronos是专门针对金融市场K线序列（OHLCV）预训练的decoder-only基础模型家族，不同于通用时间序列模型，它针对金融数据的高噪声特性做了专门设计：先用专用tokenizer把连续多维K线数据量化成分层离散token，再在这些token上预训练自回归Transformer，从而作为一个统一模型服务多种量化任务。使用上，加载Hugging Face上的tokenizer和模型后，用KronosPredictor几行代码即可完成预处理、归一化、预测与反归一化，得到未来K线预测；项目还提供微调脚本，便于适配自有任务。
+Hermes Agent 是 Nous Research 打造的开源 AI agent，最大特点是有内置的「学习闭环」：完成复杂任务后自动总结出技能，使用中不断自我改进，主动提醒自己沉淀知识，还能检索自己过去的会话记录，并借助 Honcho 建立对你的长期理解。它不绑定在你的笔记本上——可以跑在 5 美元 VPS、GPU 集群或按需唤醒的 serverless 环境里，环境空闲时休眠、几乎不花钱，你则可以从 Telegram 等平台远程指挥它。模型不锁定，用 hermes model 一条命令就能在 Nous Portal、OpenRouter、OpenAI 或自建端点之间切换，无需改代码。
 
-- ✨ 首个开源的金融K线（candlestick）基础模型，预训练数据来自45+全球交易所
-- ✨ 分层离散tokenizer将连续多维OHLCV K线量化成token，再由自回归Transformer建模
-- ✨ KronosPredictor封装预处理、归一化、预测和反归一化，几行代码完成预测
-- ✨ 提供Kronos-mini、small、base、large多种规格模型，参数从4.1M到499.2M，按算力需求选择
-- ✨ 模型权重托管在Hugging Face Hub，可直接from_pretrained加载
-- ✨ 提供微调脚本，可将Kronos适配到自己的量化任务
-- 👥 适合谁：量化研究者、金融时序预测开发者，以及想把K线基础模型微调到自己任务的人。
+- ✨ 完整 TUI 终端界面：多行编辑、斜杠命令自动补全、会话历史、中断后重定向、流式工具输出
+- ✨ 单一网关接入 Telegram、Discord、Slack、WhatsApp、Signal 和 CLI，支持语音转写与跨平台会话连续
+- ✨ 闭环学习：自主创建技能并在使用中自我改进，FTS5 会话检索配 LLM 摘要实现跨会话记忆，Honcho 用户建模，兼容 agentskills.io 标准
+- ✨ 内置 cron 定时任务，用自然语言定义日报、夜间备份、每周审计，结果可推送到任意平台
+- ✨ 可派生隔离子 agent 并行处理任务，也可用 Python 脚本通过 RPC 调用工具，把多步流水线压缩成零上下文开销的一轮
+- ✨ 六种终端后端（本地、Docker、SSH、Modal、Daytona、Vercel Sandbox）外加插件后端，Daytona 与 Modal 支持空闲休眠、按需唤醒；并提供批量轨迹生成与压缩，方便训练下一代工具调用模型
+- 👥 适合谁：想让 AI agent 长期驻留云端、跨 IM 平台随时使唤，并看重记忆与自我进化能力的开发者。
 
-`Python` · Fork 8,110
+`Python` · Fork 62,555 · 🔗 [官网](https://hermesagent.com)
 
-### 5. [antoniaci/blackbird](https://github.com/antoniaci/blackbird) — ⭐ 10,597（今日 +61）
+### 5. [qbittorrent/qBittorrent](https://github.com/qbittorrent/qBittorrent) — ⭐ 42,507（今日 +40）
 
-> 一款 OSINT 命令行工具，能用用户名和邮箱在 600 多个社交平台批量反查账号，顺带生成 AI 画像。
+> 用 C++/Qt 编写的开源 BitTorrent 客户端，主打快速、稳定，支持 Unicode。
 
-Blackbird 是一个 Python 写的命令行 OSINT 工具，解决的问题很直接：手上只有一个用户名或邮箱，想知道这个人在哪些社交平台注册过。它集成了 WhatsMyName 社区维护的 600 多个站点清单来做反向用户名搜索，误报率低，结果质量比较可靠。用法也简单，装完依赖后一条命令就能跑，例如 python blackbird.py --username johndoe 或 --email johndoe@example.com；加上 --pdf 可以把结果导出成排版好的 PDF 或 CSV，方便整理进报告。它还内置了一个免费的 AI 分析引擎，会根据账号命中的站点，给出这个用户的行为和技术画像，而且只把站点名称发给服务端，不上传敏感数据，AI 结论也会一并写进 PDF 导出。
+qBittorrent 是一个用 C++ 和 Qt 编写的 BitTorrent 客户端，底层使用 Arvid Norberg 的 libtorrent（libtorrent-rasterbar）。它的目标是成为同类客户端的一个好替代：快速、稳定，完整支持 Unicode，并提供大量功能。免费开源的 DB-IP IP to Country Lite 数据库被用来解析 Peer 所在国家/地区。安装方式参见仓库的 INSTALL 文件，许可证参见 COPYING；官网、Wiki、论坛、Bug 追踪器和官方 IRC 频道都列在 README 中。
 
-- ✨ 用户名反查：基于 WhatsMyName 的 600+ 平台清单做账号搜索
-- ✨ 邮箱反查：用邮箱地址在社交网络上匹配注册账号
-- ✨ 免费 AI 画像：根据命中的站点分析用户的行为与技术特征，仅上传站点名
-- ✨ 一键导出 PDF/CSV，AI 分析结果也会写进 PDF 报告
-- ✨ 智能过滤，降低误报，提升结果可用性
-- ✨ 支持 --setup-ai 生成 API Key，OTinstaller 第三方安装方式
-- 👥 适合谁：适合做 OSINT 调查、安全研究、渗透测试前期信息收集的人员，以及需要核查账号归属的安全从业者。
+- ✨ 基于 libtorrent（libtorrent-rasterbar）内核，配合 C++/Qt 构建跨平台客户端界面
+- ✨ 强调速度与稳定性，定位为其他 BitTorrent 客户端的开源替代品
+- ✨ 完整的 Unicode 支持，中文等非拉丁字符的文件名与路径可正常处理
+- ✨ 通过 DB-IP 的 IP to Country Lite 数据库解析 Peer 的国家/地区信息
+- ✨ 自 v3.3.4 起所有源码包与二进制文件均提供 PGP 签名，可核对密钥指纹
+- ✨ 配套官网、Wiki、论坛、Bug 追踪系统与官方 IRC 频道，便于排错和反馈
+- 👥 适合谁：想要一款开源、稳定、支持中文的 BitTorrent 客户端的普通用户与进阶玩家。
 
-`Python` · Fork 1,580 · 🔗 [官网](https://p1ngul1n0.gitbook.io/blackbird/)
+`C++` · Fork 5,105 · 🔗 [官网](https://www.qbittorrent.org)
 
-### 6. [abhinavxd/libredesk](https://github.com/abhinavxd/libredesk) — ⭐ 3,868（今日 +169）
+### 6. [openai/openai-cookbook](https://github.com/openai/openai-cookbook) — ⭐ 77,971（今日 +70）
 
-> 单二进制自托管的开源客服台，统一处理邮件、在线聊天和 WhatsApp。
+> OpenAI 官方 API 示例与任务指南合集，用 Notebook 讲清常见用法。
 
-LibreDesk 是一个开源、自托管的客服系统，定位为 Intercom、Zendesk、Chatwoot 的轻量替代品。它把邮件、网站实时聊天和 WhatsApp 会话收进同一个共享收件箱，团队可以用标签、自定义状态、团队和搜索来分派与跟进。除工单处理外，它还提供可搜索的多语言帮助中心、基于知识库的 AI 助手和坐席 Copilot，以及自动化规则、宏、按坐席容量自动分配、SLA、CSAT 与报表。部署很直接：Railway 一键、Docker Compose 或下载二进制，初始化 Postgres、设置 System 用户密码后访问 9000 端口即可。
+这是 OpenAI 官方维护的示例代码与指南仓库，围绕 OpenAI API 解决各类常见任务。内容以 Jupyter Notebook 呈现，绝大多数示例使用 Python 编写，但其中的思路同样可以迁移到其他语言。使用前需要一个 OpenAI 账号和 API Key：把密钥写入环境变量 OPENAI_API_KEY，或在仓库根目录创建 .env 文件，多数 IDE（如 VS Code）会自动读取。除了阅读仓库，你也可以直接访问 cookbook.openai.com 按主题浏览，官方还整理了网上其他实用工具、指南和课程资源。
 
-- ✨ 共享收件箱统一接入邮件、网站实时聊天和通过 Meta Cloud API 连接的 WhatsApp，并可添加网站聊天组件。
-- ✨ 提供可搜索的多语言帮助中心，AI 助手能基于知识库回答在线聊天问题，必要时转接人工坐席。
-- ✨ 坐席 Copilot 可在收件箱内起草回复、总结对话和查找答案，减少切换工具。
-- ✨ 用团队、标签、自定义状态、自定义属性和 snoozing 组织会话，并支持搜索。
-- ✨ 自动化规则可打标签、分配和路由会话；宏可一步发送保存的回复并执行会话操作；支持按坐席容量自动分配。
-- ✨ 支持 SLA 响应目标与违约预警、CSAT 评分和响应时长/解决率/坐席活动分析；另有角色权限、Google/Microsoft/OIDC 单点登录、活动日志、API 和 webhooks。
-- 👥 适合谁：需要自托管客服台的中小团队、初创公司，以及重视数据控制权的运维和支持团队。
+- ✨ 覆盖 OpenAI API 常见任务的示例代码与实操指南
+- ✨ 以 Jupyter Notebook 组织，可直接运行、修改和复用
+- ✨ 示例以 Python 为主，但概念可迁移到任意语言
+- ✨ API Key 配置说明清晰，支持环境变量与 .env 文件两种方式
+- ✨ 提供 cookbook.openai.com 站点，便于按主题在线导航
+- ✨ 附带官方整理的相关工具、指南与课程资源链接
+- 👥 适合谁：适合正在接入 OpenAI API 的开发者、AI 应用工程师及需要快速上手的团队。
 
-`Go` · Fork 440 · 🔗 [官网](https://libredesk.io)
+`Jupyter Notebook` · Fork 13,175 · 🔗 [官网](https://cookbook.openai.com)
 
-### 7. [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) — ⭐ 101,342（今日 +2,142）
+### 7. [Genymobile/scrcpy](https://github.com/Genymobile/scrcpy) — ⭐ 157,548（今日 +165）
 
-> 用 HTML/CSS/JS 写视频、再渲染成 MP4 的开源 AI 视频编辑器，专为 AI 编码代理设计。
+> 把 Android 设备画面和声音投到电脑，并用键鼠直接控制的开源工具
 
-HyperFrames 是 HeyGen 开源的 AI 视频编辑器：用 HTML、CSS、JavaScript、媒体素材和可定位动画描述画面，最终确定性渲染为 MP4，无需 React。它解决的核心问题是——视频编辑通常离不开复杂时间轴软件，AI 代理也无法直接理解工程文件；而在这里，视频就是代码，你可以让 Claude Code、Codex、Cursor 直接改写某一帧上的文字、加快剪辑节奏或更换字幕。它提供四种使用方式：浏览器里的 Studio（免安装、免费 HeyGen 账号登录）、Mac/Windows/Linux 桌面应用、通过 skills 接入你自己的编码代理，以及直接调用 hyperframes CLI。
+scrcpy 是 Genymobile 开源的 Android 投屏与控制工具，通过 USB 或 TCP/IP 把手机画面、声音镜像到 Linux、Windows 或 macOS 电脑上，并允许用电脑键盘鼠标操作。它不需要 root 权限，也不用在手机上安装任何 App，启动到看到第一帧约 1 秒，延迟约 35~70ms，只显示设备屏幕本身。使用时先开启 USB 调试，再用命令行参数调整画质、码率、音频、虚拟显示或录制等，比如 scrcpy -m1024 降低分辨率来提升流畅度。
 
-- ✨ 四种入口：浏览器 Studio、桌面应用、AI 编码代理 skills、命令行 CLI
-- ✨ 用 HTML/CSS/JS 加媒体素材和可定位动画组合画面，确定性渲染为 MP4
-- ✨ 自然语言编辑：请求加大标题、加快剪辑或换字幕时，只改对应局部而非整体重做
-- ✨ 支持自带素材剪辑，也支持复刻参考视频
-- ✨ 内置 HyperFrames agent，可在 Studio 中免写代码完成制作与修改
-- ✨ 提供组件目录（Catalog）、示例库（Showcase）和快速上手文档
-- 👥 适合谁：前端开发者、AI 编码代理用户，以及想用代码或自然语言做视频、不愿学传统剪辑软件的创作者。
+- ✨ USB 或 TCP/IP 无线镜像视频与音频，支持 Android 11+ 音频转发
+- ✨ 低延迟、低开销：30~120fps，延迟约 35~70ms，启动显示首帧约 1 秒
+- ✨ 支持双向复制粘贴，可用桌面键盘鼠标或模拟物理 HID 键鼠操控设备
+- ✨ 支持录屏录制、虚拟显示器（可在新显示器里只启动某个 App）
+- ✨ 摄像头镜像（Android 12+）与 Linux 下 V4L2 网络摄像头输出
+- ✨ OTG 模式、游戏手柄支持，以及关闭设备屏幕后继续镜像
+- 👥 适合谁：需要在大屏或电脑上调试、演示、操控 Android 设备的开发者与测试人员，以及想把手机或摄像头当电脑外设用的用户
 
-`TypeScript` · Fork 9,632 · 🔗 [官网](https://hyperframes.studio)
+`C` · Fork 14,442
 
-### 8. [hindsightai/hindsight](https://github.com/hindsightai/hindsight) — ⭐ 72,330（今日 +1,198）
+### 8. [koala73/worldmonitor](https://github.com/koala73/worldmonitor) — ⭐ 94,665（今日 +852）
 
-> Hindsight：不只记住对话、还能持续学习的 Agent 长期记忆系统，MIT 开源。
+> 开源实时全球情报仪表盘，聚合地缘政治、冲突、航运、市场与国别风险。
 
-Hindsight 是一个面向 Agent 的记忆系统，目标是让智能体具备长期记忆，并在此基础上不断学习，而不是仅能回放聊天历史。README 指出，它规避了 RAG 和知识图谱在长期记忆任务上的短板，并在 LongMemEval 基准上达到 SOTA；相关成绩由弗吉尼亚理工 Sanghani 人工智能与数据分析中心和《华盛顿邮报》独立复现。接入方式灵活：你可以通过 Docker 一键启动服务（数据存入本地卷，也可对接外部 PostgreSQL 或 Oracle），也可以使用 Python 内嵌模式，无需单独起服务；客户端覆盖 Python 与 NPM，还提供两行代码即可套用的 LLM Wrapper、各类框架集成、编码 Agent 技能包和 MCP Server。它支持 25+ LLM 提供商，包括本地 Ollama、LM Studio，以及直接用 ChatGPT Plus、Claude Pro、Cursor、GitHub Copilot 订阅而无需 API Key。
+World Monitor 是一个开源的实时全球情报平台，把 AI 驱动的新闻聚合、地缘政治监控和基础设施追踪整合进同一个态势感知界面，帮你在信息过载时快速看清世界上正在发生什么。它以多种形态交付：直接打开 worldmonitor.app 网页版（另有 tech、finance、commodity、energy、happy 等主题变体），下载 Windows/macOS/Linux 桌面客户端，或在终端里跑 npx worldmonitor 看实时面板；同时也提供 REST API 与 MCP server，方便把情报数据接入自己的应用或 AI 工作流。开发者可以用 npm、pip、gem、go get 安装对应语言的 SDK，把全球事件与风险数据当成结构化数据源来用。
 
-- ✨ 以 retain / recall / reflect 三个核心操作组织记忆读写与反思
-- ✨ 区分多种记忆类型，并支持 observations 观察沉淀
-- ✨ 提供 mental models & pages 与 decision models，让记忆结构化为可复用认知
-- ✨ memory banks 记忆库隔离，适配多用户、多 Agent 场景
-- ✨ LongMemEval 长期记忆基准 SOTA，成绩经第三方独立复现
-- ✨ Docker 一键部署或 Python 内嵌免服务运行，25+ LLM 提供商与 MCP/编码 Agent 集成
-- 👥 适合谁：需要为 Agent 构建长期记忆与学习能力的 AI 开发者、初创团队及企业工程团队。
+- ✨ 实时全球情报仪表盘，统一呈现新闻、地缘政治与基础设施动态
+- ✨ AI 驱动的新闻聚合，从海量信源中提炼关键事件
+- ✨ 地缘政治与冲突监控，跟踪热点地区局势变化
+- ✨ 航运咽喉要道（chokepoints）追踪，关注全球物流关键节点
+- ✨ 金融市场与大宗商品行情监控，含 finance、commodity、energy 等主题变体
+- ✨ 国别风险评估，按国家维度查看风险状况
+- 👥 适合谁：关注地缘政治与全球市场的分析师、研究人员、交易员，以及需要把实时全球情报接入自有系统或 AI 工作流的开发者。
 
-`Python` · Fork 9,063 · 🔗 [官网](https://hindsight.ai/oss)
+`TypeScript` · Fork 15,017 · 🔗 [官网](https://www.worldmonitor.app)
 
-### 9. [tt-a1i/archify](https://github.com/tt-a1i/archify) — ⭐ 109,338（今日 +945）
+### 9. [tashfeenahmed/freellmapi](https://github.com/tashfeenahmed/freellmapi) — ⭐ 65,441（今日 +366）
 
-> 把任意想法、计划或代码库变成可交互可视化图表的 AI Agent 技能
+> 聚合 87 家免费 LLM 的额度，统一到一个 OpenAI 兼容 /v1 接口。
 
-Archify 是一个开源的 Agent Skill，可以安装在 Claude Code、Codex CLI、Cursor、OpenCode 等 AI 编程助手中使用。它解决的问题是：想法、系统架构和代码库通常只用文字说明，既不直观也不方便分享。安装后，你只要用自然语言向 AI Agent 描述需求，例如“画一个 Web 请求流程：浏览器调用 API，API 查 Redis，缓存未命中则查 PostgreSQL 并回填缓存”，Archify 就会生成可在浏览器中探索、修改和分享的交互式 HTML。你也可以让它直接阅读仓库代码，生成有源码依据的架构图；或者把一个开放性问题做成结论先行的单页问答。生成的图表支持继续对话式修改，例如添加认证、高亮某条路径、切换主题。
+FreeLLMAPI 解决的是「免费额度很多，但用起来很麻烦」的问题：各家 AI 实验室每月送几百万 token，单独看都像玩具，87 家叠加起来约等于每月 101 亿 token 的可用推理能力，但要接 87 个 SDK、盯 87 份限流规则，在 87 个地方处理失败。它把这些免费层连同你自定义的 OpenAI 兼容 chat / embedding / image / audio 端点，收拢到一个 /v1 接口后面。任何 OpenAI 客户端只要把 base URL 指向它就能用：路由器为每次请求挑当前最合适的模型，某个 provider 被限流就自动切到下一个，并按每个 key 记录用量，确保不越过任何一家免费层的上限。API key 加密存储。支持 macOS / Windows 桌面端、Docker 自托管和移动端，模型目录通过签名 feed 自动更新，无需 git pull。
 
-- ✨ 10 种图表类型，覆盖流程、架构、思维导图等多种表达需求
-- ✨ 单页问答（Explainer）：结论先行，每问一屏，混排表格、步骤、图表、代码和校验过的示意图
-- ✨ 架构诊断（Architecture Diagnosis）：读取仓库并给出有源码依据的架构分析与问题发现
-- ✨ Story 故事化讲解，可导出 1080p 视频
-- ✨ PR/MR 走查：对真实 Pull Request 生成可交互的讲解页面
-- ✨ 对话式迭代：用自然语言继续增删节点、高亮路径、切换明暗主题
-- 👥 适合谁：适合用 AI Agent 写代码的开发者、需要讲清系统架构的技术负责人，以及要分享 PR 变更和方案思路的工程团队
+- ✨ 一个 OpenAI 兼容的 /v1 端点，聚合 87 家免费提供商、736 个模型家族 / 1,313 个免费端点
+- ✨ 智能路由：按请求挑选当前最佳可用模型，而非固定绑定某一家
+- ✨ 自动故障转移：某个 provider 触发限流或失败时，自动切换到下一个
+- ✨ 按 key 追踪用量，让你始终卡在各家免费层的配额之内
+- ✨ 所有 provider 密钥加密存储
+- ✨ 除内置免费层外，还能接入任意自定义的 OpenAI 兼容 chat、embedding、image、audio 端点
+- 👥 适合谁：想低成本做实验、跑原型或个人项目的开发者，以及习惯用 OpenAI 兼容客户端和编码 agent 的人。
 
-`JavaScript` · Fork 7,545 · 🔗 [官网](https://archify.si)
+`TypeScript` · Fork 9,809 · 🔗 [官网](https://freellmapi.co)
 
-### 10. [langbot-app/LangBot](https://github.com/langbot-app/LangBot) — ⭐ 24,309（今日 +813）
+### 10. [paperclipai/paperclip](https://github.com/paperclipai/paperclip) — ⭐ 121,816（今日 +352）
 
-> 开源生产级平台，把大模型接入主流 IM，可视化编排 Agent、知识库与插件。
+> 开源 AI Agent 团队管理应用：像经营公司一样编排、授权并追踪多个智能体。
 
-LangBot 是一个开源的生产级平台，用来构建接入即时通讯的 AI 机器人。它解决的核心问题是：模型能力再强，也得落到团队每天在用的聊天工具里，而各家 IM 的接口、鉴权、限流、运维方式都不同。LangBot 用一套代码抹平这些差异，覆盖 Discord、Telegram、Slack、LINE、QQ、微信、企业微信、飞书、钉钉、KOOK，并内置知识库、插件体系与可视化工作流。部署方式包括一行安装脚本、Docker Compose、Zeabur/Railway 一键上云和官方托管云，装完打开 localhost:5300，在 Web 面板里配好模型和机器人就能跑，不需要手写 YAML。
+Paperclip 是一个 Node.js 服务端 + React 界面的开源项目，把多个 AI Agent 组织成一支可运营的团队：你定义业务目标（比如“做出第一的笔记应用做到 100 万美元 MRR”），再“雇佣”CEO、CTO、工程师、设计师、市场等角色，每个角色可使用任意模型及其 harness。它表面上像任务管理器，底层提供组织架构、预算、治理、目标对齐和 Agent 协同。你审核策略、设定预算、点击运行，然后在同一个仪表板里查看任务、技能、权限、历史与成本。
 
-- ✨ AI 对话与 Agent 能力：支持多轮对话、工具调用、多模态输入和流式输出，内置 RAG 知识库，并深度对接 Dify、Coze、n8n、Langflow、Deerflow 等外部编排平台。
-- ✨ 工作流（Beta）：在可视化画布上编排固定步骤，可由消息、命令、定时任务、平台事件或 webhook 触发，串起分类、模型/Agent/API 调用、数据存储与回复；用一句话描述需求，Workspace 助手即可自动生成、测试并启用。
-- ✨ 全平台 IM 覆盖：Discord、Telegram、Slack、LINE、QQ、微信、企业微信、飞书、钉钉、KOOK 共用一套代码。
-- ✨ 生产级治理能力：访问控制、速率限制、敏感词过滤、完整监控与异常处理，可直接承载企业场景。
-- ✨ 插件生态与扩展性：数百个插件、事件驱动架构、组件扩展，支持 MCP 协议，并提供插件市场。
-- ✨ Web 管理面板与多流水线：在浏览器里完成配置、管理与监控，无需编辑 YAML；不同业务场景可并行运行多条流水线。
-- 👥 适合谁：想把大模型快速落地到 IM 场景的开发者、创业团队与企业 IT/运维团队。
+- ✨ 目标驱动的编排：定义业务目标后自动拆解并分派给团队中的各 Agent
+- ✨ 多 Agent 阵容：可接入 OpenClaw、Claude Code、Codex、Cursor、Gemini CLI、OpenCode、Pi、Hermes、Grok Build、Kimi Code 等，支持自定义进程、HTTP 端点与外部适配器包
+- ✨ 组织架构与治理：包含角色层级、权限管理、策略审批与目标对齐
+- ✨ 预算与成本追踪：为团队与 Agent 设置预算，在仪表板中监控花费与工作进展
+- ✨ 统一的任务、技能与历史记录：一个地方查看所有 Agent 的任务状态、能力与完整执行历史
+- ✨ 按 Agent 选择模型与 harness，可混合不同供应商
+- 👥 适合谁：想用多个 AI Agent 自主运营业务的团队与个人开发者，尤其是同时协调多种编码或通用 Agent 的人。
 
-`Python` · Fork 2,538 · 🔗 [官网](https://space.langbot.app/cloud)
+`TypeScript` · Fork 20,352 · 🔗 [官网](https://paperclip.ing)
 
 
 ## 🚀 Show HN 今日新品
 
-[Building a peer to peer "internet"](https://news.ycombinator.com/item?id=50864434) · ⬆️ 229 · 💬 138
+[A logic puzzle game where you guide lasers with mirrors and portals](https://news.ycombinator.com/item?id=50854572) · ⬆️ 145 · 💬 90
 
-> Building a peer to peer "internet"
+> Show HN 上一款逻辑解谜游戏：用镜子和传送门引导激光，获145分、90条评论。
 
-[Gaussian Splat of a Blue Morpho Didius](https://news.ycombinator.com/item?id=50807506) · ⬆️ 198 · 💬 33
+[Fixing IKEA's locked air monitor by writing to its sensor's I²C bus](https://news.ycombinator.com/item?id=50868134) · ⬆️ 131 · 💬 50
 
-> Hacker News 热帖展示用高斯泼溅技术重建的 Blue Morpho Didius 蝴蝶，获 180 分、31 条评论。
-
-[No Slop UI](https://news.ycombinator.com/item?id=50865101) · ⬆️ 182 · 💬 126
-
-> Show HN 发布 No Slop UI，主打拒绝 AI 生成粗糙感的界面设计，获 182 分、126 条评论热议。
+> 开发者通过直接向传感器 I²C 总线写入数据，修复宜家被锁定的空气监测仪。
 
 
 ## 🧡 Product Hunt 今日榜
 
-[SoftSync](https://www.producthunt.com/products/softsync) · Product Hunt
+[Monid: Free Social API](https://www.producthunt.com/products/monid) · Product Hunt
 
-> SoftSync 是一款面向增长的一体化 AI 客户关系管理（CRM）工具，今天在 Product Hunt 发布。
+> Monid 推出免费社交 API，可免费抓取 TikTok、YouTube 和 Reddit 数据。
 
-[Sitepeel](https://www.producthunt.com/products/sitepeel) · Product Hunt
+[Enio](https://www.producthunt.com/products/enio) · Product Hunt
 
-> Sitepeel 发布：可复制任意网站的设计、字体、配色和素材资源。
+> Enio 是一款能在你电脑上直接执行操作的本地 AI 智能体。
 
-[CabinCRM](https://www.producthunt.com/products/cabincrm) · Product Hunt
+[Workout Notes: Gym Tracker Log](https://www.producthunt.com/products/workout-notes-gym-tracker-log) · Product Hunt
 
-> CabinCRM 是一款运行在 Mac 上的简洁 CRM 工具，采用一次付费买断制。
+> Workout Notes: Gym Tracker Log：便捷的健身训练记录工具，还能用语音引导你完成整套训练流程。
 
-[Google MedGemma 2](https://www.producthunt.com/products/google) · Product Hunt
+[Searchlight](https://www.producthunt.com/products/searchlight-3) · Product Hunt
 
-> 谷歌发布开源健康AI模型MedGemma 2，可在手机上直接运行。
+> Searchlight：一个能搜索 Mac 应用、文件，以及 Codex 和 Claude 对话记录的工具。
 
-[Nimbra](https://www.producthunt.com/products/nimbra) · Product Hunt
+[PixVerse V7](https://www.producthunt.com/products/pixverse) · Product Hunt
 
-> Nimbra 是一款快速的原生电子邮件客户端，支持 Mac、Windows 和 Linux。
+> PixVerse V7：面向快速精准生产的旗舰级AI视频模型
 
 
 ## 🇨🇳 中文独立开发 · V2EX 分享创造
 
-[做了一个零广告免登录的法律速算与法考刷题桌面网页版，支持微信扫码和小程序云同步](https://www.v2ex.com/t/1264350) · 💬 1 回复
+[独立开发了「多邻国式」声乐练习 App VocalSpark，征集 20 位朋友过 Google Play 14 天封测（送终身会员）](https://www.v2ex.com/t/1264683) · 💬 0 回复
 
-> 做了一个零广告免登录的法律速算与法考刷题桌面网页版，支持微信扫码和小程序云同步
+> 独立开发了「多邻国式」声乐练习 App VocalSpark，征集 20 位朋友过 Google Play 14 天封测…
 
-[基于 decision API 做了一个垃圾内容过滤器](https://www.v2ex.com/t/1264347) · 💬 0 回复
+[做了个免费的预测小孩长相的网站](https://www.v2ex.com/t/1264678) · 💬 0 回复
 
-> 独立开发者分享了一款基于 decision API 制作的垃圾内容过滤器，用于自动识别并拦截垃圾信息。
+> 独立开发者分享了一个免费网站，可用来预测小孩未来的长相，帖子发布在 V2EX 的分享创造节点上。
 
-[独立开发了一个跑在 iPhone 上的 AI Agent，支持本地 Linux 、SSH、Skills、插件和生成式 UI](https://www.v2ex.com/t/1264346) · 💬 0 回复
+[一个蜜蜂主题的番茄钟，iOS / Android / macOS / Windows / Linux 都有原生版](https://www.v2ex.com/t/1264676) · 💬 1 回复
 
-> 独立开发者推出
+> 独立开发者发布蜜蜂主题番茄钟，提供 iOS、Android、macOS、Windows、Linux 五个平台原生版本。
 
-[对于大家提的智能组织，我是这样看的](https://www.v2ex.com/t/1264345) · 💬 0 回复
+[做了一个面向海外的免费 AI 12 季个人色彩分析工具，本地实时虚拟试色，求 V 友挑刺](https://www.v2ex.com/t/1264671) · 💬 0 回复
 
-> 独立开发者发帖回应社区关于“智能组织”功能的讨论，阐述自己的设计思路。
+> 独立开发者推出面向海外的免费 AI 12 季个人色彩分析工具，支持本地实时虚拟试色，向 V 友求挑刺。
 
-[\[首发+送码\] Mirror Hub：用手机远程控真机/模拟器，补齐 AI Coding 开发 App 的最后一步验收](https://www.v2ex.com/t/1264338) · 💬 8 回复
+[做了个 Watchtower 的轻量级替代](https://www.v2ex.com/t/1264670) · 💬 0 回复
 
-> 独立开发者发布 Mirror Hub，用手机远程控制真机或模拟器，补齐 AI Coding 开发 App 的最后验收环节。
+> 中文独立开发者在 V2EX 分享自制的 Watchtower 轻量级替代品。
 
 ## 📋 完整榜单
 
@@ -251,16 +247,16 @@ LangBot 是一个开源的生产级平台，用来构建接入即时通讯的 AI
 
 | # | 仓库 | 一句话定位 | 语言 | ⭐ | 今日 |
 | --- | --- | --- | --- | --- | --- |
-| 1 | [mksglu/context-mode](https://github.com/mksglu/context-mode) | 把工具输出挡在上下文窗口之外的免费本地插件，支持 11 种编码代理 | `JavaScript` | 38,495 | +1,067 |
-| 2 | [KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon) | 自主式 AI 渗透测试工具：先读源码找攻击路径，再用真实漏洞利用验证 Web 应用与 AP… | `TypeScript` | 53,144 | +78 |
-| 3 | [AlexsJones/llmfit](https://github.com/AlexsJones/llmfit) | 检测你的 CPU、GPU 与内存，用一条命令告诉你硬件能跑哪些开源大模型 | `Rust` | 40,014 | +193 |
-| 4 | [shiyu-coder/Kronos](https://github.com/shiyu-coder/Kronos) | 首个开源金融K线基础模型，预训练覆盖45+全球交易所，可做K线序列预测。 | `Python` | 48,910 | +65 |
-| 5 | [antoniaci/blackbird](https://github.com/antoniaci/blackbird) | 一款 OSINT 命令行工具，能用用户名和邮箱在 600 多个社交平台批量反查账号，顺带生… | `Python` | 10,597 | +61 |
-| 6 | [abhinavxd/libredesk](https://github.com/abhinavxd/libredesk) | 单二进制自托管的开源客服台，统一处理邮件、在线聊天和 WhatsApp。 | `Go` | 3,868 | +169 |
-| 7 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | 用 HTML/CSS/JS 写视频、再渲染成 MP4 的开源 AI 视频编辑器，专为 AI… | `TypeScript` | 101,342 | +2,142 |
-| 8 | [hindsightai/hindsight](https://github.com/hindsightai/hindsight) | Hindsight：不只记住对话、还能持续学习的 Agent 长期记忆系统，MIT 开源。 | `Python` | 72,330 | +1,198 |
-| 9 | [tt-a1i/archify](https://github.com/tt-a1i/archify) | 把任意想法、计划或代码库变成可交互可视化图表的 AI Agent 技能 | `JavaScript` | 109,338 | +945 |
-| 10 | [langbot-app/LangBot](https://github.com/langbot-app/LangBot) | 开源生产级平台，把大模型接入主流 IM，可视化编排 Agent、知识库与插件。 | `Python` | 24,309 | +813 |
+| 1 | [horizon-rust/horizon](https://github.com/horizon-rust/horizon) | 用 Rust 从零重写的 Minecraft 26.3 客户端与服务器，可直接玩原版存档和… | `Rust` | 12,404 | +131 |
+| 2 | [openai/skills](https://github.com/openai/skills) | Codex 官方 Agent Skills 目录仓库，现已废弃并迁移至 OpenAI Pl… | `Python` | 29,695 | +99 |
+| 3 | [Alishahryar1/free-claude-code](https://github.com/Alishahryar1/free-claude-code) | 本地代理把 12 种编码 agent 接到 61 家模型供应商，每月可用 13 亿+ 免费… | `Python` | 79,707 | +500 |
+| 4 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 自带学习闭环、能自我进化的 AI agent，可跑在云端，通过 Telegram 等随时对… | `Python` | 272,056 | +676 |
+| 5 | [qbittorrent/qBittorrent](https://github.com/qbittorrent/qBittorrent) | 用 C++/Qt 编写的开源 BitTorrent 客户端，主打快速、稳定，支持 Unic… | `C++` | 42,507 | +40 |
+| 6 | [openai/openai-cookbook](https://github.com/openai/openai-cookbook) | OpenAI 官方 API 示例与任务指南合集，用 Notebook 讲清常见用法。 | `Jupyter Notebook` | 77,971 | +70 |
+| 7 | [Genymobile/scrcpy](https://github.com/Genymobile/scrcpy) | 把 Android 设备画面和声音投到电脑，并用键鼠直接控制的开源工具 | `C` | 157,548 | +165 |
+| 8 | [koala73/worldmonitor](https://github.com/koala73/worldmonitor) | 开源实时全球情报仪表盘，聚合地缘政治、冲突、航运、市场与国别风险。 | `TypeScript` | 94,665 | +852 |
+| 9 | [tashfeenahmed/freellmapi](https://github.com/tashfeenahmed/freellmapi) | 聚合 87 家免费 LLM 的额度，统一到一个 OpenAI 兼容 /v1 接口。 | `TypeScript` | 65,441 | +366 |
+| 10 | [paperclipai/paperclip](https://github.com/paperclipai/paperclip) | 开源 AI Agent 团队管理应用：像经营公司一样编排、授权并追踪多个智能体。 | `TypeScript` | 121,816 | +352 |
 
 <!-- TRENDING:END -->
 

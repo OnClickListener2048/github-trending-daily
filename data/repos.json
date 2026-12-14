@@ -29,7 +29,7 @@
     ],
     "first_seen": "2026-11-12",
     "intro": "Free Claude Code（FCC）是一个独立开源项目：它在本地启动一个代理，把 Claude Code、Codex、Pi、OpenCode、Cline、Aider 等 12 种编码 agent，连接到包括免费、付费、订阅和本地模型在内的 61 家供应商，官方称每月可用 13 亿以上免费 token。安装脚本一条命令完成，启动后在 Admin UI 里添加 API key、从下拉框选模型、点 Apply，就能继续用你熟悉的终端、IDE 或桌面客户端写代码，无需改动原有工作流。",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-14",
     "streak_days": 1,
     "summary": "本地代理把 12 种编码 agent 接到 61 家模型供应商，每月可用 13 亿+ 免费 token"
   },
@@ -297,6 +297,23 @@
     "last_seen": "2026-11-26",
     "streak_days": 1,
     "summary": "在 iPhone 上直接安装 SideStore 与 LiveContainer 的免费开源 iOS 应用，全程无需电脑。"
+  },
+  "Genymobile/scrcpy": {
+    "analyzed_at": "2026-12-14",
+    "audience": "需要在大屏或电脑上调试、演示、操控 Android 设备的开发者与测试人员，以及想把手机或摄像头当电脑外设用的用户",
+    "features": [
+      "USB 或 TCP/IP 无线镜像视频与音频，支持 Android 11+ 音频转发",
+      "低延迟、低开销：30~120fps，延迟约 35~70ms，启动显示首帧约 1 秒",
+      "支持双向复制粘贴，可用桌面键盘鼠标或模拟物理 HID 键鼠操控设备",
+      "支持录屏录制、虚拟显示器（可在新显示器里只启动某个 App）",
+      "摄像头镜像（Android 12+）与 Linux 下 V4L2 网络摄像头输出",
+      "OTG 模式、游戏手柄支持，以及关闭设备屏幕后继续镜像"
+    ],
+    "first_seen": "2026-12-14",
+    "intro": "scrcpy 是 Genymobile 开源的 Android 投屏与控制工具，通过 USB 或 TCP/IP 把手机画面、声音镜像到 Linux、Windows 或 macOS 电脑上，并允许用电脑键盘鼠标操作。它不需要 root 权限，也不用在手机上安装任何 App，启动到看到第一帧约 1 秒，延迟约 35~70ms，只显示设备屏幕本身。使用时先开启 USB 调试，再用命令行参数调整画质、码率、音频、虚拟显示或录制等，比如 scrcpy -m1024 降低分辨率来提升流畅度。",
+    "last_seen": "2026-12-14",
+    "streak_days": 1,
+    "summary": "把 Android 设备画面和声音投到电脑，并用键鼠直接控制的开源工具"
   },
   "GoogleChrome/modern-web-guidance-src": {
     "analyzed_at": "2026-11-12",
@@ -729,7 +746,7 @@
     ],
     "first_seen": "2026-12-10",
     "intro": "Hermes Agent 是 Nous Research 打造的开源 AI agent，最大特点是有内置的「学习闭环」：完成复杂任务后自动总结出技能，使用中不断自我改进，主动提醒自己沉淀知识，还能检索自己过去的会话记录，并借助 Honcho 建立对你的长期理解。它不绑定在你的笔记本上——可以跑在 5 美元 VPS、GPU 集群或按需唤醒的 serverless 环境里，环境空闲时休眠、几乎不花钱，你则可以从 Telegram 等平台远程指挥它。模型不锁定，用 hermes model 一条命令就能在 Nous Portal、OpenRouter、OpenAI 或自建端点之间切换，无需改代码。",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-14",
     "streak_days": 1,
     "summary": "自带学习闭环、能自我进化的 AI agent，可跑在云端，通过 Telegram 等随时对话。"
   },
@@ -2239,6 +2256,23 @@
     "streak_days": 1,
     "summary": "让 Claude、ChatGPT 等 AI 助手直接配置和自动化 Home Assistant 的 MCP 服务器"
   },
+  "horizon-rust/horizon": {
+    "analyzed_at": "2026-12-14",
+    "audience": "想更流畅地玩原版 Minecraft 的玩家、服主，以及想用 Rust 写模组的开发者。",
+    "features": [
+      "原版兼容：生存、创造、硬核模式与全部维度，地形、生物、村民、红石保持一致，现有存档原样打开",
+      "多人联机：可进入原版和 Horizon 服务器、局域网联机，或用邀请码邀请朋友，也支持自行托管服务器",
+      "模组与光影：自带模组系统，已有缩放、小地图等模组，支持光影包，并提供把 Java 模组移植到 Rust 的模组 API",
+      "性能提升：启动速度是装齐 Sodium 等优化模组的 Java 版的 3.5 倍，帧率高 38%，官方公布了多机benchmark",
+      "超越原版：视距最远 1024 区块、HDR、手柄支持、画质预设与动态光源",
+      "专用服务器：面向高性能、低内存占用和近乎瞬时启动设计的服务端软件，附服务器端基准测试"
+    ],
+    "first_seen": "2026-12-14",
+    "intro": "Horizon 是把 Minecraft: Java Edition 26.3 用 Rust 从零重写的一体化项目：既能当客户端玩原版生存、创造、硬核，也自带服务端。它解决的是 Java 版启动慢、帧率低、内存占用高的问题——官方测试中，相比装了 Sodium、Lithium、FerriteCore、ImmediatelyFast 的 Java 版，启动快 3.5 倍、FPS 高 38%。你现有的存档可以直接打开，也能连原版服务器、局域网联机，或用邀请码把世界分享给朋友，还可以自己架服。注意：它不附带任何 Minecraft 文件，需要你自备正版 Java 版 26.3 并先启动一次，支持 Windows（x64/ARM64）、macOS 12+、Linux x86-64。",
+    "last_seen": "2026-12-14",
+    "streak_days": 1,
+    "summary": "用 Rust 从零重写的 Minecraft 26.3 客户端与服务器，可直接玩原版存档和联机服务器。"
+  },
   "hyprwm/Hyprland": {
     "analyzed_at": "2026-11-03",
     "audience": "适合追求高效平铺操作、又不想牺牲桌面美观的 Linux 用户，尤其是喜欢折腾配置和插件的人。",
@@ -2427,7 +2461,7 @@
     ],
     "first_seen": "2026-12-10",
     "intro": "World Monitor 是一个开源的实时全球情报平台，把 AI 驱动的新闻聚合、地缘政治监控和基础设施追踪整合进同一个态势感知界面，帮你在信息过载时快速看清世界上正在发生什么。它以多种形态交付：直接打开 worldmonitor.app 网页版（另有 tech、finance、commodity、energy、happy 等主题变体），下载 Windows/macOS/Linux 桌面客户端，或在终端里跑 npx worldmonitor 看实时面板；同时也提供 REST API 与 MCP server，方便把情报数据接入自己的应用或 AI 工作流。开发者可以用 npm、pip、gem、go get 安装对应语言的 SDK，把全球事件与风险数据当成结构化数据源来用。",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-14",
     "streak_days": 1,
     "summary": "开源实时全球情报仪表盘，聚合地缘政治、冲突、航运、市场与国别风险。"
   },
@@ -2944,6 +2978,40 @@
     "streak_days": 1,
     "summary": "OpenAI 官方出品的代码安全扫描工具，提供 CLI 和 TypeScript SDK，能发现、验证并修复漏洞。"
   },
+  "openai/openai-cookbook": {
+    "analyzed_at": "2026-12-14",
+    "audience": "适合正在接入 OpenAI API 的开发者、AI 应用工程师及需要快速上手的团队。",
+    "features": [
+      "覆盖 OpenAI API 常见任务的示例代码与实操指南",
+      "以 Jupyter Notebook 组织，可直接运行、修改和复用",
+      "示例以 Python 为主，但概念可迁移到任意语言",
+      "API Key 配置说明清晰，支持环境变量与 .env 文件两种方式",
+      "提供 cookbook.openai.com 站点，便于按主题在线导航",
+      "附带官方整理的相关工具、指南与课程资源链接"
+    ],
+    "first_seen": "2026-12-14",
+    "intro": "这是 OpenAI 官方维护的示例代码与指南仓库，围绕 OpenAI API 解决各类常见任务。内容以 Jupyter Notebook 呈现，绝大多数示例使用 Python 编写，但其中的思路同样可以迁移到其他语言。使用前需要一个 OpenAI 账号和 API Key：把密钥写入环境变量 OPENAI_API_KEY，或在仓库根目录创建 .env 文件，多数 IDE（如 VS Code）会自动读取。除了阅读仓库，你也可以直接访问 cookbook.openai.com 按主题浏览，官方还整理了网上其他实用工具、指南和课程资源。",
+    "last_seen": "2026-12-14",
+    "streak_days": 1,
+    "summary": "OpenAI 官方 API 示例与任务指南合集，用 Notebook 讲清常见用法。"
+  },
+  "openai/skills": {
+    "analyzed_at": "2026-12-14",
+    "audience": "原本面向使用 Codex 的团队和个人；现已废弃，建议改用 OpenAI Plugins 仓库",
+    "features": [
+      "技能分为 .system、.curated、.experimental 三类目录，分级管理，便于使用与分发",
+      ".system 目录下的技能会在最新版 Codex 中自动安装，无需手动操作",
+      "在 Codex 内通过 $skill-installer 按技能名安装精选技能，默认从 skills/.curated 读取",
+      "实验性技能可以指定文件夹名安装，也可以直接提供 GitHub 目录 URL 安装",
+      "技能采用“一个技能对应一个文件夹”的打包形式，包含指令、脚本与资源，可跨项目复用",
+      "每个技能目录自带 LICENSE.txt，可单独查看该技能自身的许可条款"
+    ],
+    "first_seen": "2026-12-14",
+    "intro": "这是 Codex 官方的 Agent Skills 目录仓库，用于整理和分发可复用的技能包。所谓技能，就是文件夹形式的指令、脚本和资源；AI agent 可以发现这些技能，并用它们完成特定任务，从而实现“写一次、到处可用”。仓库按 .system（自动安装）、.curated（精选）和 .experimental（实验）三类组织技能，并借助 Codex 内置的 $skill-installer，按名称、文件夹或 GitHub 目录 URL 安装技能，重启 Codex 后生效。需要注意，该仓库已被标记为 deprecated，官方已把当前示例和技能提交指引移到了 OpenAI Plugins 仓库及 Build plugins 指南。",
+    "last_seen": "2026-12-14",
+    "streak_days": 1,
+    "summary": "Codex 官方 Agent Skills 目录仓库，现已废弃并迁移至 OpenAI Plugins 仓库"
+  },
   "opensandbox-group/OpenSandbox": {
     "analyzed_at": "2026-11-11",
     "audience": "构建 AI agent 的开发者、需要隔离执行 AI 生成代码的平台团队，以及做 agent 评测与 RL 训练的团队。",
@@ -3018,9 +3086,21 @@
     "summary": "无需训练即可改造本地大模型，去掉拒答、减少废话和谄媚。"
   },
   "paperclipai/paperclip": {
+    "analyzed_at": "2026-12-14",
+    "audience": "想用多个 AI Agent 自主运营业务的团队与个人开发者，尤其是同时协调多种编码或通用 Agent 的人。",
+    "features": [
+      "目标驱动的编排：定义业务目标后自动拆解并分派给团队中的各 Agent",
+      "多 Agent 阵容：可接入 OpenClaw、Claude Code、Codex、Cursor、Gemini CLI、OpenCode、Pi、Hermes、Grok Build、Kimi Code 等，支持自定义进程、HTTP 端点与外部适配器包",
+      "组织架构与治理：包含角色层级、权限管理、策略审批与目标对齐",
+      "预算与成本追踪：为团队与 Agent 设置预算，在仪表板中监控花费与工作进展",
+      "统一的任务、技能与历史记录：一个地方查看所有 Agent 的任务状态、能力与完整执行历史",
+      "按 Agent 选择模型与 harness，可混合不同供应商"
+    ],
     "first_seen": "2026-11-02",
-    "last_seen": "2026-11-03",
-    "streak_days": 2
+    "intro": "Paperclip 是一个 Node.js 服务端 + React 界面的开源项目，把多个 AI Agent 组织成一支可运营的团队：你定义业务目标（比如“做出第一的笔记应用做到 100 万美元 MRR”），再“雇佣”CEO、CTO、工程师、设计师、市场等角色，每个角色可使用任意模型及其 harness。它表面上像任务管理器，底层提供组织架构、预算、治理、目标对齐和 Agent 协同。你审核策略、设定预算、点击运行，然后在同一个仪表板里查看任务、技能、权限、历史与成本。",
+    "last_seen": "2026-12-14",
+    "streak_days": 1,
+    "summary": "开源 AI Agent 团队管理应用：像经营公司一样编排、授权并追踪多个智能体。"
   },
   "pbakaus/impeccable": {
     "analyzed_at": "2026-11-18",
@@ -3133,6 +3213,23 @@
     "last_seen": "2026-11-19",
     "streak_days": 1,
     "summary": "一份精选的 MCP 服务器目录，帮你快速找到能接进 AI 的工具"
+  },
+  "qbittorrent/qBittorrent": {
+    "analyzed_at": "2026-12-14",
+    "audience": "想要一款开源、稳定、支持中文的 BitTorrent 客户端的普通用户与进阶玩家。",
+    "features": [
+      "基于 libtorrent（libtorrent-rasterbar）内核，配合 C++/Qt 构建跨平台客户端界面",
+      "强调速度与稳定性，定位为其他 BitTorrent 客户端的开源替代品",
+      "完整的 Unicode 支持，中文等非拉丁字符的文件名与路径可正常处理",
+      "通过 DB-IP 的 IP to Country Lite 数据库解析 Peer 的国家/地区信息",
+      "自 v3.3.4 起所有源码包与二进制文件均提供 PGP 签名，可核对密钥指纹",
+      "配套官网、Wiki、论坛、Bug 追踪系统与官方 IRC 频道，便于排错和反馈"
+    ],
+    "first_seen": "2026-12-14",
+    "intro": "qBittorrent 是一个用 C++ 和 Qt 编写的 BitTorrent 客户端，底层使用 Arvid Norberg 的 libtorrent（libtorrent-rasterbar）。它的目标是成为同类客户端的一个好替代：快速、稳定，完整支持 Unicode，并提供大量功能。免费开源的 DB-IP IP to Country Lite 数据库被用来解析 Peer 所在国家/地区。安装方式参见仓库的 INSTALL 文件，许可证参见 COPYING；官网、Wiki、论坛、Bug 追踪器和官方 IRC 频道都列在 README 中。",
+    "last_seen": "2026-12-14",
+    "streak_days": 1,
+    "summary": "用 C++/Qt 编写的开源 BitTorrent 客户端，主打快速、稳定，支持 Unicode。"
   },
   "qqxpee/antigravity2-cn": {
     "analyzed_at": "2026-11-25",
@@ -3650,7 +3747,7 @@
     ],
     "first_seen": "2026-11-16",
     "intro": "FreeLLMAPI 解决的是「免费额度很多，但用起来很麻烦」的问题：各家 AI 实验室每月送几百万 token，单独看都像玩具，87 家叠加起来约等于每月 101 亿 token 的可用推理能力，但要接 87 个 SDK、盯 87 份限流规则，在 87 个地方处理失败。它把这些免费层连同你自定义的 OpenAI 兼容 chat / embedding / image / audio 端点，收拢到一个 /v1 接口后面。任何 OpenAI 客户端只要把 base URL 指向它就能用：路由器为每次请求挑当前最合适的模型，某个 provider 被限流就自动切到下一个，并按每个 key 记录用量，确保不越过任何一家免费层的上限。API key 加密存储。支持 macOS / Windows 桌面端、Docker 自托管和移动端，模型目录通过签名 feed 自动更新，无需 git pull。",
-    "last_seen": "2026-11-16",
+    "last_seen": "2026-12-14",
     "streak_days": 1,
     "summary": "聚合 87 家免费 LLM 的额度，统一到一个 OpenAI 兼容 /v1 接口。"
   },
