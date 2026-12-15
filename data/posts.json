@@ -186,7 +186,7 @@
   "hn:50838363": {
     "analyzed_at": "2026-12-12",
     "first_seen": "2026-12-12",
-    "last_seen": "2026-12-12",
+    "last_seen": "2026-12-16",
     "summary": "一位开发者在 Show HN 分享为孩子自制的复古游戏机，获 319 分、80 条评论热议。"
   },
   "hn:50854572": {
@@ -210,6 +210,12 @@
     "first_seen": "2026-12-14",
     "last_seen": "2026-12-14",
     "summary": "开发者通过直接向传感器 I²C 总线写入数据，修复宜家被锁定的空气监测仪。"
+  },
+  "hn:50893397": {
+    "analyzed_at": "2026-12-16",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "summary": "Grad：面向开发者的开源后训练技术栈，Hacker News 热度 218 分。"
   },
   "ph:1226465": {
     "analyzed_at": "2026-11-19",
@@ -799,6 +805,12 @@
     "last_seen": "2026-12-07",
     "summary": "Virtual Audio Cable 今日在 Product Hunt 发布，支持在 Windows 应用间录制、路由和混合音频。"
   },
+  "ph:1346349": {
+    "analyzed_at": "2026-12-16",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "summary": "MailCheap 今天上线 Product Hunt，宣称运营新闻通讯比 beehiiv 便宜 83%。"
+  },
   "ph:1346519": {
     "analyzed_at": "2026-12-07",
     "first_seen": "2026-12-07",
@@ -816,6 +828,12 @@
     "first_seen": "2026-12-07",
     "last_seen": "2026-12-07",
     "summary": "HippO 让你在手机上随时调用工作站的 AI 编程代理。"
+  },
+  "ph:1347983": {
+    "analyzed_at": "2026-12-16",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "summary": "Unite MCP：在 Claude 中创作广告创意并预先测试效果。"
   },
   "ph:1348003": {
     "analyzed_at": "2026-12-10",
@@ -840,6 +858,12 @@
     "first_seen": "2026-12-08",
     "last_seen": "2026-12-08",
     "summary": "Magic Patterns 在 Product Hunt 发布 MagicOS，定位为 Claude Design 的替代方案。"
+  },
+  "ph:1349468": {
+    "analyzed_at": "2026-12-16",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "summary": "Karpo Land 今日上线 Product Hunt，是让 AI 智能体聊天、交易、构建和游玩的神奇乐园。"
   },
   "ph:1349955": {
     "analyzed_at": "2026-12-09",
@@ -950,6 +974,18 @@
     "first_seen": "2026-12-14",
     "last_seen": "2026-12-14",
     "summary": "Enio 是一款能在你电脑上直接执行操作的本地 AI 智能体。"
+  },
+  "ph:1361644": {
+    "analyzed_at": "2026-12-16",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "summary": "Krisp 推出 Voice Isolation API，为语音 AI 智能体提供人声隔离能力。"
+  },
+  "ph:1362075": {
+    "analyzed_at": "2026-12-16",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "summary": "Product Hunt 今日新品 Claude Widgets：可用对话让 Claude 为手机生成自定义主屏小组件。"
   },
   "v2ex:1258346": {
     "analyzed_at": "2026-11-19",
@@ -1658,5 +1694,35 @@
   "v2ex:1264683": {
     "first_seen": "2026-12-14",
     "last_seen": "2026-12-14"
+  },
+  "v2ex:1265022": {
+    "analyzed_at": "2026-12-16",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "summary": "独立开发者发布小工具 Head Bop，可让头像随音乐节奏点头。"
+  },
+  "v2ex:1265023": {
+    "analyzed_at": "2026-12-16",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "summary": "Retty 是一款同时支持 rex 和 herdr-core 的开源终端工具。"
+  },
+  "v2ex:1265026": {
+    "analyzed_at": "2026-12-16",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "summary": "V2EX 开发者分享用 WebGL 3D 打造的印度集市骑摩托网页游戏，玩起来挺上头。"
+  },
+  "v2ex:1265031": {
+    "analyzed_at": "2026-12-16",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "summary": "借助 Scripting 为 iPhone 做了一个家庭网络诊断工具，无需打开终端也能检查设备状态。"
+  },
+  "v2ex:1265033": {
+    "analyzed_at": "2026-12-16",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "summary": "V2EX 独立开发者分享了一款简单的搜索引擎收录查询工具，询问大家是否有需要。"
   }
 }

@@ -80,7 +80,7 @@
     ],
     "first_seen": "2026-12-11",
     "intro": "ARTEX 是一个自托管的 LLM 驱动渗透测试平台，它不只是给扫描器套一层聊天界面：规划器把目标拆成意图，worker 用真实工具执行，结果回写到资产图与探索图两张关联图谱中。所有发现都绑定抓取到的请求与响应作为证据，自主行动则受范围规则、审批门和预算约束。用 Docker Compose 三条命令即可启动，接入自己的 Anthropic/OpenAI 兼容端点或本地 Ollama。",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-16",
     "streak_days": 1,
     "summary": "自托管、模型无关的自主渗透测试平台，每个发现都带可验证证据。"
   },
@@ -97,7 +97,7 @@
     ],
     "first_seen": "2026-12-05",
     "intro": "Decepticon 是一个开源的自主红队 Agent：它把攻击性安全作业从“跑个 nmap 再写份报告”推进到可持续编排的自动化流程。它要解决的核心问题是，红队工具链太零散、环境搭建太重、上下文中断后无法继续。安装只需执行一条 curl 脚本（Windows 用 PowerShell 或 WSL2），随后用 decepticon onboard 向导选好模型供应商、填入 API Key 与模型配置，就能进入终端 CLI 开始作业。默认启动会拉起核心管理平面，专家级工作负载（BloodHound CE、Sliver C2、REA/Ghidra 等）由编排器按需调起。CLI 里用 / 浏览命令、Tab 补全，支持 Red 与 Blue 模式切换、Plan 模式、会话保存与恢复；不想自建也可以用官方云端版。",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-16",
     "streak_days": 1,
     "summary": "面向红队的自主 AI 攻击代理，用一条命令拉起 Docker 全套环境，在终端 CLI 直接开打。"
   },
@@ -204,7 +204,7 @@
     ],
     "first_seen": "2026-11-10",
     "intro": "Ponytail 是一个给 AI 编程 Agent 使用的技能包（skill），相当于把团队里那位扎马尾、话不多、五十行变一行的老工程师装进你的 Agent。它要解决的是 AI 编码助手常见的过度工程：为了一个日期选择器手搓 335 行日历，或者随手引入新依赖。Ponytail 让 Agent 先看仓库里已有什么、平台已自带什么，只写任务真正需要的那部分。它的原则不是“最少 token”，而是绝不砍掉校验、错误处理、安全与可访问性——代码小是因为必要，不是因为高尔夫式删减。README 给出的对照基准显示：代码量 -53%、耗时 -41%、成本 -26%、token -45%，同时 98% 的风险逻辑带测试（不用时为 68%），还附有 20 个 Agent 的兼容说明。",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-16",
     "streak_days": 1,
     "summary": "给 AI 编程助手加上“最懒资深开发”的思维，让它少写代码但不少写安全。"
   },
@@ -1618,9 +1618,26 @@
     ],
     "first_seen": "2026-11-18",
     "intro": "这是 Cursor 官方维护的插件集合，每个插件都是仓库根目录下的独立文件夹，并带有自己的 .cursor-plugin/plugin.json 清单，可以单独安装和使用。它解决的核心问题是：AI 编程助手通常只了解本地代码，却无法访问 PR 评审、云任务编排、Google Workspace、Salesforce 等真实工作流，而 Cursor 把这些能力封装成了可复用的插件。使用方式很直接：在插件目录中找到需要的能力并启用它，再通过 agent 技能、命令或 CLI 在对话里调用。目前已覆盖教学、代码审查、并行云端 agent 编排、SDK 开发，以及一大批第三方 SaaS 集成。",
-    "last_seen": "2026-12-04",
+    "last_seen": "2026-12-16",
     "streak_days": 1,
     "summary": "Cursor 官方插件仓库，把开发工作流和 SaaS 工具接入 AI 编辑器"
+  },
+  "danieldaeschle/rusty-teams": {
+    "analyzed_at": "2026-12-16",
+    "audience": "适合想摆脱浏览器标签页和 Electron 卡顿、同时重度使用 Teams 工作的开发者与团队。",
+    "features": [
+      "聊天与频道：置顶顺序、聊天文件夹、隐藏团队、频道帖子卡片与行内回复、已读回执、输入状态、在线状态和活动流，支持离线全文搜索与 Ctrl+K 快速切换",
+      "消息与输入框：发送、编辑、删除、表情回应、引用回复、转发、@提及，支持图片文件、链接预览、GIF、贴纸和 Adaptive Cards，带 Markdown 快捷输入、emoji 选择器与定时发送，草稿重启后保留",
+      "通话与会议：一对一和群组通话、来电弹窗、未接来电提醒、从聊天加入会议（等候室、参会者列表、发言指示）、视频、屏幕共享、背景模糊、实时字幕，以及主持人管控和小窗模式",
+      "日历：内置 Outlook 日历，可选合并多个 Google Calendar 账户，并指定新会议写入哪个日历",
+      "MCP 智能体：可选的本地 MCP 服务器，允许智能体读取指定聊天并给出回复或回应建议，但由你决定是否发送；支持一键接入 Claude Code、Codex CLI、Copilot CLI、VS Code 和 Cursor，也能把消息交给编码智能体命令行处理",
+      "应用体验：Windows 自动后台更新、Linux 可选更新、多租户访客组织切换并显示未读数、单实例运行与托盘图标，以及各平台键盘快捷键"
+    ],
+    "first_seen": "2026-12-16",
+    "intro": "Rusty Teams 是一个开源的原生 Microsoft Teams 客户端。它不使用 Electron 外壳，直接登录单位账号就能使用，无需注册或额外配置；它对接与 Teams 网页版相同的 API，因此公司租户可以直接使用。启动时先读取本地缓存，再通过实时连接同步消息。密码不会交给应用：会话留在登录用的浏览器中，Google Calendar 的令牌存入系统密钥链。它提供桌面端应有的日常体验：聊天与频道、消息编辑与定时发送、音视频会议、日历、托盘图标和自动更新。需要注意，它属于非官方项目，API 变化可能影响使用。",
+    "last_seen": "2026-12-16",
+    "streak_days": 1,
+    "summary": "用 Rust 编写的原生 Microsoft Teams 聊天客户端，支持 Windows、Linux 和 macOS，登录即可使用。"
   },
   "datazip-inc/olake-go": {
     "analyzed_at": "2026-11-22",
@@ -1652,7 +1669,7 @@
     ],
     "first_seen": "2026-11-10",
     "intro": "VoiceStudio 是一个完全运行在本地设备上的 AI 语音工作台，定位是 ElevenLabs 的开源替代方案。它把语音克隆、音色设计、视频配音、听写、转写和有声书旁白整合到一个应用里：音频素材不必上传云端，也不按字符计费，隐私和成本都掌握在自己手里。它支持 646 种语言，能在笔记本、台式机、服务器、手机和平板上运行，既有可直接下载的安装包，也能从源码自行构建；此外还提供 Pro 版和云端版。",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-16",
     "streak_days": 1,
     "summary": "完全本地运行的 ElevenLabs 开源替代品，可克隆音色、设计声音、配音和转写，覆盖 646 种语言"
   },
@@ -2631,7 +2648,7 @@
     ],
     "first_seen": "2026-11-02",
     "intro": "这是 Matt Pocock 每天实际使用的一套 agent skills，目标是用它们做真正的工程开发，而不是让 AI 随意生成代码（俗称 vibe coding）。README 明确指出 GSD、BMAD、Spec-Kit 这类方案虽然想帮忙，但通过接管流程夺走了开发者的控制权，出了问题也难以排查；这些技能则反过来追求小而可改、可自由组合，并且不绑定任何模型。安装上支持 Claude Code、Codex、GitHub Copilot、Gemini CLI，也能通过 npx skills 装到 cursor、opencode、devin、windsurf、amp 等代理里；插件方式会自动更新，也可以复制成可编辑文件手动维护。装完在每个仓库跑一次 /setup-matt-pocock-skills，告诉它你用哪个 issue tracker、triage 打什么标签、文档存哪里，就能开工。",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-16",
     "streak_days": 1,
     "summary": "从 Matt Pocock 日常使用的 .agents 目录整理的、小巧可组合的 AI 编码代理技能集"
   },
@@ -2957,7 +2974,7 @@
     ],
     "first_seen": "2026-11-18",
     "intro": "Superpowers 是一套构建在可组合技能之上的软件开发方法论，安装后会自动作用于你的编码代理。它不会立刻写代码，而是先退后一步问你真正想解决什么问题，把需求梳理成规格，并分块展示给你确认。设计通过后，它会生成一份实施计划，细到没有项目背景、不重视测试的初级工程师也能照着执行，并强调真正的红绿 TDD、YAGNI 和 DRY。你确认开始后，它进入子代理驱动开发流程：逐项推进任务，检查并评审每个子代理的产出，常常能自主按计划工作数小时而不偏离。技能会自动触发，你不需要额外操作。",
-    "last_seen": "2026-12-04",
+    "last_seen": "2026-12-16",
     "streak_days": 1,
     "summary": "为编码代理准备的一套完整软件开发方法论，让 AI 先问清需求再动手写代码"
   },
@@ -2994,6 +3011,23 @@
     "last_seen": "2026-12-14",
     "streak_days": 1,
     "summary": "OpenAI 官方 API 示例与任务指南合集，用 Notebook 讲清常见用法。"
+  },
+  "openai/plugins": {
+    "analyzed_at": "2026-12-16",
+    "audience": "想开发 Codex 插件，或需要把设计、协作和多端开发流程接入 Codex 的开发者。",
+    "features": [
+      "提供统一的插件目录规范：每个插件包含 plugin.json 清单，可按需加入 skills、agents、commands、hooks、MCP 等文件。",
+      "内置默认 marketplace 配置，并说明 API key 登录用户使用的独立 marketplace 路径。",
+      "Figma 示例覆盖 use_figma、Code to Canvas、Code Connect 与设计系统规则。",
+      "Notion 示例覆盖规划、研究、会议与知识沉淀等知识工作流。",
+      "多端开发示例包括 iOS SwiftUI、macOS SwiftUI/AppKit、Web 部署/UI/支付/数据库，以及 Expo/React Native 的 SDK 升级与 EAS 流程。",
+      "更多插件组合包括 Netlify、Remotion、Google Slides 等基于 skill 和 MCP 的示例包。"
+    ],
+    "first_seen": "2026-12-16",
+    "intro": "这是 OpenAI 维护的 Codex 插件示例集合，每个插件放在 plugins/<name>/ 下，并带有必需的 .codex-plugin/plugin.json 清单，还可以包含 skills、MCP、agents、commands、hooks 等配套文件。仓库提供默认 marketplace 配置，API key 登录用户另有独立 marketplace。开发者可以直接参考这些示例了解插件目录结构、能力组织和接入方式，也可以基于现有示例改造自己的 Codex 插件。",
+    "last_seen": "2026-12-16",
+    "streak_days": 1,
+    "summary": "OpenAI Codex 插件示例合集，覆盖设计、协作与多端开发工作流。"
   },
   "openai/skills": {
     "analyzed_at": "2026-12-14",
@@ -3883,7 +3917,7 @@
     ],
     "first_seen": "2026-12-12",
     "intro": "HentaiPark 是一个 18+ 的第三方内容聚合客户端，自己不托管资源，把分散在多个站点的本子、里番、JAV、视频、小说、音声和游戏收进一个界面。找内容可在「发现」按分类浏览或跨站搜索，粘贴链接、番号也能直达作品；看到一半退出，下次从「继续看」接着读，新章节在「收藏 → 更新」里等；需要登录或代理的站点在「我的 → 站点 / 网络」配置。目前只有 Android 手机版经过真机打磨、适合日常使用，平板、iOS、Windows 和 Web 端仍处于原型验证阶段。",
-    "last_seen": "2026-12-12",
+    "last_seen": "2026-12-16",
     "streak_days": 1,
     "summary": "聚合并子、里番、JAV、音声、小说与游戏的跨平台成人内容客户端"
   },
