@@ -1061,6 +1061,23 @@
     "streak_days": 1,
     "summary": "一份把AI副业赚钱思路、案例与工具整理成册的开源手册，从选题到变现都有参考路径。"
   },
+  "Zaneris/passenger": {
+    "analyzed_at": "2026-12-16",
+    "audience": "需要跨平台 .NET IDE 的 C# 开发者，以及想在 Windows/macOS/Linux 上获得回退调试与性能分析能力的团队",
+    "features": [
+      "回退调试（Step Back）：调试时自动记录执行过程，可从异常或断点回退到导致它的调用，查看各次调用的参数与返回值",
+      "带热重载的调试器：运行中修改代码生效，支持 Smart Step Into、不中断程序的快照点、反编译库以及同时调试多个程序",
+      "CPU 与内存性能分析：提供调用树、火焰图，以及可对比的堆快照",
+      "DB Deck 数据库客户端：支持 SQLite、PostgreSQL、SQL Server、MySQL、MongoDB、Redis、DynamoDB、Azure/AWS 等，按实时模式补全查询并在单个事务中编辑",
+      "设计器与实时可视化树：Windows 上的 Windows Forms 设计器，Avalonia/WPF/.NET MAUI 的 XAML 实时预览、XAML 热重载和运行中应用的 Live Visual Tree",
+      "面向 AI 编码代理的 MCP 服务器：Claude Code、Codex、GitHub Copilot 等代理可通过 Passenger 构建、测试、调试和分析程序"
+    ],
+    "first_seen": "2026-12-16",
+    "intro": "Passenger 是一款用 Avalonia 构建的免费开源 C#/.NET IDE，支持 Windows、macOS 和 Linux，无账号、无许可证、无遥测。它把通常只在付费 IDE 里才有的能力做进本体：调试时全程记录执行，可从任意暂停点回退到调用栈上游并查看当时的变量值；内置热重载、CPU/内存性能分析、XAML 预览与数据库客户端 DB Deck。它还带一个 MCP 服务器，让 Claude Code、Codex、Copilot 等编码代理直接驱动 IDE 完成构建、测试、调试与性能分析。",
+    "last_seen": "2026-12-16",
+    "streak_days": 1,
+    "summary": "基于 Avalonia 的开源 C#/.NET 跨平台 IDE，内置回退调试、热重载、性能分析与数据库工具"
+  },
   "ZhuLinsen/daily_stock_analysis": {
     "analyzed_at": "2026-11-10",
     "audience": "适合跟踪 A股、港股、美股等多市场的个人投资者，以及想低成本搭自选股日报的开发者。",
@@ -1349,6 +1366,23 @@
     "last_seen": "2026-12-12",
     "streak_days": 1,
     "summary": "一个开源的安卓应用，用于伪造学习通（超星）各类签到活动，被称为“随地大小签”。"
+  },
+  "aquasecurity/trivy": {
+    "analyzed_at": "2026-12-16",
+    "audience": "DevOps、平台与安全工程师，以及需要在 CI/CD 和 Kubernetes 中做安全检查的开发者",
+    "features": [
+      "漏洞扫描：检测容器镜像、依赖与 OS 包中的已知 CVE",
+      "配置与 IaC 检查：发现基础设施代码中的错误配置与安全问题",
+      "密钥检测：识别代码与镜像中的敏感信息和凭证泄露",
+      "SBOM 生成：输出软件物料清单，覆盖操作系统包与应用依赖",
+      "许可证识别：检查所用依赖的软件许可证信息",
+      "多目标扫描：支持容器镜像、文件系统、远程 Git 仓库、VM 镜像和 Kubernetes"
+    ],
+    "first_seen": "2026-12-16",
+    "intro": "Trivy 是一个综合性的安全扫描工具，用扫描器（scanners）加扫描目标（targets）的模型覆盖从镜像到集群的整条链路。它可以扫描容器镜像、文件系统、远程 Git 仓库、虚拟机镜像和 Kubernetes，并从中检出操作系统包与依赖组成的 SBOM、已知 CVE 漏洞、IaC 配置错误、敏感信息与密钥，以及软件许可证信息。安装方式很直接：brew、Docker 镜像或直接下载二进制；用法就是 trivy <target> --scanners <...> <subject>，比如 trivy image python:3.4-alpine、trivy fs --scanners vuln,secret,misconfig myproject/、trivy k8s --report summary cluster。它还提供 GitHub Actions、Kubernetes operator 和 VS Code 插件等现成集成，方便嵌入已有流水线。",
+    "last_seen": "2026-12-16",
+    "streak_days": 1,
+    "summary": "Trivy 是 Aqua 开源的统一安全扫描器，一份工具覆盖漏洞、配置错误、密钥与 SBOM。"
   },
   "ashhart/TensorFold": {
     "analyzed_at": "2026-11-13",
@@ -2086,6 +2120,23 @@
     "streak_days": 1,
     "summary": "为 AI 编程代理提供结构化流程、可复用模板与可记录产出的开源工具包"
   },
+  "gofiber/fiber": {
+    "analyzed_at": "2026-12-16",
+    "audience": "熟悉 Go 或 Express 风格、想快速搭建高性能 HTTP 服务的后端开发者",
+    "features": [
+      "Express 风格的 API 设计，路由与处理函数写法直观，熟悉 Node.js 的开发者几乎零学习成本",
+      "构建在 Fasthttp 之上，以零内存分配和高吞吐为核心卖点，官方提供公开的 benchmark 图表",
+      "v3 版本提供官方 Fiber CLI，一条 fiber migrate --to v3 命令即可把 v2 项目迁移过来",
+      "处理函数签名为 func(c fiber.Ctx) error，上下文对象统一封装请求与响应，错误直接返回即可统一处理",
+      "提供完整的官方文档（docs.gofiber.io）、pkg.go.dev 上的 API 文档以及 Discord 社区支持",
+      "项目代码质量有保障，README 展示了 goreport A+、Codecov 覆盖率与 CI 测试状态徽章"
+    ],
+    "first_seen": "2026-12-16",
+    "intro": "Fiber 是一个受 Express 启发的 Go Web 框架，底层采用 Go 生态中最快的 HTTP 引擎 Fasthttp，主打零内存分配与高性能。它解决了 Go 原生 net/http 写法繁琐、中间件生态分散的问题：用 app := fiber.New() 初始化应用，app.Get(\"/\", func(c fiber.Ctx) error {...}) 这种熟悉的写法定义路由和处理函数，几行代码就能跑起一个 Web 服务。当前主推 v3，要求 Go 1.26+，通过 go get -u github.com/gofiber/fiber/v3 安装；从 v2 升级可用官方 Fiber CLI 执行 fiber migrate --to v3 自动迁移。配套有完整文档站、godoc、基准测试图表和 Discord 社区。",
+    "last_seen": "2026-12-16",
+    "streak_days": 1,
+    "summary": "基于 Fasthttp 的 Go Web 框架，Express 风格 API 与极致性能兼得"
+  },
   "goharbor/harbor": {
     "analyzed_at": "2026-12-08",
     "audience": "需要自建企业级镜像仓库、做多集群镜像分发或对镜像安全合规有要求的平台与 DevOps 团队。",
@@ -2323,6 +2374,23 @@
     "last_seen": "2026-11-17",
     "streak_days": 1,
     "summary": "给 AI Agent 做独立审计的工具，120 秒内回答一个关键问题：它到底有没有按预期做事。"
+  },
+  "jamwithai/production-agentic-rag-course": {
+    "analyzed_at": "2026-12-16",
+    "audience": "具备 Python 基础、想系统掌握生产级 RAG 的开发者与动手型学习者",
+    "features": [
+      "7周递进式课程，从 Docker、FastAPI、PostgreSQL、OpenSearch、Airflow 基础设施搭建到完整 RAG",
+      "自动抓取并解析 arXiv 学术论文的数据管道",
+      "生产级 BM25 关键词检索，支持过滤与相关性评分，并进一步实现智能分块与混合检索",
+      "完整的 RAG 流水线，包含本地 LLM、流式响应和 Gradio 界面",
+      "用 Langfuse 做生产监控追踪，并用 Redis 缓存优化性能",
+      "LangGraph 智能体 RAG：包含文档评分、查询改写、域外守卫和 Telegram 移动端入口"
+    ],
+    "first_seen": "2026-12-16",
+    "intro": "这是一门按周推进的手把手课程，带你构建 arXiv Paper Curator：自动抓取和解析学术论文，支持关键词与向量混合检索、流式问答、监控缓存，最后用 LangGraph 做智能体 RAG 并接入 Telegram。项目强调先打好搜索基础再叠加 AI，而不是直接跳到向量检索。用 Docker Compose 一键启动 FastAPI、PostgreSQL、OpenSearch 和 Airflow，适合边做边学。",
+    "last_seen": "2026-12-16",
+    "streak_days": 1,
+    "summary": "用7周从零搭建arXiv论文RAG研究助手的生产级实战课程"
   },
   "jaywcjlove/awesome-mac": {
     "analyzed_at": "2026-11-22",
@@ -3525,6 +3593,23 @@
     "streak_days": 1,
     "summary": "用最强模型审计代码库并写出可执行计划，再把实现交给便宜模型的 Agent 技能"
   },
+  "shanraisshan/claude-code-best-practice": {
+    "analyzed_at": "2026-12-16",
+    "audience": "正在使用或准备上手 Claude Code 的开发者、希望搭建团队级 AI 编码规范的工程师。",
+    "features": [
+      "Subagents、Commands、Skills 三大能力均提供最佳实践文档与对应的实现示例文件",
+      "提供 orchestration workflow 编排示例，展示多个 agent 与命令如何协同完成一个任务",
+      "Hooks、Status Line 独立仓库配套，可直接接入 settings.json 使用",
+      "MCP Servers 与 Plugins 的配置说明，以及 Anthropic 官方 Skills 和插件市场入口",
+      "Memory 与规则体系实践，包含 CLAUDE.md、.claude/rules/ 和 Auto Memory 的深度拆解",
+      "Settings 配置参考：权限、模型配置、Output Styles、沙箱、快捷键等，并附社区技巧（Tips and Tricks）"
+    ],
+    "first_seen": "2026-12-16",
+    "intro": "这个仓库由 shanraisshan 维护，把 Claude Code 的各类能力从\"听说过\"变成\"照着配就能用\"。它围绕 Subagents、Commands、Skills、编排工作流、Hooks、MCP Servers、插件、设置和 Memory 等模块，每个模块都配套两套材料：其中 Best Practice 说明该怎么设计，Implementation 给出可直接复制到 .claude/ 目录的落地文件。仓库自身就是一个跑起来的 Claude Code 项目，你可以在 .claude/agents、.claude/commands、.claude/settings.json、.mcp.json 等位置看到真实写法，还有一份 weather-orchestrator 编排示例和若干深度报告，比如面向大型 monorepo 的 Skills 设计、Agent 记忆机制拆解。目标是帮你从凭感觉写代码（vibe coding）过渡到更有工程感的 agentic engineering。",
+    "last_seen": "2026-12-16",
+    "streak_days": 1,
+    "summary": "Claude Code 最佳实践合集：Subagents、Skills 与编排工作流的实战配置参考。"
+  },
   "sherlock-project/sherlock": {
     "analyzed_at": "2026-11-10",
     "audience": "适合做 OSINT 调查、安全研究、渗透测试前期信息收集，以及想核查自己用户名被哪些平台占用的开发者。",
@@ -3988,6 +4073,23 @@
     "last_seen": "2026-11-06",
     "streak_days": 5,
     "summary": "通过操作系统无障碍树让 AI Agent 看见并操作桌面应用的 CLI 与 C 库。"
+  },
+  "vllm-project/vllm-ascend": {
+    "analyzed_at": "2026-12-16",
+    "audience": "需要在华为昇腾 NPU 上部署 vLLM 推理，或做微调、评测、强化学习的开发者与运维团队",
+    "features": [
+      "通过 vLLM 硬件插件机制接入昇腾 NPU，无需 fork 或修改 vLLM 核心即可推理",
+      "版本与 vLLM 主线对齐并持续发布，最新为 v0.30.0.post2",
+      "支持大规模 Expert Parallelism（EP）部署，官方提供大 EP 教程",
+      "提供 Support Matrix，可查已适配的模型、特性与硬件组合",
+      "官方文档站、DeepWiki AI 问答、中英文 README 与博客",
+      "活跃社区：Slack #SIG-Ascend、用户论坛、每周例会，以及 LLaMA-Factory/verl/TRL/GPUStack 等用户案例"
+    ],
+    "first_seen": "2026-12-16",
+    "intro": "vLLM Ascend 是 vLLM 社区官方仓库下、由社区维护的昇腾硬件插件。它借助 vLLM 的硬件插件机制把昇腾 NPU 接入 vLLM，让你不必改动推理代码，就能在昇腾上运行大模型推理与服务化部署。插件按 vLLM 主线版本号同步发版（v0.7.3、v0.13.0、v0.18.0、v0.23.0 直至 v0.30.0.post2），配套官方文档、支持矩阵和安装指南，覆盖从单卡到大规模多机多卡 Expert Parallelism 的场景。",
+    "last_seen": "2026-12-16",
+    "streak_days": 1,
+    "summary": "让 vLLM 无缝跑在华为昇腾 NPU 上的社区维护硬件插件"
   },
   "vorssaint/vorssaint-utils": {
     "analyzed_at": "2026-11-11",

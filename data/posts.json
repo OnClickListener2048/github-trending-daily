@@ -217,6 +217,12 @@
     "last_seen": "2026-12-16",
     "summary": "Grad：面向开发者的开源后训练技术栈，Hacker News 热度 218 分。"
   },
+  "hn:50906026": {
+    "analyzed_at": "2026-12-16",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "summary": "AMDA 让 AMD GPU 无需 ROCm，仅 10MB 纯 Rust 直接运行 CUDA 二进制文件。"
+  },
   "ph:1226465": {
     "analyzed_at": "2026-11-19",
     "first_seen": "2026-11-19",
@@ -951,6 +957,12 @@
     "last_seen": "2026-12-13",
     "summary": "CabinCRM 是一款运行在 Mac 上的简洁 CRM 工具，采用一次付费买断制。"
   },
+  "ph:1358116": {
+    "analyzed_at": "2026-12-16",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "summary": "CapTable by Lovie：以 MCP 优先的股权结构表，直接生成自你签署的 SAFE 协议。"
+  },
   "ph:1359227": {
     "analyzed_at": "2026-12-14",
     "first_seen": "2026-12-14",
@@ -975,6 +987,12 @@
     "last_seen": "2026-12-14",
     "summary": "Enio 是一款能在你电脑上直接执行操作的本地 AI 智能体。"
   },
+  "ph:1361399": {
+    "analyzed_at": "2026-12-16",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "summary": "viewtower.ai 上线，可跨团队与各类 AI 代理统一管理和同步 AI 代理技能。"
+  },
   "ph:1361644": {
     "analyzed_at": "2026-12-16",
     "first_seen": "2026-12-16",
@@ -986,6 +1004,24 @@
     "first_seen": "2026-12-16",
     "last_seen": "2026-12-16",
     "summary": "Product Hunt 今日新品 Claude Widgets：可用对话让 Claude 为手机生成自定义主屏小组件。"
+  },
+  "ph:1363736": {
+    "analyzed_at": "2026-12-16",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "summary": "Google Lyria 4 今日在 Product Hunt 发布，支持借助分轨和歌曲规划来创作、编辑与重混歌曲。"
+  },
+  "ph:1364459": {
+    "analyzed_at": "2026-12-16",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "summary": "Opendive 是面向 Windows 和 macOS 的开源 Skydive 替代方案。"
+  },
+  "ph:1364586": {
+    "analyzed_at": "2026-12-16",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "summary": "Clypy Teams 今天在 Product Hunt 发布，支持全团队共享快捷回复，可在各设备使用。"
   },
   "v2ex:1258346": {
     "analyzed_at": "2026-11-19",
@@ -1724,5 +1760,33 @@
     "first_seen": "2026-12-16",
     "last_seen": "2026-12-16",
     "summary": "V2EX 独立开发者分享了一款简单的搜索引擎收录查询工具，询问大家是否有需要。"
+  },
+  "v2ex:1265244": {
+    "analyzed_at": "2026-12-16",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "summary": "这位独立开发者又发布了两款完全免费的交易游戏：市场迷宫和百万挑战。"
+  },
+  "v2ex:1265253": {
+    "analyzed_at": "2026-12-16",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "summary": "独立开发者做出开源体态问题 wiki-how，面向骨盆前倾、富贵包、腰酸等自我改善。"
+  },
+  "v2ex:1265261": {
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16"
+  },
+  "v2ex:1265267": {
+    "analyzed_at": "2026-12-16",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "summary": "独立开发者做了一个视频转文字工具，能在浏览器本地运行。"
+  },
+  "v2ex:1265270": {
+    "analyzed_at": "2026-12-16",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "summary": "开发者开源 Chrome/Edge DevTools 扩展 NetSnap，可批量筛选导出网络请求并脱敏上下文。"
   }
 }
