@@ -12,7 +12,7 @@
     ],
     "first_seen": "2026-12-13",
     "intro": "llmfit 是一个 Rust 写的终端工具，专门回答「我这台机器到底能跑哪个开源大模型」。它自动识别 CPU 核心、系统内存、独显与集显、VRAM 以及统一内存架构（NVIDIA CUDA、Apple Silicon、AMD ROCm、Intel OneAPI），再结合模型参数量、上下文长度和量化格式（GGUF、AWQ、GPTQ、EXL2）推算显存占用与 tok/s，按质量、速度、匹配度、上下文四个维度打分排序。默认进入交互式 TUI，也提供经典 CLI、Web 面板和 REST API。",
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-17",
     "streak_days": 1,
     "summary": "检测你的 CPU、GPU 与内存，用一条命令告诉你硬件能跑哪些开源大模型"
   },
@@ -469,7 +469,7 @@
     ],
     "first_seen": "2026-11-02",
     "intro": "colibri 是一个用纯 C 写的推理引擎，专门用来在你自己已有的硬件上运行超大规模的开源 MoE 模型。它利用 MoE 模型每次推理只激活少量专家的特点，把热专家放在 GPU、温专家放在内存、冷专家放在 NVMe 上按需流式读取；这样一来，744B 的 GLM-5.2 在 int4 量化下只需约 9.9 GB 常驻内存即可启动。它提供一键安装脚本，自动检测内存、磁盘和显卡，推荐能装下的模型，编译或下载引擎，支持断点续传下载模型，随后启动 Web 面板，并暴露 OpenAI 与 Anthropic 兼容接口。",
-    "last_seen": "2026-11-15",
+    "last_seen": "2026-12-17",
     "streak_days": 1,
     "summary": "纯 C 编写的分层推理引擎，让普通电脑跑起千亿参数 MoE 大模型"
   },
@@ -1125,7 +1125,7 @@
     ],
     "first_seen": "2026-11-10",
     "intro": "这是一套面向 AI 编程代理的「技能包」：把资深工程师在造软件时用的工作流、质量门禁和最佳实践写成结构化技能，让代理在开发的每个阶段都按同一套规矩办事。它解决的是 AI 写代码时流程随意、跳过测试、缺少评审的问题——用 9 个斜杠命令把开发切成定义、规划、构建、验证、评审、上线六段，每个命令自动挂载对应技能。通过 npx skills add 可一键装进 Claude Code、Cursor、Codex、Copilot、Cline 等 70 多个代理，也支持插件市场和本地目录方式集成。",
-    "last_seen": "2026-11-15",
+    "last_seen": "2026-12-17",
     "streak_days": 1,
     "summary": "为 AI 编程代理打包的 25 个生产级工程技能，把资深工程师的工作流和质量关卡固化下来。"
   },
@@ -1281,6 +1281,23 @@
     "last_seen": "2026-11-10",
     "streak_days": 2,
     "summary": "Anthropic 官方开源的 Claude API 应用快速上手合集，覆盖客服、金融、浏览器与电脑操作等场景。"
+  },
+  "anthropics/knowledge-work-plugins": {
+    "analyzed_at": "2026-12-17",
+    "audience": "知识工作者、各职能团队，以及希望把公司流程沉淀进 Claude 的团队负责人。",
+    "features": [
+      "11 个按岗位划分的插件（覆盖销售、法务、财务、数据分析、客户支持、业务管理、营销、企业搜索、生物研究等）",
+      "技能自动触发；斜杠命令显式触发（如 /sales:call-prep、/finance:reconciliation）",
+      "通过 MCP 连接器接入 CRM、项目管理工具、数据仓库、邮件、文档和聊天工具",
+      "纯文件结构（plugin.json、.mcp.json、commands、skills），没有代码，也没有构建步骤",
+      "可以修改 .mcp.json 替换工具栈，并在 skill 文件中写入公司术语和流程进行定制",
+      "cowork-plugin-management 插件支持创建新插件或改造现有插件"
+    ],
+    "first_seen": "2026-12-17",
+    "intro": "这是 Anthropic 官方维护的 11 个插件集合，面向 Claude Cowork 和 Claude Code。插件把某个岗位需要的技能、外部工具连接器、斜杠命令和子代理打包在一起，比如销售、法务、财务、产品管理、数据分析、客户支持、营销、企业搜索和生物研究。它解决的问题是：不仅让 Claude 理解任务目标，还能让它了解公司偏好如何完成工作、使用哪些工具和数据、关键流程如何处理。每个插件都由纯 markdown 和 JSON 文件组成，没有代码，也没有构建步骤；修改 .mcp.json 就能替换连接器，修改 skill 文件就能写入公司术语、组织架构和流程，让它真正贴合团队。用 /sales:call-prep、/data:write-query 这类命令触发，技能会在相关时自动启用。",
+    "last_seen": "2026-12-17",
+    "streak_days": 1,
+    "summary": "Anthropic 官方开源插件集，把 Claude 变成各岗位的专员。"
   },
   "anthropics/skills": {
     "analyzed_at": "2026-11-10",
@@ -1621,6 +1638,23 @@
     "last_seen": "2026-11-29",
     "streak_days": 1,
     "summary": "为 AI 编码代理预建代码知识图谱，减少 token 与工具调用，完全本地运行"
+  },
+  "commaai/openpilot": {
+    "analyzed_at": "2026-12-17",
+    "audience": "想给爱车加装开源驾驶辅助的车主，以及做机器人、自动驾驶研发的开发者",
+    "features": [
+      "支持 325+ 款车型的驾驶辅助升级，车型清单见 docs/CARS.md",
+      "提供 release、staging、nightly、nightly-dev 等多分支安装 URL，可按稳定性需求选择",
+      "适配 comma four、comma 3X、chestnut 等硬件，也支持非即插即用的其他硬件方案",
+      "MIT 协议开源，配套 Discord 社区、贡献文档、tools 工具目录和 docs.comma.ai 文档站",
+      "遵循 ISO26262 指南，安全模型相关代码以 C 编写在 opendbc 和 panda 中",
+      "每次提交运行软件在环测试，opendbc 为每款支持车型提供安全测试，内部还有硬件在环测试套件"
+    ],
+    "first_seen": "2026-12-17",
+    "intro": "openpilot 是 comma 开源的机器人操作系统，目前为 325+ 款车型升级原厂驾驶辅助系统。在车上使用需要四样东西：comma four 设备、安装地址 openpilot.comma.ai、受支持的车型，以及连接车辆的车载线束，装好后按官方 setup 指引即可上车。开发者可以从 master 或 release/nightly 分支入手，参与 Discord 社区、阅读贡献文档、使用 tools 目录与 docs.comma.ai，代码以 MIT 协议开源。",
+    "last_seen": "2026-12-17",
+    "streak_days": 1,
+    "summary": "面向机器人的开源操作系统，为 325+ 款车型升级驾驶辅助系统"
   },
   "coreyhaines31/marketingskills": {
     "analyzed_at": "2026-11-13",
@@ -2269,7 +2303,7 @@
     ],
     "first_seen": "2026-12-13",
     "intro": "HyperFrames 是 HeyGen 开源的 AI 视频编辑器：用 HTML、CSS、JavaScript、媒体素材和可定位动画描述画面，最终确定性渲染为 MP4，无需 React。它解决的核心问题是——视频编辑通常离不开复杂时间轴软件，AI 代理也无法直接理解工程文件；而在这里，视频就是代码，你可以让 Claude Code、Codex、Cursor 直接改写某一帧上的文字、加快剪辑节奏或更换字幕。它提供四种使用方式：浏览器里的 Studio（免安装、免费 HeyGen 账号登录）、Mac/Windows/Linux 桌面应用、通过 skills 接入你自己的编码代理，以及直接调用 hyperframes CLI。",
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-17",
     "streak_days": 1,
     "summary": "用 HTML/CSS/JS 写视频、再渲染成 MP4 的开源 AI 视频编辑器，专为 AI 编码代理设计。"
   },
@@ -2867,7 +2901,7 @@
     ],
     "first_seen": "2026-12-09",
     "intro": "编码代理读文件、跑命令、抓网页时，所有原始输出都会被放进上下文窗口，很快就会占满。Context Mode 是一个免费、本地运行的插件，它把这些操作放进本地沙箱执行，完整输出留在你机器上的 SQLite 索引里，只把代理真正需要的那部分返回给它。安装时选择你使用的代理（Claude Code、Codex、Gemini CLI、Copilot CLI 等 11 种），装好后就能像平时一样工作。插件零遥测，数据都在 ~/.context-mode 下按项目分库，装完即可离线使用。README 给出的基准显示，在 36 条原始输出超过 10KB 的记录上，回复体积中位数比原始输出小 99.4%。",
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-17",
     "streak_days": 1,
     "summary": "把工具输出挡在上下文窗口之外的免费本地插件，支持 11 种编码代理"
   },
@@ -3516,7 +3550,7 @@
     ],
     "first_seen": "2026-11-11",
     "intro": "RustDesk 是一个用 Rust 编写的开源远程桌面应用，定位是 TeamViewer 的自托管替代品。它开箱即用、无需配置，安装后即可建立远程连接；同时把数据的控制权完全交给你：你可以使用官方提供的 rendezvous/relay 服务器，也可以按官方文档自建服务器，甚至参照 rustdesk-server-demo 写一个自己的中继服务。官方提供 Windows、macOS、Linux 的安装包与 nightly 构建，Android 可从 F-Droid 获取，Linux 上还有 Flathub 版本；如需进阶功能可选 RustDesk Server Pro。",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-17",
     "streak_days": 1,
     "summary": "用 Rust 编写的开源远程桌面，可自托管，是 TeamViewer 的开源替代品"
   },
@@ -4142,6 +4176,23 @@
     "streak_days": 1,
     "summary": "把每个请求路由到合适模型的代理，兼容 Anthropic、OpenAI、Gemini 三家接口"
   },
+  "wshobson/agents": {
+    "analyzed_at": "2026-12-17",
+    "audience": "同时使用多个 AI 编程工具的开发者、需要可复用 agent/skill 工作流规范的团队",
+    "features": [
+      "一次编写、多工具适配：在 Claude Code 插件格式的 Markdown 中维护源文件，适配器将其转换为各 harness 所需格式，并映射模型别名与工具权限",
+      "规模完整的组件目录：94 个插件，含 199 个 agent、186 个 skill 和 103 个命令，涵盖 python-development、javascript-typescript、developer-essentials、security-scanning 等主题",
+      "针对各工具的安装方式与能力矩阵：Claude Code 与 Cursor 可通过插件市场安装，其余工具通过 make install-* 生成产物，docs/harnesses.md 列出各工具支持的模型映射、权限与 hook 差异",
+      "CI 自动生成与严格校验：make generate-all、make validate STRICT=1、make garden 用于生成产物、校验结构并整理文档",
+      "内置 plugin-eval 质量评估：无需模型调用即可对单个 skill 打分，另有 LLM judge 和蒙特卡洛层，但这些实验层评估尚未经过人工标注验证",
+      "Verified 工作流评分卡：在固定测试集上，按工具和模型多次重复运行并公布置信区间；这是独立于免费 MIT 目录的付费层，由维护者创立的 Major7 Apps 提供"
+    ],
+    "first_seen": "2026-12-17",
+    "intro": "这个仓库维护一份统一的插件、agent、skill 和命令集合，维护者只写一遍 Markdown，适配层就会为 Claude Code、Codex CLI、Cursor、OpenCode、Antigravity CLI、GitHub Copilot 和 Pi 生成各自所需的格式，并由 CI 校验产物。它解决的问题是：同一套工作流需要针对多个工具重复编写和维护内容。目录包含 94 个插件：92 个本地插件，另含 2 个外部条目；覆盖 Python/JS 开发、代码审查、测试、基础设施和安全等方向，可按所用工具选择插件市场或 make 安装命令接入。",
+    "last_seen": "2026-12-17",
+    "streak_days": 1,
+    "summary": "一套 Markdown 组件，适配七种 AI 编程工具，含 94 个插件、199 个 agent 和 186 个 skill"
+  },
   "xtool-org/xtool": {
     "analyzed_at": "2026-11-12",
     "audience": "需要在非 macOS 环境开发 iOS 应用，或想把 iOS 构建、签名、装包流程脚本化、自动化的开发者。",
@@ -4158,6 +4209,23 @@
     "last_seen": "2026-12-11",
     "streak_days": 1,
     "summary": "在 Linux、Windows、macOS 上用 SwiftPM 构建和部署 iOS 应用的开源 Xcode 替代品。"
+  },
+  "yetone/magpie": {
+    "analyzed_at": "2026-12-17",
+    "audience": "同时使用多个 agent、多个供应商或多个账号的开发者；只用单一 agent 和单一订阅的人不需要使用。",
+    "features": [
+      "订阅池化：把已登录的 Claude、ChatGPT、Copilot、Gemini、Grok 订阅、按 key 售卖的 coding plan（GLM、Kimi Code、Volcengine、Bailian、StepFun）、按量付费 key 与本地模型全部纳入统一的池子中",
+      "为任意 agent 选择任意模型：从统一列表中选择，magpie 会自动改写该 agent 自身配置文件里那个关键的 key 或 base URL",
+      "额度耗尽时自动接管：同一供应商的下一个账号会接手，路由组则会切换到其它模型或供应商，agent 端不会感知到中断；只有一个账号且没有配置路由组时，错误才会真正返回给 agent",
+      "隐私掩码：在 Settings → Privacy 中开启后（默认关闭），prompt 里的 key、密码和邮箱会在本机脱敏后再发出请求，并在收到回复时还原",
+      "支持多种运行形态：在 macOS、Windows、Linux 上，提供菜单栏应用、窗口、TUI、Web UI 和 CLI，并支持在 Docker 与 Termux 中运行",
+      "安装与更新方便：一行 curl 安装脚本可选 --gui 或 --tui，支持 --proxy 和 --mirror 参数，以及 Nix、go install、Docker 镜像；每次发布都会自动更新，并附带 GitHub Actions 构建证明；卸载时会把各 agent 的配置还原"
+    ],
+    "first_seen": "2026-12-17",
+    "intro": "magpie 是一个本地运行的聚合网关，把你在 Claude、ChatGPT、Copilot、Gemini、GLM Coding Plan、Kimi Code 等平台订阅的账号、按量付费的 API key 和本地模型统一管理起来。每个 agent 原本都把模型配置写死在各自的格式里，导致买来的订阅只能用在对应的那个 agent 上；magpie 让你只需修改 agent 配置里的一个关键项，就能从同一个列表里为任意 agent 挑选任意模型。安装后你可以通过菜单栏应用、窗口、TUI、Web UI 或 CLI 使用它。",
+    "last_seen": "2026-12-17",
+    "streak_days": 1,
+    "summary": "把多个 AI 订阅额度汇成共享池，让任意 agent 都能使用任意模型"
   },
   "zed-industries/gpui": {
     "analyzed_at": "2026-12-10",

@@ -196,13 +196,15 @@
     "summary": "Show HN 上一款逻辑解谜游戏：用镜子和传送门引导激光，获145分、90条评论。"
   },
   "hn:50864434": {
+    "analyzed_at": "2026-12-17",
     "first_seen": "2026-12-13",
-    "last_seen": "2026-12-13"
+    "last_seen": "2026-12-17",
+    "summary": "Show HN 热帖：有人构建点对点“互联网”，获 236 分、144 条评论热议。"
   },
   "hn:50865101": {
     "analyzed_at": "2026-12-13",
     "first_seen": "2026-12-13",
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-17",
     "summary": "Show HN 发布 No Slop UI，主打拒绝 AI 生成粗糙感的界面设计，获 182 分、126 条评论热议。"
   },
   "hn:50868134": {
@@ -222,6 +224,12 @@
     "first_seen": "2026-12-16",
     "last_seen": "2026-12-16",
     "summary": "AMDA 让 AMD GPU 无需 ROCm，仅 10MB 纯 Rust 直接运行 CUDA 二进制文件。"
+  },
+  "hn:50927560": {
+    "analyzed_at": "2026-12-17",
+    "first_seen": "2026-12-17",
+    "last_seen": "2026-12-17",
+    "summary": "80岁老人用AI打造 Wisdom Playground 智慧乐园，Hacker News 获226分。"
   },
   "ph:1226465": {
     "analyzed_at": "2026-11-19",
@@ -853,6 +861,12 @@
     "last_seen": "2026-12-08",
     "summary": "Product Hunt 今日上线 redu.cloud Sandboxes，一款开源的高性能沙箱工具。"
   },
+  "ph:1348210": {
+    "analyzed_at": "2026-12-17",
+    "first_seen": "2026-12-17",
+    "last_seen": "2026-12-17",
+    "summary": "Solid Labs 在 Product Hunt 发布：基于真实素材的 AI 视频广告创意引擎。"
+  },
   "ph:1348603": {
     "analyzed_at": "2026-12-08",
     "first_seen": "2026-12-08",
@@ -993,6 +1007,12 @@
     "last_seen": "2026-12-16",
     "summary": "viewtower.ai 上线，可跨团队与各类 AI 代理统一管理和同步 AI 代理技能。"
   },
+  "ph:1361565": {
+    "analyzed_at": "2026-12-17",
+    "first_seen": "2026-12-17",
+    "last_seen": "2026-12-17",
+    "summary": "Tempo 是一款可直接对接生产代码的设计画布，今天在 Product Hunt 发布。"
+  },
   "ph:1361644": {
     "analyzed_at": "2026-12-16",
     "first_seen": "2026-12-16",
@@ -1005,11 +1025,29 @@
     "last_seen": "2026-12-16",
     "summary": "Product Hunt 今日新品 Claude Widgets：可用对话让 Claude 为手机生成自定义主屏小组件。"
   },
+  "ph:1362430": {
+    "analyzed_at": "2026-12-17",
+    "first_seen": "2026-12-17",
+    "last_seen": "2026-12-17",
+    "summary": "He"
+  },
+  "ph:1363387": {
+    "analyzed_at": "2026-12-17",
+    "first_seen": "2026-12-17",
+    "last_seen": "2026-12-17",
+    "summary": "Product Hunt 今日新品 Validere：一款环境运营管理软件。"
+  },
   "ph:1363736": {
     "analyzed_at": "2026-12-16",
     "first_seen": "2026-12-16",
     "last_seen": "2026-12-16",
     "summary": "Google Lyria 4 今日在 Product Hunt 发布，支持借助分轨和歌曲规划来创作、编辑与重混歌曲。"
+  },
+  "ph:1364381": {
+    "analyzed_at": "2026-12-17",
+    "first_seen": "2026-12-17",
+    "last_seen": "2026-12-17",
+    "summary": "Willow Notetaker 在 Product Hunt 发布：无需邀请机器人，即可自动记录会议笔记。"
   },
   "ph:1364459": {
     "analyzed_at": "2026-12-16",
@@ -1788,5 +1826,35 @@
     "first_seen": "2026-12-16",
     "last_seen": "2026-12-16",
     "summary": "开发者开源 Chrome/Edge DevTools 扩展 NetSnap，可批量筛选导出网络请求并脱敏上下文。"
+  },
+  "v2ex:1265432": {
+    "analyzed_at": "2026-12-17",
+    "first_seen": "2026-12-17",
+    "last_seen": "2026-12-17",
+    "summary": "独立开发者做了一款办公 Agent，用户只与主控对话，由它调用 Claude、GPT、Gemini 和豆包完成任务。"
+  },
+  "v2ex:1265434": {
+    "analyzed_at": "2026-12-17",
+    "first_seen": "2026-12-17",
+    "last_seen": "2026-12-17",
+    "summary": "独立开发者大嘴发布作品帖：让大嘴帮你清理电脑中不需要的文件。"
+  },
+  "v2ex:1265439": {
+    "analyzed_at": "2026-12-17",
+    "first_seen": "2026-12-17",
+    "last_seen": "2026-12-17",
+    "summary": "开发者给 Obsidian 做了个 AI 插件，回答会标注出处，还能直接查看和修改它记住的内容。"
+  },
+  "v2ex:1265444": {
+    "analyzed_at": "2026-12-17",
+    "first_seen": "2026-12-17",
+    "last_seen": "2026-12-17",
+    "summary": "独立开发者在V2EX分享自制小游戏，验证上课偷吃零食到底有多难。"
+  },
+  "v2ex:1265446": {
+    "analyzed_at": "2026-12-17",
+    "first_seen": "2026-12-17",
+    "last_seen": "2026-12-17",
+    "summary": "独立开发者推出出行工具「城探」，支持鸿蒙与 Android，选定范围后随机选点带你去逛。"
   }
 }

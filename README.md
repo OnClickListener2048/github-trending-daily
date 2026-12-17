@@ -17,229 +17,233 @@
 
 <!-- TRENDING:START -->
 
-# 🔥 GitHub 每日 Trending · 2026-12-16
+# 🔥 GitHub 每日 Trending · 2026-12-17
 
 > 数据来源：[github.com/trending](https://github.com/trending?since=daily) · 每天 08:30（北京时间）自动推送 · 共 10 个仓库
 > 🎨 [打开精美 HTML 报告](https://onclicklistener2048.github.io/github-trending-daily/)（推荐浏览器查看）
 
 ## 🏆 今日精选（详细介绍）
 
-### 1. [openai/plugins](https://github.com/openai/plugins) — ⭐ 9,488（今日 +621）
+### 1. [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) — ⭐ 108,978（今日 +2,118）
 
-> OpenAI Codex 插件示例合集，覆盖设计、协作与多端开发工作流。
+> 用 HTML/CSS/JS 写视频、再渲染成 MP4 的开源 AI 视频编辑器，专为 AI 编码代理设计。
 
-这是 OpenAI 维护的 Codex 插件示例集合，每个插件放在 plugins/<name>/ 下，并带有必需的 .codex-plugin/plugin.json 清单，还可以包含 skills、MCP、agents、commands、hooks 等配套文件。仓库提供默认 marketplace 配置，API key 登录用户另有独立 marketplace。开发者可以直接参考这些示例了解插件目录结构、能力组织和接入方式，也可以基于现有示例改造自己的 Codex 插件。
+HyperFrames 是 HeyGen 开源的 AI 视频编辑器：用 HTML、CSS、JavaScript、媒体素材和可定位动画描述画面，最终确定性渲染为 MP4，无需 React。它解决的核心问题是——视频编辑通常离不开复杂时间轴软件，AI 代理也无法直接理解工程文件；而在这里，视频就是代码，你可以让 Claude Code、Codex、Cursor 直接改写某一帧上的文字、加快剪辑节奏或更换字幕。它提供四种使用方式：浏览器里的 Studio（免安装、免费 HeyGen 账号登录）、Mac/Windows/Linux 桌面应用、通过 skills 接入你自己的编码代理，以及直接调用 hyperframes CLI。
 
-- ✨ 提供统一的插件目录规范：每个插件包含 plugin.json 清单，可按需加入 skills、agents、commands、hooks、MCP 等文件。
-- ✨ 内置默认 marketplace 配置，并说明 API key 登录用户使用的独立 marketplace 路径。
-- ✨ Figma 示例覆盖 use_figma、Code to Canvas、Code Connect 与设计系统规则。
-- ✨ Notion 示例覆盖规划、研究、会议与知识沉淀等知识工作流。
-- ✨ 多端开发示例包括 iOS SwiftUI、macOS SwiftUI/AppKit、Web 部署/UI/支付/数据库，以及 Expo/React Native 的 SDK 升级与 EAS 流程。
-- ✨ 更多插件组合包括 Netlify、Remotion、Google Slides 等基于 skill 和 MCP 的示例包。
-- 👥 适合谁：想开发 Codex 插件，或需要把设计、协作和多端开发流程接入 Codex 的开发者。
+- ✨ 四种入口：浏览器 Studio、桌面应用、AI 编码代理 skills、命令行 CLI
+- ✨ 用 HTML/CSS/JS 加媒体素材和可定位动画组合画面，确定性渲染为 MP4
+- ✨ 自然语言编辑：请求加大标题、加快剪辑或换字幕时，只改对应局部而非整体重做
+- ✨ 支持自带素材剪辑，也支持复刻参考视频
+- ✨ 内置 HyperFrames agent，可在 Studio 中免写代码完成制作与修改
+- ✨ 提供组件目录（Catalog）、示例库（Showcase）和快速上手文档
+- 👥 适合谁：前端开发者、AI 编码代理用户，以及想用代码或自然语言做视频、不愿学传统剪辑软件的创作者。
 
-`JavaScript` · Fork 1,220
+`TypeScript` · Fork 10,157 · 🔗 [官网](https://hyperframes.studio)
 
-### 2. [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams) — ⭐ 2,232（今日 +830）
+### 2. [mksglu/context-mode](https://github.com/mksglu/context-mode) — ⭐ 41,863（今日 +794）
 
-> 用 Rust 编写的原生 Microsoft Teams 聊天客户端，支持 Windows、Linux 和 macOS，登录即可使用。
+> 把工具输出挡在上下文窗口之外的免费本地插件，支持 11 种编码代理
 
-Rusty Teams 是一个开源的原生 Microsoft Teams 客户端。它不使用 Electron 外壳，直接登录单位账号就能使用，无需注册或额外配置；它对接与 Teams 网页版相同的 API，因此公司租户可以直接使用。启动时先读取本地缓存，再通过实时连接同步消息。密码不会交给应用：会话留在登录用的浏览器中，Google Calendar 的令牌存入系统密钥链。它提供桌面端应有的日常体验：聊天与频道、消息编辑与定时发送、音视频会议、日历、托盘图标和自动更新。需要注意，它属于非官方项目，API 变化可能影响使用。
+编码代理读文件、跑命令、抓网页时，所有原始输出都会被放进上下文窗口，很快就会占满。Context Mode 是一个免费、本地运行的插件，它把这些操作放进本地沙箱执行，完整输出留在你机器上的 SQLite 索引里，只把代理真正需要的那部分返回给它。安装时选择你使用的代理（Claude Code、Codex、Gemini CLI、Copilot CLI 等 11 种），装好后就能像平时一样工作。插件零遥测，数据都在 ~/.context-mode 下按项目分库，装完即可离线使用。README 给出的基准显示，在 36 条原始输出超过 10KB 的记录上，回复体积中位数比原始输出小 99.4%。
 
-- ✨ 聊天与频道：置顶顺序、聊天文件夹、隐藏团队、频道帖子卡片与行内回复、已读回执、输入状态、在线状态和活动流，支持离线全文搜索与 Ctrl+K 快速切换
-- ✨ 消息与输入框：发送、编辑、删除、表情回应、引用回复、转发、@提及，支持图片文件、链接预览、GIF、贴纸和 Adaptive Cards，带 Markdown 快捷输入、emoji 选择器与定时发送，草稿重启后保留
-- ✨ 通话与会议：一对一和群组通话、来电弹窗、未接来电提醒、从聊天加入会议（等候室、参会者列表、发言指示）、视频、屏幕共享、背景模糊、实时字幕，以及主持人管控和小窗模式
-- ✨ 日历：内置 Outlook 日历，可选合并多个 Google Calendar 账户，并指定新会议写入哪个日历
-- ✨ MCP 智能体：可选的本地 MCP 服务器，允许智能体读取指定聊天并给出回复或回应建议，但由你决定是否发送；支持一键接入 Claude Code、Codex CLI、Copilot CLI、VS Code 和 Cursor，也能把消息交给编码智能体命令行处理
-- ✨ 应用体验：Windows 自动后台更新、Linux 可选更新、多租户访客组织切换并显示未读数、单实例运行与托盘图标，以及各平台键盘快捷键
-- 👥 适合谁：适合想摆脱浏览器标签页和 Electron 卡顿、同时重度使用 Teams 工作的开发者与团队。
+- ✨ 本地沙箱执行工具调用，完整输出保存在本机 SQLite 索引中，不进入上下文窗口
+- ✨ SQLite FTS5 全文检索，代理按需检索并取回所需片段，而不是整段读入
+- ✨ Code Mode：代理写一小段脚本处理数据，只有脚本打印的内容才进入上下文
+- ✨ 一次完整调试会话从 281,261 字节压缩到 3,266 字节，约 70K token 降到约 817 token
+- ✨ 压缩后恢复：44 万字节的会话记录可压缩成约 2KB 的块继续接力
+- ✨ 零遥测、数据全部留在本机，装完可离线运行，覆盖 11 种编码代理和 9 个 MCP 工具
+- 👥 适合谁：日常用 Claude Code、Codex、Gemini CLI 等代理做开发，常被长输出占满上下文的工程师
 
-`Rust` · Fork 260 · 🔗 [官网](https://danieldaeschle.github.io/rusty-teams/)
+`JavaScript` · Fork 2,761 · 🔗 [官网](https://contextmode.ai)
 
-### 3. [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) — ⭐ 70,669（今日 +160）
+### 3. [yetone/magpie](https://github.com/yetone/magpie) — ⭐ 49,633（今日 +404）
 
-> Claude Code 最佳实践合集：Subagents、Skills 与编排工作流的实战配置参考。
+> 把多个 AI 订阅额度汇成共享池，让任意 agent 都能使用任意模型
 
-这个仓库由 shanraisshan 维护，把 Claude Code 的各类能力从"听说过"变成"照着配就能用"。它围绕 Subagents、Commands、Skills、编排工作流、Hooks、MCP Servers、插件、设置和 Memory 等模块，每个模块都配套两套材料：其中 Best Practice 说明该怎么设计，Implementation 给出可直接复制到 .claude/ 目录的落地文件。仓库自身就是一个跑起来的 Claude Code 项目，你可以在 .claude/agents、.claude/commands、.claude/settings.json、.mcp.json 等位置看到真实写法，还有一份 weather-orchestrator 编排示例和若干深度报告，比如面向大型 monorepo 的 Skills 设计、Agent 记忆机制拆解。目标是帮你从凭感觉写代码（vibe coding）过渡到更有工程感的 agentic engineering。
+magpie 是一个本地运行的聚合网关，把你在 Claude、ChatGPT、Copilot、Gemini、GLM Coding Plan、Kimi Code 等平台订阅的账号、按量付费的 API key 和本地模型统一管理起来。每个 agent 原本都把模型配置写死在各自的格式里，导致买来的订阅只能用在对应的那个 agent 上；magpie 让你只需修改 agent 配置里的一个关键项，就能从同一个列表里为任意 agent 挑选任意模型。安装后你可以通过菜单栏应用、窗口、TUI、Web UI 或 CLI 使用它。
 
-- ✨ Subagents、Commands、Skills 三大能力均提供最佳实践文档与对应的实现示例文件
-- ✨ 提供 orchestration workflow 编排示例，展示多个 agent 与命令如何协同完成一个任务
-- ✨ Hooks、Status Line 独立仓库配套，可直接接入 settings.json 使用
-- ✨ MCP Servers 与 Plugins 的配置说明，以及 Anthropic 官方 Skills 和插件市场入口
-- ✨ Memory 与规则体系实践，包含 CLAUDE.md、.claude/rules/ 和 Auto Memory 的深度拆解
-- ✨ Settings 配置参考：权限、模型配置、Output Styles、沙箱、快捷键等，并附社区技巧（Tips and Tricks）
-- 👥 适合谁：正在使用或准备上手 Claude Code 的开发者、希望搭建团队级 AI 编码规范的工程师。
+- ✨ 订阅池化：把已登录的 Claude、ChatGPT、Copilot、Gemini、Grok 订阅、按 key 售卖的 coding plan（GLM、Kimi Code、Volcengine、Bailian、StepFun）、按量付费 key 与本地模型全部纳入统一的池子中
+- ✨ 为任意 agent 选择任意模型：从统一列表中选择，magpie 会自动改写该 agent 自身配置文件里那个关键的 key 或 base URL
+- ✨ 额度耗尽时自动接管：同一供应商的下一个账号会接手，路由组则会切换到其它模型或供应商，agent 端不会感知到中断；只有一个账号且没有配置路由组时，错误才会真正返回给 agent
+- ✨ 隐私掩码：在 Settings → Privacy 中开启后（默认关闭），prompt 里的 key、密码和邮箱会在本机脱敏后再发出请求，并在收到回复时还原
+- ✨ 支持多种运行形态：在 macOS、Windows、Linux 上，提供菜单栏应用、窗口、TUI、Web UI 和 CLI，并支持在 Docker 与 Termux 中运行
+- ✨ 安装与更新方便：一行 curl 安装脚本可选 --gui 或 --tui，支持 --proxy 和 --mirror 参数，以及 Nix、go install、Docker 镜像；每次发布都会自动更新，并附带 GitHub Actions 构建证明；卸载时会把各 agent 的配置还原
+- 👥 适合谁：同时使用多个 agent、多个供应商或多个账号的开发者；只用单一 agent 和单一订阅的人不需要使用。
 
-`HTML` · Fork 6,989 · 🔗 [官网](https://linkedin.com/in/shanraisshan)
+`Go` · Fork 4,674 · 🔗 [官网](https://usemagpie.ai)
 
-### 4. [mattpocock/skills](https://github.com/mattpocock/skills) — ⭐ 348,969（今日 +1,313）
+### 4. [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) — ⭐ 125,348（今日 +364）
 
-> 从 Matt Pocock 日常使用的 .agents 目录整理的、小巧可组合的 AI 编码代理技能集
+> 为 AI 编程代理打包的 25 个生产级工程技能，把资深工程师的工作流和质量关卡固化下来。
 
-这是 Matt Pocock 每天实际使用的一套 agent skills，目标是用它们做真正的工程开发，而不是让 AI 随意生成代码（俗称 vibe coding）。README 明确指出 GSD、BMAD、Spec-Kit 这类方案虽然想帮忙，但通过接管流程夺走了开发者的控制权，出了问题也难以排查；这些技能则反过来追求小而可改、可自由组合，并且不绑定任何模型。安装上支持 Claude Code、Codex、GitHub Copilot、Gemini CLI，也能通过 npx skills 装到 cursor、opencode、devin、windsurf、amp 等代理里；插件方式会自动更新，也可以复制成可编辑文件手动维护。装完在每个仓库跑一次 /setup-matt-pocock-skills，告诉它你用哪个 issue tracker、triage 打什么标签、文档存哪里，就能开工。
+这是一套面向 AI 编程代理的「技能包」：把资深工程师在造软件时用的工作流、质量门禁和最佳实践写成结构化技能，让代理在开发的每个阶段都按同一套规矩办事。它解决的是 AI 写代码时流程随意、跳过测试、缺少评审的问题——用 9 个斜杠命令把开发切成定义、规划、构建、验证、评审、上线六段，每个命令自动挂载对应技能。通过 npx skills add 可一键装进 Claude Code、Cursor、Codex、Copilot、Cline 等 70 多个代理，也支持插件市场和本地目录方式集成。
 
-- ✨ grill-me：在动手前让 agent 反过来追问你细节，先对齐需求再写代码
-- ✨ grill-with-docs：grill-me 的加强版，额外带上文档与上下文资料一起盘问
-- ✨ setup-matt-pocock-skills：每个仓库跑一次，配置 issue tracker、triage 标签和文档存放位置
-- ✨ /triage 配合自定义标签做工单分类
-- ✨ 共享语言（glossary）文档，让 agent 用项目自己的术语说话，避免啰嗦绕圈
-- ✨ 小而可组合的技能设计，不接管流程、任何模型都能用，改起来没有负担
-- 👥 适合谁：用 Claude Code、Codex、Copilot 等代理写真实项目、想在保留控制权的前提下提升协作效率的开发者
+- ✨ 9 个生命周期斜杠命令：/spec、/plan、/build、/test、/constraints、/review、/webperf、/code-simplify、/ship，每个自动激活对应技能
+- ✨ 共 25 个技能，也可按需单独安装，例如 code-review-and-quality 做五维评审、interview-me 一次一问地追问需求、test-driven-development 强制红绿重构
+- ✨ /build auto 模式：批准一次计划后自动实现所有任务，仍然每任务测试驱动、逐个提交，遇失败或高风险步骤会暂停
+- ✨ 技能按上下文自动触发：设计 API 时启用 api-and-interface-design，写 UI 时启用 frontend-ui-engineering
+- ✨ 一条命令跨代理安装（npx skills add，支持 70+ 代理），并提供 Claude Code 插件市场、Cursor 的 .cursor/skills 与 rules 分离方案、Antigravity CLI 原生插件等集成方式
+- ✨ 把项目级的硬性约束集中到 /constraints：一次决定、处处强制执行，避免规则散落
+- 👥 适合谁：使用 Claude Code、Cursor、Codex 等 AI 编程代理，希望让代理稳定产出生产级代码的开发者与团队。
 
-`Shell` · Fork 29,641 · 🔗 [官网](https://aihero.dev/skills)
+`JavaScript` · Fork 13,066 · 🔗 [官网](https://skills.addy.ie)
 
-### 5. [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) — ⭐ 17,159（今日 +2,615）
+### 5. [commaai/openpilot](https://github.com/commaai/openpilot) — ⭐ 64,869（今日 +359）
 
-> 面向红队的自主 AI 攻击代理，用一条命令拉起 Docker 全套环境，在终端 CLI 直接开打。
+> 面向机器人的开源操作系统，为 325+ 款车型升级驾驶辅助系统
 
-Decepticon 是一个开源的自主红队 Agent：它把攻击性安全作业从“跑个 nmap 再写份报告”推进到可持续编排的自动化流程。它要解决的核心问题是，红队工具链太零散、环境搭建太重、上下文中断后无法继续。安装只需执行一条 curl 脚本（Windows 用 PowerShell 或 WSL2），随后用 decepticon onboard 向导选好模型供应商、填入 API Key 与模型配置，就能进入终端 CLI 开始作业。默认启动会拉起核心管理平面，专家级工作负载（BloodHound CE、Sliver C2、REA/Ghidra 等）由编排器按需调起。CLI 里用 / 浏览命令、Tab 补全，支持 Red 与 Blue 模式切换、Plan 模式、会话保存与恢复；不想自建也可以用官方云端版。
+openpilot 是 comma 开源的机器人操作系统，目前为 325+ 款车型升级原厂驾驶辅助系统。在车上使用需要四样东西：comma four 设备、安装地址 openpilot.comma.ai、受支持的车型，以及连接车辆的车载线束，装好后按官方 setup 指引即可上车。开发者可以从 master 或 release/nightly 分支入手，参与 Discord 社区、阅读贡献文档、使用 tools 目录与 docs.comma.ai，代码以 MIT 协议开源。
 
-- ✨ 一键安装与引导：curl 脚本安装，onboard 交互向导配置供应商、API Key 和模型档案，默认拉起核心管理平面后直接进入 CLI
-- ✨ 按需编排专家工作负载：BloodHound CE、Sliver C2、REA/Ghidra 等专用环境不常驻，由编排器按需调起
-- ✨ 交互式终端 CLI：斜杠命令浏览、Tab 补全、Ctrl+R 搜索输入历史、/model 与 /status 查看模型与会话连接
-- ✨ Red/Blue 双模式：随时在攻击作业与 Blue 调查分析之间切换
-- ✨ Plan 模式：先用 /plan 进入规划态，把思路理清再交给 Agent 执行
-- ✨ 会话持久化：/sessions、/resume、/new 保留历史对话与终端滚动缓冲，中断后能接着干，且不会新建交战范围或改变目标授权
-- 👥 适合谁：红队成员、渗透测试人员与安全研究员，以及需要在隔离环境中演练攻防的安全团队。
+- ✨ 支持 325+ 款车型的驾驶辅助升级，车型清单见 docs/CARS.md
+- ✨ 提供 release、staging、nightly、nightly-dev 等多分支安装 URL，可按稳定性需求选择
+- ✨ 适配 comma four、comma 3X、chestnut 等硬件，也支持非即插即用的其他硬件方案
+- ✨ MIT 协议开源，配套 Discord 社区、贡献文档、tools 工具目录和 docs.comma.ai 文档站
+- ✨ 遵循 ISO26262 指南，安全模型相关代码以 C 编写在 opendbc 和 panda 中
+- ✨ 每次提交运行软件在环测试，opendbc 为每款支持车型提供安全测试，内部还有硬件在环测试套件
+- 👥 适合谁：想给爱车加装开源驾驶辅助的车主，以及做机器人、自动驾驶研发的开发者
 
-`Python` · Fork 3,044 · 🔗 [官网](https://decepticon.red)
+`Python` · Fork 11,548 · 🔗 [官网](https://comma.ai/openpilot)
 
-### 6. [Zaneris/passenger](https://github.com/Zaneris/passenger) — ⭐ 1,661（今日 +521）
+### 6. [JustVugg/colibri](https://github.com/JustVugg/colibri) — ⭐ 56,862（今日 +269）
 
-> 基于 Avalonia 的开源 C#/.NET 跨平台 IDE，内置回退调试、热重载、性能分析与数据库工具
+> 纯 C 编写的分层推理引擎，让普通电脑跑起千亿参数 MoE 大模型
 
-Passenger 是一款用 Avalonia 构建的免费开源 C#/.NET IDE，支持 Windows、macOS 和 Linux，无账号、无许可证、无遥测。它把通常只在付费 IDE 里才有的能力做进本体：调试时全程记录执行，可从任意暂停点回退到调用栈上游并查看当时的变量值；内置热重载、CPU/内存性能分析、XAML 预览与数据库客户端 DB Deck。它还带一个 MCP 服务器，让 Claude Code、Codex、Copilot 等编码代理直接驱动 IDE 完成构建、测试、调试与性能分析。
+colibri 是一个用纯 C 写的推理引擎，专门用来在你自己已有的硬件上运行超大规模的开源 MoE 模型。它利用 MoE 模型每次推理只激活少量专家的特点，把热专家放在 GPU、温专家放在内存、冷专家放在 NVMe 上按需流式读取；这样一来，744B 的 GLM-5.2 在 int4 量化下只需约 9.9 GB 常驻内存即可启动。它提供一键安装脚本，自动检测内存、磁盘和显卡，推荐能装下的模型，编译或下载引擎，支持断点续传下载模型，随后启动 Web 面板，并暴露 OpenAI 与 Anthropic 兼容接口。
 
-- ✨ 回退调试（Step Back）：调试时自动记录执行过程，可从异常或断点回退到导致它的调用，查看各次调用的参数与返回值
-- ✨ 带热重载的调试器：运行中修改代码生效，支持 Smart Step Into、不中断程序的快照点、反编译库以及同时调试多个程序
-- ✨ CPU 与内存性能分析：提供调用树、火焰图，以及可对比的堆快照
-- ✨ DB Deck 数据库客户端：支持 SQLite、PostgreSQL、SQL Server、MySQL、MongoDB、Redis、DynamoDB、Azure/AWS 等，按实时模式补全查询并在单个事务中编辑
-- ✨ 设计器与实时可视化树：Windows 上的 Windows Forms 设计器，Avalonia/WPF/.NET MAUI 的 XAML 实时预览、XAML 热重载和运行中应用的 Live Visual Tree
-- ✨ 面向 AI 编码代理的 MCP 服务器：Claude Code、Codex、GitHub Copilot 等代理可通过 Passenger 构建、测试、调试和分析程序
-- 👥 适合谁：需要跨平台 .NET IDE 的 C# 开发者，以及想在 Windows/macOS/Linux 上获得回退调试与性能分析能力的团队
+- ✨ 分层专家调度：热专家驻留 GPU（CUDA/Vulkan）、温专家放 RAM、冷专家从 NVMe 流式读取，按 token 需要加载
+- ✨ 十三个引擎覆盖多类模型：GLM-5.2/5.3、Kimi K3、DeepSeek V4 Flash、Qwen3.6、OLMoE 等十个语言模型，Qwen-Image-2.1 图像模型，以及 Laya、GLiNER2.5-Decide 决策模型
+- ✨ 直接读取社区已发布的 GGUF 文件，无需转换即可运行
+- ✨ 一键安装：START-HERE.bat 或 start-here.sh 自动探测硬件、推荐放得下的模型、按需为 CPU/Vulkan/CUDA 编译，缺依赖时打印安装命令
+- ✨ 模型下载支持进度显示与断点续传，中断后重跑可接着下载
+- ✨ 启动后开箱即用的 Web 控制台，并提供 OpenAI 兼容的 /v1 与 Anthropic 兼容的接口地址供其他应用接入
+- 👥 适合谁：想在消费级电脑或单卡工作站上本地跑大 MoE 模型的开发者与自建服务爱好者
 
-`C#` · Fork 120 · 🔗 [官网](https://passenger-ide.net)
+`C` · Fork 6,863 · 🔗 [官网](https://justvugg.github.io/colibri)
 
-### 7. [jamwithai/production-agentic-rag-course](https://github.com/jamwithai/production-agentic-rag-course) — ⭐ 10,685（今日 +170）
+### 7. [rustdesk/rustdesk](https://github.com/rustdesk/rustdesk) — ⭐ 135,875（今日 +237）
 
-> 用7周从零搭建arXiv论文RAG研究助手的生产级实战课程
+> 用 Rust 编写的开源远程桌面，可自托管，是 TeamViewer 的开源替代品
 
-这是一门按周推进的手把手课程，带你构建 arXiv Paper Curator：自动抓取和解析学术论文，支持关键词与向量混合检索、流式问答、监控缓存，最后用 LangGraph 做智能体 RAG 并接入 Telegram。项目强调先打好搜索基础再叠加 AI，而不是直接跳到向量检索。用 Docker Compose 一键启动 FastAPI、PostgreSQL、OpenSearch 和 Airflow，适合边做边学。
+RustDesk 是一个用 Rust 编写的开源远程桌面应用，定位是 TeamViewer 的自托管替代品。它开箱即用、无需配置，安装后即可建立远程连接；同时把数据的控制权完全交给你：你可以使用官方提供的 rendezvous/relay 服务器，也可以按官方文档自建服务器，甚至参照 rustdesk-server-demo 写一个自己的中继服务。官方提供 Windows、macOS、Linux 的安装包与 nightly 构建，Android 可从 F-Droid 获取，Linux 上还有 Flathub 版本；如需进阶功能可选 RustDesk Server Pro。
 
-- ✨ 7周递进式课程，从 Docker、FastAPI、PostgreSQL、OpenSearch、Airflow 基础设施搭建到完整 RAG
-- ✨ 自动抓取并解析 arXiv 学术论文的数据管道
-- ✨ 生产级 BM25 关键词检索，支持过滤与相关性评分，并进一步实现智能分块与混合检索
-- ✨ 完整的 RAG 流水线，包含本地 LLM、流式响应和 Gradio 界面
-- ✨ 用 Langfuse 做生产监控追踪，并用 Redis 缓存优化性能
-- ✨ LangGraph 智能体 RAG：包含文档评分、查询改写、域外守卫和 Telegram 移动端入口
-- 👥 适合谁：具备 Python 基础、想系统掌握生产级 RAG 的开发者与动手型学习者
+- ✨ 开箱即用的远程桌面连接，安装后无需额外配置即可使用
+- ✨ 支持自建 rendezvous/relay 服务器，数据完全由自己掌控
+- ✨ 可选用官方公共服务器，或基于 server-demo 自行实现中继服务端
+- ✨ 跨平台：Windows、macOS、Linux 桌面端，Android 可通过 F-Droid 安装，Linux 另有 Flathub 版本
+- ✨ 提供正式 release 与 nightly 构建，可直接下载二进制文件
+- ✨ 界面与文档支持数十种语言的社区翻译，含中文、日语、法语、德语、西班牙语等
+- 👥 适合谁：注重数据隐私、希望自托管远程桌面来替代 TeamViewer 的个人用户、IT 运维与企业团队
 
-`Python` · Fork 2,333
+`Rust` · Fork 22,408 · 🔗 [官网](https://rustdesk.com)
 
-### 8. [vllm-project/vllm-ascend](https://github.com/vllm-project/vllm-ascend) — ⭐ 3,292（今日 +6）
+### 8. [AlexsJones/llmfit](https://github.com/AlexsJones/llmfit) — ⭐ 41,383（今日 +222）
 
-> 让 vLLM 无缝跑在华为昇腾 NPU 上的社区维护硬件插件
+> 检测你的 CPU、GPU 与内存，用一条命令告诉你硬件能跑哪些开源大模型
 
-vLLM Ascend 是 vLLM 社区官方仓库下、由社区维护的昇腾硬件插件。它借助 vLLM 的硬件插件机制把昇腾 NPU 接入 vLLM，让你不必改动推理代码，就能在昇腾上运行大模型推理与服务化部署。插件按 vLLM 主线版本号同步发版（v0.7.3、v0.13.0、v0.18.0、v0.23.0 直至 v0.30.0.post2），配套官方文档、支持矩阵和安装指南，覆盖从单卡到大规模多机多卡 Expert Parallelism 的场景。
+llmfit 是一个 Rust 写的终端工具，专门回答「我这台机器到底能跑哪个开源大模型」。它自动识别 CPU 核心、系统内存、独显与集显、VRAM 以及统一内存架构（NVIDIA CUDA、Apple Silicon、AMD ROCm、Intel OneAPI），再结合模型参数量、上下文长度和量化格式（GGUF、AWQ、GPTQ、EXL2）推算显存占用与 tok/s，按质量、速度、匹配度、上下文四个维度打分排序。默认进入交互式 TUI，也提供经典 CLI、Web 面板和 REST API。
 
-- ✨ 通过 vLLM 硬件插件机制接入昇腾 NPU，无需 fork 或修改 vLLM 核心即可推理
-- ✨ 版本与 vLLM 主线对齐并持续发布，最新为 v0.30.0.post2
-- ✨ 支持大规模 Expert Parallelism（EP）部署，官方提供大 EP 教程
-- ✨ 提供 Support Matrix，可查已适配的模型、特性与硬件组合
-- ✨ 官方文档站、DeepWiki AI 问答、中英文 README 与博客
-- ✨ 活跃社区：Slack #SIG-Ascend、用户论坛、每周例会，以及 LLaMA-Factory/verl/TRL/GPUStack 等用户案例
-- 👥 适合谁：需要在华为昇腾 NPU 上部署 vLLM 推理，或做微调、评测、强化学习的开发者与运维团队
+- ✨ 硬件自动探测：识别 CPU 核心数、系统内存、可用的独立显卡与集成显卡、VRAM 及统一内存架构（NVIDIA CUDA、Apple Silicon、AMD ROCm、Intel OneAPI）
+- ✨ 模型兼容性引擎：按参数量、上下文长度与 GGUF/AWQ/GPTQ/EXL2 量化格式推算显存占用和吞吐，从质量、速度、匹配度、上下文四个维度给每个模型打分
+- ✨ 交互式 TUI 与 Web 面板：零依赖的终端界面开箱即用，另附功能更全的 Web Dashboard，并暴露 /api/v1/system、/api/v1/models 等 JSON 接口，方便接入编排器与自动化部署流水线
+- ✨ 集群模式：指向 Kubernetes 集群（llmfit cluster init --kubernetes）、Ray dashboard 或手写的 cluster.toml，针对当前空闲 GPU 为模型家族的 vLLM 可服务变体排名，展示张量并行、流水线并行布局会占用哪些卡，并估算并发会话数
+- ✨ 实测基准与社区回传：下载并服务模型后测出真实 tok/s，结果先落地本地并替换表格里的估算值，还能直接从 TUI 以 PR 形式贡献回项目，让别人在相同硬件上直接看到实测数字
+- ✨ 多卡与运行时适配：支持多 GPU、MoE 架构、动态量化选择和速度估算，兼容 Ollama、llama.cpp、MLX、Docker Model Runner、LM Studio 等本地运行时，覆盖 macOS、Linux 与 Windows
+- 👥 适合谁：在本地跑开源模型的开发者，以及需要做模型选型和多卡、集群部署规划的工程师
 
-`Python` · Fork 3,046 · 🔗 [官网](https://docs.vllm.ai/projects/ascend)
+`Rust` · Fork 2,723
 
-### 9. [aquasecurity/trivy](https://github.com/aquasecurity/trivy) — ⭐ 40,299（今日 +48）
+### 9. [wshobson/agents](https://github.com/wshobson/agents) — ⭐ 43,858（今日 +221）
 
-> Trivy 是 Aqua 开源的统一安全扫描器，一份工具覆盖漏洞、配置错误、密钥与 SBOM。
+> 一套 Markdown 组件，适配七种 AI 编程工具，含 94 个插件、199 个 agent 和 186 个 skill
 
-Trivy 是一个综合性的安全扫描工具，用扫描器（scanners）加扫描目标（targets）的模型覆盖从镜像到集群的整条链路。它可以扫描容器镜像、文件系统、远程 Git 仓库、虚拟机镜像和 Kubernetes，并从中检出操作系统包与依赖组成的 SBOM、已知 CVE 漏洞、IaC 配置错误、敏感信息与密钥，以及软件许可证信息。安装方式很直接：brew、Docker 镜像或直接下载二进制；用法就是 trivy <target> --scanners <...> <subject>，比如 trivy image python:3.4-alpine、trivy fs --scanners vuln,secret,misconfig myproject/、trivy k8s --report summary cluster。它还提供 GitHub Actions、Kubernetes operator 和 VS Code 插件等现成集成，方便嵌入已有流水线。
+这个仓库维护一份统一的插件、agent、skill 和命令集合，维护者只写一遍 Markdown，适配层就会为 Claude Code、Codex CLI、Cursor、OpenCode、Antigravity CLI、GitHub Copilot 和 Pi 生成各自所需的格式，并由 CI 校验产物。它解决的问题是：同一套工作流需要针对多个工具重复编写和维护内容。目录包含 94 个插件：92 个本地插件，另含 2 个外部条目；覆盖 Python/JS 开发、代码审查、测试、基础设施和安全等方向，可按所用工具选择插件市场或 make 安装命令接入。
 
-- ✨ 漏洞扫描：检测容器镜像、依赖与 OS 包中的已知 CVE
-- ✨ 配置与 IaC 检查：发现基础设施代码中的错误配置与安全问题
-- ✨ 密钥检测：识别代码与镜像中的敏感信息和凭证泄露
-- ✨ SBOM 生成：输出软件物料清单，覆盖操作系统包与应用依赖
-- ✨ 许可证识别：检查所用依赖的软件许可证信息
-- ✨ 多目标扫描：支持容器镜像、文件系统、远程 Git 仓库、VM 镜像和 Kubernetes
-- 👥 适合谁：DevOps、平台与安全工程师，以及需要在 CI/CD 和 Kubernetes 中做安全检查的开发者
+- ✨ 一次编写、多工具适配：在 Claude Code 插件格式的 Markdown 中维护源文件，适配器将其转换为各 harness 所需格式，并映射模型别名与工具权限
+- ✨ 规模完整的组件目录：94 个插件，含 199 个 agent、186 个 skill 和 103 个命令，涵盖 python-development、javascript-typescript、developer-essentials、security-scanning 等主题
+- ✨ 针对各工具的安装方式与能力矩阵：Claude Code 与 Cursor 可通过插件市场安装，其余工具通过 make install-* 生成产物，docs/harnesses.md 列出各工具支持的模型映射、权限与 hook 差异
+- ✨ CI 自动生成与严格校验：make generate-all、make validate STRICT=1、make garden 用于生成产物、校验结构并整理文档
+- ✨ 内置 plugin-eval 质量评估：无需模型调用即可对单个 skill 打分，另有 LLM judge 和蒙特卡洛层，但这些实验层评估尚未经过人工标注验证
+- ✨ Verified 工作流评分卡：在固定测试集上，按工具和模型多次重复运行并公布置信区间；这是独立于免费 MIT 目录的付费层，由维护者创立的 Major7 Apps 提供
+- 👥 适合谁：同时使用多个 AI 编程工具的开发者、需要可复用 agent/skill 工作流规范的团队
 
-`Go` · Fork 1,050 · 🔗 [官网](https://trivy.dev)
+`Python` · Fork 4,639 · 🔗 [官网](https://sethhobson.com)
 
-### 10. [gofiber/fiber](https://github.com/gofiber/fiber) — ⭐ 40,461（今日 +27）
+### 10. [anthropics/knowledge-work-plugins](https://github.com/anthropics/knowledge-work-plugins) — ⭐ 38,327（今日 +196）
 
-> 基于 Fasthttp 的 Go Web 框架，Express 风格 API 与极致性能兼得
+> Anthropic 官方开源插件集，把 Claude 变成各岗位的专员。
 
-Fiber 是一个受 Express 启发的 Go Web 框架，底层采用 Go 生态中最快的 HTTP 引擎 Fasthttp，主打零内存分配与高性能。它解决了 Go 原生 net/http 写法繁琐、中间件生态分散的问题：用 app := fiber.New() 初始化应用，app.Get("/", func(c fiber.Ctx) error {...}) 这种熟悉的写法定义路由和处理函数，几行代码就能跑起一个 Web 服务。当前主推 v3，要求 Go 1.26+，通过 go get -u github.com/gofiber/fiber/v3 安装；从 v2 升级可用官方 Fiber CLI 执行 fiber migrate --to v3 自动迁移。配套有完整文档站、godoc、基准测试图表和 Discord 社区。
+这是 Anthropic 官方维护的 11 个插件集合，面向 Claude Cowork 和 Claude Code。插件把某个岗位需要的技能、外部工具连接器、斜杠命令和子代理打包在一起，比如销售、法务、财务、产品管理、数据分析、客户支持、营销、企业搜索和生物研究。它解决的问题是：不仅让 Claude 理解任务目标，还能让它了解公司偏好如何完成工作、使用哪些工具和数据、关键流程如何处理。每个插件都由纯 markdown 和 JSON 文件组成，没有代码，也没有构建步骤；修改 .mcp.json 就能替换连接器，修改 skill 文件就能写入公司术语、组织架构和流程，让它真正贴合团队。用 /sales:call-prep、/data:write-query 这类命令触发，技能会在相关时自动启用。
 
-- ✨ Express 风格的 API 设计，路由与处理函数写法直观，熟悉 Node.js 的开发者几乎零学习成本
-- ✨ 构建在 Fasthttp 之上，以零内存分配和高吞吐为核心卖点，官方提供公开的 benchmark 图表
-- ✨ v3 版本提供官方 Fiber CLI，一条 fiber migrate --to v3 命令即可把 v2 项目迁移过来
-- ✨ 处理函数签名为 func(c fiber.Ctx) error，上下文对象统一封装请求与响应，错误直接返回即可统一处理
-- ✨ 提供完整的官方文档（docs.gofiber.io）、pkg.go.dev 上的 API 文档以及 Discord 社区支持
-- ✨ 项目代码质量有保障，README 展示了 goreport A+、Codecov 覆盖率与 CI 测试状态徽章
-- 👥 适合谁：熟悉 Go 或 Express 风格、想快速搭建高性能 HTTP 服务的后端开发者
+- ✨ 11 个按岗位划分的插件（覆盖销售、法务、财务、数据分析、客户支持、业务管理、营销、企业搜索、生物研究等）
+- ✨ 技能自动触发；斜杠命令显式触发（如 /sales:call-prep、/finance:reconciliation）
+- ✨ 通过 MCP 连接器接入 CRM、项目管理工具、数据仓库、邮件、文档和聊天工具
+- ✨ 纯文件结构（plugin.json、.mcp.json、commands、skills），没有代码，也没有构建步骤
+- ✨ 可以修改 .mcp.json 替换工具栈，并在 skill 文件中写入公司术语和流程进行定制
+- ✨ cowork-plugin-management 插件支持创建新插件或改造现有插件
+- 👥 适合谁：知识工作者、各职能团队，以及希望把公司流程沉淀进 Claude 的团队负责人。
 
-`Go` · Fork 2,290 · 🔗 [官网](https://gofiber.io)
+`Python` · Fork 4,323
 
 
 ## 🚀 Show HN 今日新品
 
-[Grad – open-source post-training stack for developers](https://news.ycombinator.com/item?id=50893397) · ⬆️ 224 · 💬 28
+[Building a peer to peer "internet"](https://news.ycombinator.com/item?id=50864434) · ⬆️ 236 · 💬 144
 
-> Grad：面向开发者的开源后训练技术栈，Hacker News 热度 218 分。
+> Show HN 热帖：有人构建点对点“互联网”，获 236 分、144 条评论热议。
 
-[AMDA – Run CUDA Binaries on AMD GPUs Without ROCm (10 MB, Pure Rust)](https://news.ycombinator.com/item?id=50906026) · ⬆️ 176 · 💬 52
+[I'm 80 and built a wisdom playground with AI](https://news.ycombinator.com/item?id=50927560) · ⬆️ 226 · 💬 48
 
-> AMDA 让 AMD GPU 无需 ROCm，仅 10MB 纯 Rust 直接运行 CUDA 二进制文件。
+> 80岁老人用AI打造 Wisdom Playground 智慧乐园，Hacker News 获226分。
+
+[No Slop UI](https://news.ycombinator.com/item?id=50865101) · ⬆️ 220 · 💬 146
+
+> Show HN 发布 No Slop UI，主打拒绝 AI 生成粗糙感的界面设计，获 182 分、126 条评论热议。
 
 
 ## 🧡 Product Hunt 今日榜
 
-[Clypy Teams](https://www.producthunt.com/products/clypy) · Product Hunt
+[Solid Labs](https://www.producthunt.com/products/solid-labs) · Product Hunt
 
-> Clypy Teams 今天在 Product Hunt 发布，支持全团队共享快捷回复，可在各设备使用。
+> Solid Labs 在 Product Hunt 发布：基于真实素材的 AI 视频广告创意引擎。
 
-[viewtower.ai](https://www.producthunt.com/products/viewtower-ai) · Product Hunt
+[Willow Notetaker](https://www.producthunt.com/products/willow-voice) · Product Hunt
 
-> viewtower.ai 上线，可跨团队与各类 AI 代理统一管理和同步 AI 代理技能。
+> Willow Notetaker 在 Product Hunt 发布：无需邀请机器人，即可自动记录会议笔记。
 
-[Opendive](https://www.producthunt.com/products/opendive-2) · Product Hunt
+[Tempo](https://www.producthunt.com/products/tempo-labs) · Product Hunt
 
-> Opendive 是面向 Windows 和 macOS 的开源 Skydive 替代方案。
+> Tempo 是一款可直接对接生产代码的设计画布，今天在 Product Hunt 发布。
 
-[CapTable by Lovie](https://www.producthunt.com/products/captable-by-lovie) · Product Hunt
+[Kea by Heard Labs](https://www.producthunt.com/products/kea-by-heard-labs) · Product Hunt
 
-> CapTable by Lovie：以 MCP 优先的股权结构表，直接生成自你签署的 SAFE 协议。
+> He
 
-[Google Lyria 4](https://www.producthunt.com/products/google) · Product Hunt
+[Validere](https://www.producthunt.com/products/validere) · Product Hunt
 
-> Google Lyria 4 今日在 Product Hunt 发布，支持借助分轨和歌曲规划来创作、编辑与重混歌曲。
+> Product Hunt 今日新品 Validere：一款环境运营管理软件。
 
 
 ## 🇨🇳 中文独立开发 · V2EX 分享创造
 
-[开源一个 Chrome/Edge DevTools 扩展 NetSnap（网抓快照）：批量筛选导出网络请求与脱敏上下文](https://www.v2ex.com/t/1265270) · 💬 0 回复
+[我做了个叫“城探”的出行工具，选个范围，随机找个地方逛逛（鸿蒙和 Android）](https://www.v2ex.com/t/1265446) · 💬 0 回复
 
-> 开发者开源 Chrome/Edge DevTools 扩展 NetSnap，可批量筛选导出网络请求并脱敏上下文。
+> 独立开发者推出出行工具「城探」，支持鸿蒙与 Android，选定范围后随机选点带你去逛。
 
-[做了个浏览器本地运行的视频转文字工具](https://www.v2ex.com/t/1265267) · 💬 0 回复
+[上课偷吃零食有多难？我专门做了个游戏验证了一下](https://www.v2ex.com/t/1265444) · 💬 0 回复
 
-> 独立开发者做了一个视频转文字工具，能在浏览器本地运行。
+> 独立开发者在V2EX分享自制小游戏，验证上课偷吃零食到底有多难。
 
-[做了一个免费的 AI 工程信号雷达：50+ 源 AI 打分去水、多源共振、支持中英双语和精选 RSS](https://www.v2ex.com/t/1265261) · 💬 0 回复
+[给 Obsidian 做了个 AI 插件：回答带出处，它记住了你什么也能直接看、直接改](https://www.v2ex.com/t/1265439) · 💬 0 回复
 
-> 做了一个免费的 AI 工程信号雷达：50+ 源 AI 打分去水、多源共振、支持中英双语和精选 RSS
+> 开发者给 Obsidian 做了个 AI 插件，回答会标注出处，还能直接查看和修改它记住的内容。
 
-[做了个开源的身体问题类 wiki-how：主要面向骨盆前倾、富贵包、腰酸等常见体态问题的自我改善](https://www.v2ex.com/t/1265253) · 💬 0 回复
+[我是大嘴，把你电脑中不需要的文件交给我！](https://www.v2ex.com/t/1265434) · 💬 10 回复
 
-> 独立开发者做出开源体态问题 wiki-how，面向骨盆前倾、富贵包、腰酸等自我改善。
+> 独立开发者大嘴发布作品帖：让大嘴帮你清理电脑中不需要的文件。
 
-[又做了两个交易游戏：市场迷宫、百万挑战（完全免费）](https://www.v2ex.com/t/1265244) · 💬 0 回复
+[做了个给产品经理和运营用的办公 Agent：只跟一个主控说话，它去调 Claude / GPT / Gemini / 豆包干活](https://www.v2ex.com/t/1265432) · 💬 0 回复
 
-> 这位独立开发者又发布了两款完全免费的交易游戏：市场迷宫和百万挑战。
+> 独立开发者做了一款办公 Agent，用户只与主控对话，由它调用 Claude、GPT、Gemini 和豆包完成任务。
 
 ## 📋 完整榜单
 
@@ -247,16 +251,16 @@ Fiber 是一个受 Express 启发的 Go Web 框架，底层采用 Go 生态中�
 
 | # | 仓库 | 一句话定位 | 语言 | ⭐ | 今日 |
 | --- | --- | --- | --- | --- | --- |
-| 1 | [openai/plugins](https://github.com/openai/plugins) | OpenAI Codex 插件示例合集，覆盖设计、协作与多端开发工作流。 | `JavaScript` | 9,488 | +621 |
-| 2 | [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams) | 用 Rust 编写的原生 Microsoft Teams 聊天客户端，支持 Windows… | `Rust` | 2,232 | +830 |
-| 3 | [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) | Claude Code 最佳实践合集：Subagents、Skills 与编排工作流的实战… | `HTML` | 70,669 | +160 |
-| 4 | [mattpocock/skills](https://github.com/mattpocock/skills) | 从 Matt Pocock 日常使用的 .agents 目录整理的、小巧可组合的 AI 编… | `Shell` | 348,969 | +1,313 |
-| 5 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | 面向红队的自主 AI 攻击代理，用一条命令拉起 Docker 全套环境，在终端 CLI 直… | `Python` | 17,159 | +2,615 |
-| 6 | [Zaneris/passenger](https://github.com/Zaneris/passenger) | 基于 Avalonia 的开源 C#/.NET 跨平台 IDE，内置回退调试、热重载、性能… | `C#` | 1,661 | +521 |
-| 7 | [jamwithai/production-agentic-rag-course](https://github.com/jamwithai/production-agentic-rag-course) | 用7周从零搭建arXiv论文RAG研究助手的生产级实战课程 | `Python` | 10,685 | +170 |
-| 8 | [vllm-project/vllm-ascend](https://github.com/vllm-project/vllm-ascend) | 让 vLLM 无缝跑在华为昇腾 NPU 上的社区维护硬件插件 | `Python` | 3,292 | +6 |
-| 9 | [aquasecurity/trivy](https://github.com/aquasecurity/trivy) | Trivy 是 Aqua 开源的统一安全扫描器，一份工具覆盖漏洞、配置错误、密钥与 SBO… | `Go` | 40,299 | +48 |
-| 10 | [gofiber/fiber](https://github.com/gofiber/fiber) | 基于 Fasthttp 的 Go Web 框架，Express 风格 API 与极致性能兼… | `Go` | 40,461 | +27 |
+| 1 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | 用 HTML/CSS/JS 写视频、再渲染成 MP4 的开源 AI 视频编辑器，专为 AI… | `TypeScript` | 108,978 | +2,118 |
+| 2 | [mksglu/context-mode](https://github.com/mksglu/context-mode) | 把工具输出挡在上下文窗口之外的免费本地插件，支持 11 种编码代理 | `JavaScript` | 41,863 | +794 |
+| 3 | [yetone/magpie](https://github.com/yetone/magpie) | 把多个 AI 订阅额度汇成共享池，让任意 agent 都能使用任意模型 | `Go` | 49,633 | +404 |
+| 4 | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | 为 AI 编程代理打包的 25 个生产级工程技能，把资深工程师的工作流和质量关卡固化下来。 | `JavaScript` | 125,348 | +364 |
+| 5 | [commaai/openpilot](https://github.com/commaai/openpilot) | 面向机器人的开源操作系统，为 325+ 款车型升级驾驶辅助系统 | `Python` | 64,869 | +359 |
+| 6 | [JustVugg/colibri](https://github.com/JustVugg/colibri) | 纯 C 编写的分层推理引擎，让普通电脑跑起千亿参数 MoE 大模型 | `C` | 56,862 | +269 |
+| 7 | [rustdesk/rustdesk](https://github.com/rustdesk/rustdesk) | 用 Rust 编写的开源远程桌面，可自托管，是 TeamViewer 的开源替代品 | `Rust` | 135,875 | +237 |
+| 8 | [AlexsJones/llmfit](https://github.com/AlexsJones/llmfit) | 检测你的 CPU、GPU 与内存，用一条命令告诉你硬件能跑哪些开源大模型 | `Rust` | 41,383 | +222 |
+| 9 | [wshobson/agents](https://github.com/wshobson/agents) | 一套 Markdown 组件，适配七种 AI 编程工具，含 94 个插件、199 个 ag… | `Python` | 43,858 | +221 |
+| 10 | [anthropics/knowledge-work-plugins](https://github.com/anthropics/knowledge-work-plugins) | Anthropic 官方开源插件集，把 Claude 变成各岗位的专员。 | `Python` | 38,327 | +196 |
 
 <!-- TRENDING:END -->
 
