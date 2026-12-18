@@ -210,7 +210,7 @@
   "hn:50868134": {
     "analyzed_at": "2026-12-14",
     "first_seen": "2026-12-14",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-18",
     "summary": "开发者通过直接向传感器 I²C 总线写入数据，修复宜家被锁定的空气监测仪。"
   },
   "hn:50893397": {
@@ -219,11 +219,23 @@
     "last_seen": "2026-12-16",
     "summary": "Grad：面向开发者的开源后训练技术栈，Hacker News 热度 218 分。"
   },
+  "hn:50905886": {
+    "analyzed_at": "2026-12-18",
+    "first_seen": "2026-12-18",
+    "last_seen": "2026-12-18",
+    "summary": "Dedalus Machines 发布新品，主张把“弹性”重新带回 EC2，聚焦云计算的弹性能力。"
+  },
   "hn:50906026": {
     "analyzed_at": "2026-12-16",
     "first_seen": "2026-12-16",
     "last_seen": "2026-12-16",
     "summary": "AMDA 让 AMD GPU 无需 ROCm，仅 10MB 纯 Rust 直接运行 CUDA 二进制文件。"
+  },
+  "hn:50914988": {
+    "analyzed_at": "2026-12-18",
+    "first_seen": "2026-12-18",
+    "last_seen": "2026-12-18",
+    "summary": "Undertone：用近超声波实现离线加密消息传输。"
   },
   "hn:50927560": {
     "analyzed_at": "2026-12-17",
@@ -1001,6 +1013,12 @@
     "last_seen": "2026-12-14",
     "summary": "Enio 是一款能在你电脑上直接执行操作的本地 AI 智能体。"
   },
+  "ph:1360323": {
+    "analyzed_at": "2026-12-18",
+    "first_seen": "2026-12-18",
+    "last_seen": "2026-12-18",
+    "summary": "Infino for OpenSearch 发布：兼容同一套 API、不依赖 Lucene，成本仅为 OpenSearch 的十分之一。"
+  },
   "ph:1361399": {
     "analyzed_at": "2026-12-16",
     "first_seen": "2026-12-16",
@@ -1031,6 +1049,12 @@
     "last_seen": "2026-12-17",
     "summary": "He"
   },
+  "ph:1363308": {
+    "analyzed_at": "2026-12-18",
+    "first_seen": "2026-12-18",
+    "last_seen": "2026-12-18",
+    "summary": "Ateve 发布专为 AI 智能体打造的搜索工具，成本仅为 Exa 的一小部分。"
+  },
   "ph:1363387": {
     "analyzed_at": "2026-12-17",
     "first_seen": "2026-12-17",
@@ -1060,6 +1084,24 @@
     "first_seen": "2026-12-16",
     "last_seen": "2026-12-16",
     "summary": "Clypy Teams 今天在 Product Hunt 发布，支持全团队共享快捷回复，可在各设备使用。"
+  },
+  "ph:1365023": {
+    "analyzed_at": "2026-12-18",
+    "first_seen": "2026-12-18",
+    "last_seen": "2026-12-18",
+    "summary": "Asa: Calendar 今日"
+  },
+  "ph:1365673": {
+    "analyzed_at": "2026-12-18",
+    "first_seen": "2026-12-18",
+    "last_seen": "2026-12-18",
+    "summary": "Mailspring 2.0：一款只需一句话就能重塑的邮件客户端，今日在 Product Hunt 发布。"
+  },
+  "ph:1365820": {
+    "analyzed_at": "2026-12-18",
+    "first_seen": "2026-12-18",
+    "last_seen": "2026-12-18",
+    "summary": "Caramel-2 是今日在 Product Hunt 发布的免费开源语音模型，听起来非常接近真人。"
   },
   "v2ex:1258346": {
     "analyzed_at": "2026-11-19",
@@ -1856,5 +1898,35 @@
     "first_seen": "2026-12-17",
     "last_seen": "2026-12-17",
     "summary": "独立开发者推出出行工具「城探」，支持鸿蒙与 Android，选定范围后随机选点带你去逛。"
+  },
+  "v2ex:1265666": {
+    "analyzed_at": "2026-12-18",
+    "first_seen": "2026-12-18",
+    "last_seen": "2026-12-18",
+    "summary": "开发者分享新作品，帮用户摆脱网盘限速与会员套路，不用再和网"
+  },
+  "v2ex:1265676": {
+    "analyzed_at": "2026-12-18",
+    "first_seen": "2026-12-18",
+    "last_seen": "2026-12-18",
+    "summary": "独立开发者推出音乐盒子 Melofly，网页、Windows、安卓都能用，邀请制小范围体验，征集吐槽。"
+  },
+  "v2ex:1265687": {
+    "analyzed_at": "2026-12-18",
+    "first_seen": "2026-12-18",
+    "last_seen": "2026-12-18",
+    "summary": "独立开发者推出 BrainGuard，专为 Android 设计的短视频与短剧拦截器，且无法卸载。"
+  },
+  "v2ex:1265689": {
+    "analyzed_at": "2026-12-18",
+    "first_seen": "2026-12-18",
+    "last_seen": "2026-12-18",
+    "summary": "开发者分享了一个浏览器端 AI 模型导航站，方便查找可直接在浏览器里运行的 AI 模型。"
+  },
+  "v2ex:1265693": {
+    "analyzed_at": "2026-12-18",
+    "first_seen": "2026-12-18",
+    "last_seen": "2026-12-18",
+    "summary": "一位中文独立开发者在 V2EX「分享创造」节点宣布，计划做一个全新的移动端操作系统，挑战华为未做到的事。"
   }
 }
