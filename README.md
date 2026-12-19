@@ -17,233 +17,225 @@
 
 <!-- TRENDING:START -->
 
-# 🔥 GitHub 每日 Trending · 2026-12-18
+# 🔥 GitHub 每日 Trending · 2026-12-19
 
 > 数据来源：[github.com/trending](https://github.com/trending?since=daily) · 每天 08:30（北京时间）自动推送 · 共 10 个仓库
 > 🎨 [打开精美 HTML 报告](https://onclicklistener2048.github.io/github-trending-daily/)（推荐浏览器查看）
 
 ## 🏆 今日精选（详细介绍）
 
-### 1. [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills) — ⭐ 6,144（今日 +265）
+### 1. [php/php-src](https://github.com/php/php-src) — ⭐ 42,004（今日 +24）
 
-> 为 Gemini API 与 SDK 提供的 Agent Skills 合集，补齐编码助手对最新 API 的知识空白。
+> PHP 的官方解释器源码仓库，包含语言运行时、内置扩展与完整测试套件。
 
-大模型知识固定在训练时刻，而 Gemini API、SDK 和最佳实践迭代很快，模型常写出过时或错误的调用方式。这个仓库用轻量级的 Skills 机制给编码助手注入上下文，覆盖 Gemini API 开发、CLI 调用、RAG、实时音视频、视频生成和 Genie 世界模拟等场景。安装后再让 AI 助手写 Gemini 相关代码，正确率明显提升：官方评测中 Gemini 3 Flash 达到 87%，Gemini 3.1 Pro 达到 96%。支持 Vercel skills CLI、Context7、Antigravity、Claude Code、Cursor、OpenAI Codex 等多种助手和包管理器。
+这是 PHP 解释器的官方源码仓库，也就是 PHP 语言本身：它是一门面向 Web 开发的通用脚本语言，从个人博客到全球访问量最大的网站都在运行它。仓库里不仅有虚拟机核心，还有大量内置扩展、构建系统和测试套件。实际使用时，普通用户可以走 windows.php.net 或包管理器安装预编译二进制；需要改代码或加扩展的开发者则通过 ./buildconf 生成 configure，再 ./configure（开发时建议加 --enable-debug）和 make 编译，用 make test 跑测试，最后 make install 安装。第三方扩展由 PIE 安装，旧的 PECL 已标记为弃用。代码采用 BSD-3-Clause 许可。
 
-- ✨ gemini-api-dev：覆盖文本生成、多轮对话、流式输出、函数调用、结构化输出、图像/音乐生成、TTS、Deep Research 等，含 Python 与 TypeScript SDK
-- ✨ gemini-api-cli：在 shell 中调用 Gemini API，支持 image/tts/music/video 生成、文件与 YouTube 分析、转录，以及 --jq/--body 脚本化
-- ✨ gemini-embeddings-rag：用 gemini-embedding 系列构建 RAG，包含检索设计、向量库、File Search 存储、元数据过滤与引用
-- ✨ gemini-live-api-dev：开发实时双向音视频流应用，涉及 WebRTC/WebSocket、临时鉴权 token、VAD、后台推理、断线重连、实时翻译与转录
-- ✨ gemini-omni-flash-api：专注 Gemini Omni 1.2 Flash 的视频生成与编辑，支持首尾帧过渡和视频延长（每轮 3–10 秒，最长 30 秒）
-- ✨ genie-4-live-world：用 Genie 4 构建实时交互式 3D/视频世界生成与模拟，支持 world_setup、键盘 user_action 控制与会话中提示词引导
-- 👥 适合谁：使用 Gemini API 开发应用的工程师，以及想让编码助手稳定产出正确 SDK 代码的团队。
+- ✨ 完整的 PHP 解释器源码，含核心运行时与全部内置扩展
+- ✨ 标准构建流程：buildconf / configure / make，可切换开发调试与生产配置
+- ✨ 自带大规模测试套件，make test 默认并行，可用 TEST_PHP_ARGS 或 TESTS 指定并发数与单个目录
+- ✨ 扩展生态清晰：内置扩展开箱即用，第三方扩展通过 PIE（PHP Installer for Extensions）获取，旧 PECL 已弃用
+- ✨ 跨平台支持：Windows 提供现成二进制（windows.php.net），Linux/macOS 可从源码构建
+- ✨ 贡献流程规范：新功能需经 RFC 投票，Bug 修复可直接提 PR 并用 GH-NNNNNN 关联 issue
+- 👥 适合谁：适合 PHP 核心贡献者、想修复或扩展 PHP 行为的开发者，以及需要从源码定制或嵌入式部署 PHP 的团队。
 
-`Python` · Fork 652 · 🔗 [官网](https://ai.google.dev/gemini-api/docs)
+`C` · Fork 8,566 · 🔗 [官网](https://www.php.net)
 
-### 2. [morluto/rea](https://github.com/morluto/rea) — ⭐ 503,157（今日 +1,215）
+### 2. [unitycatalog/unitycatalog](https://github.com/unitycatalog/unitycatalog) — ⭐ 4,094（今日 +68）
 
-> 把逆向工程工具接进 AI 编程助手，让 Agent 拆解 App、游戏与网站的功能实现。
+> 面向数据与 AI 的统一开放目录，用一套接口治理表、文件、模型、函数与 Agent 上下文。
 
-REA 是一套开源的逆向工程工具集，通过本地 MCP 方式接入你的编程 Agent。你在 Agent 里问某个 App、游戏或网站的功能怎么实现，它就能检查原生二进制、JavaScript 与 Electron 应用、.NET 程序集和网站，讲清工作原理、给出证据，并帮你为自己的项目重做一个版本。分析全程在本机运行，结论都附带依据和局限。用 npx rea-agents setup 安装，配置前会先备份；同一套工具也能直接在终端里调用。
+Unity Catalog 是 LF AI & Data 基金会下的沙盒项目（Apache 2.0），提供一个开放、多模态的元数据目录与治理层：它让你用同一套 API 管理表格数据、非结构化文件、函数和 AI 模型，并审计和授权访问。它兼容 Apache Hive Metastore API 和 Apache Iceberg REST Catalog API。项目用 Java 实现，仓库自带可运行的 UC Server 和 uc 命令行工具；运行 build/sbt package 后，用 bin/start-uc-server 就能启动服务，用 bin/uc tab 浏览表，也支持用 docker compose up 启动。此外还有原型阶段的 Unity Ontology，为 AI Agent 提供受治理的业务知识上下文层。
 
-- ✨ 让 Agent 分析原生二进制、JS/Electron 应用、.NET 程序集与网站，输出带证据的解释
-- ✨ 对接 Hopper、Ghidra、IDA、Kuna 等反汇编与反编译工具，可在询问后自动安装 Hopper
-- ✨ 分析在本机完成，每条结论都标明证据来源与局限
-- ✨ 用 npx rea-agents setup 配置：选择 Agent、确认计划、重启即可，自动备份原有配置
-- ✨ 支持多种主流 Agent，也可手动注册 MCP server 或在终端直接使用
-- ✨ 提供恐龙游戏提速规则、Notion 复制链路等实战案例与入门指南
-- 👥 适合谁：想借鉴成熟产品功能、研究第三方应用实现方式的开发者，以及刚上手 AI Agent 和逆向工程的新手。
+- ✨ 统一目录：用单一接口治理、审计并保护表格数据、非结构化资产、AI 模型、函数、Agent 和 MCP
+- ✨ 多格式支持：支持 Delta Lake、Apache Iceberg、Apache Hudi（通过 UniForm），以及 Parquet、JSON、CSV 等格式
+- ✨ 开放 API 与开源实现：提供 OpenAPI 规范，并与 Hive Metastore API、Iceberg REST Catalog API 兼容，可被多种计算引擎读取
+- ✨ Unity Ontology（1.0 原型）：包含 Pages 与 Typed Pages 业务建模、Pages 草稿与发布审核、RDF/OWL 导入导出、Domains 图谱 UI
+- ✨ Snippets 与 Connectors：通过可扩展的 Python 连接器从 Wiki、术语表、Markdown 目录同步知识，并可提升为受治理的 Page
+- ✨ 内置 MCP 端点：通过 Streamable HTTP 提供 ontology_search、ontology_get_asset_info、ontology_create_page 等 Agent 工具，并按调用者的表权限过滤返回内容
+- 👥 适合谁：适合需要跨引擎、跨格式统一管理数据资产与 AI 资产，并构建 Agent 知识上下文的平台工程师、数据治理团队和 AI 应用开发者。
 
-`TypeScript` · Fork 120,432 · 🔗 [官网](https://rea.tools)
+`Java` · Fork 761 · 🔗 [官网](https://unitycatalog.io/)
 
-### 3. [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) — ⭐ 3,104（今日 +812）
+### 3. [fastrepl/anarlog](https://github.com/fastrepl/anarlog) — ⭐ 10,668（今日 +24）
 
-> 给编码 Agent 用的动效设计技能，把一句需求变成带可编辑源码的发布短片。
+> 本地优先、开源无机器人的AI会议记事本，Granola 的开源替代品
 
-Cinetic v3 是一个面向 coding agent 的动效设计技能（skill）。你给出一段 brief（例如发布片、功能演示、产品更新或解释视频），Agent 就能借助 Cinetic Studio 撰写脚本、为画面制作动画、配合音乐剪辑并检查导出结果；最终交付成片和可继续修改的代码。安装方式很简单：运行 npx skills add Leonxlnx/cinetic --skill cinetic-studio，或通过 Codex CLI、Claude Code 的插件市场安装。默认输出 1920×1080、60fps，可在 brief 中指定画幅和时长。
+anarlog 是一个开源的 AI 会议记事本，直接采集本机音频来记录会议，不派任何机器人加入通话，也不出现在参会者列表里。转录可在本机完成（Apple Silicon 实时转录，或用内置 Whisper 批量转录），配合 Ollama、LM Studio 等本地模型，摘要和问答也能完全离线。笔记和转录记录存于本地 SQLite，录音是本地文件，导出 Markdown 也随时可用。使用自己的 API Key 或 OpenAI 兼容服务都可以，不使用本地模型时云端为可选；MIT 协议，桌面端用 Rust 与 GPUI 原生实现。
 
-- ✨ Studio 工作流：根据一条 brief 生成脚本、画面动画、配乐和字幕，并检查导出结果
-- ✨ 交付成片的同时交付可编辑源码，修改一个变量（例如配色）就能重渲染验证
-- ✨ 分镜方向指导与带时间轴的脚本排练，帮助判断镜头先后顺序
-- ✨ 字体与动效参考：提供实测基线、轮廓和字距，保证切换后画面元素稳定不动
-- ✨ 八种合成特效，均带可运行示例、遮罩与时序说明，涵盖镜头过渡
-- ✨ 本地节奏与导出审查工具：听音对比、弱秒检视、并排回放和成片检查
-- 👥 适合谁：需要做发布短片、功能演示或解释视频的开发者、独立产品团队和自动化内容创作者。
+- ✨ 无机器人录音：直接捕获设备音频，不派机器人入会
+- ✨ 本机转录：Apple Silicon 实时转录，以及 Apple Silicon、Windows、Linux 上使用内置 Whisper 批量转录
+- ✨ 本地 SQLite 存储笔记与转录，并提供 Markdown 导出
+- ✨ 自带 AI：使用自己的 API Key 或任意 OpenAI 兼容的本地服务器
+- ✨ 云同步可选：本地录音和笔记无需账号，Pro 提供 CloudSync 与托管 AI
+- ✨ 跨平台桌面端：macOS 15+、Linux（APT、AppImage、deb、Arch）、Windows x64（Beta）
+- 👥 适合谁：需要隐私的会议记录用户与开发者：用 AI 做会议纪要，但不愿让机器人入会或上传录音的团队
 
-`TypeScript` · Fork 220
+`Rust` · Fork 889 · 🔗 [官网](https://anarlog.so)
 
-### 4. [horizon-rust/horizon](https://github.com/horizon-rust/horizon) — ⭐ 15,161（今日 +539）
+### 4. [NVIDIA/physicsnemo](https://github.com/NVIDIA/physicsnemo) — ⭐ 3,869（今日 +38）
 
-> 用 Rust 从零重写的 Minecraft 26.3 客户端与服务器，可直接玩原版存档和联机服务器。
+> NVIDIA 开源的物理 AI 框架，用 PyTorch 构建、训练并扩展科学计算模型。
 
-Horizon 是把 Minecraft: Java Edition 26.3 用 Rust 从零重写的一体化项目：既能当客户端玩原版生存、创造、硬核，也自带服务端。它解决的是 Java 版启动慢、帧率低、内存占用高的问题——官方测试中，相比装了 Sodium、Lithium、FerriteCore、ImmediatelyFast 的 Java 版，启动快 3.5 倍、FPS 高 38%。你现有的存档可以直接打开，也能连原版服务器、局域网联机，或用邀请码把世界分享给朋友，还可以自己架服。注意：它不附带任何 Minecraft 文件，需要你自备正版 Java 版 26.3 并先启动一次，支持 Windows（x64/ARM64）、macOS 12+、Linux x86-64。
+PhysicsNeMo 是 NVIDIA 推出的开源 PyTorch 框架，面向物理机器学习、科学机器学习（SciML）和科学工程 AI。它解决的是把神经网络用到仿真与科学计算场景时，数据管线、模型结构、训练流程都要自己搭一遍的问题：这里既有可复用的库组件，也有端到端的训练配方（recipe），装好后按示例改数据就能跑。安装只需 pip install "nvidia-physicsnemo[cu13]"，CUDA 12 或源码方式在文档的 installation options 里有说明。
 
-- ✨ 原版兼容：生存、创造、硬核模式与全部维度，地形、生物、村民、红石保持一致，现有存档原样打开
-- ✨ 多人联机：可进入原版和 Horizon 服务器、局域网联机，或用邀请码邀请朋友，也支持自行托管服务器
-- ✨ 模组与光影：自带模组系统，已有缩放、小地图等模组，支持光影包，并提供把 Java 模组移植到 Rust 的模组 API
-- ✨ 性能提升：启动速度是装齐 Sodium 等优化模组的 Java 版的 3.5 倍，帧率高 38%，官方公布了多机benchmark
-- ✨ 超越原版：视距最远 1024 区块、HDR、手柄支持、画质预设与动态光源
-- ✨ 专用服务器：面向高性能、低内存占用和近乎瞬时启动设计的服务端软件，附服务器端基准测试
-- 👥 适合谁：想更流畅地玩原版 Minecraft 的玩家、服主，以及想用 Rust 写模组的开发者。
+- ✨ 提供可复用的库组件与端到端训练配方，覆盖从数据到训练再到部署的流程
+- ✨ 内置多种现成模型（如 GeoTransolver、MeshGraphNet、StormCast 等），可通过 Models 文档查阅调用
+- ✨ 丰富的行业示例：统一外气动、区域天气生成式预报、半导体 underfill 点胶、整车碰撞、地震 FWI、一维血流等
+- ✨ 示例覆盖稳态与瞬态预测、生成式扩散模型、网格变形等不同建模形态
+- ✨ 支持按 CUDA 版本选择安装（cu13、CUDA 12、基础安装、可选功能、源码安装）
+- ✨ 配套完整文档、示例索引、技术博客和 GitHub Discussions 讨论区
+- 👥 适合谁：做 CFD、天气预报、结构仿真等科学计算的 ML 工程师、研究人员和高校团队。
 
-`Rust` · Fork 2,533 · 🔗 [官网](https://playhorizon.dev)
+`Python` · Fork 894 · 🔗 [官网](https://developer.nvidia.com/physicsnemo)
 
-### 5. [clash-verge-rev/clash-verge-rev](https://github.com/clash-verge-rev/clash-verge-rev) — ⭐ 165,528（今日 +322）
+### 5. [stablyai/orca](https://github.com/stablyai/orca) — ⭐ 194,904（今日 +2,729）
 
-> 基于 Tauri 2 的 Clash Meta 桌面客户端，跨平台管理代理、订阅与规则
+> Orca 是一个 AI 编排器，让你用自己的订阅并行调度 Claude Code、Codex 等编码代理。
 
-Clash Verge Rev 是 Clash Verge 的延续项目，一个用 Rust 与 Tauri 2 构建的桌面代理客户端，支持 Windows、macOS 11+ 和 Linux（x64/arm64）。它把 Clash.Meta（mihomo）内核和图形界面打包在一起：导入订阅后即可管理代理组、编辑规则、开启系统代理或 TUN 虚拟网卡模式，还支持用 Merge 和 Script 增强配置，并用 WebDAV 同步备份。直接从 Release 页面下载对应安装包即可使用，正式版之外另有滚动更新的 AutoBuild 通道。
+Orca 是一个 AI 编排器：把 Claude Code、Codex 等编码代理组织成一支“代理舰队”，每个代理跑在各自独立的 git worktree 里，互不干扰。它要解决的是代理能写代码、但没人管理它们的问题：任务怎么拆、多个代理怎么并行、结果怎么回收、人不在电脑前怎么办。你可以把大任务交给一个协调者代理，由它拆解并启动 worker 代理；同一段对话能在 Chat 界面和原生终端之间来回切换而不丢上下文；worktree 还能跑在 SSH 主机或云端 VM 上，合上笔记本代理照样干活。桌面端支持 macOS/Windows/Linux，另有 iOS 与 Android 移动端。
 
-- ✨ 内置 Clash.Meta（mihomo）内核，并可切换使用 Alpha 版本内核
-- ✨ 系统代理与代理守卫、TUN 虚拟网卡模式
-- ✨ 配置文件管理与 Merge/Script 增强，附带配置文件语法提示
-- ✨ 可视化编辑节点和规则，无需手写 YAML
-- ✨ 界面自定义主题颜色、代理组与托盘图标，支持 CSS Injection
-- ✨ WebDAV 配置备份与同步
-- 👥 适合谁：需要跨平台桌面代理客户端、想可视化配置 mihomo 规则与节点的开发者和日常用户
+- ✨ Chat 与终端双形态：同一个代理会话可在 Chat UI 和原生 CLI 之间自由切换，上下文不丢失
+- ✨ 代理编排：把大任务交给协调者代理，它自动拆分、在各自 workspace 启动 worker 代理并汇总结果
+- ✨ 并行 worktree：任务快速拆进互相隔离的环境，多个代理同时推进互不踩脚
+- ✨ 任意环境运行：配对 Remote Orca Server、在任意 SSH 主机上工作，或给单个 worktree 分配云 VM，笔记本休眠也不中断
+- ✨ 移动端伴随：iOS/Android App 在代理需要你时推送通知，直接在聊天里回复，人不在工位也能推动任务（比如让它开 PR）
+- ✨ 审查与 Git 集成：查看 diff、在具体改动行上留批注回传给代理，还能用 diff 起草 commit 与 PR，并把失败的检查或 PR 评论回抛给代理修
+- 👥 适合谁：同时推进多个 AI 编码任务的独立开发者与小团队，尤其是重度使用 Claude Code、Codex 的人。
 
-`TypeScript` · Fork 11,849 · 🔗 [官网](https://www.clashverge.dev)
+`TypeScript` · Fork 12,607 · 🔗 [官网](https://orca.dev)
 
-### 6. [yikart/AiToEarn](https://github.com/yikart/AiToEarn) — ⭐ 30,040（今日 +321）
+### 6. [0x4m4/hexstrike-ai](https://github.com/0x4m4/hexstrike-ai) — ⭐ 15,326（今日 +654）
 
-> AiToEarn 是面向一人公司的 AI 内容营销智能体，支持全球多平台内容发布并变现。
+> 把 Claude、GPT 等 AI 代理接到 150+ 真实安全工具上的 MCP 服务器框架
 
-AiToEarn 是一个开源的 AI 内容营销平台，通过 AI Agent 自动化，帮助创作者和品牌构建、分发内容并实现变现。它整合国内抖音、小红书、快手、B站、视频号、公众号，以及海外 TikTok、YouTube、Instagram、X、LinkedIn 等主流平台。使用时，把 AiToEarn 接入 Codex、豆包、DeepSeek Harness、WorkBuddy 等 AI 助手：连接中国站或国际站，完成 OAuth 授权，之后就能在对话中发布内容，并调用发布渠道完成分发。
+HexStrike AI MCP Agents v6.0 是一个开源 MCP 服务器，充当 AI 代理与真实渗透测试工具之间的中间层：Claude、GPT、Copilot 等 MCP 兼容客户端连上它之后，就能自主调用 150+ 网络安全工具完成自动化渗透测试、漏洞发现、Bug Bounty 流程和 CTF 解题。项目采用多代理架构，内置智能决策引擎会根据目标自动选工具、优化参数、发现攻击链，并根据扫描结果实时调整策略，最终输出带漏洞卡片和风险分析的可视化报告。使用上先克隆仓库、创建虚拟环境并安装 requirements.txt 依赖，再按需装好 nmap、nuclei、sqlmap、ffuf、ghidra 等安全工具，最后在 Claude Desktop、Cursor、VS Code Copilot、Roo Code、5ire 等客户端中配置 MCP 即可接入。
 
-- ✨ 覆盖国内外 14 个以上主流内容平台的统一发布和变现
-- ✨ 接入 Codex、豆包、DeepSeek Harness、WorkBuddy 等 AI 助手，作为 Agent 技能使用
-- ✨ 在对话中完成内容创作、分发和发布渠道管理，并支持 MCP 与 OAuth 授权
-- ✨ 提供中国站（aitoearn.cn）与国际站（aitoearn.ai）双站点，可一键切换
-- ✨ 内置专家角色「自媒体运营增长变现专家」，打开即可使用
-- ✨ 为通用 AI 助手提供通用技能包（skills/aitoearn/），还可参考后续指南
-- 👥 适合谁：一人公司、独立创作者、自媒体运营者，以及希望用 AI 降低内容分发成本的中小品牌。
+- ✨ 150+ 安全工具统一接入：网络侦察 25+、Web 应用 40+、云安全 20+、二进制分析 25+、CTF 20+、OSINT 20+，覆盖 nmap、nuclei、sqlmap、ffuf、hydra、hashcat、ghidra、prowler 等
+- ✨ 12+ 自主 AI 代理：BugBounty Agent、CTF Solver Agent、CVE Intelligence Agent、Exploit Generator Agent 等各司其职
+- ✨ 智能决策引擎：自动选择工具、优化参数、发现攻击链，并依据扫描结果实时调整后续策略
+- ✨ MCP 协议兼容：可作为标准 MCP 服务器接入 Claude Desktop、Cursor、VS Code Copilot、Roo Code、5ire 等任意 MCP 客户端
+- ✨ 可视化输出：实时仪表盘、进度可视化、漏洞卡片与风险分析报告
+- ✨ 高级进程管理：智能缓存、资源优化与错误恢复，支撑长时间、多工具的自动化扫描任务
+- 👥 适合谁：做渗透测试、漏洞挖掘、Bug Bounty、CTF 竞赛和安全研究的工程师与红队人员。
 
-`TypeScript` · Fork 5,112 · 🔗 [官网](https://aitoearn.ai/)
+`Python` · Fork 3,227 · 🔗 [官网](https://www.hexstrike.com/)
 
-### 7. [truefoundry/trueforge](https://github.com/truefoundry/trueforge) — ⭐ 7,239（今日 +279）
+### 7. [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) — ⭐ 131,084（今日 +620）
 
-> 开源的 agent 运行时层，把 LLM 变成真正可用的 agent
+> 为编码 Agent 提供设计品味的技能包，让 AI 产出的网页具有具体的视觉风格。
 
-TrueForge 是一个开源的 agent harness，替你跑完整个 agent 执行循环：模型调用、MCP 工具、技能、沙箱、人工审批、上下文管理和会话状态，然后用聊天 UI、带 TypeScript SDK 的 HTTP API 以及可嵌入的 UI SDK 三种方式对外提供。它解决的是“agent 写得出来但运行不到生产水平”的问题——流式输出、会话持久化、工具服务器、隔离执行和审批界面本来都得自己搭建。`npx @truefoundry/trueforge@latest` 即可单进程 + SQLite 本地启动；团队场景切换成 Postgres + Redis，用 Docker Compose、Helm 或 Railway 部署。
+Taste Skill 是一组面向编码 Agent 的 Agent Skills，用来解决 AI 生成的页面千篇一律、缺乏美术指导的问题。你只需提供一段需求说明和手上的素材，Agent 就会自行确定版式、撰写文案，并在浏览器中检查成品效果。安装只需一行命令：npx skills add Leonxlnx/taste-skill --skill design-taste-frontend；项目还包含 taste-copywriting 等技能，官方提供了 Tracewell、Rimshot、Late Rally、Haus August 等桌面端和手机端示例。
 
-- ✨ 模型供应商自由：接入 OpenAI、Anthropic、Google Gemini 等目录内置供应商，或任何 OpenAI 兼容端点
-- ✨ MCP 工具：支持远程 MCP 服务器，含 header 认证与 OAuth、对话内授权
-- ✨ 技能包：git 托管的 SKILL.md 指令集，按需在沙箱中加载
-- ✨ 沙箱即工具：隔离的代码与文件执行（目前支持 Daytona），按需分配，密钥留在 harness 内
-- ✨ 人工检查点：工具审批、向用户提问、聊天中的 Generative UI
-- ✨ 上下文工程：子 agent、延迟工具加载、Code Mode、大结果卸载与上下文压缩
-- 👥 适合谁：想把 agent 快速投入生产的前后端工程师和团队平台负责人
+- ✨ 根据需求说明和素材自动确定版式与视觉方向，不套用通用 AI 模板
+- ✨ 包含 taste-copywriting 技能，让版式和文案一起产出
+- ✨ 在浏览器中检查：生成完成后，Agent 会实际打开页面，核对渲染效果
+- ✨ 以参考图驱动美术指导，并同时覆盖桌面端与手机端布局
+- ✨ 一行命令即可安装：npx skills add Leonxlnx/taste-skill --skill design-taste-frontend
+- ✨ 配套 TasteCode 桌面应用，把 Taste Skill 做成内置设计 Agent 的开源工具
+- 👥 适合谁：适合用编码 Agent 制作落地页、作品集和仪表盘的前端开发者与独立创作者。
 
-`TypeScript` · Fork 623 · 🔗 [官网](https://trueforge.dev)
+`JavaScript` · Fork 8,898 · 🔗 [官网](https://tasteskill.dev)
 
-### 8. [FortoGraphy/prism-download-manager](https://github.com/FortoGraphy/prism-download-manager) — ⭐ 5,479（今日 +278）
+### 8. [pbakaus/impeccable](https://github.com/pbakaus/impeccable) — ⭐ 128,215（今日 +418）
 
-> Prism 是免费开源的跨平台下载管理器，多连接加速、可续传，并能接管浏览器与下载视频。
+> 给编码 Agent 装上设计词汇表：用具体命令引导、评审并拦截 AI 味界面。
 
-Prism 是一款用 Rust 编写的免费开源下载管理器，定位为 IDM 的跨平台替代品：它把每个文件拆成最多 32 条并行连接一起下载，在单个连接被限速的服务器上比浏览器自带下载快得多，并支持暂停、休眠或断电后从断点精确续传；续传前还会校验服务器上的文件是否已变更。装上浏览器扩展后，点击链接即可自动交给 Prism；鼠标悬停在视频上，可以抓取指定画质的 MP4 或单独提取 MP3。它无广告、无账号、无遥测，提供 Windows、macOS、Linux 安装包。
+Impeccable 是给 AI 编码工具用的界面设计技能包。执行 npx impeccable install 后，在 Claude Code、Cursor、Codex CLI 等 20 多种工具里用 /impeccable 斜杠命令调用。它针对一个很具体的问题：让 Agent 做页面，得到的往往是奶油底色、细衬线标题、紫色到蓝色渐变、卡片套卡片这类跨模型跨项目重复出现的「安全默认值」。它的解法是把「让它跳一点」这种模糊诉求换成 bolder、quieter、polish、critique 这样的明确动词，再用 init 生成的 PRODUCT.md 交代产品定位，让每次改动都有依据。
 
-- ✨ 多连接加速与崩溃安全续传：单文件最多 32 条并行连接，中断后从断点继续并校验远端文件是否变化
-- ✨ 浏览器接管：Chrome、Edge、Brave、Opera、Vivaldi、Firefox 扩展，点击链接约 0.25 秒内转入 Prism
-- ✨ 视频与音频下载：支持 YouTube 等 1800+ 站点，可下 8K/HDR 的 MP4 或仅 MP3，附带字幕、章节与 SponsorBlock
-- ✨ 协议覆盖全面：HTTP(S)、FTP/FTPS、HLS、DASH 流，以及 BitTorrent 和磁力链接
-- ✨ AI 智能体与自动化：内置 MCP server 和命令行，Claude、Cursor、VS Code 等可调用它下载、跟踪并等待完成（默认关闭）
-- ✨ Hugging Face 模型下载：按名称、链接或搜索下载，自动挑选需要的 GGUF 版本，多连接下载并逐个校验 SHA-256，支持 gated 模型与 hf-mirror 等镜像
-- 👥 适合谁：想替代 IDM 的跨平台用户，以及需要批量下载、视频抓取或拉取 AI 模型的开发者。
+- ✨ Steer 系列命令（bolder、quieter、distill、colorize、typeset、layout、animate、delight、overdrive）用明确动词指挥 Agent 调视觉方向，每条命令都配一份针对该动作的 playbook 并指向单一目标
+- ✨ critique 按可用性启发式给设计打分并排好修复优先级；audit 检查无障碍、性能、主题和响应式表现，问题按 P0（阻断）到 P3（打磨）分级
+- ✨ 内置 62 条确定性规则的 slop 检测器，不依赖 LLM 也不需要 API key，能识别 Inter 一统天下、紫蓝渐变、卡片套卡片、灰字压在彩色背景上、每个标题都顶个圆角图标块这类 AI 味，也抓内边距过窄、标题层级跳级等质量问题
+- ✨ live 模式在本地开发服务器上打开浮层，在浏览器里点选元素、循环切换变体，选中后直接写回源码；支持 Vite、Next、SvelteKit、Astro、Nuxt 和纯 HTML
+- ✨ init 读代码后只问它推断不出来的信息（产品给谁用、要做什么、约束是什么）生成 PRODUCT.md；document 把现有视觉体系沉淀为 DESIGN.md，保证后续改动不偏离品牌
+- ✨ 24 条命令覆盖收尾（polish、harden、clarify、adapt、optimize、onboard）和规划（shape、extract、generate），常用的可以用 pin 钉成 /audit 这样的独立快捷命令
+- 👥 适合谁：已在用 Claude Code、Cursor 等工具做前端，想让界面摆脱模板感的开发者和设计师。
 
-`Rust` · Fork 305 · 🔗 [官网](https://prismdl.site)
+`Rust` · Fork 7,830 · 🔗 [官网](https://impeccable.style)
 
-### 9. [t8y2/dbx](https://github.com/t8y2/dbx) — ⭐ 33,826（今日 +225）
+### 9. [anomalyco/opencode](https://github.com/anomalyco/opencode) — ⭐ 234,292（今日 +398）
 
-> 25 MB 的跨平台数据库客户端，一个工具连 100+ 种数据库，还自带 AI 助手和 MCP Server。
+> 开源 AI 编码智能体，在终端里直接帮你写代码、查代码、跑命令。
 
-DBX 是一个用 Rust 写的轻量级跨平台数据库管理工具，安装包只有 25 MB，却能连接 MySQL、PostgreSQL、SQLite、Redis、MongoDB、DuckDB、SQL Server、达梦等 100 多种数据库。它解决的是“为每种数据库各装一个客户端、来回切换”的麻烦：桌面端开箱即用，也能跑在 Docker 里或通过 CLI 调用；内置 AI 助手和 MCP Server，让查数据、写 SQL、接入自动化流程都在同一个工具里完成。
+OpenCode 是一个开源的 AI 编码智能体，官方定位就是「The open source coding agent」。它把 AI 助手放进你的终端：既能直接改代码、跑 bash 命令干开发活，也能切成只读模式，先摸清陌生代码库再动手。安装很轻，一条 curl 脚本或 npm、brew、pacman、mise、nix 都能装好，另外还提供处于 Beta 阶段的桌面应用（macOS、Windows、Linux）。想深入了解配置可以看官方文档，社区在 Discord 和 X 上。
 
-- ✨ 25 MB 体积支持 100+ 数据库，涵盖 MySQL、PostgreSQL、SQLite、Redis、MongoDB、DuckDB、SQL Server、达梦等
-- ✨ 桌面客户端开箱即用，跨平台运行
-- ✨ 同时提供 Docker 镜像和 CLI，方便在服务器、容器和脚本里使用
-- ✨ 内置 AI 助手，在客户端内直接辅助查询与 SQL 编写
-- ✨ 内置 MCP Server，可被 AI 工具链调用
-- ✨ 一个客户端管理多种数据库，不必为每种数据库单独安装一套工具
-- 👥 适合谁：需要同时对接多种数据库的开发者、DBA 和数据工程团队，尤其是偏好轻量工具的人。
+- ✨ 终端 UI（TUI）形式的编码智能体，直接在命令行里工作
+- ✨ 内置 build 与 plan 两个 agent，用 Tab 键随时切换
+- ✨ plan 为只读模式：默认拒绝文件编辑，执行 bash 前先征求许可，适合探索陌生代码库
+- ✨ general 子代理用于复杂搜索和多步任务，可在消息中用 @general 调用
+- ✨ 安装方式覆盖 curl 脚本、npm/bun/pnpm/yarn、Homebrew、Arch 的 pacman 与 AUR、mise、Nix
+- ✨ 提供 Beta 桌面应用，支持 macOS（Apple Silicon/Intel）、Windows 和 Linux 的 deb/rpm/AppImage
+- 👥 适合谁：适合习惯在终端工作的开发者，尤其是需要 AI 辅助读代码、改代码、执行命令的人。
 
-`Rust` · Fork 3,045 · 🔗 [官网](https://dbxio.com)
+`Rust` · Fork 32,212 · 🔗 [官网](https://opencode.ai)
 
-### 10. [maboloshi/github-chinese](https://github.com/maboloshi/github-chinese) — ⭐ 41,276（今日 +178）
+### 10. [seemoo-lab/openhaystack](https://github.com/seemoo-lab/openhaystack) — ⭐ 14,694（今日 +245）
 
-> 给 GitHub 界面套上中文皮肤的用户脚本，菜单、按钮、时间、项目描述都能翻译。
+> 借用苹果查找网络的离线定位框架，自制可追踪蓝牙标签
 
-这是一个浏览器用户脚本，安装 Tampermonkey、Violentmonkey 等脚本管理器后即可在 GitHub 页面生效，把菜单栏、标题、按钮、提示语等界面元素全面替换为中文，还会自动本地化时间显示，并支持对项目描述进行人机翻译。它源自 52cik/github-hans，词库持续更新：开发版每周五自动更新词库，稳定版每周一同步，另有 VS Code 集成浏览器扩展版本。安装后刷新页面就能用，不需要复杂配置。
+OpenHaystack 是达姆施塔特工业大学安全移动网络实验室逆向苹果「查找」离线定位协议后开源的框架，包含一个 macOS 应用和配套固件。它解决的问题是：不用买 AirTag，只要有一台 Mac 和 BBC micro:bit 或其他蓝牙设备，就能把自己做的标签挂到钥匙、背包上，靠附近路过的 iPhone 匿名上报位置，全球范围内无需蜂窝网络也能找回。应用负责生成密钥对、把公钥烧进设备、在地图上展示各设备最近一次上报的位置；私钥保存在本机钥匙串。安装时需要临时关闭 Gatekeeper 并启用一个 Apple Mail 插件，才能调用苹果私有接口拉取加密的位置报告。
 
-- ✨ 基于词库与正则匹配全面中文化界面元素：菜单栏、标题、按钮、提示语等
-- ✨ 支持项目描述的人机翻译，翻译结果以浮层按钮形式展示并适配暗色主题
-- ✨ 自动本地化页面时间元素，按中文环境显示时间
-- ✨ 词库持续更新：开发版每周五自动更新，稳定版每周一同步
-- ✨ 按页面按需构建词库，并合并 MutationObserver 变更、缓存翻译结果，降低启动开销与常驻内存
-- ✨ 适配 Chrome、Firefox、Safari、Via 及 VS Code 集成浏览器等多种脚本管理器环境
-- 👥 适合谁：习惯中文界面的 GitHub 日常用户，特别是用 Tampermonkey 的中文开发者。
+- ✨ macOS 客户端生成密钥对并在地图上查看所有配件的最近位置与更新时间
+- ✨ 内置固件部署：USB 连接 BBC micro:bit 等设备后一键烧录公钥
+- ✨ 支持手动复制广播公钥，自行集成到笔记本等任意蓝牙设备
+- ✨ 基于苹果「查找」离线定位网络，设备无蜂窝网络也能被附近 iPhone 匿名上报
+- ✨ 私钥保存在本机钥匙串，位置报告加密传输并在本地解密
+- ✨ 提供完整的离线定位协议文档与安全隐私分析论文，便于二次开发研究
+- 👥 适合谁：想自己动手做定位标签的硬件爱好者、蓝牙与安全研究者，以及需要自建私有追踪方案的开发者
 
-`JavaScript` · Fork 2,251 · 🔗 [官网](https://maboloshi.github.io/github-chinese/)
+`Swift` · Fork 743 · 🔗 [官网](https://owlink.org)
 
 
 ## 🚀 Show HN 今日新品
 
-[Fixing IKEA's locked air monitor by writing to its sensor's I²C bus](https://news.ycombinator.com/item?id=50868134) · ⬆️ 137 · 💬 53
+[107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)](https://news.ycombinator.com/item?id=50956530) · ⬆️ 256 · 💬 83
 
-> 开发者通过直接向传感器 I²C 总线写入数据，修复宜家被锁定的空气监测仪。
-
-[Dedalus Machines – Putting the E back in EC2](https://news.ycombinator.com/item?id=50905886) · ⬆️ 129 · 💬 62
-
-> Dedalus Machines 发布新品，主张把“弹性”重新带回 EC2，聚焦云计算的弹性能力。
-
-[Undertone – Offline encrypted messaging using near-ultrasonic sound](https://news.ycombinator.com/item?id=50914988) · ⬆️ 123 · 💬 34
-
-> Undertone：用近超声波实现离线加密消息传输。
+> Show HN：单张 RTX 3090 跑 Mistral 5 Nano（95B）达 107.9 tok/s。
 
 
 ## 🧡 Product Hunt 今日榜
 
-[Ateve](https://www.producthunt.com/products/ateve) · Product Hunt
+[Agentcall](https://www.producthunt.com/products/agentcall-3) · Product Hunt
 
-> Ateve 发布专为 AI 智能体打造的搜索工具，成本仅为 Exa 的一小部分。
+> Agentcall：让你的 AI 智能体加入会议，并支持 90 多种语言发言。
 
-[Asa: Calendar](https://www.producthunt.com/products/asa-calendar) · Product Hunt
+[Wandeo](https://www.producthunt.com/products/wandeo) · Product Hunt
 
-> Asa: Calendar 今日
+> Wandeo 上线，主打端到端 AI 导演功能，可自动生成产品视频。
 
-[Caramel-2](https://www.producthunt.com/products/caramel-2-3) · Product Hunt
+[Revternal](https://www.producthunt.com/products/revternal) · Product Hunt
 
-> Caramel-2 是今日在 Product Hunt 发布的免费开源语音模型，听起来非常接近真人。
+> Revternal：把你的产品演示视频转化为一份潜在客户名单。
 
-[Mailspring 2.0](https://www.producthunt.com/products/mailspring) · Product Hunt
+[Inflow AI](https://www.producthunt.com/products/meridian-16) · Product Hunt
 
-> Mailspring 2.0：一款只需一句话就能重塑的邮件客户端，今日在 Product Hunt 发布。
+> Inflow AI 今日在 Product Hunt 发布，可为每个文本输入框提供结合上下文的 AI 输出。
 
-[Infino for OpenSearch](https://www.producthunt.com/products/infino-ai) · Product Hunt
+[OpenQodex](https://www.producthunt.com/products/openqodex) · Product Hunt
 
-> Infino for OpenSearch 发布：兼容同一套 API、不依赖 Lucene，成本仅为 OpenSearch 的十分之一。
+> OpenQodex 是一款开源 AI 代码审查工具，支持使用自己的 AI 订阅。
 
 
 ## 🇨🇳 中文独立开发 · V2EX 分享创造
 
-[野心勃勃的计划，我要做一个全新的移动端操作系统，做华为也没做到的事。](https://www.v2ex.com/t/1265693) · 💬 3 回复
+[看到 Anthropic 开源 Rattle，分享我这几个月做的另一条路线：零依赖双端原生 AI 编程语言 Dopant（内置汇编器 + 自举）](https://www.v2ex.com/t/1265881) · 💬 2 回复
 
-> 一位中文独立开发者在 V2EX「分享创造」节点宣布，计划做一个全新的移动端操作系统，挑战华为未做到的事。
+> 开发者分享自研的 Dopant：零依赖双端原生 AI 编程语言，内置汇编器并已自举。
 
-[浏览器已经能跑很多 AI 模型了，做了一个浏览器端 AI 模型导航站](https://www.v2ex.com/t/1265689) · 💬 0 回复
+[做了个零依赖小工具 Replica，给 Claude Code / Codex 加个个人语风库和写后把关 Hook](https://www.v2ex.com/t/1265879) · 💬 2 回复
 
-> 开发者分享了一个浏览器端 AI 模型导航站，方便查找可直接在浏览器里运行的 AI 模型。
+> 开发者推出零依赖工具 Replica，为 Claude Code 和 Codex 提供个人语风库和写后把关 Hook。
 
-[BrainGuard：一个卸不掉的 Android 短视频、短剧拦截器](https://www.v2ex.com/t/1265687) · 💬 0 回复
+[看了 V 友晒的草缸，我也跟着开了个缸](https://www.v2ex.com/t/1265878) · 💬 1 回复
 
-> 独立开发者推出 BrainGuard，专为 Android 设计的短视频与短剧拦截器，且无法卸载。
+> 一位开发者在 V2EX 看到网友晒的水草缸后，也跟风开了个自己的草缸。
 
-[自己做了个音乐盒子 Melofly，网页、Windows、安卓都能用，邀请制小范围体验，来求吐槽](https://www.v2ex.com/t/1265676) · 💬 0 回复
+[我把自己一直在用的外链工作台做成了产品，诚邀试用](https://www.v2ex.com/t/1265873) · 💬 0 回复
 
-> 独立开发者推出音乐盒子 Melofly，网页、Windows、安卓都能用，邀请制小范围体验，征集吐槽。
+> 独立开发者把自用的外链工作台做成正式产品，诚邀 V2EX 社区试用。
 
-[终于不用网盘们斗智斗勇了！](https://www.v2ex.com/t/1265666) · 💬 0 回复
+[用 PixiJS 做了一个类似《杀戮尖塔》的卡牌构筑小游戏，分享给大家玩玩](https://www.v2ex.com/t/1265872) · 💬 0 回复
 
-> 开发者分享新作品，帮用户摆脱网盘限速与会员套路，不用再和网
+> 开发者用 PixiJS 做了一款类《杀戮尖塔》的卡牌构筑小游戏，分享给大家试玩。
 
 ## 📋 完整榜单
 
@@ -251,16 +243,16 @@ DBX 是一个用 Rust 写的轻量级跨平台数据库管理工具，安装包�
 
 | # | 仓库 | 一句话定位 | 语言 | ⭐ | 今日 |
 | --- | --- | --- | --- | --- | --- |
-| 1 | [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills) | 为 Gemini API 与 SDK 提供的 Agent Skills 合集，补齐编码助手… | `Python` | 6,144 | +265 |
-| 2 | [morluto/rea](https://github.com/morluto/rea) | 把逆向工程工具接进 AI 编程助手，让 Agent 拆解 App、游戏与网站的功能实现。 | `TypeScript` | 503,157 | +1,215 |
-| 3 | [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | 给编码 Agent 用的动效设计技能，把一句需求变成带可编辑源码的发布短片。 | `TypeScript` | 3,104 | +812 |
-| 4 | [horizon-rust/horizon](https://github.com/horizon-rust/horizon) | 用 Rust 从零重写的 Minecraft 26.3 客户端与服务器，可直接玩原版存档和… | `Rust` | 15,161 | +539 |
-| 5 | [clash-verge-rev/clash-verge-rev](https://github.com/clash-verge-rev/clash-verge-rev) | 基于 Tauri 2 的 Clash Meta 桌面客户端，跨平台管理代理、订阅与规则 | `TypeScript` | 165,528 | +322 |
-| 6 | [yikart/AiToEarn](https://github.com/yikart/AiToEarn) | AiToEarn 是面向一人公司的 AI 内容营销智能体，支持全球多平台内容发布并变现。 | `TypeScript` | 30,040 | +321 |
-| 7 | [truefoundry/trueforge](https://github.com/truefoundry/trueforge) | 开源的 agent 运行时层，把 LLM 变成真正可用的 agent | `TypeScript` | 7,239 | +279 |
-| 8 | [FortoGraphy/prism-download-manager](https://github.com/FortoGraphy/prism-download-manager) | Prism 是免费开源的跨平台下载管理器，多连接加速、可续传，并能接管浏览器与下载视频。 | `Rust` | 5,479 | +278 |
-| 9 | [t8y2/dbx](https://github.com/t8y2/dbx) | 25 MB 的跨平台数据库客户端，一个工具连 100+ 种数据库，还自带 AI 助手和 M… | `Rust` | 33,826 | +225 |
-| 10 | [maboloshi/github-chinese](https://github.com/maboloshi/github-chinese) | 给 GitHub 界面套上中文皮肤的用户脚本，菜单、按钮、时间、项目描述都能翻译。 | `JavaScript` | 41,276 | +178 |
+| 1 | [php/php-src](https://github.com/php/php-src) | PHP 的官方解释器源码仓库，包含语言运行时、内置扩展与完整测试套件。 | `C` | 42,004 | +24 |
+| 2 | [unitycatalog/unitycatalog](https://github.com/unitycatalog/unitycatalog) | 面向数据与 AI 的统一开放目录，用一套接口治理表、文件、模型、函数与 Agent 上下文… | `Java` | 4,094 | +68 |
+| 3 | [fastrepl/anarlog](https://github.com/fastrepl/anarlog) | 本地优先、开源无机器人的AI会议记事本，Granola 的开源替代品 | `Rust` | 10,668 | +24 |
+| 4 | [NVIDIA/physicsnemo](https://github.com/NVIDIA/physicsnemo) | NVIDIA 开源的物理 AI 框架，用 PyTorch 构建、训练并扩展科学计算模型。 | `Python` | 3,869 | +38 |
+| 5 | [stablyai/orca](https://github.com/stablyai/orca) | Orca 是一个 AI 编排器，让你用自己的订阅并行调度 Claude Code、Code… | `TypeScript` | 194,904 | +2,729 |
+| 6 | [0x4m4/hexstrike-ai](https://github.com/0x4m4/hexstrike-ai) | 把 Claude、GPT 等 AI 代理接到 150+ 真实安全工具上的 MCP 服务器框… | `Python` | 15,326 | +654 |
+| 7 | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | 为编码 Agent 提供设计品味的技能包，让 AI 产出的网页具有具体的视觉风格。 | `JavaScript` | 131,084 | +620 |
+| 8 | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | 给编码 Agent 装上设计词汇表：用具体命令引导、评审并拦截 AI 味界面。 | `Rust` | 128,215 | +418 |
+| 9 | [anomalyco/opencode](https://github.com/anomalyco/opencode) | 开源 AI 编码智能体，在终端里直接帮你写代码、查代码、跑命令。 | `Rust` | 234,292 | +398 |
+| 10 | [seemoo-lab/openhaystack](https://github.com/seemoo-lab/openhaystack) | 借用苹果查找网络的离线定位框架，自制可追踪蓝牙标签 | `Swift` | 14,694 | +245 |
 
 <!-- TRENDING:END -->
 

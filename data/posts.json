@@ -243,6 +243,12 @@
     "last_seen": "2026-12-17",
     "summary": "80岁老人用AI打造 Wisdom Playground 智慧乐园，Hacker News 获226分。"
   },
+  "hn:50956530": {
+    "analyzed_at": "2026-12-19",
+    "first_seen": "2026-12-19",
+    "last_seen": "2026-12-19",
+    "summary": "Show HN：单张 RTX 3090 跑 Mistral 5 Nano（95B）达 107.9 tok/s。"
+  },
   "ph:1226465": {
     "analyzed_at": "2026-11-19",
     "first_seen": "2026-11-19",
@@ -965,6 +971,12 @@
     "first_seen": "2026-12-11",
     "last_seen": "2026-12-11"
   },
+  "ph:1355591": {
+    "analyzed_at": "2026-12-19",
+    "first_seen": "2026-12-19",
+    "last_seen": "2026-12-19",
+    "summary": "Agentcall：让你的 AI 智能体加入会议，并支持 90 多种语言发言。"
+  },
   "ph:1356257": {
     "analyzed_at": "2026-12-12",
     "first_seen": "2026-12-12",
@@ -982,6 +994,12 @@
     "first_seen": "2026-12-13",
     "last_seen": "2026-12-13",
     "summary": "CabinCRM 是一款运行在 Mac 上的简洁 CRM 工具，采用一次付费买断制。"
+  },
+  "ph:1357979": {
+    "analyzed_at": "2026-12-19",
+    "first_seen": "2026-12-19",
+    "last_seen": "2026-12-19",
+    "summary": "Revternal：把你的产品演示视频转化为一份潜在客户名单。"
   },
   "ph:1358116": {
     "analyzed_at": "2026-12-16",
@@ -1043,6 +1061,12 @@
     "last_seen": "2026-12-16",
     "summary": "Product Hunt 今日新品 Claude Widgets：可用对话让 Claude 为手机生成自定义主屏小组件。"
   },
+  "ph:1362167": {
+    "analyzed_at": "2026-12-19",
+    "first_seen": "2026-12-19",
+    "last_seen": "2026-12-19",
+    "summary": "Wandeo 上线，主打端到端 AI 导演功能，可自动生成产品视频。"
+  },
   "ph:1362430": {
     "analyzed_at": "2026-12-17",
     "first_seen": "2026-12-17",
@@ -1102,6 +1126,18 @@
     "first_seen": "2026-12-18",
     "last_seen": "2026-12-18",
     "summary": "Caramel-2 是今日在 Product Hunt 发布的免费开源语音模型，听起来非常接近真人。"
+  },
+  "ph:1366854": {
+    "analyzed_at": "2026-12-19",
+    "first_seen": "2026-12-19",
+    "last_seen": "2026-12-19",
+    "summary": "OpenQodex 是一款开源 AI 代码审查工具，支持使用自己的 AI 订阅。"
+  },
+  "ph:1367462": {
+    "analyzed_at": "2026-12-19",
+    "first_seen": "2026-12-19",
+    "last_seen": "2026-12-19",
+    "summary": "Inflow AI 今日在 Product Hunt 发布，可为每个文本输入框提供结合上下文的 AI 输出。"
   },
   "v2ex:1258346": {
     "analyzed_at": "2026-11-19",
@@ -1928,5 +1964,35 @@
     "first_seen": "2026-12-18",
     "last_seen": "2026-12-18",
     "summary": "一位中文独立开发者在 V2EX「分享创造」节点宣布，计划做一个全新的移动端操作系统，挑战华为未做到的事。"
+  },
+  "v2ex:1265872": {
+    "analyzed_at": "2026-12-19",
+    "first_seen": "2026-12-19",
+    "last_seen": "2026-12-19",
+    "summary": "开发者用 PixiJS 做了一款类《杀戮尖塔》的卡牌构筑小游戏，分享给大家试玩。"
+  },
+  "v2ex:1265873": {
+    "analyzed_at": "2026-12-19",
+    "first_seen": "2026-12-19",
+    "last_seen": "2026-12-19",
+    "summary": "独立开发者把自用的外链工作台做成正式产品，诚邀 V2EX 社区试用。"
+  },
+  "v2ex:1265878": {
+    "analyzed_at": "2026-12-19",
+    "first_seen": "2026-12-19",
+    "last_seen": "2026-12-19",
+    "summary": "一位开发者在 V2EX 看到网友晒的水草缸后，也跟风开了个自己的草缸。"
+  },
+  "v2ex:1265879": {
+    "analyzed_at": "2026-12-19",
+    "first_seen": "2026-12-19",
+    "last_seen": "2026-12-19",
+    "summary": "开发者推出零依赖工具 Replica，为 Claude Code 和 Codex 提供个人语风库和写后把关 Hook。"
+  },
+  "v2ex:1265881": {
+    "analyzed_at": "2026-12-19",
+    "first_seen": "2026-12-19",
+    "last_seen": "2026-12-19",
+    "summary": "开发者分享自研的 Dopant：零依赖双端原生 AI 编程语言，内置汇编器并已自举。"
   }
 }

@@ -1,4 +1,21 @@
 {
+  "0x4m4/hexstrike-ai": {
+    "analyzed_at": "2026-12-19",
+    "audience": "做渗透测试、漏洞挖掘、Bug Bounty、CTF 竞赛和安全研究的工程师与红队人员。",
+    "features": [
+      "150+ 安全工具统一接入：网络侦察 25+、Web 应用 40+、云安全 20+、二进制分析 25+、CTF 20+、OSINT 20+，覆盖 nmap、nuclei、sqlmap、ffuf、hydra、hashcat、ghidra、prowler 等",
+      "12+ 自主 AI 代理：BugBounty Agent、CTF Solver Agent、CVE Intelligence Agent、Exploit Generator Agent 等各司其职",
+      "智能决策引擎：自动选择工具、优化参数、发现攻击链，并依据扫描结果实时调整后续策略",
+      "MCP 协议兼容：可作为标准 MCP 服务器接入 Claude Desktop、Cursor、VS Code Copilot、Roo Code、5ire 等任意 MCP 客户端",
+      "可视化输出：实时仪表盘、进度可视化、漏洞卡片与风险分析报告",
+      "高级进程管理：智能缓存、资源优化与错误恢复，支撑长时间、多工具的自动化扫描任务"
+    ],
+    "first_seen": "2026-12-19",
+    "intro": "HexStrike AI MCP Agents v6.0 是一个开源 MCP 服务器，充当 AI 代理与真实渗透测试工具之间的中间层：Claude、GPT、Copilot 等 MCP 兼容客户端连上它之后，就能自主调用 150+ 网络安全工具完成自动化渗透测试、漏洞发现、Bug Bounty 流程和 CTF 解题。项目采用多代理架构，内置智能决策引擎会根据目标自动选工具、优化参数、发现攻击链，并根据扫描结果实时调整策略，最终输出带漏洞卡片和风险分析的可视化报告。使用上先克隆仓库、创建虚拟环境并安装 requirements.txt 依赖，再按需装好 nmap、nuclei、sqlmap、ffuf、ghidra 等安全工具，最后在 Claude Desktop、Cursor、VS Code Copilot、Roo Code、5ire 等客户端中配置 MCP 即可接入。",
+    "last_seen": "2026-12-19",
+    "streak_days": 1,
+    "summary": "把 Claude、GPT 等 AI 代理接到 150+ 真实安全工具上的 MCP 服务器框架"
+  },
   "AlexsJones/llmfit": {
     "analyzed_at": "2026-12-13",
     "audience": "在本地跑开源模型的开发者，以及需要做模型选型和多卡、集群部署规划的工程师",
@@ -558,6 +575,23 @@
     "streak_days": 1,
     "summary": "给编码 Agent 用的动效设计技能，把一句需求变成带可编辑源码的发布短片。"
   },
+  "Leonxlnx/taste-skill": {
+    "analyzed_at": "2026-12-19",
+    "audience": "适合用编码 Agent 制作落地页、作品集和仪表盘的前端开发者与独立创作者。",
+    "features": [
+      "根据需求说明和素材自动确定版式与视觉方向，不套用通用 AI 模板",
+      "包含 taste-copywriting 技能，让版式和文案一起产出",
+      "在浏览器中检查：生成完成后，Agent 会实际打开页面，核对渲染效果",
+      "以参考图驱动美术指导，并同时覆盖桌面端与手机端布局",
+      "一行命令即可安装：npx skills add Leonxlnx/taste-skill --skill design-taste-frontend",
+      "配套 TasteCode 桌面应用，把 Taste Skill 做成内置设计 Agent 的开源工具"
+    ],
+    "first_seen": "2026-12-19",
+    "intro": "Taste Skill 是一组面向编码 Agent 的 Agent Skills，用来解决 AI 生成的页面千篇一律、缺乏美术指导的问题。你只需提供一段需求说明和手上的素材，Agent 就会自行确定版式、撰写文案，并在浏览器中检查成品效果。安装只需一行命令：npx skills add Leonxlnx/taste-skill --skill design-taste-frontend；项目还包含 taste-copywriting 等技能，官方提供了 Tracewell、Rimshot、Late Rally、Haus August 等桌面端和手机端示例。",
+    "last_seen": "2026-12-19",
+    "streak_days": 1,
+    "summary": "为编码 Agent 提供设计品味的技能包，让 AI 产出的网页具有具体的视觉风格。"
+  },
   "LiberNT/LiberNT": {
     "analyzed_at": "2026-11-21",
     "audience": "对 NT 内核与驱动开发感兴趣的系统程序员、操作系统爱好者和 ARM/嵌入式平台开发者。",
@@ -715,6 +749,23 @@
     "last_seen": "2026-11-07",
     "streak_days": 3,
     "summary": "NVIDIA 开源的企业本体框架，为 AI Agent 构建语义与知识图谱推理层，保证查询结果可信且可解释。"
+  },
+  "NVIDIA/physicsnemo": {
+    "analyzed_at": "2026-12-19",
+    "audience": "做 CFD、天气预报、结构仿真等科学计算的 ML 工程师、研究人员和高校团队。",
+    "features": [
+      "提供可复用的库组件与端到端训练配方，覆盖从数据到训练再到部署的流程",
+      "内置多种现成模型（如 GeoTransolver、MeshGraphNet、StormCast 等），可通过 Models 文档查阅调用",
+      "丰富的行业示例：统一外气动、区域天气生成式预报、半导体 underfill 点胶、整车碰撞、地震 FWI、一维血流等",
+      "示例覆盖稳态与瞬态预测、生成式扩散模型、网格变形等不同建模形态",
+      "支持按 CUDA 版本选择安装（cu13、CUDA 12、基础安装、可选功能、源码安装）",
+      "配套完整文档、示例索引、技术博客和 GitHub Discussions 讨论区"
+    ],
+    "first_seen": "2026-12-19",
+    "intro": "PhysicsNeMo 是 NVIDIA 推出的开源 PyTorch 框架，面向物理机器学习、科学机器学习（SciML）和科学工程 AI。它解决的是把神经网络用到仿真与科学计算场景时，数据管线、模型结构、训练流程都要自己搭一遍的问题：这里既有可复用的库组件，也有端到端的训练配方（recipe），装好后按示例改数据就能跑。安装只需 pip install \"nvidia-physicsnemo[cu13]\"，CUDA 12 或源码方式在文档的 installation options 里有说明。",
+    "last_seen": "2026-12-19",
+    "streak_days": 1,
+    "summary": "NVIDIA 开源的物理 AI 框架，用 PyTorch 构建、训练并扩展科学计算模型。"
   },
   "NYLLON-SOFTWARE/SignuDoc": {
     "analyzed_at": "2026-11-28",
@@ -1295,7 +1346,7 @@
     ],
     "first_seen": "2026-11-20",
     "intro": "OpenCode 是一个开源的 AI 编码智能体，官方定位就是「The open source coding agent」。它把 AI 助手放进你的终端：既能直接改代码、跑 bash 命令干开发活，也能切成只读模式，先摸清陌生代码库再动手。安装很轻，一条 curl 脚本或 npm、brew、pacman、mise、nix 都能装好，另外还提供处于 Beta 阶段的桌面应用（macOS、Windows、Linux）。想深入了解配置可以看官方文档，社区在 Discord 和 X 上。",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-19",
     "streak_days": 1,
     "summary": "开源 AI 编码智能体，在终端里直接帮你写代码、查代码、跑命令。"
   },
@@ -2000,6 +2051,23 @@
     "last_seen": "2026-11-12",
     "streak_days": 1,
     "summary": "开源 LLM 网关与路由器，用一个兼容 OpenAI 的接口接入托管、BYOK 与本地模型"
+  },
+  "fastrepl/anarlog": {
+    "analyzed_at": "2026-12-19",
+    "audience": "需要隐私的会议记录用户与开发者：用 AI 做会议纪要，但不愿让机器人入会或上传录音的团队",
+    "features": [
+      "无机器人录音：直接捕获设备音频，不派机器人入会",
+      "本机转录：Apple Silicon 实时转录，以及 Apple Silicon、Windows、Linux 上使用内置 Whisper 批量转录",
+      "本地 SQLite 存储笔记与转录，并提供 Markdown 导出",
+      "自带 AI：使用自己的 API Key 或任意 OpenAI 兼容的本地服务器",
+      "云同步可选：本地录音和笔记无需账号，Pro 提供 CloudSync 与托管 AI",
+      "跨平台桌面端：macOS 15+、Linux（APT、AppImage、deb、Arch）、Windows x64（Beta）"
+    ],
+    "first_seen": "2026-12-19",
+    "intro": "anarlog 是一个开源的 AI 会议记事本，直接采集本机音频来记录会议，不派任何机器人加入通话，也不出现在参会者列表里。转录可在本机完成（Apple Silicon 实时转录，或用内置 Whisper 批量转录），配合 Ollama、LM Studio 等本地模型，摘要和问答也能完全离线。笔记和转录记录存于本地 SQLite，录音是本地文件，导出 Markdown 也随时可用。使用自己的 API Key 或 OpenAI 兼容服务都可以，不使用本地模型时云端为可选；MIT 协议，桌面端用 Rust 与 GPUI 原生实现。",
+    "last_seen": "2026-12-19",
+    "streak_days": 1,
+    "summary": "本地优先、开源无机器人的AI会议记事本，Granola 的开源替代品"
   },
   "figma/mcp-server-guide": {
     "analyzed_at": "2026-12-06",
@@ -3353,7 +3421,7 @@
     ],
     "first_seen": "2026-11-18",
     "intro": "Impeccable 是给 AI 编码工具用的界面设计技能包。执行 npx impeccable install 后，在 Claude Code、Cursor、Codex CLI 等 20 多种工具里用 /impeccable 斜杠命令调用。它针对一个很具体的问题：让 Agent 做页面，得到的往往是奶油底色、细衬线标题、紫色到蓝色渐变、卡片套卡片这类跨模型跨项目重复出现的「安全默认值」。它的解法是把「让它跳一点」这种模糊诉求换成 bolder、quieter、polish、critique 这样的明确动词，再用 init 生成的 PRODUCT.md 交代产品定位，让每次改动都有依据。",
-    "last_seen": "2026-11-18",
+    "last_seen": "2026-12-19",
     "streak_days": 1,
     "summary": "给编码 Agent 装上设计词汇表：用具体命令引导、评审并拦截 AI 味界面。"
   },
@@ -3373,6 +3441,23 @@
     "last_seen": "2026-11-30",
     "streak_days": 1,
     "summary": "让 Claude Code、Codex 等 AI agent 直接操控真实 iPhone 和 Android 手机的开源工具"
+  },
+  "php/php-src": {
+    "analyzed_at": "2026-12-19",
+    "audience": "适合 PHP 核心贡献者、想修复或扩展 PHP 行为的开发者，以及需要从源码定制或嵌入式部署 PHP 的团队。",
+    "features": [
+      "完整的 PHP 解释器源码，含核心运行时与全部内置扩展",
+      "标准构建流程：buildconf / configure / make，可切换开发调试与生产配置",
+      "自带大规模测试套件，make test 默认并行，可用 TEST_PHP_ARGS 或 TESTS 指定并发数与单个目录",
+      "扩展生态清晰：内置扩展开箱即用，第三方扩展通过 PIE（PHP Installer for Extensions）获取，旧 PECL 已弃用",
+      "跨平台支持：Windows 提供现成二进制（windows.php.net），Linux/macOS 可从源码构建",
+      "贡献流程规范：新功能需经 RFC 投票，Bug 修复可直接提 PR 并用 GH-NNNNNN 关联 issue"
+    ],
+    "first_seen": "2026-12-19",
+    "intro": "这是 PHP 解释器的官方源码仓库，也就是 PHP 语言本身：它是一门面向 Web 开发的通用脚本语言，从个人博客到全球访问量最大的网站都在运行它。仓库里不仅有虚拟机核心，还有大量内置扩展、构建系统和测试套件。实际使用时，普通用户可以走 windows.php.net 或包管理器安装预编译二进制；需要改代码或加扩展的开发者则通过 ./buildconf 生成 configure，再 ./configure（开发时建议加 --enable-debug）和 make 编译，用 make test 跑测试，最后 make install 安装。第三方扩展由 PIE 安装，旧的 PECL 已标记为弃用。代码采用 BSD-3-Clause 许可。",
+    "last_seen": "2026-12-19",
+    "streak_days": 1,
+    "summary": "PHP 的官方解释器源码仓库，包含语言运行时、内置扩展与完整测试套件。"
   },
   "pingdotgg/t3code": {
     "analyzed_at": "2026-11-03",
@@ -3695,6 +3780,23 @@
     "last_seen": "2026-11-06",
     "streak_days": 2
   },
+  "seemoo-lab/openhaystack": {
+    "analyzed_at": "2026-12-19",
+    "audience": "想自己动手做定位标签的硬件爱好者、蓝牙与安全研究者，以及需要自建私有追踪方案的开发者",
+    "features": [
+      "macOS 客户端生成密钥对并在地图上查看所有配件的最近位置与更新时间",
+      "内置固件部署：USB 连接 BBC micro:bit 等设备后一键烧录公钥",
+      "支持手动复制广播公钥，自行集成到笔记本等任意蓝牙设备",
+      "基于苹果「查找」离线定位网络，设备无蜂窝网络也能被附近 iPhone 匿名上报",
+      "私钥保存在本机钥匙串，位置报告加密传输并在本地解密",
+      "提供完整的离线定位协议文档与安全隐私分析论文，便于二次开发研究"
+    ],
+    "first_seen": "2026-12-19",
+    "intro": "OpenHaystack 是达姆施塔特工业大学安全移动网络实验室逆向苹果「查找」离线定位协议后开源的框架，包含一个 macOS 应用和配套固件。它解决的问题是：不用买 AirTag，只要有一台 Mac 和 BBC micro:bit 或其他蓝牙设备，就能把自己做的标签挂到钥匙、背包上，靠附近路过的 iPhone 匿名上报位置，全球范围内无需蜂窝网络也能找回。应用负责生成密钥对、把公钥烧进设备、在地图上展示各设备最近一次上报的位置；私钥保存在本机钥匙串。安装时需要临时关闭 Gatekeeper 并启用一个 Apple Mail 插件，才能调用苹果私有接口拉取加密的位置报告。",
+    "last_seen": "2026-12-19",
+    "streak_days": 1,
+    "summary": "借用苹果查找网络的离线定位框架，自制可追踪蓝牙标签"
+  },
   "serhii-londar/open-source-mac-os-apps": {
     "analyzed_at": "2026-12-12",
     "audience": "刚换到 Mac、想找免费开源替代软件的开发者，以及想找项目练手、首次贡献开源的新手",
@@ -3861,7 +3963,7 @@
     ],
     "first_seen": "2026-11-18",
     "intro": "Orca 是一个 AI 编排器：把 Claude Code、Codex 等编码代理组织成一支“代理舰队”，每个代理跑在各自独立的 git worktree 里，互不干扰。它要解决的是代理能写代码、但没人管理它们的问题：任务怎么拆、多个代理怎么并行、结果怎么回收、人不在电脑前怎么办。你可以把大任务交给一个协调者代理，由它拆解并启动 worker 代理；同一段对话能在 Chat 界面和原生终端之间来回切换而不丢上下文；worktree 还能跑在 SSH 主机或云端 VM 上，合上笔记本代理照样干活。桌面端支持 macOS/Windows/Linux，另有 iOS 与 Android 移动端。",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-19",
     "streak_days": 1,
     "summary": "Orca 是一个 AI 编排器，让你用自己的订阅并行调度 Claude Code、Codex 等编码代理。"
   },
@@ -4158,6 +4260,23 @@
     "last_seen": "2026-12-16",
     "streak_days": 1,
     "summary": "聚合并子、里番、JAV、音声、小说与游戏的跨平台成人内容客户端"
+  },
+  "unitycatalog/unitycatalog": {
+    "analyzed_at": "2026-12-19",
+    "audience": "适合需要跨引擎、跨格式统一管理数据资产与 AI 资产，并构建 Agent 知识上下文的平台工程师、数据治理团队和 AI 应用开发者。",
+    "features": [
+      "统一目录：用单一接口治理、审计并保护表格数据、非结构化资产、AI 模型、函数、Agent 和 MCP",
+      "多格式支持：支持 Delta Lake、Apache Iceberg、Apache Hudi（通过 UniForm），以及 Parquet、JSON、CSV 等格式",
+      "开放 API 与开源实现：提供 OpenAPI 规范，并与 Hive Metastore API、Iceberg REST Catalog API 兼容，可被多种计算引擎读取",
+      "Unity Ontology（1.0 原型）：包含 Pages 与 Typed Pages 业务建模、Pages 草稿与发布审核、RDF/OWL 导入导出、Domains 图谱 UI",
+      "Snippets 与 Connectors：通过可扩展的 Python 连接器从 Wiki、术语表、Markdown 目录同步知识，并可提升为受治理的 Page",
+      "内置 MCP 端点：通过 Streamable HTTP 提供 ontology_search、ontology_get_asset_info、ontology_create_page 等 Agent 工具，并按调用者的表权限过滤返回内容"
+    ],
+    "first_seen": "2026-12-19",
+    "intro": "Unity Catalog 是 LF AI & Data 基金会下的沙盒项目（Apache 2.0），提供一个开放、多模态的元数据目录与治理层：它让你用同一套 API 管理表格数据、非结构化文件、函数和 AI 模型，并审计和授权访问。它兼容 Apache Hive Metastore API 和 Apache Iceberg REST Catalog API。项目用 Java 实现，仓库自带可运行的 UC Server 和 uc 命令行工具；运行 build/sbt package 后，用 bin/start-uc-server 就能启动服务，用 bin/uc tab 浏览表，也支持用 docker compose up 启动。此外还有原型阶段的 Unity Ontology，为 AI Agent 提供受治理的业务知识上下文层。",
+    "last_seen": "2026-12-19",
+    "streak_days": 1,
+    "summary": "面向数据与 AI 的统一开放目录，用一套接口治理表、文件、模型、函数与 Agent 上下文。"
   },
   "unslothai/unsloth": {
     "analyzed_at": "2026-12-06",
