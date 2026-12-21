@@ -16,6 +16,11 @@
     "streak_days": 1,
     "summary": "把 Claude、GPT 等 AI 代理接到 150+ 真实安全工具上的 MCP 服务器框架"
   },
+  "1jehuang/jcode": {
+    "first_seen": "2026-12-21",
+    "last_seen": "2026-12-21",
+    "streak_days": 1
+  },
   "AlexsJones/llmfit": {
     "analyzed_at": "2026-12-13",
     "audience": "在本地跑开源模型的开发者，以及需要做模型选型和多卡、集群部署规划的工程师",
@@ -947,6 +952,11 @@
     "streak_days": 1,
     "summary": "ICM 架构技能：把流程、想法或问题设计成文件夹即架构的 agent 工作区"
   },
+  "SnailSploit/Claude-Red": {
+    "first_seen": "2026-12-21",
+    "last_seen": "2026-12-21",
+    "streak_days": 1
+  },
   "THU-MAIC/OpenMAIC": {
     "analyzed_at": "2026-12-10",
     "audience": "想把课程做成 AI 互动课堂的教师和课程创作者，以及需要自建教学 Agent 平台的开发者。",
@@ -1237,7 +1247,7 @@
     ],
     "first_seen": "2026-11-17",
     "intro": "ECC 是一套面向 AI 编码代理的 harness 优化系统。它要解决的是：代理虽然能用，但每次都得重写提示、丢掉上下文、缺少安全边界。ECC 把技能（Skills）、直觉（Instincts）、记忆（Memory）、安全（Security）和“先调研后开发”的流程做成一层可安装的能力，并同时适配 Claude Code、Codex、Opencode、Cursor 等多种 harness。用法很轻：在 Claude Code 里跑引导式安装，或用原生插件命令装同一个 ecc@ecc 插件（两者别叠加）；另外还有 npm 包 ecc-universal、ecc-agentshield 和面向私有仓库的 GitHub App。项目为 MIT 许可，仓库本身永久免费。",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-21",
     "streak_days": 1,
     "summary": "给 AI 编码代理提速的 harness 优化系统，把技能、记忆与安全打包成可装插件。"
   },
@@ -1254,7 +1264,7 @@
     ],
     "first_seen": "2026-11-15",
     "intro": "AG-UI 解决的是“Agent 很强，但接不进用户界面”这一环：它规定 Agent 后端在运行过程中输出约 16 种标准事件，同时接受少量简单的 AG-UI 输入参数，前端依据这些事件实时渲染聊天、状态与界面组件。协议自带中间件层，支持 SSE、WebSocket、webhook 等任意传输方式，并允许宽松的事件格式匹配，因此不同框架写的 Agent 可以接入同一个前端。它还提供参考 HTTP 实现和默认连接器，用 npx create-ag-ui-app 就能在几秒内起一个可运行的应用。在协议栈中它与 MCP（给 Agent 工具）、A2A（Agent 之间通信）互补，负责把 Agent 带进面向用户的应用。",
-    "last_seen": "2026-11-15",
+    "last_seen": "2026-12-21",
     "streak_days": 1,
     "summary": "一个开放、轻量、基于事件的协议，标准化 AI Agent 与前端应用的连接方式。"
   },
@@ -1854,7 +1864,7 @@
     ],
     "first_seen": "2026-11-10",
     "intro": "VoiceStudio 是一个完全运行在本地设备上的 AI 语音工作台，定位是 ElevenLabs 的开源替代方案。它把语音克隆、音色设计、视频配音、听写、转写和有声书旁白整合到一个应用里：音频素材不必上传云端，也不按字符计费，隐私和成本都掌握在自己手里。它支持 646 种语言，能在笔记本、台式机、服务器、手机和平板上运行，既有可直接下载的安装包，也能从源码自行构建；此外还提供 Pro 版和云端版。",
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-21",
     "streak_days": 1,
     "summary": "完全本地运行的 ElevenLabs 开源替代品，可克隆音色、设计声音、配音和转写，覆盖 646 种语言"
   },
@@ -2373,6 +2383,11 @@
     "streak_days": 1,
     "summary": "Google Stitch 官方 Agent Skills 库：让编码 Agent 直接操作设计稿与设计系统"
   },
+  "google-research/harness2": {
+    "first_seen": "2026-12-21",
+    "last_seen": "2026-12-21",
+    "streak_days": 1
+  },
   "google-research/paper-orchestra": {
     "analyzed_at": "2026-11-17",
     "audience": "需要快速把实验结果整理成论文草稿的 AI 研究者、学生和工业界研究工程师。",
@@ -2617,7 +2632,7 @@
     ],
     "first_seen": "2026-12-07",
     "intro": "Basalt 是一个跑在自己机器上的大模型推理引擎，专为 NVIDIA Blackwell（sm_120）显卡调优。它解决的核心问题是：MoE 模型太大，显存装不下所有专家权重。Basalt 把放不进 VRAM 的专家留在系统内存里，显存够的话还能跨多张卡做 peer 模式。它支持 Qwen3.8-Flash-Next、DeepSeek-V4.1-Flash、Gemma 4、GLM-5.3-Flash 等十余款模型，服务端直接说 OpenAI 和 Anthropic 的 API，自带流式输出的 Web UI。用起来是先按 -DBASALT_MODELS 编译出需要的模型，从 Hugging Face 下载 .basalt 权重包，写一份 basalt_config.json 指定模型路径、GPU 编号和 kv 精度，然后 bin/basalt serve 起服务。",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-21",
     "streak_days": 1,
     "summary": "为 NVIDIA Blackwell 优化的本地 LLM 推理引擎，能把 MoE 专家权重卸载到内存"
   },
@@ -2722,6 +2737,11 @@
     "last_seen": "2026-11-16",
     "streak_days": 1,
     "summary": "给编码助手装上本地 FFmpeg 视频编辑器，42 个工具自带机器可读契约"
+  },
+  "kalil0321/reverse-api-engineer": {
+    "first_seen": "2026-12-21",
+    "last_seen": "2026-12-21",
+    "streak_days": 1
   },
   "karpathy/nanochat": {
     "first_seen": "2026-11-02",
@@ -3342,6 +3362,11 @@
     "last_seen": "2026-12-14",
     "streak_days": 1,
     "summary": "Codex 官方 Agent Skills 目录仓库，现已废弃并迁移至 OpenAI Plugins 仓库"
+  },
+  "openhackai/OpenHack": {
+    "first_seen": "2026-12-21",
+    "last_seen": "2026-12-21",
+    "streak_days": 1
   },
   "opensandbox-group/OpenSandbox": {
     "analyzed_at": "2026-11-11",
@@ -4134,7 +4159,7 @@
     ],
     "first_seen": "2026-11-16",
     "intro": "FreeLLMAPI 解决的是「免费额度很多，但用起来很麻烦」的问题：各家 AI 实验室每月送几百万 token，单独看都像玩具，87 家叠加起来约等于每月 101 亿 token 的可用推理能力，但要接 87 个 SDK、盯 87 份限流规则，在 87 个地方处理失败。它把这些免费层连同你自定义的 OpenAI 兼容 chat / embedding / image / audio 端点，收拢到一个 /v1 接口后面。任何 OpenAI 客户端只要把 base URL 指向它就能用：路由器为每次请求挑当前最合适的模型，某个 provider 被限流就自动切到下一个，并按每个 key 记录用量，确保不越过任何一家免费层的上限。API key 加密存储。支持 macOS / Windows 桌面端、Docker 自托管和移动端，模型目录通过签名 feed 自动更新，无需 git pull。",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-21",
     "streak_days": 1,
     "summary": "聚合 87 家免费 LLM 的额度，统一到一个 OpenAI 兼容 /v1 接口。"
   },

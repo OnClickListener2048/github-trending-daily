@@ -17,187 +17,196 @@
 
 <!-- TRENDING:START -->
 
-# 🔥 GitHub 每日 Trending · 2026-12-20
+# 🔥 GitHub 每日 Trending · 2026-12-21
 
 > 数据来源：[github.com/trending](https://github.com/trending?since=daily) · 每天 08:30（北京时间）自动推送 · 共 10 个仓库
 > 🎨 [打开精美 HTML 报告](https://onclicklistener2048.github.io/github-trending-daily/)（推荐浏览器查看）
 
 ## 🏆 今日精选（详细介绍）
 
-### 1. [google/GNM](https://github.com/google/GNM) — ⭐ 3,165（今日 +351）
+### 1. [ag-ui-protocol/ag-ui](https://github.com/ag-ui-protocol/ag-ui) — ⭐ 23,488（今日 +57）
 
-> An open ecosystem of parametric human models and p
+> 一个开放、轻量、基于事件的协议，标准化 AI Agent 与前端应用的连接方式。
 
-An open ecosystem of parametric human models and perception stacks, starting with GNM Head.
+AG-UI 解决的是“Agent 很强，但接不进用户界面”这一环：它规定 Agent 后端在运行过程中输出约 16 种标准事件，同时接受少量简单的 AG-UI 输入参数，前端依据这些事件实时渲染聊天、状态与界面组件。协议自带中间件层，支持 SSE、WebSocket、webhook 等任意传输方式，并允许宽松的事件格式匹配，因此不同框架写的 Agent 可以接入同一个前端。它还提供参考 HTTP 实现和默认连接器，用 npx create-ag-ui-app 就能在几秒内起一个可运行的应用。在协议栈中它与 MCP（给 Agent 工具）、A2A（Agent 之间通信）互补，负责把 Agent 带进面向用户的应用。
 
+- ✨ 支持流式输出的实时 Agent 聊天
+- ✨ 前后端双向状态同步，Agent 与 UI 共享同一份状态
+- ✨ 生成式 UI 与结构化消息，让 Agent 直接驱动界面渲染
+- ✨ 实时上下文增强，把用户当前环境信息持续喂给 Agent
+- ✨ 前端工具集成，Agent 可调用浏览器侧定义的工具
+- ✨ Human-in-the-loop 协作，支持人工介入、审批与修正
+- 👥 适合谁：适合正在把 AI Agent 接入 Web 前端的开发者，以及想为自己的 Agent 框架补上用户交互层的团队。
 
-`Python` · Fork 296 · 🔗 [官网](https://google.github.io/GNM/)
+`TypeScript` · Fork 2,071 · 🔗 [官网](https://ag-ui.com)
 
-### 2. [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) — ⭐ 52,264（今日 +91）
+### 2. [1jehuang/jcode](https://github.com/1jehuang/jcode) — ⭐ 23,176（今日 +180）
 
-> 3,823+ reusable AI agent skills for Claude Code, C
+> High performance coding agent harness written in R
 
-3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
-
-
-`Python` · Fork 7,601 · 🔗 [官网](https://aaskills.tech/)
-
-### 3. [HiveForensics-AI/knolo-core](https://github.com/HiveForensics-AI/knolo-core) — ⭐ 519（今日 +21）
-
-> The open framework AI agents use to share knowledg
-
-The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.
+High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows
 
 
-`JavaScript` · Fork 280 · 🔗 [官网](https://knolo.org)
+`Rust` · Fork 2,736 · 🔗 [官网](https://jcode.sh)
 
-### 4. [mattpocock/skills](https://github.com/mattpocock/skills) — ⭐ 353,204（今日 +1,170）
+### 3. [google-research/harness2](https://github.com/google-research/harness2) — ⭐ 31,170（今日 +352）
 
-> 从 Matt Pocock 日常使用的 .agents 目录整理的、小巧可组合的 AI 编码代理技能集
-
-这是 Matt Pocock 每天实际使用的一套 agent skills，目标是用它们做真正的工程开发，而不是让 AI 随意生成代码（俗称 vibe coding）。README 明确指出 GSD、BMAD、Spec-Kit 这类方案虽然想帮忙，但通过接管流程夺走了开发者的控制权，出了问题也难以排查；这些技能则反过来追求小而可改、可自由组合，并且不绑定任何模型。安装上支持 Claude Code、Codex、GitHub Copilot、Gemini CLI，也能通过 npx skills 装到 cursor、opencode、devin、windsurf、amp 等代理里；插件方式会自动更新，也可以复制成可编辑文件手动维护。装完在每个仓库跑一次 /setup-matt-pocock-skills，告诉它你用哪个 issue tracker、triage 打什么标签、文档存哪里，就能开工。
-
-- ✨ grill-me：在动手前让 agent 反过来追问你细节，先对齐需求再写代码
-- ✨ grill-with-docs：grill-me 的加强版，额外带上文档与上下文资料一起盘问
-- ✨ setup-matt-pocock-skills：每个仓库跑一次，配置 issue tracker、triage 标签和文档存放位置
-- ✨ /triage 配合自定义标签做工单分类
-- ✨ 共享语言（glossary）文档，让 agent 用项目自己的术语说话，避免啰嗦绕圈
-- ✨ 小而可组合的技能设计，不接管流程、任何模型都能用，改起来没有负担
-- 👥 适合谁：用 Claude Code、Codex、Copilot 等代理写真实项目、想在保留控制权的前提下提升协作效率的开发者
-
-`Shell` · Fork 29,939 · 🔗 [官网](https://aihero.dev/skills)
-
-### 5. [antirez/ds4](https://github.com/antirez/ds4) — ⭐ 24,901（今日 +77）
-
-> DeepSeek 4 Flash and PRO local inference engine fo
-
-DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm
+> （暂无介绍）
 
 
-`C` · Fork 2,448
+`Python` · Fork 3,093
 
-### 6. [immich-app/immich](https://github.com/immich-app/immich) — ⭐ 122,423（今日 +165）
+### 4. [SnailSploit/Claude-Red](https://github.com/SnailSploit/Claude-Red) — ⭐ 13,091（今日 +188）
 
-> High performance self-hosted photo and video manag
+> claude-red is a curated library of offensive secur
 
-High performance self-hosted photo and video management solution.
-
-
-`TypeScript` · Fork 7,961 · 🔗 [官网](https://immich.app)
-
-### 7. [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) — ⭐ 40,809（今日 +78）
-
-> "Vibe-Trading: Your Personal Trading Agent"
-
-"Vibe-Trading: Your Personal Trading Agent"
+claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.
 
 
-`Python` · Fork 6,583 · 🔗 [官网](https://vibetrading.wiki/)
+`Python` · Fork 1,852
 
-### 8. [openai/plugins](https://github.com/openai/plugins) — ⭐ 12,307（今日 +355）
+### 5. [openhackai/OpenHack](https://github.com/openhackai/OpenHack) — ⭐ 3,190（今日 +511）
 
-> OpenAI Codex 插件示例合集，覆盖设计、协作与多端开发工作流。
+> The #1 Open Source Pentest Harness
 
-这是 OpenAI 维护的 Codex 插件示例集合，每个插件放在 plugins/<name>/ 下，并带有必需的 .codex-plugin/plugin.json 清单，还可以包含 skills、MCP、agents、commands、hooks 等配套文件。仓库提供默认 marketplace 配置，API key 登录用户另有独立 marketplace。开发者可以直接参考这些示例了解插件目录结构、能力组织和接入方式，也可以基于现有示例改造自己的 Codex 插件。
+The #1 Open Source Pentest Harness
 
-- ✨ 提供统一的插件目录规范：每个插件包含 plugin.json 清单，可按需加入 skills、agents、commands、hooks、MCP 等文件。
-- ✨ 内置默认 marketplace 配置，并说明 API key 登录用户使用的独立 marketplace 路径。
-- ✨ Figma 示例覆盖 use_figma、Code to Canvas、Code Connect 与设计系统规则。
-- ✨ Notion 示例覆盖规划、研究、会议与知识沉淀等知识工作流。
-- ✨ 多端开发示例包括 iOS SwiftUI、macOS SwiftUI/AppKit、Web 部署/UI/支付/数据库，以及 Expo/React Native 的 SDK 升级与 EAS 流程。
-- ✨ 更多插件组合包括 Netlify、Remotion、Google Slides 等基于 skill 和 MCP 的示例包。
-- 👥 适合谁：想开发 Codex 插件，或需要把设计、协作和多端开发流程接入 Codex 的开发者。
 
-`JavaScript` · Fork 1,444
+`TypeScript` · Fork 566 · 🔗 [官网](https://openhack.com)
 
-### 9. [aquasecurity/trivy](https://github.com/aquasecurity/trivy) — ⭐ 41,220（今日 +219）
+### 6. [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) — ⭐ 131,879（今日 +659）
 
-> Trivy 是 Aqua 开源的统一安全扫描器，一份工具覆盖漏洞、配置错误、密钥与 SBOM。
+> 完全本地运行的 ElevenLabs 开源替代品，可克隆音色、设计声音、配音和转写，覆盖 646 种语言
 
-Trivy 是一个综合性的安全扫描工具，用扫描器（scanners）加扫描目标（targets）的模型覆盖从镜像到集群的整条链路。它可以扫描容器镜像、文件系统、远程 Git 仓库、虚拟机镜像和 Kubernetes，并从中检出操作系统包与依赖组成的 SBOM、已知 CVE 漏洞、IaC 配置错误、敏感信息与密钥，以及软件许可证信息。安装方式很直接：brew、Docker 镜像或直接下载二进制；用法就是 trivy <target> --scanners <...> <subject>，比如 trivy image python:3.4-alpine、trivy fs --scanners vuln,secret,misconfig myproject/、trivy k8s --report summary cluster。它还提供 GitHub Actions、Kubernetes operator 和 VS Code 插件等现成集成，方便嵌入已有流水线。
+VoiceStudio 是一个完全运行在本地设备上的 AI 语音工作台，定位是 ElevenLabs 的开源替代方案。它把语音克隆、音色设计、视频配音、听写、转写和有声书旁白整合到一个应用里：音频素材不必上传云端，也不按字符计费，隐私和成本都掌握在自己手里。它支持 646 种语言，能在笔记本、台式机、服务器、手机和平板上运行，既有可直接下载的安装包，也能从源码自行构建；此外还提供 Pro 版和云端版。
 
-- ✨ 漏洞扫描：检测容器镜像、依赖与 OS 包中的已知 CVE
-- ✨ 配置与 IaC 检查：发现基础设施代码中的错误配置与安全问题
-- ✨ 密钥检测：识别代码与镜像中的敏感信息和凭证泄露
-- ✨ SBOM 生成：输出软件物料清单，覆盖操作系统包与应用依赖
-- ✨ 许可证识别：检查所用依赖的软件许可证信息
-- ✨ 多目标扫描：支持容器镜像、文件系统、远程 Git 仓库、VM 镜像和 Kubernetes
-- 👥 适合谁：DevOps、平台与安全工程师，以及需要在 CI/CD 和 Kubernetes 中做安全检查的开发者
+- ✨ 语音克隆：用少量声音样本复刻音色，生成自然的旁白和对白
+- ✨ 音色设计（Voice Design）：不依赖现成样本，直接描述并生成全新音色
+- ✨ 视频配音：为视频生成或替换多语言配音
+- ✨ 听写与转写：语音实时转成文字，或把录音整理成可编辑文稿
+- ✨ 有声书制作：对长文本分章朗读并生成旁白
+- ✨ 646 种语言覆盖，同一套工作流可在电脑、服务器、手机和平板上跑，并内置模型管理
+- 👥 适合谁：内容创作者、播客与有声书制作者，以及看重隐私和离线部署的开发者与团队
 
-`Go` · Fork 1,102 · 🔗 [官网](https://trivy.dev)
+`Python` · Fork 14,840 · 🔗 [官网](https://voicestudio.sh)
 
-### 10. [p-e-w/heretic](https://github.com/p-e-w/heretic) — ⭐ 48,051（今日 +212）
+### 7. [affaan-m/ECC](https://github.com/affaan-m/ECC) — ⭐ 325,856（今日 +630）
 
-> 无需训练即可改造本地大模型，去掉拒答、减少废话和谄媚。
+> 给 AI 编码代理提速的 harness 优化系统，把技能、记忆与安全打包成可装插件。
 
-Heretic 是一个让普通开发者在自己的显卡上直接改造语言模型的工具。过去这类修改（例如去除审查）通常只有算力充足的大公司才能做，而 Heretic 不做昂贵的训练，而是利用一组数学方法，根据对比示例提示和对应的评分器来引导模型行为。安装后执行一条命令（如 heretic Qwen/Qwen3-4B-Instruct-2507）即可运行，默认行为是去除模型的拒绝回答倾向；在 RTX 3090 上处理 Qwen3-4B 大约需要 30-40 分钟，完成后可以选择保存模型、上传到 Hugging Face、直接对话测试或运行基准评测。
+ECC 是一套面向 AI 编码代理的 harness 优化系统。它要解决的是：代理虽然能用，但每次都得重写提示、丢掉上下文、缺少安全边界。ECC 把技能（Skills）、直觉（Instincts）、记忆（Memory）、安全（Security）和“先调研后开发”的流程做成一层可安装的能力，并同时适配 Claude Code、Codex、Opencode、Cursor 等多种 harness。用法很轻：在 Claude Code 里跑引导式安装，或用原生插件命令装同一个 ecc@ecc 插件（两者别叠加）；另外还有 npm 包 ecc-universal、ecc-agentshield 和面向私有仓库的 GitHub App。项目为 MIT 许可，仓库本身永久免费。
 
-- ✨ 去除审查、抑制拒答（默认行为）
-- ✨ 通过配置文件切换目标：减少废话、减少幽默、降低谄媚、调整情绪倾向
-- ✨ 支持通过插件自定义 scorer，控制优化目标
-- ✨ 支持多数稠密模型、多种 MoE 架构、多模态与混合模型
-- ✨ 支持 bitsandbytes 4-bit 动态量化，降低显存占用
-- ✨ 运行前自动测试硬件以确定最优批大小，完成后可保存、上传、对话测试或跑基准
-- 👥 适合谁：想在本地改造开源大模型行为、但缺乏大规模训练算力的开发者与爱好者。
+- ✨ Skills 技能层：把常用工作流封装成代理可直接调用的技能，不用每次从零写提示
+- ✨ Instincts 直觉机制：让代理在合适场景自动触发既定行为，减少人工干预
+- ✨ Memory 记忆能力：在会话之间保留项目上下文，避免反复交代背景
+- ✨ Security 安全防护：通过 ecc-agentshield 为代理行为加一层安全检查
+- ✨ Research-first 开发流程：强调先调研、再动手的代理工作方式
+- ✨ 跨 harness 适配：同一套能力覆盖 Claude Code、Codex、Opencode、Cursor 等，并支持插件、npm 包与 GitHub App 多种安装方式
+- 👥 适合谁：使用 Claude Code、Cursor 等 AI 编码代理的个人开发者与团队。
 
-`Python` · Fork 10,439 · 🔗 [官网](https://heretic-project.org)
+`JavaScript` · Fork 47,628 · 🔗 [官网](https://ecc.tools)
+
+### 8. [tashfeenahmed/freellmapi](https://github.com/tashfeenahmed/freellmapi) — ⭐ 67,587（今日 +337）
+
+> 聚合 87 家免费 LLM 的额度，统一到一个 OpenAI 兼容 /v1 接口。
+
+FreeLLMAPI 解决的是「免费额度很多，但用起来很麻烦」的问题：各家 AI 实验室每月送几百万 token，单独看都像玩具，87 家叠加起来约等于每月 101 亿 token 的可用推理能力，但要接 87 个 SDK、盯 87 份限流规则，在 87 个地方处理失败。它把这些免费层连同你自定义的 OpenAI 兼容 chat / embedding / image / audio 端点，收拢到一个 /v1 接口后面。任何 OpenAI 客户端只要把 base URL 指向它就能用：路由器为每次请求挑当前最合适的模型，某个 provider 被限流就自动切到下一个，并按每个 key 记录用量，确保不越过任何一家免费层的上限。API key 加密存储。支持 macOS / Windows 桌面端、Docker 自托管和移动端，模型目录通过签名 feed 自动更新，无需 git pull。
+
+- ✨ 一个 OpenAI 兼容的 /v1 端点，聚合 87 家免费提供商、736 个模型家族 / 1,313 个免费端点
+- ✨ 智能路由：按请求挑选当前最佳可用模型，而非固定绑定某一家
+- ✨ 自动故障转移：某个 provider 触发限流或失败时，自动切换到下一个
+- ✨ 按 key 追踪用量，让你始终卡在各家免费层的配额之内
+- ✨ 所有 provider 密钥加密存储
+- ✨ 除内置免费层外，还能接入任意自定义的 OpenAI 兼容 chat、embedding、image、audio 端点
+- 👥 适合谁：想低成本做实验、跑原型或个人项目的开发者，以及习惯用 OpenAI 兼容客户端和编码 agent 的人。
+
+`TypeScript` · Fork 10,271 · 🔗 [官网](https://freellmapi.co)
+
+### 9. [jesdga95/basalt](https://github.com/jesdga95/basalt) — ⭐ 8,941（今日 +308）
+
+> 为 NVIDIA Blackwell 优化的本地 LLM 推理引擎，能把 MoE 专家权重卸载到内存
+
+Basalt 是一个跑在自己机器上的大模型推理引擎，专为 NVIDIA Blackwell（sm_120）显卡调优。它解决的核心问题是：MoE 模型太大，显存装不下所有专家权重。Basalt 把放不进 VRAM 的专家留在系统内存里，显存够的话还能跨多张卡做 peer 模式。它支持 Qwen3.8-Flash-Next、DeepSeek-V4.1-Flash、Gemma 4、GLM-5.3-Flash 等十余款模型，服务端直接说 OpenAI 和 Anthropic 的 API，自带流式输出的 Web UI。用起来是先按 -DBASALT_MODELS 编译出需要的模型，从 Hugging Face 下载 .basalt 权重包，写一份 basalt_config.json 指定模型路径、GPU 编号和 kv 精度，然后 bin/basalt serve 起服务。
+
+- ✨ MoE 专家卸载：把 VRAM 装不下的专家权重放到系统内存，可配置多 GPU peer 模式
+- ✨ 一份代码覆盖十余款模型：Qwen3.8-Flash-Next、DeepSeek-V4.1-Flash、Qwen4-35B-A3B、Gemma 4、GLM-5.3-Flash 等
+- ✨ 服务端兼容 OpenAI 与 Anthropic API，自带 Web 前端，回复流式输出
+- ✨ 长上下文：多数模型 262K 到 1M，Qwen3.8-Flash-Next 可借 YaRN 再拉长，KV cache 支持 int8
+- ✨ 内置各模型的 drafter（MTP、DFlash 2、DSpark、DFly2 等）做投机解码加速
+- ✨ 多平台支持：Linux x86-64、Windows x64、DGX Spark / GB10 的 Arm64，以及 RTX Spark 笔记本（Windows on Arm）
+- 👥 适合谁：手里有 Blackwell 显卡或 DGX Spark、想在本地跑大 MoE 模型的开发者与研究者
+
+`C++` · Fork 1,502 · 🔗 [官网](https://basaltllm.com)
+
+### 10. [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) — ⭐ 6,495（今日 +277）
+
+> Reverse engineer any website into a typed API clie
+
+Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.
+
+
+`Python` · Fork 668 · 🔗 [官网](https://reverseapi.dev)
 
 
 ## 🚀 Show HN 今日新品
 
-[Grad – open-source post-training stack for developers](https://news.ycombinator.com/item?id=50893397) · ⬆️ 231 · 💬 29
+[I'm 80 and built a wisdom playground with AI](https://news.ycombinator.com/item?id=50927560) · ⬆️ 510 · 💬 155
 
-> Grad：面向开发者的开源后训练技术栈，Hacker News 热度 218 分。
+> 80岁老人用AI打造 Wisdom Playground 智慧乐园，Hacker News 获226分。
 
-[AMDA – Run CUDA Binaries on AMD GPUs Without ROCm (10 MB, Pure Rust)](https://news.ycombinator.com/item?id=50906026) · ⬆️ 203 · 💬 60
+[A web browser for going down rabbit holes](https://news.ycombinator.com/item?id=50975131) · ⬆️ 452 · 💬 195
 
-> AMDA 让 AMD GPU 无需 ROCm，仅 10MB 纯 Rust 直接运行 CUDA 二进制文件。
+> A web browser for going down rabbit holes
+
+[Tiny Camera with Lidar and SLAM for drones and robots](https://news.ycombinator.com/item?id=50939404) · ⬆️ 220 · 💬 68
+
+> Tiny Camera with Lidar and SLAM for drones and robots
 
 
 ## 🧡 Product Hunt 今日榜
 
-[DeepSeek-V4.1-Flash-1214](https://www.producthunt.com/products/deepseek) · Product Hunt
+[Tarry](https://www.producthunt.com/products/tarry) · Product Hunt
 
-> Open-weight 1M-context model with parallel tool execution
+> A personal assistant that runs the AI on your own PC
 
-[ABBYY FineParser](https://www.producthunt.com/products/abbyy-fineparser) · Product Hunt
+[ZizkaDB](https://www.producthunt.com/products/zizka-ai) · Product Hunt
 
-> Self-hosted document parsing that cuts LLM tokens by 40%
+> Open-source compliance database for AI agents
 
-[Perplexity for Engineering](https://www.producthunt.com/products/perplexity-ai) · Product Hunt
+[Fish Audio Realtime1-Mini](https://www.producthunt.com/products/fish-speech) · Product Hunt
 
-> The coding agent that switches models mid-task
+> Open-weight full-duplex voice agent with 77 ms latency
 
-[Wring 2.0](https://www.producthunt.com/products/wring) · Product Hunt
+[Awake](https://www.producthunt.com/products/awake-6) · Product Hunt
 
-> Redact secrets before you paste into AI, offline on your Mac
+> Keep your Mac awake when you need it
 
-[Ginnel](https://www.producthunt.com/products/ginnel) · Product Hunt
+[Aureum](https://www.producthunt.com/products/aureum-3) · Product Hunt
 
-> A taskbar, Start menu and PC keys for your Mac
+> Talk to satellites. Track what’s really happening on Earth.
 
 
 ## 🇨🇳 中文独立开发 · V2EX 分享创造
 
-[做了个开会时把手机放桌上就能实时画会议地图的 App：MeetCue（不用拉机器人进会）](https://www.v2ex.com/t/1266038) · 💬 0 回复
+[别手敲命令了，查库和连服务器全交给 AI 就行——前提是别把密码和 SSH 私钥喂给它（开源了 Veilway）](https://www.v2ex.com/t/1266285) · 💬 2 回复
 
-> 做了个开会时把手机放桌上就能实时画会议地图的 App：MeetCue（不用拉机器人进会）
+> 别手敲命令了，查库和连服务器全交给 AI 就行——前提是别把密码和 SSH 私钥喂给它（开源了 Veilway）
 
-[朋友做了个小工具，让安卓手机也能实现 Mac 离开自动锁屏、靠近自动解锁](https://www.v2ex.com/t/1266037) · 💬 0 回复
+[\[送季度订阅\]独立开发快一年了，用户还不到 10 个，分享下我的 iOS 饮酒手账「微醺坊 - We Drink Fun」](https://www.v2ex.com/t/1266284) · 💬 1 回复
 
-> 朋友做了个小工具，让安卓手机也能实现 Mac 离开自动锁屏、靠近自动解锁
+> [送季度订阅]独立开发快一年了，用户还不到 10 个，分享下我的 iOS 饮酒手账「微醺坊 - We Drink Fun…
 
-[自己做了个浏览器里能联机的搜打撤，想请 V 友帮忙试两局](https://www.v2ex.com/t/1266033) · 💬 4 回复
+[做个免费短链接，支持批量导入旧链接保留原短码 外贸必备](https://www.v2ex.com/t/1266276) · 💬 0 回复
 
-> 自己做了个浏览器里能联机的搜打撤，想请 V 友帮忙试两局
+> 做个免费短链接，支持批量导入旧链接保留原短码 外贸必备
 
-[为了充分利用 Gemini Ultra 订阅，做了个工具利用 Google Drive 给电脑扩容 30T 的磁盘空间，性能极其强悍](https://www.v2ex.com/t/1266032) · 💬 4 回复
+[做了一套纯浏览器本地跑的媒体工具：除了 WebCodecs 音视频处理，把 Whisper 字幕、10MB 语音降噪、全分辨率抠图和离线 TTS 也塞进前端了](https://www.v2ex.com/t/1266275) · 💬 2 回复
 
-> 为了充分利用 Gemini Ultra 订阅，做了个工具利用 Google Drive 给电脑扩容 30T 的磁盘空间，…
+> 做了一套纯浏览器本地跑的媒体工具：除了 WebCodecs 音视频处理，把 Whisper 字幕、10MB 语音降噪、全…
 
-[做了个 Mac 小工具，用来统一管平时 vibe coding 写的一堆本地 Web 项目](https://www.v2ex.com/t/1266031) · 💬 0 回复
+[SpecFlow-给公司用的需求管理到开发测试管理一条线的协作平台，平台管数据，端侧跑任务。](https://www.v2ex.com/t/1266273) · 💬 0 回复
 
-> 做了个 Mac 小工具，用来统一管平时 vibe coding 写的一堆本地 Web 项目
+> SpecFlow-给公司用的需求管理到开发测试管理一条线的协作平台，平台管数据，端侧跑任务。
 
 ## 📋 完整榜单
 
@@ -205,16 +214,16 @@ Heretic 是一个让普通开发者在自己的显卡上直接改造语言模型
 
 | # | 仓库 | 一句话定位 | 语言 | ⭐ | 今日 |
 | --- | --- | --- | --- | --- | --- |
-| 1 | [google/GNM](https://github.com/google/GNM) | An open ecosystem of parametric human models … | `Python` | 3,165 | +351 |
-| 2 | [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | 3,823+ reusable AI agent skills for Claude Co… | `Python` | 52,264 | +91 |
-| 3 | [HiveForensics-AI/knolo-core](https://github.com/HiveForensics-AI/knolo-core) | The open framework AI agents use to share kno… | `JavaScript` | 519 | +21 |
-| 4 | [mattpocock/skills](https://github.com/mattpocock/skills) | 从 Matt Pocock 日常使用的 .agents 目录整理的、小巧可组合的 AI 编… | `Shell` | 353,204 | +1,170 |
-| 5 | [antirez/ds4](https://github.com/antirez/ds4) | DeepSeek 4 Flash and PRO local inference engi… | `C` | 24,901 | +77 |
-| 6 | [immich-app/immich](https://github.com/immich-app/immich) | High performance self-hosted photo and video … | `TypeScript` | 122,423 | +165 |
-| 7 | [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) | "Vibe-Trading: Your Personal Trading Agent" | `Python` | 40,809 | +78 |
-| 8 | [openai/plugins](https://github.com/openai/plugins) | OpenAI Codex 插件示例合集，覆盖设计、协作与多端开发工作流。 | `JavaScript` | 12,307 | +355 |
-| 9 | [aquasecurity/trivy](https://github.com/aquasecurity/trivy) | Trivy 是 Aqua 开源的统一安全扫描器，一份工具覆盖漏洞、配置错误、密钥与 SBO… | `Go` | 41,220 | +219 |
-| 10 | [p-e-w/heretic](https://github.com/p-e-w/heretic) | 无需训练即可改造本地大模型，去掉拒答、减少废话和谄媚。 | `Python` | 48,051 | +212 |
+| 1 | [ag-ui-protocol/ag-ui](https://github.com/ag-ui-protocol/ag-ui) | 一个开放、轻量、基于事件的协议，标准化 AI Agent 与前端应用的连接方式。 | `TypeScript` | 23,488 | +57 |
+| 2 | [1jehuang/jcode](https://github.com/1jehuang/jcode) | High performance coding agent harness written… | `Rust` | 23,176 | +180 |
+| 3 | [google-research/harness2](https://github.com/google-research/harness2) | （暂无介绍） | `Python` | 31,170 | +352 |
+| 4 | [SnailSploit/Claude-Red](https://github.com/SnailSploit/Claude-Red) | claude-red is a curated library of offensive … | `Python` | 13,091 | +188 |
+| 5 | [openhackai/OpenHack](https://github.com/openhackai/OpenHack) | The #1 Open Source Pentest Harness | `TypeScript` | 3,190 | +511 |
+| 6 | [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) | 完全本地运行的 ElevenLabs 开源替代品，可克隆音色、设计声音、配音和转写，覆盖 … | `Python` | 131,879 | +659 |
+| 7 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | 给 AI 编码代理提速的 harness 优化系统，把技能、记忆与安全打包成可装插件。 | `JavaScript` | 325,856 | +630 |
+| 8 | [tashfeenahmed/freellmapi](https://github.com/tashfeenahmed/freellmapi) | 聚合 87 家免费 LLM 的额度，统一到一个 OpenAI 兼容 /v1 接口。 | `TypeScript` | 67,587 | +337 |
+| 9 | [jesdga95/basalt](https://github.com/jesdga95/basalt) | 为 NVIDIA Blackwell 优化的本地 LLM 推理引擎，能把 MoE 专家权重… | `C++` | 8,941 | +308 |
+| 10 | [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) | Reverse engineer any website into a typed API… | `Python` | 6,495 | +277 |
 
 <!-- TRENDING:END -->
 
