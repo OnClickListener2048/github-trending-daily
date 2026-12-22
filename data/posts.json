@@ -247,6 +247,12 @@
     "first_seen": "2026-12-21",
     "last_seen": "2026-12-21"
   },
+  "hn:50950997": {
+    "analyzed_at": "2026-12-22",
+    "first_seen": "2026-12-22",
+    "last_seen": "2026-12-22",
+    "summary": "Show HN：Supergif 重新思考 GIF 压缩，38 年后推出新方案，获 181 分讨论。"
+  },
   "hn:50956530": {
     "analyzed_at": "2026-12-19",
     "first_seen": "2026-12-19",
@@ -1159,6 +1165,12 @@
     "last_seen": "2026-12-18",
     "summary": "Caramel-2 是今日在 Product Hunt 发布的免费开源语音模型，听起来非常接近真人。"
   },
+  "ph:1366624": {
+    "analyzed_at": "2026-12-22",
+    "first_seen": "2026-12-22",
+    "last_seen": "2026-12-22",
+    "summary": "Lake Browser：iPhone 上的私密浏览器，数据与 AI 全部留在设备本地。"
+  },
   "ph:1366854": {
     "analyzed_at": "2026-12-19",
     "first_seen": "2026-12-19",
@@ -1183,9 +1195,33 @@
     "first_seen": "2026-12-21",
     "last_seen": "2026-12-21"
   },
+  "ph:1372108": {
+    "analyzed_at": "2026-12-22",
+    "first_seen": "2026-12-22",
+    "last_seen": "2026-12-22",
+    "summary": "Product Hunt 今日新品 Year of Travel：把你的全年旅行轨迹绘制在地球仪上。"
+  },
   "ph:1372290": {
     "first_seen": "2026-12-21",
     "last_seen": "2026-12-21"
+  },
+  "ph:1372999": {
+    "analyzed_at": "2026-12-22",
+    "first_seen": "2026-12-22",
+    "last_seen": "2026-12-22",
+    "summary": "Add to Sheets for Chrome 让你无需切换标签页，即可把内容保存到 Google Sheets。"
+  },
+  "ph:1373229": {
+    "analyzed_at": "2026-12-22",
+    "first_seen": "2026-12-22",
+    "last_seen": "2026-12-22",
+    "summary": "Descript 新推出 Expand Frame & Erase 功能，可重新构图并去除视频中的物体，无需重拍。"
+  },
+  "ph:1373303": {
+    "analyzed_at": "2026-12-22",
+    "first_seen": "2026-12-22",
+    "last_seen": "2026-12-22",
+    "summary": "Raycast Agents 在同一个 Mac 应用里运行 Claude Code 和 Codex。"
   },
   "v2ex:1258346": {
     "analyzed_at": "2026-11-19",
@@ -2082,5 +2118,35 @@
   "v2ex:1266285": {
     "first_seen": "2026-12-21",
     "last_seen": "2026-12-21"
+  },
+  "v2ex:1266623": {
+    "analyzed_at": "2026-12-22",
+    "first_seen": "2026-12-22",
+    "last_seen": "2026-12-22",
+    "summary": "独立开发者开源 AI 元数据注册表 @agent-nota/agents 和 @agent-nota/providers 两份。"
+  },
+  "v2ex:1266624": {
+    "analyzed_at": "2026-12-22",
+    "first_seen": "2026-12-22",
+    "last_seen": "2026-12-22",
+    "summary": "独立开发者用闲置的 Google Flow 额度制作短片《最后一次编译》，献给仍在思考的程序员。"
+  },
+  "v2ex:1266628": {
+    "analyzed_at": "2026-12-22",
+    "first_seen": "2026-12-22",
+    "last_seen": "2026-12-22",
+    "summary": "开发者开源了面向企业内网的 AI Agent 桌面端，刚发布 v0.1.0，邀请大家批评指正。"
+  },
+  "v2ex:1266646": {
+    "analyzed_at": "2026-12-22",
+    "first_seen": "2026-12-22",
+    "last_seen": "2026-12-22",
+    "summary": "MFlare 是一款可在菜单栏实时监控 Cloudflare 的 Mac 工具，V2EX 用户可享受专属折扣。"
+  },
+  "v2ex:1266649": {
+    "analyzed_at": "2026-12-22",
+    "first_seen": "2026-12-22",
+    "last_seen": "2026-12-22",
+    "summary": "开发者自荐一款 App，把 iPhone 相机控制键变成 7 个快捷指令的选择器。"
   }
 }
