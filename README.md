@@ -17,225 +17,233 @@
 
 <!-- TRENDING:START -->
 
-# 🔥 GitHub 每日 Trending · 2026-12-22
+# 🔥 GitHub 每日 Trending · 2026-12-23
 
 > 数据来源：[github.com/trending](https://github.com/trending?since=daily) · 每天 08:30（北京时间）自动推送 · 共 10 个仓库
 > 🎨 [打开精美 HTML 报告](https://onclicklistener2048.github.io/github-trending-daily/)（推荐浏览器查看）
 
 ## 🏆 今日精选（详细介绍）
 
-### 1. [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) — ⭐ 9,414（今日 +1,926）
+### 1. [google/skills](https://github.com/google/skills) — ⭐ 26,837（今日 +117）
 
-> 给编码 Agent 用的动效设计技能，把一句需求变成带可编辑源码的发布短片。
+> Google 官方 Agent Skills 合集，一条 npx 命令即可安装到 AI 编码助手。
 
-Cinetic v3 是一个面向 coding agent 的动效设计技能（skill）。你给出一段 brief（例如发布片、功能演示、产品更新或解释视频），Agent 就能借助 Cinetic Studio 撰写脚本、为画面制作动画、配合音乐剪辑并检查导出结果；最终交付成片和可继续修改的代码。安装方式很简单：运行 npx skills add Leonxlnx/cinetic --skill cinetic-studio，或通过 Codex CLI、Claude Code 的插件市场安装。默认输出 1920×1080、60fps，可在 brief 中指定画幅和时长。
+这是把 Google 产品（主要是 Google Cloud）的专业知识打包成 Agent Skills 的官方仓库。AI 助手通常擅长通用编程，但面对 IAM 授权、Agent Platform 模型部署、GKE 推理迁移这类具体场景时往往不够准确，而这里每个 skill 都是一份可被 Agent 直接加载的操作指南。安装只需执行 npx skills add google/skills，过程中可以选择需要的技能、要配置的目标 Agent 以及作用域（项目级或全局），后续用 npx skills update 统一升级，并可顺手清理已废弃的技能。
 
-- ✨ Studio 工作流：根据一条 brief 生成脚本、画面动画、配乐和字幕，并检查导出结果
-- ✨ 交付成片的同时交付可编辑源码，修改一个变量（例如配色）就能重渲染验证
-- ✨ 分镜方向指导与带时间轴的脚本排练，帮助判断镜头先后顺序
-- ✨ 字体与动效参考：提供实测基线、轮廓和字距，保证切换后画面元素稳定不动
-- ✨ 八种合成特效，均带可运行示例、遮罩与时序说明，涵盖镜头过渡
-- ✨ 本地节奏与导出审查工具：听音对比、弱秒检视、并排回放和成片检查
-- 👥 适合谁：需要做发布短片、功能演示或解释视频的开发者、独立产品团队和自动化内容创作者。
+- ✨ Google Cloud 起步技能：涵盖 IAM 认证与授权、Onboarding 流程、Foundation Builder 基础搭建
+- ✨ 多产品解决方案技能：提供 solution-architecture 工作流、RAG 企业搜索、AlloyDB 混合搜索、多智能体安全网关和 n-tier 无服务器架构等端到端方案
+- ✨ AI/ML 与 Agent Platform 全套能力：模型部署、调优与调优管理、Prompt 管理、Model Registry、RAG Engine、评测飞轮、访问审计和故障排查
+- ✨ Gemini API 相关技能：包括 LiveAPI 实时流式、Interactions API、Managed Agents API，以及从 AI Studio 迁移到 Agent Platform 的指南
+- ✨ Genkit 多语言开发技能：分别覆盖 Dart、Go、JS、Python 四个语言生态
+- ✨ 基础设施技能：包括 Cloud Storage 基础配置、诊断与 Bucket 架构设计，Cloud Storage FUSE、Compute Engine 预留、网络洞察、Application Design Center 部署等
+- 👥 适合谁：在 Claude Code、Cursor 等 AI 编码工具中工作，需要在 Google Cloud 上实施 AI 应用与基础设施的开发者、架构师。
 
-`TypeScript` · Fork 595
+`Python` · Fork 2,234
 
-### 2. [NVIDIA/garak](https://github.com/NVIDIA/garak) — ⭐ 12,099（今日 +678）
+### 2. [alibaba/open-code-review](https://github.com/alibaba/open-code-review) — ⭐ 60,110（今日 +63）
 
-> NVIDIA 开源的 LLM 漏洞扫描器，像 nmap 一样给大模型做红队测试
+> 阿里开源的 AI 代码审查 CLI，混合架构（确定性流水线 + LLM Agent），能给出精确到行级的审查意见。
 
-garak 是 NVIDIA 开源的生成式 AI 红队与评估工具，用来检验基于 LLM 的应用是否会被诱导出错。它内置 190 多个探针，覆盖幻觉、数据泄露、提示注入、虚假信息、毒性生成、越狱等弱点，并结合静态、动态和自适应探针进行检测。它既能测裸模型，也能测带护栏和工具链的完整应用；安装后以命令行方式运行，指定目标模型或端点即可自动跑完全部活跃探针。
+Open Code Review 是阿里巴巴开源的 AI 代码审查命令行工具，源自其内部官方 AI 代码审查助手——两年间服务了数万名开发者、识别出数百万个代码缺陷，经过大规模验证后开源。它读取 Git diff，把变更文件交给可配置的 LLM，由一个具备工具调用能力的 Agent 生成结构化的行级审查评论：Agent 可以读取完整文件内容、搜索代码库、查看其他变更文件来获取上下文，做深度审查而不只停留在 diff 表面。除了 diff 审查，它还提供 ocr scan 命令审查整个文件，适合审计没有有效 diff 的陌生代码库或目录。使用门槛很低，配置好一个模型端点就能开始，兼容 OpenAI 与 Anthropic 接口。
 
-- ✨ 内置 190+ 探针，覆盖幻觉、数据泄露、提示注入、虚假信息、毒性生成、越狱等风险
-- ✨ 插件化架构：generators 连接被测系统，probes 发送诱导性提示，detectors 判定响应是否失败，buffs 在发送前做编码、改写、翻译等变换，harnesses 与 evaluators 负责编排和打分
-- ✨ 广泛的目标支持：本地模型（Hugging Face、Ollama、llama.cpp 的 gguf）、主流模型 API（OpenAI 及兼容接口、Anthropic、Azure、Bedrock、Cohere、Groq、Mistral、NVIDIA NIM、watsonx、Replicate）、框架（LiteLLM、LangChain、NeMo Guardrails、Rasa）以及 REST/WebSocket 端点和 Python 函数
-- ✨ 命令行驱动，默认对所有活跃探针做全量扫描，也可用 --target_type / --target_name 指定目标，用 --spec 精确选择探针族或单个插件
-- ✨ --list_probes 查看探针清单（未激活的会标记），每个探针自带推荐使用的漏洞检测器
-- ✨ Apache 2.0 许可、免费使用，支持 Linux、macOS、Windows，可通过 pip 或 conda 安装
-- 👥 适合谁：AI 安全工程师、红队测试人员、LLM 应用开发者，以及需要做模型安全评估与合规检查的团队
+- ✨ 混合架构：确定性流水线负责覆盖与定位，LLM Agent 负责深度推理，兼顾审查速度与准确度
+- ✨ 行级精确的结构化评论，Agent 可读完整文件、搜索代码库、跨变更文件获取上下文，避免只看到 diff 片段
+- ✨ ocr scan 全文件审查模式，用于代码库审计或没有有意义 diff 的目录
+- ✨ 内置多语言规则集，覆盖 NPE、线程安全、XSS、SQL 注入等常见缺陷类型
+- ✨ 模型端点可配置，兼容 OpenAI 与 Anthropic 接口，无需绑定特定厂商
+- ✨ 支持 Claude Code、Codex、Cursor、Kimi Code 等 Agent 环境，覆盖 Windows、macOS、Linux，可通过 npm 安装
+- 👥 适合谁：需要把代码审查自动化接入日常开发或 CI 的团队与个人开发者，尤其是对误报噪音、API 成本和审查耗时敏感的工程团队。
 
-`Python` · Fork 1,846 · 🔗 [官网](https://discord.gg/uVch4puUCs)
+`Go` · Fork 4,658 · 🔗 [官网](https://open-codereview.ai)
 
-### 3. [scenario-labs/skills](https://github.com/scenario-labs/skills) — ⭐ 5,847（今日 +115）
+### 3. [twbs/bootstrap](https://github.com/twbs/bootstrap) — ⭐ 175,477（今日 +22）
 
-> 让 AI 编程 Agent 通过 Scenario MCP 产出生产级图像、视频、音频与 3D 资产的技能库
+> 最流行的 HTML、CSS、JavaScript 响应式前端框架，主干正在开发 Bootstrap 6。
 
-这是一套遵循 Agent Skills 规范的技能包，教 Claude Code、Cursor、Codex、Copilot 等 70 多种 AI Agent 如何通过 Scenario MCP 服务器生成可直接上生产的图像、视频、音频、贴图、天空盒、3D 资产和自定义训练模型。它解决的核心问题是：Agent 不知道选哪个模型、不清楚调用会花多少钱、以及跨镜头难以保持角色和品牌一致。技能包里既有自动挑选合适模型、先算价格再花钱、维持角色与品牌一致性的能力，也包含按角色和场景组织的专用流程，比如产品图、漫画、游戏资产、音乐视频、广告变体等。安装只需一行 npx skills add，可整套装也可按需装单个技能。另外还有一类「专家工具」技能族，不需要 Scenario MCP，而是驱动本机安装的 ZBrush、Blender、Maya、Unreal、Unity 等软件，内容提炼自专家教程、会议演讲和官方文档。
+Bootstrap 是一套开箱即用的 HTML、CSS、JavaScript 前端框架，用来更快、更省力地搭建响应式、移动优先的网页。它提供编译好的完整 CSS/JS、压缩版本和 source map，也把网格、reboot 基础重置与工具类拆成独立文件，方便按需引入。安装方式覆盖直接下载、git clone，以及 npm、yarn、Bun、Composer、NuGet 等包管理器。注意默认分支是 Bootstrap 6 的开发线（当前 6.0.0-alpha.2），需要 Bootstrap 5 的代码和文档请切到 v5-dev 分支。
 
-- ✨ 覆盖图像、视频、音频、贴图、天空盒、3D 的完整 Scenario 技能集，按需安装或整套安装
-- ✨ 自动挑选合适的生成模型，并在花钱前先给出价格估算
-- ✨ 跨镜头保持角色与品牌一致性，含身份库和模型训练类技能
-- ✨ 面向具体场景的工作流：产品图、品牌套件、分镜、漫画、游戏资产、精灵动画、音乐视频、UGC 广告等
-- ✨ 质量把关与迭代：质量门禁、精修循环、模型对比、内容审核、任务追踪、配额与团队管理
-- ✨ 专家工具技能族，用技能团队驱动 Blender、Maya、ZBrush、Unreal、Unity、Godot、Roblox Studio、After Effects 本地 DCC 与引擎
-- 👥 适合谁：用 AI 编程 Agent 做游戏、娱乐及创意内容生产的开发者和美术、制作团队
+- ✨ 响应式、移动优先的完整 CSS/JS 前端框架
+- ✨ 提供编译版与压缩版（bootstrap.* 与 bootstrap.min.*）及 source map
+- ✨ CSS 拆分为 grid、reboot、utilities 独立构建，便于按需引入
+- ✨ bootstrap.bundle.js 打包版内置 Floating UI，带依赖即可直接用
+- ✨ 支持下载、git clone 及 npm、yarn、Bun、Composer、NuGet 多种安装方式
+- ✨ 默认分支为 Bootstrap 6 开发线，并提供 v5-dev 分支保留 5.x 源码与文档
+- 👥 适合谁：需要快速搭建响应式、移动优先页面的前端开发者与团队。
 
-`Python` · Fork 546 · 🔗 [官网](https://www.skills.sh/scenario-labs/skills)
+`JavaScript` · Fork 78,585 · 🔗 [官网](https://getbootstrap.com)
 
-### 4. [HuskerMinion/techo5](https://github.com/HuskerMinion/techo5) — ⭐ 1,824（今日 +159）
+### 4. [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) — ⭐ 167,627（今日 +432）
 
-> 把老 Echo 智能屏刷成 Alpine Linux，做本地 Home Assistant 语音终端
+> 一个为 AI 编程助手注入设计智能的 Skills 工具，让 AI 生成的界面达到专业 UI/UX 水准。
 
-TECHO5 是一个用 Alpine Linux 和单一主程序替换 Fire OS / Alexa 的开源固件，让 Amazon Echo Show 5（1/2 代）等设备变成完全本地化的 Home Assistant 语音终端。语音唤醒词在设备端识别，指令直接进你自己的 HA，断网也能用。它保留了带触摸屏的交互界面，提供时钟天气、音乐、相机、闹钟、对讲和 SIP 电话等功能，并支持 SSH 和 A/B 分区 OTA 更新，失败会自动回滚。安装方式包括刷机和面板 App，适合动手能力强的玩家。
+UI UX Pro Max 是一套提供给 AI 编程助手（如 Claude、Cursor 等支持 skills 的 Agent）使用的设计智能技能包。它解决的问题很直接：AI 会写代码，但做出来的界面常常难看、配色混乱、布局业余。这个项目内置了 194 条推理规则和 80 种可检索的 UI 风格，当你要做某个产品或页面时，AI 会基于这些规则推理出合适的设计系统——包括布局模式、配色、字体、组件规范和交互细节，而不只是凭感觉写 CSS。它支持多平台与多框架（Web、移动端等），通过 npm 包 ui-ux-pro-max-cli 安装接入，v2.0 的核心是 Design System Generator，能在几秒内根据项目需求生成一套完整、量身定制的设计方案。
 
-- ✨ 本地语音卫星：同时支持两个唤醒词、各自绑定不同助手，内置 11 个唤醒词（含 Alexa、Okay Nabu、Hey Jarvis），也可自训练；无需唤醒词说 stop 即可停止闹钟或音乐
-- ✨ 完全脱离 Amazon 云：无 Alexa、无 Amazon 账号，只要 Home Assistant 管线是本地，断网下语音与控制仍可用
-- ✨ 触屏信息面板：时钟天气、正在播放带封面和歌词、HA 仪表盘、摄像头、日历、计时器、闹钟、降雨雷达与天气预警，13 套主题 / 16 种时钟样式 / 15 种语言
-- ✨ 音乐与多协议音频：支持 Music Assistant (Sendspin)、AirPlay 2、Spotify Connect、DLNA、蓝牙和网络电台，设备本地生成助眠音效
-- ✨ 家庭对讲与通话：全屋广播、设备间通话、可选 Drop In，唤醒词只由最近的设备应答；也可通过自建 SIP 服务商拨打电话
-- ✨ 独立闹钟与设备相机：HA 宕机时闹钟仍会响，可选屏幕日出渐亮；摄像头在 HA 中呈现，只有被查看时才开启
-- 👥 适合谁：手里有闲置 Echo 设备、想让 Home Assistant 获得本地语音面板的 DIY 玩家与智能家居爱好者
+- ✨ Design System Generator：根据项目需求自动推理并生成完整设计系统，含布局模式、配色、字体与组件规范
+- ✨ 194 条设计推理规则，覆盖转化率优化、信任感营造、CTA 布局等实际设计决策
+- ✨ 80 种可检索 UI 风格库，让 AI 能按产品调性挑选并落地统一视觉风格
+- ✨ 面向多平台、多框架的 UI/UX 支持，不局限于单一前端技术栈
+- ✨ 以 AI Skill 形式集成进开发流程，在编码时直接产出专业级界面，而非事后返工
+- ✨ 通过 npm CLI 快速安装接入，并配有官方网站与多语言文档（含简体/繁体中文等十余种语言）
+- 👥 适合谁：适合用 AI 辅助写前端但苦于界面不够专业的开发者、独立开发者和快速做原型的团队。
 
-`Go` · Fork 229
+`Python` · Fork 17,532 · 🔗 [官网](https://www.uupm.cc/)
 
-### 5. [anomalyco/rune](https://github.com/anomalyco/rune) — ⭐ 13,688（今日 +221）
+### 5. [fastrepl/anarlog](https://github.com/fastrepl/anarlog) — ⭐ 13,401（今日 +802）
 
-> Rust 原生 GPU 渲染 UI 框架，自带渲染器、文本、布局与弹簧动画
+> 本地优先、开源无机器人的AI会议记事本，Granola 的开源替代品
 
-Rune 是一个用 Rust 编写的原生 GPU 渲染 UI 框架，一份代码覆盖 macOS、Windows、Linux、iOS、Android 和 Web，并自带渲染器、文本排版、布局引擎和弹簧动画，不依赖 WebView。它用声明式的函数来构建元素树，写法和 React 比较接近，同时保留原生性能。每个应用都能以无头模式运行：渲染 PNG、导出元素树、用脚本驱动输入，让编码智能体可以自己检查界面效果。引入方式是在 Cargo.toml 里固定 dev 分支的 rev，或者装 rune CLI，用 rune new、rune dev、rune bundle 完成脚手架、热重载和打包。
+anarlog 是一个开源的 AI 会议记事本，直接采集本机音频来记录会议，不派任何机器人加入通话，也不出现在参会者列表里。转录可在本机完成（Apple Silicon 实时转录，或用内置 Whisper 批量转录），配合 Ollama、LM Studio 等本地模型，摘要和问答也能完全离线。笔记和转录记录存于本地 SQLite，录音是本地文件，导出 Markdown 也随时可用。使用自己的 API Key 或 OpenAI 兼容服务都可以，不使用本地模型时云端为可选；MIT 协议，桌面端用 Rust 与 GPUI 原生实现。
 
-- ✨ 一套代码覆盖 macOS、Windows、Linux、iOS、Android 与 Web
-- ✨ 自研的 GPU 渲染器、文本、布局与弹簧动画，不依赖 WebView
-- ✨ 声明式 El API：链式设置尺寸、圆角、颜色、动效与 on_press 等事件
-- ✨ 无头运行：渲染 PNG、导出元素树、脚本驱动输入，便于自动化验证
-- ✨ rune CLI：rune new 创建项目、rune dev 热重载与监听重启、rune bundle 打包签名桌面应用
-- ✨ 配套 rune-kit 组件库、示例集，以及 React / Electron 迁移文档
-- 👥 适合谁：想用 Rust 写原生跨端 GUI 的开发者，及希望 Agent 能自检界面的团队
+- ✨ 无机器人录音：直接捕获设备音频，不派机器人入会
+- ✨ 本机转录：Apple Silicon 实时转录，以及 Apple Silicon、Windows、Linux 上使用内置 Whisper 批量转录
+- ✨ 本地 SQLite 存储笔记与转录，并提供 Markdown 导出
+- ✨ 自带 AI：使用自己的 API Key 或任意 OpenAI 兼容的本地服务器
+- ✨ 云同步可选：本地录音和笔记无需账号，Pro 提供 CloudSync 与托管 AI
+- ✨ 跨平台桌面端：macOS 15+、Linux（APT、AppImage、deb、Arch）、Windows x64（Beta）
+- 👥 适合谁：需要隐私的会议记录用户与开发者：用 AI 做会议纪要，但不愿让机器人入会或上传录音的团队
 
-`Rust` · Fork 614
+`Rust` · Fork 1,013 · 🔗 [官网](https://anarlog.so)
 
-### 6. [deepseek-ai/3FS](https://github.com/deepseek-ai/3FS) — ⭐ 11,787（今日 +396）
+### 6. [earendil-works/pi](https://github.com/earendil-works/pi) — ⭐ 128,661（今日 +321）
 
-> 面向 AI 训练与推理的高性能分布式文件系统，用 SSD 与 RDMA 构建共享存储层。
+> 一个极简、可扩展的 TypeScript AI agent 工具箱，覆盖统一 LLM API、agent 运行时、TUI 和编码 CLI。
 
-3FS 是 DeepSeek 开源的分布式文件系统，用来解决 AI 训练和推理中数据加载、检查点保存、推理缓存等场景对共享存储的高吞吐需求。它采用分离式架构聚合数千块 SSD 的带宽，用 CRAQ 保证强一致性，元数据服务基于事务型 KV 存储（如 FoundationDB），因此应用可以直接用熟悉的文件接口，不必学习新的存储 API。使用时可按 README 初始化子模块，并借助仓库自带的 Ubuntu 24.04 Docker 构建环境编译；客户端侧提供 FUSE 挂载、USRBIO 用户态 ring I/O、原生文件系统客户端和 Blob KV 客户端，vnext 分支还新增了纠删码（EC）与专门的 KVCache 客户端。
+Pi 是一套可改造的 agent harness：它把多供应商 LLM 调用、agent 循环与状态管理、终端界面、编码 agent CLI 打包成一个 monorepo，你可以按自己的流程定制它，而不是迁就它的默认工作方式。它不自带 sub-agent、plan mode 这类功能，而是通过 extensions、skills、prompt 模板和主题来扩展，并能打成 Pi packages 经 npm 或 git 分享。使用上，用安装脚本或 npm 装上 CLI，在项目目录执行 pi，/login 接入供应商后即可派活；同时支持交互模式、print/JSON 自动化、RPC 控制和 TypeScript SDK 嵌入。
 
-- ✨ 分离式架构：聚合数千 SSD 吞吐与数百存储节点网络带宽，应用可无视数据位置访问存储
-- ✨ 基于 CRAQ 的强一致性，简化应用代码逻辑
-- ✨ 无状态元数据服务 + 事务型 KV 存储，保留通用文件接口，无需新存储 API
-- ✨ 多种 I/O 接口：FUSE、USRBIO 用户态 ring I/O、原生 filesystem 客户端与 blob 客户端
-- ✨ 面向 AI 全流程的工作负载支持：数据准备、dataloader 随机读取、并行 checkpoint、KVCache 推理缓存
-- ✨ vnext 分支新增纠删码（EC）支持与直连 chunk API 的专用 KVCache 客户端 SDK
-- 👥 适合谁：AI 训练与推理平台的基础设施工程师、分布式存储与高性能计算开发者。
+- ✨ 统一多供应商 LLM API，覆盖 OpenAI、Anthropic、Google 等
+- ✨ 带工具调用与状态管理的 agent 运行时
+- ✨ 差分渲染的终端 UI 库与交互式编码 agent CLI
+- ✨ 通过 extensions、skills、prompt 模板、themes 定制，并可打包成 Pi packages 分享
+- ✨ 多种使用形态：交互式、print/JSON 模式、RPC、TypeScript SDK
+- ✨ 提供容器化/沙箱方案（Gondolin 微虚拟机、Docker、OpenShell）补足权限边界
+- 👥 适合谁：想把 AI 编码 agent 改造成自己工作流的开发者、需要嵌入 agent 能力的工具作者与团队。
 
-`C++` · Fork 1,273
+`TypeScript` · Fork 16,730
 
-### 7. [ZhuLinsen/daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis) — ⭐ 78,344（今日 +137）
+### 7. [Jakubantalik/transitions.dev](https://github.com/Jakubantalik/transitions.dev) — ⭐ 7,602（今日 +127）
 
-> LLM 驱动的多市场自选股分析系统，每日自动生成决策仪表盘并推送到常用 IM。
+> 可复制即用的 CSS 过渡动画库，附带 CLI 和 AI 编码助手技能包
 
-这是一套基于大模型的股票分析系统：你只需给出自选股代码，它就会把行情、K 线与技术指标、新闻公告、基本面数据聚合起来，让 AI 输出包含核心结论、评分、趋势、买卖点位、风险警报、催化因素和操作清单的决策报告，并推送到企业微信、飞书、Telegram、Discord、Slack 或邮箱。使用时无需服务器：Fork 仓库后配好模型 Key、推送渠道和 STOCK_LIST，即可用 GitHub Actions 零成本定时运行；也支持 Docker、本地定时任务与 FastAPI 服务，还有 Web/桌面工作台可手动分析、翻历史报告、做回测。
+Transitions.dev 是一个可交互浏览的 CSS 过渡动画合集：首页每张卡片演示一种交互模式，例如卡片缩放、数字翻转、菜单展开、模态弹出、页面切换、图标交换、成功勾选、头像悬浮和错误抖动。每张卡片都附带一个复制按钮，点击后会输出一段自包含的 CSS 片段；其中包含定义在 :root 上的语义化自定义属性、在 t-* 类名下隔离的过渡规则，以及 prefers-reduced-motion 保护。你可以把片段粘贴到任意项目中，并用到任意组件上，不需要引入演示用的 HTML 结构和尺寸。除了手动复制，也能用 npx transitions-dev add 从终端拉取，或把同一套过渡安装为 agent skill，让 Cursor、Claude Code 等工具直接在你的项目里套用。
 
-- ✨ AI 决策报告：核心结论、评分、趋势、买卖点位、风险警报、催化因素与操作检查清单一次给全
-- ✨ 多市场数据聚合：覆盖 A股、港股、美股、日股、韩股、台股和 ETF 的行情、K 线、技术指标、新闻、公告与基本面
-- ✨ Web / 桌面工作台：手动分析、任务进度、历史报告、完整 Markdown、回测、持仓与配置管理，支持浅色/深色主题
-- ✨ Agent 策略问股：多轮追问，内置均线、缠论、波浪、趋势、热点、事件、成长、预期等 15 种策略，Web/Bot/API 均可调用
-- ✨ 智能导入与补全：支持图片、CSV/Excel、剪贴板导入自选股，股票代码/名称/拼音/别名自动补全
-- ✨ 自动化与推送：GitHub Actions、Docker、本地定时任务、FastAPI 服务，推送到企业微信/飞书/Telegram/Discord/Slack/邮件
-- 👥 适合谁：适合跟踪 A股、港股、美股等多市场的个人投资者，以及想低成本搭自选股日报的开发者。
+- ✨ 交互式卡片演示，覆盖 18 种左右的过渡模式，包括菜单、模态、页面切换、图标交换、成功勾选、错误抖动等
+- ✨ 每张卡片一键复制自包含 CSS 片段：:root 自定义属性、t-* 命名空间和 prefers-reduced-motion 降级处理
+- ✨ npm CLI：npx transitions-dev add/list，可单条拉取或一次装下所有免费过渡；Pro 过渡通过设备流密码登录后获取 CSS 和 React
+- ✨ 可作为 agent skill 安装（npx skills add），直接供 Cursor、Claude Code、Codex 等 AI 编码工具在项目中应用
+- ✨ 额外提供 UI 生成动效技能：点阵线框到真实界面的“AI 正在生成”效果，含 skeleton、text、image、transform、scan 等多种变体
+- ✨ Refine 面板：一条命令注入时间线与面板，让编码 agent 把现有 CSS/Motion 过渡对齐到这套动效 token
+- 👥 适合谁：做界面动效的前端工程师、设计工程师，以及用 AI 编码工具落地动效的团队
 
-`Python` · Fork 60,298 · 🔗 [官网](https://dsa.zhulinsen.tech)
+`HTML` · Fork 359 · 🔗 [官网](https://transitions.dev/)
 
-### 8. [MengTo/Skills](https://github.com/MengTo/Skills) — ⭐ 12,690（今日 +505）
+### 8. [vitejs/vite](https://github.com/vitejs/vite) — ⭐ 84,862（今日 +42）
 
-> 为 Codex、Claude Code 等 AI 编程 Agent 准备的设计与游戏开发技能库。
+> Vite 是面向现代 Web 项目的下一代前端构建工具，主打即时启动与极速热更新。
 
-这是 DesignCode 作者开源的一套 Agent Skills：每个技能都是一个 SKILL.md 文件，你把它和想做的页面或场景一起交给 Codex、Claude Code、Cursor 等编程 Agent，Agent 就能照着复现出对应的效果。技能来自作者真实做过的落地页、3D 场景和游戏，覆盖网页交互、Three.js 三维场景、游戏开发与工作流四大类。例如雨滴落在玻璃按钮上、悬停时墨迹显现、粒子消散、程序化地牢、Boss 连招等，部分技能还附带可运行的示例场景和代码。
+Vite（法语意为“快”，读作 /viːt/）是一个试图让现代 Web 项目开发体验更快、更轻量的构建工具。它由两部分组成：一个基于原生 ES Modules 的开发服务器，提供极快的热模块替换（HMR）和丰富的功能增强；一个打包命令，基于 Rolldown 将代码打包为高度优化的生产静态资源。项目通过 Plugin API 和 JavaScript API 提供完整类型支持的扩展能力，可用 create-vite 脚手架快速起步，仓库还包含 @vitejs/plugin-legacy 等官方包。
 
-- ✨ 网页交互类技能：3D 机器人跟随光标扫描界面、玻璃控件滴水、水墨风景逐笔显现等落地页效果
-- ✨ Three.js 3D 技能：悬停粒子消散、交互式地形图、无尽摩托骑行的视差、滚动控制鱼眼变焦
-- ✨ 场景精细制作技能：赛博朋克房间打光、3D 书本翻页不变形、游戏卡带 360° 检视、复古主机建模、站牌动态切换
-- ✨ 游戏开发技能：Boss 战设计、从短视频提取动作做动画、程序化地牢生成、法术 VFX、角色分件绑定、像素游戏
-- ✨ 真实感迭代：按同一场景反复运行、对比帧画面并修正，检查相机、光照、雨、树和水的变化
-- ✨ 配套工作流：生成私有 HISTORY.md 记录提示词与修正，再把项目过程规划成五章节的 YouTube 教程脚本
-- 👥 适合谁：使用 AI 编程 Agent 做设计稿的前端、创意开发者、Three.js 学习者和独立游戏制作者。
+- ✨ 即时启动的开发服务器
+- ✨ 极速热模块替换（HMR）
+- ✨ 基于原生 ES Modules 的功能增强
+- ✨ 基于 Rolldown 的生产环境优化打包
+- ✨ 通用插件接口，支持通过 Plugin API 扩展
+- ✨ 带完整类型标注的 JavaScript API
+- 👥 适合谁：适合使用现代 JavaScript 和 TypeScript 的 Web 开发者，以及需要提升构建速度、编写自定义插件的框架与库作者。
 
-`HTML` · Fork 1,367 · 🔗 [官网](https://designcode.io)
+`TypeScript` · Fork 9,339 · 🔗 [官网](http://vite.dev)
 
-### 9. [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA) — ⭐ 6,742（今日 +3,282）
+### 9. [hacksider/Deep-Live-Cam](https://github.com/hacksider/Deep-Live-Cam) — ⭐ 100,904（今日 +417）
 
-> NVIDIA 开源的计算机使用 Agent 研究工具包，在隔离虚拟机上跑桌面、浏览器和终端任务
+> 只需一张照片，就能实时换脸并一键生成视频深度伪造的开源工具。
 
-一个面向 AI Agent 安全研究的实验工具包：目标虚拟机和 Agent 运行环境完全分开，Agent 在 OpenShell 沙箱里通过 HTTPS 控制远端 VM 的屏幕、浏览器和终端。你用 CLI 创建 VM、启动沙箱、指定模型端点并下发任务，模型供应商凭证不会进入沙箱。任务结束后可以回看录制的动作、中间状态和结果，也能接收工具审批请求。支持从一条终端并行编排多台 VM、多个沙箱和多个任务。
+Deep-Live-Cam 是一个实时换脸工具：选好一张人脸图片，再选择摄像头，按下 Live 即可在视频流里实时换成目标脸；同一套流程也支持图片和视频导出。它解决了传统换脸需要训练模型、准备大量素材的问题，单张照片就能启动。项目提供图形界面，Simple 视图三步即可上手，也有口型保留、额头遮罩、多人脸映射等调节项。安装需要 Python、ffmpeg 等手动配置，官方另提供预构建的 Lite/Ultimate 版本免去环境折腾。
 
-- ✨ 命令行统一编排，一条终端可并行驱动多台 VM、多个沙箱和多组任务
-- ✨ 覆盖桌面 GUI、浏览器、终端三类工具，适用于图形界面与命令行混合的工作流
-- ✨ 基于 NVIDIA OpenShell 的隔离沙箱，对文件系统和网络访问做运行时策略控制
-- ✨ 凭证分离：模型请求由 CLI 路由器转发，供应商密钥不会暴露给沙箱内的 Agent
-- ✨ 支持工具调用审批与人工介入，可随时查看日志、响应输入请求并控制任务执行
-- ✨ 规划、执行、评估三个阶段可分别指定不同模型，并完整记录动作与结果用于失败分析
-- 👥 适合谁：研究 AI Agent 安全性与可靠性的研究者、评测人员，以及需要隔离环境验证自动化任务的开发者
+- ✨ 单张照片实时换脸：选人脸、选摄像头、按 Live 三步开播
+- ✨ 一键视频和图片深度伪造导出，额头遮罩等遮罩参数同时作用于导出
+- ✨ Mouth Mask 保留原始嘴型，保证说话动作自然准确
+- ✨ Face Mapping 支持在多个主体上同时映射不同人脸
+- ✨ 实时看电影换脸、直播表演、表情包和视频通话场景
+- ✨ 内置内容审查，阻止处理裸露、血腥、敏感素材
+- 👥 适合谁：适合内容创作者、AI 媒体从业者、影视与直播玩家，以及能折腾 Python 环境的开发者。
 
-`Python` · Fork 656 · 🔗 [官网](https://docs.nvidia.com/noca/docs/overview)
+`Python` · Fork 14,763 · 🔗 [官网](https://deeplivecam.net/)
 
-### 10. [RinDig/icm-architect](https://github.com/RinDig/icm-architect) — ⭐ 14,581（今日 +385）
+### 10. [stablyai/orca](https://github.com/stablyai/orca) — ⭐ 205,825（今日 +2,960）
 
-> ICM 架构技能：把流程、想法或问题设计成文件夹即架构的 agent 工作区
+> Orca 是一个 AI 编排器，让你用自己的订阅并行调度 Claude Code、Codex 等编码代理。
 
-icm-architect 是一个 Agent Skill，遵循开放的 Agent Skills 格式，在 Codex、Gemini CLI、Claude Code、Cursor 等任何读取 SKILL.md 的 agent 中都能用。它用结构代替编排代码：编号文件夹承载顺序，层级承载上下文范围，纯 markdown 承载状态，一个 agent 在正确时机读正确文件，就能完成过去需多 agent 框架才能做的事，人也能随时打开文件夹看到系统状态。它有两种模式：Build 从你对工作的描述中提取已有结构（阶段、检查点、稳定部分与每次运行部分），选出形态，并搭建最小工作区；Restructure 审计现有文件夹，把文件分类为 catalog、contract、factory、product、dead，找出引用关系，提出迁移方案，待批准后迁移并校验。装好后对 agent 说“ICM this”即可。
+Orca 是一个 AI 编排器：把 Claude Code、Codex 等编码代理组织成一支“代理舰队”，每个代理跑在各自独立的 git worktree 里，互不干扰。它要解决的是代理能写代码、但没人管理它们的问题：任务怎么拆、多个代理怎么并行、结果怎么回收、人不在电脑前怎么办。你可以把大任务交给一个协调者代理，由它拆解并启动 worker 代理；同一段对话能在 Chat 界面和原生终端之间来回切换而不丢上下文；worktree 还能跑在 SSH 主机或云端 VM 上，合上笔记本代理照样干活。桌面端支持 macOS/Windows/Linux，另有 iOS 与 Android 移动端。
 
-- ✨ Build 模式：从工作描述中提取阶段与检查点，自动搭建最小 ICM 工作区
-- ✨ Restructure 模式：审计现有文件夹或 repo，分类每个文件并给出待批准的迁移映射
-- ✨ 三种基本构件（sequence 序列、shelf 架、catalog 目录）组合出 Pipeline、Record library、Knowledge bundle、Context map、System map 等可嵌套形态
-- ✨ 每步以 check 收尾，由人、脚本或小模型把关，防止错误在下一步被放大
-- ✨ walk test 校验：无记忆的 agent 仅凭文件即可定位、行动并汇报状态
-- ✨ 内置可选 Python 脚本：校验链接与输入路径、把工作区画成交互图、生成索引、核对引文与来源
-- 👥 适合谁：使用 Claude Code、Codex、Cursor 等 agent 工具，想把流程或项目结构化为可读工作区的开发者
+- ✨ Chat 与终端双形态：同一个代理会话可在 Chat UI 和原生 CLI 之间自由切换，上下文不丢失
+- ✨ 代理编排：把大任务交给协调者代理，它自动拆分、在各自 workspace 启动 worker 代理并汇总结果
+- ✨ 并行 worktree：任务快速拆进互相隔离的环境，多个代理同时推进互不踩脚
+- ✨ 任意环境运行：配对 Remote Orca Server、在任意 SSH 主机上工作，或给单个 worktree 分配云 VM，笔记本休眠也不中断
+- ✨ 移动端伴随：iOS/Android App 在代理需要你时推送通知，直接在聊天里回复，人不在工位也能推动任务（比如让它开 PR）
+- ✨ 审查与 Git 集成：查看 diff、在具体改动行上留批注回传给代理，还能用 diff 起草 commit 与 PR，并把失败的检查或 PR 评论回抛给代理修
+- 👥 适合谁：同时推进多个 AI 编码任务的独立开发者与小团队，尤其是重度使用 Claude Code、Codex 的人。
 
-`Python` · Fork 1,206
+`TypeScript` · Fork 13,359 · 🔗 [官网](https://orca.dev)
 
 
 ## 🚀 Show HN 今日新品
 
-[Supergif – Rethinking GIF compression 38 years later](https://news.ycombinator.com/item?id=50950997) · ⬆️ 181 · 💬 48
+[107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)](https://news.ycombinator.com/item?id=50956530) · ⬆️ 424 · 💬 122
 
-> Show HN：Supergif 重新思考 GIF 压缩，38 年后推出新方案，获 181 分讨论。
+> Show HN：单张 RTX 3090 跑 Mistral 5 Nano（95B）达 107.9 tok/s。
+
+[Free EU stock prices API thanks to EU reg. MiFID II](https://news.ycombinator.com/item?id=50987780) · ⬆️ 324 · 💬 56
+
+> 受欧盟 MiFID II 法规之惠，有人推出免费的欧盟股票价格 API，引发热议。
+
+[600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS](https://news.ycombinator.com/item?id=51000025) · ⬆️ 236 · 💬 54
+
+> Show HN 发布 Distilled KokoroTTS：体积仅 0.7MB，实时语音合成速度达 600-1200 倍。
 
 
 ## 🧡 Product Hunt 今日榜
 
-[Lake Browser](https://www.producthunt.com/products/lake-browser) · Product Hunt
+[Gainflow](https://www.producthunt.com/products/gainflow-2) · Product Hunt
 
-> Lake Browser：iPhone 上的私密浏览器，数据与 AI 全部留在设备本地。
+> Gainflow：把任意网页转成数据，直接喂给你的 AI 智能体使用。
 
-[Raycast Agents](https://www.producthunt.com/products/raycast) · Product Hunt
+[Flytrap](https://www.producthunt.com/products/flytrap-2) · Product Hunt
 
-> Raycast Agents 在同一个 Mac 应用里运行 Claude Code 和 Codex。
+> Product Hunt 今日上线 Flytrap：一款面向 AI 黑客代理的开源防火墙。
 
-[Year of Travel](https://www.producthunt.com/products/year-of-travel) · Product Hunt
+[Matty](https://www.producthunt.com/products/matty-2) · Product Hunt
 
-> Product Hunt 今日新品 Year of Travel：把你的全年旅行轨迹绘制在地球仪上。
+> Matty 是今天在 Product Hunt 上发布的开源桌面与网页端聊天客户端。
 
-[Add to Sheets for Chrome](https://www.producthunt.com/products/add-to-sheets) · Product Hunt
+[Recupra](https://www.producthunt.com/products/recupra) · Product Hunt
 
-> Add to Sheets for Chrome 让你无需切换标签页，即可把内容保存到 Google Sheets。
+> Recupra：帮诊所追回因空置号源而流失的收入。
 
-[Descript Expand Frame & Erase](https://www.producthunt.com/products/descript) · Product Hunt
+[Claude Opus 5.6](https://www.producthunt.com/products/claude) · Product Hunt
 
-> Descript 新推出 Expand Frame & Erase 功能，可重新构图并去除视频中的物体，无需重拍。
+> Anthropic 在 Product Hunt 发布 Claude Opus 5.6，面向编码、设计与 3D 构建。
 
 
 ## 🇨🇳 中文独立开发 · V2EX 分享创造
 
-[做了个 App，把 iPhone 相机控制键变成 7 个快捷指令的选择器（开发者自荐）](https://www.v2ex.com/t/1266649) · 💬 0 回复
+[\[开源\] IPTV 组播源探测工具](https://www.v2ex.com/t/1266950) · 💬 0 回复
 
-> 开发者自荐一款 App，把 iPhone 相机控制键变成 7 个快捷指令的选择器。
+> 开发者开源了一款 IPTV 组播源探测工具，可检测并筛选可用组播源。
 
-[MFlare: 在菜单栏里监控你的 Cloudflare \[送 v2 专属折扣\]](https://www.v2ex.com/t/1266646) · 💬 0 回复
+[做了个 App 叫 PolyCast，可以用中文听国外的优质播客](https://www.v2ex.com/t/1266947) · 💬 0 回复
 
-> MFlare 是一款可在菜单栏实时监控 Cloudflare 的 Mac 工具，V2EX 用户可享受专属折扣。
+> 独立开发者做了款叫 PolyCast 的 App，可以用中文收听国外优质播客。
 
-[开源了一个面向企业内网的 AI Agent 桌面端，刚发 v0.1.0，求拍砖](https://www.v2ex.com/t/1266628) · 💬 0 回复
+[做了一个 Agent 上下文分享 skill](https://www.v2ex.com/t/1266934) · 💬 0 回复
 
-> 开发者开源了面向企业内网的 AI Agent 桌面端，刚发布 v0.1.0，邀请大家批评指正。
+> 中文独立开发者在 V2EX 分享自制的 Agent 上下文分享 skill，用于共享上下文。
 
-[拿闲置的 Google Flow 额度做了部短片《最后一次编译》，致所有还在思考的程序员](https://www.v2ex.com/t/1266624) · 💬 3 回复
+[做了一款跨应用的划词软件，支持悬浮球、工具条、二级菜单、 PPT 排版、图片作为背景皮肤，支持 Windows 和 MAC，欢迎大家提意见](https://www.v2ex.com/t/1266932) · 💬 1 回复
 
-> 独立开发者用闲置的 Google Flow 额度制作短片《最后一次编译》，献给仍在思考的程序员。
+> 开发者分享跨应用划词软件，支持悬浮球、工具条、二级菜单与PPT排版，兼容Windows和Mac。
 
-[开源两份 AI 元数据注册表：@agent-nota/agents 与 @agent-nota/providers](https://www.v2ex.com/t/1266623) · 💬 0 回复
+[现在提交备案的游戏是不是数量暴增了，要等好久，刚做了个微信小游戏，备案等了一个多月。。](https://www.v2ex.com/t/1266929) · 💬 0 回复
 
-> 独立开发者开源 AI 元数据注册表 @agent-nota/agents 和 @agent-nota/providers 两份。
+> 开发者吐槽游戏备案数量暴增、排队漫长，自己刚做完微信小游戏，备案等了一个多月。
 
 ## 📋 完整榜单
 
@@ -243,16 +251,16 @@ icm-architect 是一个 Agent Skill，遵循开放的 Agent Skills 格式，在 
 
 | # | 仓库 | 一句话定位 | 语言 | ⭐ | 今日 |
 | --- | --- | --- | --- | --- | --- |
-| 1 | [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | 给编码 Agent 用的动效设计技能，把一句需求变成带可编辑源码的发布短片。 | `TypeScript` | 9,414 | +1,926 |
-| 2 | [NVIDIA/garak](https://github.com/NVIDIA/garak) | NVIDIA 开源的 LLM 漏洞扫描器，像 nmap 一样给大模型做红队测试 | `Python` | 12,099 | +678 |
-| 3 | [scenario-labs/skills](https://github.com/scenario-labs/skills) | 让 AI 编程 Agent 通过 Scenario MCP 产出生产级图像、视频、音频与 … | `Python` | 5,847 | +115 |
-| 4 | [HuskerMinion/techo5](https://github.com/HuskerMinion/techo5) | 把老 Echo 智能屏刷成 Alpine Linux，做本地 Home Assistant… | `Go` | 1,824 | +159 |
-| 5 | [anomalyco/rune](https://github.com/anomalyco/rune) | Rust 原生 GPU 渲染 UI 框架，自带渲染器、文本、布局与弹簧动画 | `Rust` | 13,688 | +221 |
-| 6 | [deepseek-ai/3FS](https://github.com/deepseek-ai/3FS) | 面向 AI 训练与推理的高性能分布式文件系统，用 SSD 与 RDMA 构建共享存储层。 | `C++` | 11,787 | +396 |
-| 7 | [ZhuLinsen/daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis) | LLM 驱动的多市场自选股分析系统，每日自动生成决策仪表盘并推送到常用 IM。 | `Python` | 78,344 | +137 |
-| 8 | [MengTo/Skills](https://github.com/MengTo/Skills) | 为 Codex、Claude Code 等 AI 编程 Agent 准备的设计与游戏开发技… | `HTML` | 12,690 | +505 |
-| 9 | [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA) | NVIDIA 开源的计算机使用 Agent 研究工具包，在隔离虚拟机上跑桌面、浏览器和终端… | `Python` | 6,742 | +3,282 |
-| 10 | [RinDig/icm-architect](https://github.com/RinDig/icm-architect) | ICM 架构技能：把流程、想法或问题设计成文件夹即架构的 agent 工作区 | `Python` | 14,581 | +385 |
+| 1 | [google/skills](https://github.com/google/skills) | Google 官方 Agent Skills 合集，一条 npx 命令即可安装到 AI 编… | `Python` | 26,837 | +117 |
+| 2 | [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | 阿里开源的 AI 代码审查 CLI，混合架构（确定性流水线 + LLM Agent），能给… | `Go` | 60,110 | +63 |
+| 3 | [twbs/bootstrap](https://github.com/twbs/bootstrap) | 最流行的 HTML、CSS、JavaScript 响应式前端框架，主干正在开发 Boots… | `JavaScript` | 175,477 | +22 |
+| 4 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 一个为 AI 编程助手注入设计智能的 Skills 工具，让 AI 生成的界面达到专业 U… | `Python` | 167,627 | +432 |
+| 5 | [fastrepl/anarlog](https://github.com/fastrepl/anarlog) | 本地优先、开源无机器人的AI会议记事本，Granola 的开源替代品 | `Rust` | 13,401 | +802 |
+| 6 | [earendil-works/pi](https://github.com/earendil-works/pi) | 一个极简、可扩展的 TypeScript AI agent 工具箱，覆盖统一 LLM AP… | `TypeScript` | 128,661 | +321 |
+| 7 | [Jakubantalik/transitions.dev](https://github.com/Jakubantalik/transitions.dev) | 可复制即用的 CSS 过渡动画库，附带 CLI 和 AI 编码助手技能包 | `HTML` | 7,602 | +127 |
+| 8 | [vitejs/vite](https://github.com/vitejs/vite) | Vite 是面向现代 Web 项目的下一代前端构建工具，主打即时启动与极速热更新。 | `TypeScript` | 84,862 | +42 |
+| 9 | [hacksider/Deep-Live-Cam](https://github.com/hacksider/Deep-Live-Cam) | 只需一张照片，就能实时换脸并一键生成视频深度伪造的开源工具。 | `Python` | 100,904 | +417 |
+| 10 | [stablyai/orca](https://github.com/stablyai/orca) | Orca 是一个 AI 编排器，让你用自己的订阅并行调度 Claude Code、Code… | `TypeScript` | 205,825 | +2,960 |
 
 <!-- TRENDING:END -->
 

@@ -256,12 +256,24 @@
   "hn:50956530": {
     "analyzed_at": "2026-12-19",
     "first_seen": "2026-12-19",
-    "last_seen": "2026-12-19",
+    "last_seen": "2026-12-23",
     "summary": "Show HN：单张 RTX 3090 跑 Mistral 5 Nano（95B）达 107.9 tok/s。"
   },
   "hn:50975131": {
     "first_seen": "2026-12-21",
     "last_seen": "2026-12-21"
+  },
+  "hn:50987780": {
+    "analyzed_at": "2026-12-23",
+    "first_seen": "2026-12-23",
+    "last_seen": "2026-12-23",
+    "summary": "受欧盟 MiFID II 法规之惠，有人推出免费的欧盟股票价格 API，引发热议。"
+  },
+  "hn:51000025": {
+    "analyzed_at": "2026-12-23",
+    "first_seen": "2026-12-23",
+    "last_seen": "2026-12-23",
+    "summary": "Show HN 发布 Distilled KokoroTTS：体积仅 0.7MB，实时语音合成速度达 600-1200 倍。"
   },
   "ph:1226465": {
     "analyzed_at": "2026-11-19",
@@ -997,6 +1009,12 @@
     "first_seen": "2026-12-11",
     "last_seen": "2026-12-11"
   },
+  "ph:1354824": {
+    "analyzed_at": "2026-12-23",
+    "first_seen": "2026-12-23",
+    "last_seen": "2026-12-23",
+    "summary": "Gainflow：把任意网页转成数据，直接喂给你的 AI 智能体使用。"
+  },
   "ph:1355591": {
     "analyzed_at": "2026-12-19",
     "first_seen": "2026-12-19",
@@ -1106,6 +1124,12 @@
     "first_seen": "2026-12-17",
     "last_seen": "2026-12-17",
     "summary": "He"
+  },
+  "ph:1363015": {
+    "analyzed_at": "2026-12-23",
+    "first_seen": "2026-12-23",
+    "last_seen": "2026-12-23",
+    "summary": "Recupra：帮诊所追回因空置号源而流失的收入。"
   },
   "ph:1363173": {
     "first_seen": "2026-12-21",
@@ -1222,6 +1246,24 @@
     "first_seen": "2026-12-22",
     "last_seen": "2026-12-22",
     "summary": "Raycast Agents 在同一个 Mac 应用里运行 Claude Code 和 Codex。"
+  },
+  "ph:1374553": {
+    "analyzed_at": "2026-12-23",
+    "first_seen": "2026-12-23",
+    "last_seen": "2026-12-23",
+    "summary": "Product Hunt 今日上线 Flytrap：一款面向 AI 黑客代理的开源防火墙。"
+  },
+  "ph:1375017": {
+    "analyzed_at": "2026-12-23",
+    "first_seen": "2026-12-23",
+    "last_seen": "2026-12-23",
+    "summary": "Matty 是今天在 Product Hunt 上发布的开源桌面与网页端聊天客户端。"
+  },
+  "ph:1375417": {
+    "analyzed_at": "2026-12-23",
+    "first_seen": "2026-12-23",
+    "last_seen": "2026-12-23",
+    "summary": "Anthropic 在 Product Hunt 发布 Claude Opus 5.6，面向编码、设计与 3D 构建。"
   },
   "v2ex:1258346": {
     "analyzed_at": "2026-11-19",
@@ -2148,5 +2190,35 @@
     "first_seen": "2026-12-22",
     "last_seen": "2026-12-22",
     "summary": "开发者自荐一款 App，把 iPhone 相机控制键变成 7 个快捷指令的选择器。"
+  },
+  "v2ex:1266929": {
+    "analyzed_at": "2026-12-23",
+    "first_seen": "2026-12-23",
+    "last_seen": "2026-12-23",
+    "summary": "开发者吐槽游戏备案数量暴增、排队漫长，自己刚做完微信小游戏，备案等了一个多月。"
+  },
+  "v2ex:1266932": {
+    "analyzed_at": "2026-12-23",
+    "first_seen": "2026-12-23",
+    "last_seen": "2026-12-23",
+    "summary": "开发者分享跨应用划词软件，支持悬浮球、工具条、二级菜单与PPT排版，兼容Windows和Mac。"
+  },
+  "v2ex:1266934": {
+    "analyzed_at": "2026-12-23",
+    "first_seen": "2026-12-23",
+    "last_seen": "2026-12-23",
+    "summary": "中文独立开发者在 V2EX 分享自制的 Agent 上下文分享 skill，用于共享上下文。"
+  },
+  "v2ex:1266947": {
+    "analyzed_at": "2026-12-23",
+    "first_seen": "2026-12-23",
+    "last_seen": "2026-12-23",
+    "summary": "独立开发者做了款叫 PolyCast 的 App，可以用中文收听国外优质播客。"
+  },
+  "v2ex:1266950": {
+    "analyzed_at": "2026-12-23",
+    "first_seen": "2026-12-23",
+    "last_seen": "2026-12-23",
+    "summary": "开发者开源了一款 IPTV 组播源探测工具，可检测并筛选可用组播源。"
   }
 }
