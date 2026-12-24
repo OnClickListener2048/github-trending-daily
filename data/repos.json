@@ -1562,6 +1562,23 @@
     "streak_days": 1,
     "summary": "一款 OSINT 命令行工具，能用用户名和邮箱在 600 多个社交平台批量反查账号，顺带生成 AI 画像。"
   },
+  "apache/kafka": {
+    "analyzed_at": "2026-12-24",
+    "audience": "需要搭建数据管道、做实时流处理，或对 Kafka 做二次开发与源码调试的 Java 开发者和平台工程师",
+    "features": [
+      "完整源码仓库：包含 broker、clients、streams 等模块，覆盖数据管道、流式分析、数据集成等场景",
+      "Gradle 构建体系：./gradlew jar 生成 JAR，srcJar、javadocJar、scaladocJar、docsJar 按需产出",
+      "多种启动方式：kafka-storage.sh format 初始化存储后由 kafka-server-start.sh 启动 broker，或 docker run -p 9092:9092 apache/kafka:latest",
+      "测试运行：./gradlew test 跑单测与集成测试，可单独 unitTest/integrationTest，支持 --tests 精确到测试类或方法、--rerun-tasks 强制重跑",
+      "可调测试行为：-Pkafka.test.run.flaky=true 运行标记为 flaky 的用例，-PmaxTestRetries / -PmaxTestRetryFailures 开启失败重试",
+      "覆盖率与发布：reportCoverage 生成报告（core 用 scoverage，其他模块用 JaCoCo），releaseTarGz 产出二进制发布压缩包"
+    ],
+    "first_seen": "2026-12-24",
+    "intro": "Apache Kafka 是开源的分布式事件流平台，被数千家公司用于构建高性能数据管道、流式分析、数据集成与关键业务应用。这个仓库是它的完整源码，含 broker、clients、streams 等模块，用 Gradle 构建：./gradlew jar 打包后按官网 Quickstart 启动；也可用 kafka-storage.sh 生成 cluster id、格式化存储，再由 kafka-server-start.sh 启动 broker，或直接 docker run apache/kafka:latest。需要 Java，项目用 17/25 构建测试，Scala 2.13 是唯一支持版本。",
+    "last_seen": "2026-12-24",
+    "streak_days": 1,
+    "summary": "Apache Kafka：分布式事件流平台，支撑高吞吐数据管道与实时流分析"
+  },
   "appwrite/appwrite": {
     "analyzed_at": "2026-11-19",
     "audience": "适合想用 AI 编码代理加速开发、又需要自托管或统一后端能力的应用开发团队与独立开发者。",
@@ -1987,6 +2004,23 @@
     "streak_days": 1,
     "summary": "面向 AI 训练与推理的高性能分布式文件系统，用 SSD 与 RDMA 构建共享存储层。"
   },
+  "dmlc/xgboost": {
+    "analyzed_at": "2026-12-24",
+    "audience": "处理表格或结构化数据、追求精度和训练速度的数据科学家、算法工程师及 MLOps 团队。",
+    "features": [
+      "并行树提升算法，支持 GBDT/GBRT/GBM 等多种梯度提升形态",
+      "分类、回归、排序等通用机器学习任务，精度与速度兼顾",
+      "单机与分布式统一：Kubernetes、Hadoop、Spark、PySpark、Dask、Flink 等环境运行同一份代码",
+      "Python、R、Java、Scala、C 等多语言绑定，覆盖主流数据科学栈",
+      "可扩展到数十亿级样本的大规模训练",
+      "与 Optuna 等超参数调优生态集成，并提供 Colab 教程示例"
+    ],
+    "first_seen": "2026-12-24",
+    "intro": "XGBoost 是基于梯度提升框架的并行树提升（GBDT/GBRT/GBM）库，用统一的接口解决分类、回归、排序等数据科学问题。它的核心优势是在大规模数据下依然又快又准：同一套代码既能在单机笔记本上训练，也能直接运行在 Kubernetes、Hadoop、SGE、Spark、PySpark、Dask 等分布式环境，处理数十亿级样本。提供 Python、R、Java、Scala、C 等多语言绑定，Conda/PyPI/CRAN 均可直接安装，从实验原型到生产部署都能沿用。采用 Apache-2 协议开源，持续获得活跃社区和 CI/测试基础设施的支持。",
+    "last_seen": "2026-12-24",
+    "streak_days": 1,
+    "summary": "高效、灵活、可移植的分布式梯度提升树库，单机到集群用同一套代码。"
+  },
   "dmtrKovalenko/fframes": {
     "analyzed_at": "2026-12-07",
     "audience": "想用代码或 AI 批量生产视频的开发者、动效工程师，以及要做发布片和技术演示的团队",
@@ -2105,6 +2139,23 @@
     "last_seen": "2026-12-08",
     "streak_days": 1,
     "summary": "分布式搜索与分析引擎、可扩展数据存储和向量数据库，针对生产级负载优化速度与相关性。"
+  },
+  "electron/electron": {
+    "analyzed_at": "2026-12-24",
+    "audience": "熟悉 Web 前端、需要把产品做成三端桌面应用的开发者与团队",
+    "features": [
+      "一套 JS/HTML/CSS 代码同时支持 macOS、Windows 和 Linux 桌面",
+      "内置 Node.js，可在桌面应用中直接做程序、文件、系统级操作",
+      "基于 Chromium，Web 前端生态和调试工具直接可用",
+      "每个版本提供预编译二进制，支持 Intel x64 与 Apple Silicon、arm64 等多架构",
+      "Electron Fiddle 提供示例代码、快速运行打包和小型实验环境",
+      "官方文档多语言翻译（中、法、德、日、葡、俄、西）与国内镜像加速安装"
+    ],
+    "first_seen": "2026-12-24",
+    "intro": "Electron 是一个让你用 Web 技术写桌面程序的框架，底层基于 Node.js 和 Chromium。它解决的痛点是：不用为 macOS、Windows、Linux 各写一套原生界面，一套前端代码就能打包成三端桌面应用，同时还能通过 Node.js 调用本地文件、系统 API 等能力。Visual Studio Code 等大量应用都基于它构建。使用上，在项目里执行 npm install electron --save-dev 装开发依赖即可，每个版本都自带 mac、Windows、Linux 的预编译二进制。新手可以用 Electron Fiddle 跑小实验、试 API、切换 Electron 版本。",
+    "last_seen": "2026-12-24",
+    "streak_days": 1,
+    "summary": "用 JavaScript、HTML 和 CSS 构建跨平台桌面应用的框架"
   },
   "elementalsouls/Claude-BugHunter": {
     "analyzed_at": "2026-11-16",
@@ -2450,6 +2501,23 @@
     "last_seen": "2026-12-08",
     "streak_days": 1,
     "summary": "CNCF 毕业的云原生镜像仓库，为容器镜像和 OCI 制品提供安全存储、扫描与签名。"
+  },
+  "golang/go": {
+    "analyzed_at": "2026-12-24",
+    "audience": "适合希望用 Go 构建简单、可靠、高效软件的开发者，以及想参与 Go 语言开发的贡献者。",
+    "features": [
+      "官方开源编程语言仓库，正式仓库位于 go.googlesource.com/go，GitHub 提供镜像",
+      "官方二进制发行版可通过 go.dev/dl 下载，并按 go.dev/doc/install 安装",
+      "支持按 go.dev/doc/install/source 指引从源码编译安装，覆盖没有二进制包的平台与架构",
+      "源码默认采用 BSD 风格许可证，见仓库 LICENSE 文件",
+      "由数千名贡献者共同开发，贡献前需阅读 go.dev/doc/contribute 指南",
+      "Issue 追踪器仅用于 bug 报告和提案，提问交流请参考 go.dev/wiki/Questions"
+    ],
+    "first_seen": "2026-12-24",
+    "intro": "这是 Go 编程语言（Golang）的官方代码仓库，由 Go 团队和遍布全球的数千名贡献者共同维护。正如其定位，Go 旨在让开发者更容易构建简单、可靠、高效的软件。仓库的正式仓库托管在 go.googlesource.com/go，GitHub 上提供镜像。使用上，可直接从 go.dev/dl 下载官方二进制发行版并按 go.dev/doc/install 安装；若你的操作系统和架构没有对应的二进制包，则可参考 go.dev/doc/install/source 从源码安装。除特别说明外，Go 源码文件均以 BSD 风格许可证分发。",
+    "last_seen": "2026-12-24",
+    "streak_days": 1,
+    "summary": "Go 语言官方仓库，一门让构建简单、可靠、高效软件变得容易的开源编程语言。"
   },
   "google-deepmind/mujoco": {
     "analyzed_at": "2026-11-10",
@@ -3239,6 +3307,23 @@
     "streak_days": 1,
     "summary": "把工具输出挡在上下文窗口之外的免费本地插件，支持 11 种编码代理"
   },
+  "mlflow/mlflow": {
+    "analyzed_at": "2026-12-24",
+    "audience": "适合需要将 LLM 与 Agent 应用推向生产并持续迭代的 AI 工程师、平台团队和 MLOps 团队。",
+    "features": [
+      "LLM 与 Agent 全链路可观测性：基于 OpenTelemetry 采集完整 trace，兼容任意 LLM 提供商与 Agent 框架，并支持 MCP",
+      "系统化评估：内置 50+ 指标与 LLM judge，也支持自定义评估，用于追踪质量并提前发现回归",
+      "生产环境监控：持续观测线上应用的质量、成本与安全表现",
+      "Prompt 管理与优化：集中管理版本化的提示词，并对提示词进行自动优化调优",
+      "AI Gateway：统一管理模型访问权限与调用成本",
+      "多语言 SDK 与开箱集成：提供 Python、TypeScript/JavaScript、Java SDK，通过 autolog 自动接入少量代码即可完成接入"
+    ],
+    "first_seen": "2026-12-24",
+    "intro": "MLflow 是一个面向 Agent、LLM 和传统 ML 模型的开源 AI 工程平台，解决 AI 应用上线后难以调试、评估和监控的问题。用法很直接：先用 uvx mlflow server 启动服务，再设置 tracking URI，并调用 mlflow.openai.autolog() 自动记录调用，之后在 UI 中查看 trace、指标和评估结果。它同时提供 Prompt 注册与优化、AI Gateway，以及基于 OpenTelemetry 的观测能力，并支持 Docker、Kubernetes 或任意云自托管整套平台。",
+    "last_seen": "2026-12-24",
+    "streak_days": 1,
+    "summary": "开源 AI 工程平台，覆盖 Agent、LLM 与 ML 模型的追踪、评估、监控和提示词优化。"
+  },
   "morluto/rea": {
     "analyzed_at": "2026-12-18",
     "audience": "想借鉴成熟产品功能、研究第三方应用实现方式的开发者，以及刚上手 AI Agent 和逆向工程的新手。",
@@ -3320,7 +3405,7 @@
     ],
     "first_seen": "2026-11-19",
     "intro": "n8n 是一个 fair-code（源码可见、可自托管、可扩展）的工作流自动化平台，把可视化画布和自定义代码结合起来。它要解决的是：AI 自动化从原型走向生产时，既能编排多步智能体、接入自有数据和模型，又能保留逻辑分支、人工审批和可观测性，而不是把业务流程绑死在某一家模型厂商上。用法很直接：有 Docker 就能用官方脚本或一条 docker run 命令在本地 5678 端口启动编辑器，也可以直接用云端版；在画布上拖拽节点搭建流程，需要时插入 JavaScript、Python 或 npm 包，再连接 1500+ 集成把 AI 接入现有系统。",
-    "last_seen": "2026-11-19",
+    "last_seen": "2026-12-24",
     "streak_days": 1,
     "summary": "可自托管或云端的 fair-code 工作流自动化平台，原生支持构建和运营 AI 智能体。"
   },
@@ -3723,6 +3808,23 @@
     "streak_days": 1,
     "summary": "一份精选的 MCP 服务器目录，帮你快速找到能接进 AI 的工具"
   },
+  "pydantic/pydantic": {
+    "analyzed_at": "2026-12-24",
+    "audience": "需要处理外部数据（API 请求、配置、JSON）的 Python 开发者",
+    "features": [
+      "基于类型注解声明数据模型并自动校验",
+      "自动类型转换：字符串转数字、时间字符串转 datetime、字节转数值等",
+      "字段默认值与可选类型（如 datetime | None）声明",
+      "校验失败时给出清晰报错信息",
+      "与 IDE、linter、类型检查器良好协作",
+      "V2 重写带来的性能提升，并内置 V1 兼容层支持渐进式升级"
+    ],
+    "first_seen": "2026-12-24",
+    "intro": "Pydantic 让你用纯 Python 类型注解定义数据应该长什么样，然后自动完成解析与校验。你只需写一个继承 BaseModel 的类，声明字段类型和默认值，把外部传入的字典直接喂进去，它就会把 \"123\" 转成 int、把时间字符串转成 datetime、把字节串转成数字，类型不符时抛出清晰错误。它兼容 IDE、linter 和类型检查器，V2 是彻底重写版本，性能大幅提升，同时内置 V1 兼容层，便于渐进升级。",
+    "last_seen": "2026-12-24",
+    "streak_days": 1,
+    "summary": "用 Python 类型提示做数据校验的库，快速且可扩展"
+  },
   "qbittorrent/qBittorrent": {
     "analyzed_at": "2026-12-14",
     "audience": "想要一款开源、稳定、支持中文的 BitTorrent 客户端的普通用户与进阶玩家。",
@@ -4098,7 +4200,7 @@
     ],
     "first_seen": "2026-11-19",
     "intro": "Solid 用编译器把 JSX 模板编译成真实的 DOM 操作，再用细粒度响应式精确更新数据变化所影响的那部分代码。它要解决的是虚拟 DOM diff 带来的运行时开销，以及组件反复重渲染带来的心智负担：组件函数只在挂载时执行一次，之后的更新精确到具体的 DOM 节点和表达式。用法上，用 createSignal、createMemo、createStore 声明状态，在 JSX 里读取即可自动建立依赖；更新会在微任务中批量执行，也可以调用 flush() 同步刷新。它通过 @solidjs/vite-plugin 接入 Vite，开箱即用，还支持流式 SSR 与渐进式水合。",
-    "last_seen": "2026-11-19",
+    "last_seen": "2026-12-24",
     "streak_days": 1,
     "summary": "Solid 是一个用细粒度响应式直接更新真实 DOM 的声明式 JavaScript UI 库，不依赖虚拟 DOM。"
   },
@@ -4234,7 +4336,7 @@
     ],
     "first_seen": "2026-11-17",
     "intro": "Svelte 提供了一种构建 Web 应用的新方式：一个编译器，它接收你写的声明式组件，把这些组件转换成高效的 JavaScript，并在数据变化时精准地更新 DOM。它要解决的是传统前端框架把大量工作留到浏览器运行时、依赖运行时机制查找界面差异所带来的开销问题——Svelte 把这一步提前到构建阶段完成。使用上，你按组件的方式组织界面和逻辑，交给 Svelte 编译后产出可直接运行的前端代码。项目采用 MIT 许可，开发完全由志愿者社区推动。",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-24",
     "streak_days": 1,
     "summary": "把声明式组件编译成高效 JavaScript，并精准更新 DOM 的 Web 框架。"
   },
@@ -4582,6 +4684,23 @@
     "last_seen": "2026-12-23",
     "streak_days": 1,
     "summary": "Vite 是面向现代 Web 项目的下一代前端构建工具，主打即时启动与极速热更新。"
+  },
+  "vllm-project/vllm": {
+    "analyzed_at": "2026-12-24",
+    "audience": "需要自建高性能模型服务的 AI 工程师、推理平台与基础设施团队，以及做 LLM 系统研究的研究者",
+    "features": [
+      "PagedAttention 高效管理注意力 K/V 显存，配连续批处理、chunked prefill 与前缀缓存提升吞吐",
+      "覆盖 FP8、NVFP4、INT8/INT4、GPTQ/AWQ、GGUF 等多种量化方案，配合 FlashAttention、FlashInfer、CUTLASS 等优化内核",
+      "支持张量、流水线、数据、专家与上下文并行，并可做 prefill/decode 分离式部署",
+      "兼容 OpenAI API，另提供 Anthropic Messages API 与 gRPC，支持流式输出、工具调用与推理过程解析",
+      "投机解码（n-gram、EAGLE 等）、结构化输出（xgrammar/guidance）与多 LoRA 服务",
+      "硬件覆盖面广：NVIDIA/AMD/Intel GPU、x86/ARM/PowerPC CPU，以及 TPU、Gaudi、Ascend、Apple Silicon 等插件"
+    ],
+    "first_seen": "2026-12-24",
+    "intro": "vLLM 是 UC Berkeley Sky Computing Lab 起源、由 2000 多名贡献者共建的开源 LLM 推理服务库，核心解决大模型部署时吞吐低、显存吃紧的问题：PagedAttention 分页管理 KV Cache，连续批处理与 chunked prefill 让请求流水线化。安装 uv pip install vllm 即可启动 OpenAI 兼容 API 服务，也能加载 Hugging Face 上的 200+ 模型架构，支持流式输出、结构化输出与多机并行推理。",
+    "last_seen": "2026-12-24",
+    "streak_days": 1,
+    "summary": "开源高吞吐、省显存的 LLM 推理与部署引擎，让大模型服务变得快速且低成本"
   },
   "vllm-project/vllm-ascend": {
     "analyzed_at": "2026-12-16",

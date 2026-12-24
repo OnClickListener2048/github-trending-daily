@@ -17,233 +17,233 @@
 
 <!-- TRENDING:START -->
 
-# 🔥 GitHub 每日 Trending · 2026-12-23
+# 🔥 GitHub 每日 Trending · 2026-12-24
 
 > 数据来源：[github.com/trending](https://github.com/trending?since=daily) · 每天 08:30（北京时间）自动推送 · 共 10 个仓库
 > 🎨 [打开精美 HTML 报告](https://onclicklistener2048.github.io/github-trending-daily/)（推荐浏览器查看）
 
 ## 🏆 今日精选（详细介绍）
 
-### 1. [google/skills](https://github.com/google/skills) — ⭐ 26,837（今日 +117）
+### 1. [mlflow/mlflow](https://github.com/mlflow/mlflow) — ⭐ 29,753（今日 +14）
 
-> Google 官方 Agent Skills 合集，一条 npx 命令即可安装到 AI 编码助手。
+> 开源 AI 工程平台，覆盖 Agent、LLM 与 ML 模型的追踪、评估、监控和提示词优化。
 
-这是把 Google 产品（主要是 Google Cloud）的专业知识打包成 Agent Skills 的官方仓库。AI 助手通常擅长通用编程，但面对 IAM 授权、Agent Platform 模型部署、GKE 推理迁移这类具体场景时往往不够准确，而这里每个 skill 都是一份可被 Agent 直接加载的操作指南。安装只需执行 npx skills add google/skills，过程中可以选择需要的技能、要配置的目标 Agent 以及作用域（项目级或全局），后续用 npx skills update 统一升级，并可顺手清理已废弃的技能。
+MLflow 是一个面向 Agent、LLM 和传统 ML 模型的开源 AI 工程平台，解决 AI 应用上线后难以调试、评估和监控的问题。用法很直接：先用 uvx mlflow server 启动服务，再设置 tracking URI，并调用 mlflow.openai.autolog() 自动记录调用，之后在 UI 中查看 trace、指标和评估结果。它同时提供 Prompt 注册与优化、AI Gateway，以及基于 OpenTelemetry 的观测能力，并支持 Docker、Kubernetes 或任意云自托管整套平台。
 
-- ✨ Google Cloud 起步技能：涵盖 IAM 认证与授权、Onboarding 流程、Foundation Builder 基础搭建
-- ✨ 多产品解决方案技能：提供 solution-architecture 工作流、RAG 企业搜索、AlloyDB 混合搜索、多智能体安全网关和 n-tier 无服务器架构等端到端方案
-- ✨ AI/ML 与 Agent Platform 全套能力：模型部署、调优与调优管理、Prompt 管理、Model Registry、RAG Engine、评测飞轮、访问审计和故障排查
-- ✨ Gemini API 相关技能：包括 LiveAPI 实时流式、Interactions API、Managed Agents API，以及从 AI Studio 迁移到 Agent Platform 的指南
-- ✨ Genkit 多语言开发技能：分别覆盖 Dart、Go、JS、Python 四个语言生态
-- ✨ 基础设施技能：包括 Cloud Storage 基础配置、诊断与 Bucket 架构设计，Cloud Storage FUSE、Compute Engine 预留、网络洞察、Application Design Center 部署等
-- 👥 适合谁：在 Claude Code、Cursor 等 AI 编码工具中工作，需要在 Google Cloud 上实施 AI 应用与基础设施的开发者、架构师。
+- ✨ LLM 与 Agent 全链路可观测性：基于 OpenTelemetry 采集完整 trace，兼容任意 LLM 提供商与 Agent 框架，并支持 MCP
+- ✨ 系统化评估：内置 50+ 指标与 LLM judge，也支持自定义评估，用于追踪质量并提前发现回归
+- ✨ 生产环境监控：持续观测线上应用的质量、成本与安全表现
+- ✨ Prompt 管理与优化：集中管理版本化的提示词，并对提示词进行自动优化调优
+- ✨ AI Gateway：统一管理模型访问权限与调用成本
+- ✨ 多语言 SDK 与开箱集成：提供 Python、TypeScript/JavaScript、Java SDK，通过 autolog 自动接入少量代码即可完成接入
+- 👥 适合谁：适合需要将 LLM 与 Agent 应用推向生产并持续迭代的 AI 工程师、平台团队和 MLOps 团队。
 
-`Python` · Fork 2,234
+`Python` · Fork 6,812 · 🔗 [官网](https://mlflow.org)
 
-### 2. [alibaba/open-code-review](https://github.com/alibaba/open-code-review) — ⭐ 60,110（今日 +63）
+### 2. [pydantic/pydantic](https://github.com/pydantic/pydantic) — ⭐ 30,293（今日 +34）
 
-> 阿里开源的 AI 代码审查 CLI，混合架构（确定性流水线 + LLM Agent），能给出精确到行级的审查意见。
+> 用 Python 类型提示做数据校验的库，快速且可扩展
 
-Open Code Review 是阿里巴巴开源的 AI 代码审查命令行工具，源自其内部官方 AI 代码审查助手——两年间服务了数万名开发者、识别出数百万个代码缺陷，经过大规模验证后开源。它读取 Git diff，把变更文件交给可配置的 LLM，由一个具备工具调用能力的 Agent 生成结构化的行级审查评论：Agent 可以读取完整文件内容、搜索代码库、查看其他变更文件来获取上下文，做深度审查而不只停留在 diff 表面。除了 diff 审查，它还提供 ocr scan 命令审查整个文件，适合审计没有有效 diff 的陌生代码库或目录。使用门槛很低，配置好一个模型端点就能开始，兼容 OpenAI 与 Anthropic 接口。
+Pydantic 让你用纯 Python 类型注解定义数据应该长什么样，然后自动完成解析与校验。你只需写一个继承 BaseModel 的类，声明字段类型和默认值，把外部传入的字典直接喂进去，它就会把 "123" 转成 int、把时间字符串转成 datetime、把字节串转成数字，类型不符时抛出清晰错误。它兼容 IDE、linter 和类型检查器，V2 是彻底重写版本，性能大幅提升，同时内置 V1 兼容层，便于渐进升级。
 
-- ✨ 混合架构：确定性流水线负责覆盖与定位，LLM Agent 负责深度推理，兼顾审查速度与准确度
-- ✨ 行级精确的结构化评论，Agent 可读完整文件、搜索代码库、跨变更文件获取上下文，避免只看到 diff 片段
-- ✨ ocr scan 全文件审查模式，用于代码库审计或没有有意义 diff 的目录
-- ✨ 内置多语言规则集，覆盖 NPE、线程安全、XSS、SQL 注入等常见缺陷类型
-- ✨ 模型端点可配置，兼容 OpenAI 与 Anthropic 接口，无需绑定特定厂商
-- ✨ 支持 Claude Code、Codex、Cursor、Kimi Code 等 Agent 环境，覆盖 Windows、macOS、Linux，可通过 npm 安装
-- 👥 适合谁：需要把代码审查自动化接入日常开发或 CI 的团队与个人开发者，尤其是对误报噪音、API 成本和审查耗时敏感的工程团队。
+- ✨ 基于类型注解声明数据模型并自动校验
+- ✨ 自动类型转换：字符串转数字、时间字符串转 datetime、字节转数值等
+- ✨ 字段默认值与可选类型（如 datetime | None）声明
+- ✨ 校验失败时给出清晰报错信息
+- ✨ 与 IDE、linter、类型检查器良好协作
+- ✨ V2 重写带来的性能提升，并内置 V1 兼容层支持渐进式升级
+- 👥 适合谁：需要处理外部数据（API 请求、配置、JSON）的 Python 开发者
 
-`Go` · Fork 4,658 · 🔗 [官网](https://open-codereview.ai)
+`Python` · Fork 3,411 · 🔗 [官网](https://pydantic.dev/docs/validation)
 
-### 3. [twbs/bootstrap](https://github.com/twbs/bootstrap) — ⭐ 175,477（今日 +22）
+### 3. [apache/kafka](https://github.com/apache/kafka) — ⭐ 34,496（今日 +17）
 
-> 最流行的 HTML、CSS、JavaScript 响应式前端框架，主干正在开发 Bootstrap 6。
+> Apache Kafka：分布式事件流平台，支撑高吞吐数据管道与实时流分析
 
-Bootstrap 是一套开箱即用的 HTML、CSS、JavaScript 前端框架，用来更快、更省力地搭建响应式、移动优先的网页。它提供编译好的完整 CSS/JS、压缩版本和 source map，也把网格、reboot 基础重置与工具类拆成独立文件，方便按需引入。安装方式覆盖直接下载、git clone，以及 npm、yarn、Bun、Composer、NuGet 等包管理器。注意默认分支是 Bootstrap 6 的开发线（当前 6.0.0-alpha.2），需要 Bootstrap 5 的代码和文档请切到 v5-dev 分支。
+Apache Kafka 是开源的分布式事件流平台，被数千家公司用于构建高性能数据管道、流式分析、数据集成与关键业务应用。这个仓库是它的完整源码，含 broker、clients、streams 等模块，用 Gradle 构建：./gradlew jar 打包后按官网 Quickstart 启动；也可用 kafka-storage.sh 生成 cluster id、格式化存储，再由 kafka-server-start.sh 启动 broker，或直接 docker run apache/kafka:latest。需要 Java，项目用 17/25 构建测试，Scala 2.13 是唯一支持版本。
 
-- ✨ 响应式、移动优先的完整 CSS/JS 前端框架
-- ✨ 提供编译版与压缩版（bootstrap.* 与 bootstrap.min.*）及 source map
-- ✨ CSS 拆分为 grid、reboot、utilities 独立构建，便于按需引入
-- ✨ bootstrap.bundle.js 打包版内置 Floating UI，带依赖即可直接用
-- ✨ 支持下载、git clone 及 npm、yarn、Bun、Composer、NuGet 多种安装方式
-- ✨ 默认分支为 Bootstrap 6 开发线，并提供 v5-dev 分支保留 5.x 源码与文档
-- 👥 适合谁：需要快速搭建响应式、移动优先页面的前端开发者与团队。
+- ✨ 完整源码仓库：包含 broker、clients、streams 等模块，覆盖数据管道、流式分析、数据集成等场景
+- ✨ Gradle 构建体系：./gradlew jar 生成 JAR，srcJar、javadocJar、scaladocJar、docsJar 按需产出
+- ✨ 多种启动方式：kafka-storage.sh format 初始化存储后由 kafka-server-start.sh 启动 broker，或 docker run -p 9092:9092 apache/kafka:latest
+- ✨ 测试运行：./gradlew test 跑单测与集成测试，可单独 unitTest/integrationTest，支持 --tests 精确到测试类或方法、--rerun-tasks 强制重跑
+- ✨ 可调测试行为：-Pkafka.test.run.flaky=true 运行标记为 flaky 的用例，-PmaxTestRetries / -PmaxTestRetryFailures 开启失败重试
+- ✨ 覆盖率与发布：reportCoverage 生成报告（core 用 scoverage，其他模块用 JaCoCo），releaseTarGz 产出二进制发布压缩包
+- 👥 适合谁：需要搭建数据管道、做实时流处理，或对 Kafka 做二次开发与源码调试的 Java 开发者和平台工程师
 
-`JavaScript` · Fork 78,585 · 🔗 [官网](https://getbootstrap.com)
+`Java` · Fork 15,793 · 🔗 [官网](https://kafka.apache.org/)
 
-### 4. [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) — ⭐ 167,627（今日 +432）
+### 4. [solidjs/solid](https://github.com/solidjs/solid) — ⭐ 37,238（今日 +1）
 
-> 一个为 AI 编程助手注入设计智能的 Skills 工具，让 AI 生成的界面达到专业 UI/UX 水准。
+> Solid 是一个用细粒度响应式直接更新真实 DOM 的声明式 JavaScript UI 库，不依赖虚拟 DOM。
 
-UI UX Pro Max 是一套提供给 AI 编程助手（如 Claude、Cursor 等支持 skills 的 Agent）使用的设计智能技能包。它解决的问题很直接：AI 会写代码，但做出来的界面常常难看、配色混乱、布局业余。这个项目内置了 194 条推理规则和 80 种可检索的 UI 风格，当你要做某个产品或页面时，AI 会基于这些规则推理出合适的设计系统——包括布局模式、配色、字体、组件规范和交互细节，而不只是凭感觉写 CSS。它支持多平台与多框架（Web、移动端等），通过 npm 包 ui-ux-pro-max-cli 安装接入，v2.0 的核心是 Design System Generator，能在几秒内根据项目需求生成一套完整、量身定制的设计方案。
+Solid 用编译器把 JSX 模板编译成真实的 DOM 操作，再用细粒度响应式精确更新数据变化所影响的那部分代码。它要解决的是虚拟 DOM diff 带来的运行时开销，以及组件反复重渲染带来的心智负担：组件函数只在挂载时执行一次，之后的更新精确到具体的 DOM 节点和表达式。用法上，用 createSignal、createMemo、createStore 声明状态，在 JSX 里读取即可自动建立依赖；更新会在微任务中批量执行，也可以调用 flush() 同步刷新。它通过 @solidjs/vite-plugin 接入 Vite，开箱即用，还支持流式 SSR 与渐进式水合。
 
-- ✨ Design System Generator：根据项目需求自动推理并生成完整设计系统，含布局模式、配色、字体与组件规范
-- ✨ 194 条设计推理规则，覆盖转化率优化、信任感营造、CTA 布局等实际设计决策
-- ✨ 80 种可检索 UI 风格库，让 AI 能按产品调性挑选并落地统一视觉风格
-- ✨ 面向多平台、多框架的 UI/UX 支持，不局限于单一前端技术栈
-- ✨ 以 AI Skill 形式集成进开发流程，在编码时直接产出专业级界面，而非事后返工
-- ✨ 通过 npm CLI 快速安装接入，并配有官方网站与多语言文档（含简体/繁体中文等十余种语言）
-- 👥 适合谁：适合用 AI 辅助写前端但苦于界面不够专业的开发者、独立开发者和快速做原型的团队。
+- ✨ 细粒度响应式更新真实 DOM，没有虚拟 DOM diff
+- ✨ render-once 组件：组件函数只运行一次，更新精确到单个表达式
+- ✨ 声明式响应式原语：createSignal、createMemo、createStore，读取即自动追踪依赖
+- ✨ 微任务批量更新，并提供 flush() 用于同步互操作
+- ✨ 一等公民的异步支持：任意计算可返回 Promise/AsyncIterable，以 <Loading> 作为边界
+- ✨ 乐观 UI 原语 createOptimistic/createOptimisticStore 与结构化 action 变更
+- 👥 适合谁：适合追求极致运行时性能、喜欢 JSX 与 TypeScript、希望组件逻辑简单可预测的前端开发者。
 
-`Python` · Fork 17,532 · 🔗 [官网](https://www.uupm.cc/)
+`TypeScript` · Fork 1,265 · 🔗 [官网](https://solidjs.com)
 
-### 5. [fastrepl/anarlog](https://github.com/fastrepl/anarlog) — ⭐ 13,401（今日 +802）
+### 5. [sveltejs/svelte](https://github.com/sveltejs/svelte) — ⭐ 90,279（今日 +24）
 
-> 本地优先、开源无机器人的AI会议记事本，Granola 的开源替代品
+> 把声明式组件编译成高效 JavaScript，并精准更新 DOM 的 Web 框架。
 
-anarlog 是一个开源的 AI 会议记事本，直接采集本机音频来记录会议，不派任何机器人加入通话，也不出现在参会者列表里。转录可在本机完成（Apple Silicon 实时转录，或用内置 Whisper 批量转录），配合 Ollama、LM Studio 等本地模型，摘要和问答也能完全离线。笔记和转录记录存于本地 SQLite，录音是本地文件，导出 Markdown 也随时可用。使用自己的 API Key 或 OpenAI 兼容服务都可以，不使用本地模型时云端为可选；MIT 协议，桌面端用 Rust 与 GPUI 原生实现。
+Svelte 提供了一种构建 Web 应用的新方式：一个编译器，它接收你写的声明式组件，把这些组件转换成高效的 JavaScript，并在数据变化时精准地更新 DOM。它要解决的是传统前端框架把大量工作留到浏览器运行时、依赖运行时机制查找界面差异所带来的开销问题——Svelte 把这一步提前到构建阶段完成。使用上，你按组件的方式组织界面和逻辑，交给 Svelte 编译后产出可直接运行的前端代码。项目采用 MIT 许可，开发完全由志愿者社区推动。
 
-- ✨ 无机器人录音：直接捕获设备音频，不派机器人入会
-- ✨ 本机转录：Apple Silicon 实时转录，以及 Apple Silicon、Windows、Linux 上使用内置 Whisper 批量转录
-- ✨ 本地 SQLite 存储笔记与转录，并提供 Markdown 导出
-- ✨ 自带 AI：使用自己的 API Key 或任意 OpenAI 兼容的本地服务器
-- ✨ 云同步可选：本地录音和笔记无需账号，Pro 提供 CloudSync 与托管 AI
-- ✨ 跨平台桌面端：macOS 15+、Linux（APT、AppImage、deb、Arch）、Windows x64（Beta）
-- 👥 适合谁：需要隐私的会议记录用户与开发者：用 AI 做会议纪要，但不愿让机器人入会或上传录音的团队
+- ✨ 编译器式框架：在构建阶段将声明式组件转换为高效 JavaScript，而不是在浏览器里背着沉重的运行时
+- ✨ 精准更新 DOM（surgically updates the DOM），数据变化时只改动真正需要改的部分，无需整棵虚拟 DOM 比对
+- ✨ 声明式组件写法，界面与逻辑按组件组织，可读性和可维护性更好
+- ✨ MIT 许可的完全开源项目，代码与许可条款透明
+- ✨ 由志愿者社区驱动开发，可通过 Open Collective 资助，捐款用于托管等开发相关支出
+- ✨ 有公开的 roadmap 和 Contributing Guide（含 packages/svelte 包）方便了解进展与参与贡献
+- 👥 适合谁：希望减少运行时开销、愿意尝试编译式框架的前端开发者与 Web 应用团队。
 
-`Rust` · Fork 1,013 · 🔗 [官网](https://anarlog.so)
+`JavaScript` · Fork 5,442 · 🔗 [官网](https://svelte.dev)
 
-### 6. [earendil-works/pi](https://github.com/earendil-works/pi) — ⭐ 128,661（今日 +321）
+### 6. [golang/go](https://github.com/golang/go) — ⭐ 138,445（今日 +45）
 
-> 一个极简、可扩展的 TypeScript AI agent 工具箱，覆盖统一 LLM API、agent 运行时、TUI 和编码 CLI。
+> Go 语言官方仓库，一门让构建简单、可靠、高效软件变得容易的开源编程语言。
 
-Pi 是一套可改造的 agent harness：它把多供应商 LLM 调用、agent 循环与状态管理、终端界面、编码 agent CLI 打包成一个 monorepo，你可以按自己的流程定制它，而不是迁就它的默认工作方式。它不自带 sub-agent、plan mode 这类功能，而是通过 extensions、skills、prompt 模板和主题来扩展，并能打成 Pi packages 经 npm 或 git 分享。使用上，用安装脚本或 npm 装上 CLI，在项目目录执行 pi，/login 接入供应商后即可派活；同时支持交互模式、print/JSON 自动化、RPC 控制和 TypeScript SDK 嵌入。
+这是 Go 编程语言（Golang）的官方代码仓库，由 Go 团队和遍布全球的数千名贡献者共同维护。正如其定位，Go 旨在让开发者更容易构建简单、可靠、高效的软件。仓库的正式仓库托管在 go.googlesource.com/go，GitHub 上提供镜像。使用上，可直接从 go.dev/dl 下载官方二进制发行版并按 go.dev/doc/install 安装；若你的操作系统和架构没有对应的二进制包，则可参考 go.dev/doc/install/source 从源码安装。除特别说明外，Go 源码文件均以 BSD 风格许可证分发。
 
-- ✨ 统一多供应商 LLM API，覆盖 OpenAI、Anthropic、Google 等
-- ✨ 带工具调用与状态管理的 agent 运行时
-- ✨ 差分渲染的终端 UI 库与交互式编码 agent CLI
-- ✨ 通过 extensions、skills、prompt 模板、themes 定制，并可打包成 Pi packages 分享
-- ✨ 多种使用形态：交互式、print/JSON 模式、RPC、TypeScript SDK
-- ✨ 提供容器化/沙箱方案（Gondolin 微虚拟机、Docker、OpenShell）补足权限边界
-- 👥 适合谁：想把 AI 编码 agent 改造成自己工作流的开发者、需要嵌入 agent 能力的工具作者与团队。
+- ✨ 官方开源编程语言仓库，正式仓库位于 go.googlesource.com/go，GitHub 提供镜像
+- ✨ 官方二进制发行版可通过 go.dev/dl 下载，并按 go.dev/doc/install 安装
+- ✨ 支持按 go.dev/doc/install/source 指引从源码编译安装，覆盖没有二进制包的平台与架构
+- ✨ 源码默认采用 BSD 风格许可证，见仓库 LICENSE 文件
+- ✨ 由数千名贡献者共同开发，贡献前需阅读 go.dev/doc/contribute 指南
+- ✨ Issue 追踪器仅用于 bug 报告和提案，提问交流请参考 go.dev/wiki/Questions
+- 👥 适合谁：适合希望用 Go 构建简单、可靠、高效软件的开发者，以及想参与 Go 语言开发的贡献者。
 
-`TypeScript` · Fork 16,730
+`Go` · Fork 19,595 · 🔗 [官网](https://go.dev)
 
-### 7. [Jakubantalik/transitions.dev](https://github.com/Jakubantalik/transitions.dev) — ⭐ 7,602（今日 +127）
+### 7. [dmlc/xgboost](https://github.com/dmlc/xgboost) — ⭐ 29,205（今日 +5）
 
-> 可复制即用的 CSS 过渡动画库，附带 CLI 和 AI 编码助手技能包
+> 高效、灵活、可移植的分布式梯度提升树库，单机到集群用同一套代码。
 
-Transitions.dev 是一个可交互浏览的 CSS 过渡动画合集：首页每张卡片演示一种交互模式，例如卡片缩放、数字翻转、菜单展开、模态弹出、页面切换、图标交换、成功勾选、头像悬浮和错误抖动。每张卡片都附带一个复制按钮，点击后会输出一段自包含的 CSS 片段；其中包含定义在 :root 上的语义化自定义属性、在 t-* 类名下隔离的过渡规则，以及 prefers-reduced-motion 保护。你可以把片段粘贴到任意项目中，并用到任意组件上，不需要引入演示用的 HTML 结构和尺寸。除了手动复制，也能用 npx transitions-dev add 从终端拉取，或把同一套过渡安装为 agent skill，让 Cursor、Claude Code 等工具直接在你的项目里套用。
+XGBoost 是基于梯度提升框架的并行树提升（GBDT/GBRT/GBM）库，用统一的接口解决分类、回归、排序等数据科学问题。它的核心优势是在大规模数据下依然又快又准：同一套代码既能在单机笔记本上训练，也能直接运行在 Kubernetes、Hadoop、SGE、Spark、PySpark、Dask 等分布式环境，处理数十亿级样本。提供 Python、R、Java、Scala、C 等多语言绑定，Conda/PyPI/CRAN 均可直接安装，从实验原型到生产部署都能沿用。采用 Apache-2 协议开源，持续获得活跃社区和 CI/测试基础设施的支持。
 
-- ✨ 交互式卡片演示，覆盖 18 种左右的过渡模式，包括菜单、模态、页面切换、图标交换、成功勾选、错误抖动等
-- ✨ 每张卡片一键复制自包含 CSS 片段：:root 自定义属性、t-* 命名空间和 prefers-reduced-motion 降级处理
-- ✨ npm CLI：npx transitions-dev add/list，可单条拉取或一次装下所有免费过渡；Pro 过渡通过设备流密码登录后获取 CSS 和 React
-- ✨ 可作为 agent skill 安装（npx skills add），直接供 Cursor、Claude Code、Codex 等 AI 编码工具在项目中应用
-- ✨ 额外提供 UI 生成动效技能：点阵线框到真实界面的“AI 正在生成”效果，含 skeleton、text、image、transform、scan 等多种变体
-- ✨ Refine 面板：一条命令注入时间线与面板，让编码 agent 把现有 CSS/Motion 过渡对齐到这套动效 token
-- 👥 适合谁：做界面动效的前端工程师、设计工程师，以及用 AI 编码工具落地动效的团队
+- ✨ 并行树提升算法，支持 GBDT/GBRT/GBM 等多种梯度提升形态
+- ✨ 分类、回归、排序等通用机器学习任务，精度与速度兼顾
+- ✨ 单机与分布式统一：Kubernetes、Hadoop、Spark、PySpark、Dask、Flink 等环境运行同一份代码
+- ✨ Python、R、Java、Scala、C 等多语言绑定，覆盖主流数据科学栈
+- ✨ 可扩展到数十亿级样本的大规模训练
+- ✨ 与 Optuna 等超参数调优生态集成，并提供 Colab 教程示例
+- 👥 适合谁：处理表格或结构化数据、追求精度和训练速度的数据科学家、算法工程师及 MLOps 团队。
 
-`HTML` · Fork 359 · 🔗 [官网](https://transitions.dev/)
+`C++` · Fork 9,049 · 🔗 [官网](https://xgboost.readthedocs.io/)
 
-### 8. [vitejs/vite](https://github.com/vitejs/vite) — ⭐ 84,862（今日 +42）
+### 8. [vllm-project/vllm](https://github.com/vllm-project/vllm) — ⭐ 99,464（今日 +55）
 
-> Vite 是面向现代 Web 项目的下一代前端构建工具，主打即时启动与极速热更新。
+> 开源高吞吐、省显存的 LLM 推理与部署引擎，让大模型服务变得快速且低成本
 
-Vite（法语意为“快”，读作 /viːt/）是一个试图让现代 Web 项目开发体验更快、更轻量的构建工具。它由两部分组成：一个基于原生 ES Modules 的开发服务器，提供极快的热模块替换（HMR）和丰富的功能增强；一个打包命令，基于 Rolldown 将代码打包为高度优化的生产静态资源。项目通过 Plugin API 和 JavaScript API 提供完整类型支持的扩展能力，可用 create-vite 脚手架快速起步，仓库还包含 @vitejs/plugin-legacy 等官方包。
+vLLM 是 UC Berkeley Sky Computing Lab 起源、由 2000 多名贡献者共建的开源 LLM 推理服务库，核心解决大模型部署时吞吐低、显存吃紧的问题：PagedAttention 分页管理 KV Cache，连续批处理与 chunked prefill 让请求流水线化。安装 uv pip install vllm 即可启动 OpenAI 兼容 API 服务，也能加载 Hugging Face 上的 200+ 模型架构，支持流式输出、结构化输出与多机并行推理。
 
-- ✨ 即时启动的开发服务器
-- ✨ 极速热模块替换（HMR）
-- ✨ 基于原生 ES Modules 的功能增强
-- ✨ 基于 Rolldown 的生产环境优化打包
-- ✨ 通用插件接口，支持通过 Plugin API 扩展
-- ✨ 带完整类型标注的 JavaScript API
-- 👥 适合谁：适合使用现代 JavaScript 和 TypeScript 的 Web 开发者，以及需要提升构建速度、编写自定义插件的框架与库作者。
+- ✨ PagedAttention 高效管理注意力 K/V 显存，配连续批处理、chunked prefill 与前缀缓存提升吞吐
+- ✨ 覆盖 FP8、NVFP4、INT8/INT4、GPTQ/AWQ、GGUF 等多种量化方案，配合 FlashAttention、FlashInfer、CUTLASS 等优化内核
+- ✨ 支持张量、流水线、数据、专家与上下文并行，并可做 prefill/decode 分离式部署
+- ✨ 兼容 OpenAI API，另提供 Anthropic Messages API 与 gRPC，支持流式输出、工具调用与推理过程解析
+- ✨ 投机解码（n-gram、EAGLE 等）、结构化输出（xgrammar/guidance）与多 LoRA 服务
+- ✨ 硬件覆盖面广：NVIDIA/AMD/Intel GPU、x86/ARM/PowerPC CPU，以及 TPU、Gaudi、Ascend、Apple Silicon 等插件
+- 👥 适合谁：需要自建高性能模型服务的 AI 工程师、推理平台与基础设施团队，以及做 LLM 系统研究的研究者
 
-`TypeScript` · Fork 9,339 · 🔗 [官网](http://vite.dev)
+`Python` · Fork 26,733 · 🔗 [官网](https://vllm.ai)
 
-### 9. [hacksider/Deep-Live-Cam](https://github.com/hacksider/Deep-Live-Cam) — ⭐ 100,904（今日 +417）
+### 9. [n8n-io/n8n](https://github.com/n8n-io/n8n) — ⭐ 215,246（今日 +139）
 
-> 只需一张照片，就能实时换脸并一键生成视频深度伪造的开源工具。
+> 可自托管或云端的 fair-code 工作流自动化平台，原生支持构建和运营 AI 智能体。
 
-Deep-Live-Cam 是一个实时换脸工具：选好一张人脸图片，再选择摄像头，按下 Live 即可在视频流里实时换成目标脸；同一套流程也支持图片和视频导出。它解决了传统换脸需要训练模型、准备大量素材的问题，单张照片就能启动。项目提供图形界面，Simple 视图三步即可上手，也有口型保留、额头遮罩、多人脸映射等调节项。安装需要 Python、ffmpeg 等手动配置，官方另提供预构建的 Lite/Ultimate 版本免去环境折腾。
+n8n 是一个 fair-code（源码可见、可自托管、可扩展）的工作流自动化平台，把可视化画布和自定义代码结合起来。它要解决的是：AI 自动化从原型走向生产时，既能编排多步智能体、接入自有数据和模型，又能保留逻辑分支、人工审批和可观测性，而不是把业务流程绑死在某一家模型厂商上。用法很直接：有 Docker 就能用官方脚本或一条 docker run 命令在本地 5678 端口启动编辑器，也可以直接用云端版；在画布上拖拽节点搭建流程，需要时插入 JavaScript、Python 或 npm 包，再连接 1500+ 集成把 AI 接入现有系统。
 
-- ✨ 单张照片实时换脸：选人脸、选摄像头、按 Live 三步开播
-- ✨ 一键视频和图片深度伪造导出，额头遮罩等遮罩参数同时作用于导出
-- ✨ Mouth Mask 保留原始嘴型，保证说话动作自然准确
-- ✨ Face Mapping 支持在多个主体上同时映射不同人脸
-- ✨ 实时看电影换脸、直播表演、表情包和视频通话场景
-- ✨ 内置内容审查，阻止处理裸露、血腥、敏感素材
-- 👥 适合谁：适合内容创作者、AI 媒体从业者、影视与直播玩家，以及能折腾 Python 环境的开发者。
+- ✨ AI 原生：用自有数据、模型和工具构建并运营多步 AI 智能体与工作流
+- ✨ 模型不锁定：可接 OpenAI、Anthropic、Google 或开源模型，切换供应商无需改动架构
+- ✨ 从原型到生产：支持逻辑分支、工具调用、人工审批和完整可观测性
+- ✨ 可视化 + 代码：画布拖拽搭建，按需嵌入 JavaScript、Python 和 npm 包
+- ✨ 企业级能力：自托管部署，提供基于角色的访问控制、审计追踪，适配敏感数据
+- ✨ 生态丰富：1500+ 集成与 9000+ 工作流模板，快速对接现有系统
+- 👥 适合谁：需要把 AI 工作流落到生产、又想自托管掌控数据的开发者和自动化团队。
 
-`Python` · Fork 14,763 · 🔗 [官网](https://deeplivecam.net/)
+`TypeScript` · Fork 61,973 · 🔗 [官网](https://n8n.io)
 
-### 10. [stablyai/orca](https://github.com/stablyai/orca) — ⭐ 205,825（今日 +2,960）
+### 10. [electron/electron](https://github.com/electron/electron) — ⭐ 124,569（今日 +17）
 
-> Orca 是一个 AI 编排器，让你用自己的订阅并行调度 Claude Code、Codex 等编码代理。
+> 用 JavaScript、HTML 和 CSS 构建跨平台桌面应用的框架
 
-Orca 是一个 AI 编排器：把 Claude Code、Codex 等编码代理组织成一支“代理舰队”，每个代理跑在各自独立的 git worktree 里，互不干扰。它要解决的是代理能写代码、但没人管理它们的问题：任务怎么拆、多个代理怎么并行、结果怎么回收、人不在电脑前怎么办。你可以把大任务交给一个协调者代理，由它拆解并启动 worker 代理；同一段对话能在 Chat 界面和原生终端之间来回切换而不丢上下文；worktree 还能跑在 SSH 主机或云端 VM 上，合上笔记本代理照样干活。桌面端支持 macOS/Windows/Linux，另有 iOS 与 Android 移动端。
+Electron 是一个让你用 Web 技术写桌面程序的框架，底层基于 Node.js 和 Chromium。它解决的痛点是：不用为 macOS、Windows、Linux 各写一套原生界面，一套前端代码就能打包成三端桌面应用，同时还能通过 Node.js 调用本地文件、系统 API 等能力。Visual Studio Code 等大量应用都基于它构建。使用上，在项目里执行 npm install electron --save-dev 装开发依赖即可，每个版本都自带 mac、Windows、Linux 的预编译二进制。新手可以用 Electron Fiddle 跑小实验、试 API、切换 Electron 版本。
 
-- ✨ Chat 与终端双形态：同一个代理会话可在 Chat UI 和原生 CLI 之间自由切换，上下文不丢失
-- ✨ 代理编排：把大任务交给协调者代理，它自动拆分、在各自 workspace 启动 worker 代理并汇总结果
-- ✨ 并行 worktree：任务快速拆进互相隔离的环境，多个代理同时推进互不踩脚
-- ✨ 任意环境运行：配对 Remote Orca Server、在任意 SSH 主机上工作，或给单个 worktree 分配云 VM，笔记本休眠也不中断
-- ✨ 移动端伴随：iOS/Android App 在代理需要你时推送通知，直接在聊天里回复，人不在工位也能推动任务（比如让它开 PR）
-- ✨ 审查与 Git 集成：查看 diff、在具体改动行上留批注回传给代理，还能用 diff 起草 commit 与 PR，并把失败的检查或 PR 评论回抛给代理修
-- 👥 适合谁：同时推进多个 AI 编码任务的独立开发者与小团队，尤其是重度使用 Claude Code、Codex 的人。
+- ✨ 一套 JS/HTML/CSS 代码同时支持 macOS、Windows 和 Linux 桌面
+- ✨ 内置 Node.js，可在桌面应用中直接做程序、文件、系统级操作
+- ✨ 基于 Chromium，Web 前端生态和调试工具直接可用
+- ✨ 每个版本提供预编译二进制，支持 Intel x64 与 Apple Silicon、arm64 等多架构
+- ✨ Electron Fiddle 提供示例代码、快速运行打包和小型实验环境
+- ✨ 官方文档多语言翻译（中、法、德、日、葡、俄、西）与国内镜像加速安装
+- 👥 适合谁：熟悉 Web 前端、需要把产品做成三端桌面应用的开发者与团队
 
-`TypeScript` · Fork 13,359 · 🔗 [官网](https://orca.dev)
+`C++` · Fork 18,011 · 🔗 [官网](https://electronjs.org)
 
 
 ## 🚀 Show HN 今日新品
 
-[107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)](https://news.ycombinator.com/item?id=50956530) · ⬆️ 424 · 💬 122
+[Tracking HN sentiment on AI labs and their models](https://news.ycombinator.com/item?id=51026332) · ⬆️ 399 · 💬 190
 
-> Show HN：单张 RTX 3090 跑 Mistral 5 Nano（95B）达 107.9 tok/s。
+> Show HN 新工具追踪 Hacker News 对各家 AI 实验室及其模型的情感倾向，获 399 分热议。
 
-[Free EU stock prices API thanks to EU reg. MiFID II](https://news.ycombinator.com/item?id=50987780) · ⬆️ 324 · 💬 56
+[Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB](https://news.ycombinator.com/item?id=51022963) · ⬆️ 316 · 💬 96
 
-> 受欧盟 MiFID II 法规之惠，有人推出免费的欧盟股票价格 API，引发热议。
+> Inferrax 是用 Rust 与 Metal 4.1 打造的 LLM 引擎，可在 23 GiB 显存中运行 95B MoE 模型。
 
-[600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS](https://news.ycombinator.com/item?id=51000025) · ⬆️ 236 · 💬 54
+[ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip](https://news.ycombinator.com/item?id=50972864) · ⬆️ 157 · 💬 52
 
-> Show HN 发布 Distilled KokoroTTS：体积仅 0.7MB，实时语音合成速度达 600-1200 倍。
+> ESP-DECT：在 5 美元的 ESP32-S3 上实现 DECT 基站，无需专用 DECT 芯片。
 
 
 ## 🧡 Product Hunt 今日榜
 
-[Gainflow](https://www.producthunt.com/products/gainflow-2) · Product Hunt
+[Snugward](https://www.producthunt.com/products/snugward) · Product Hunt
 
-> Gainflow：把任意网页转成数据，直接喂给你的 AI 智能体使用。
+> Snugward 上架 Product Hunt：帮你扫描 Mac 上泄露的 API 密钥，并清理无用垃圾。
 
-[Flytrap](https://www.producthunt.com/products/flytrap-2) · Product Hunt
+[YoLearn Live Tutor](https://www.producthunt.com/products/yolearn-voice-tutor) · Product Hunt
 
-> Product Hunt 今日上线 Flytrap：一款面向 AI 黑客代理的开源防火墙。
+> YoLearn Live Tutor：AI 直播家教可实时对话、手绘演示，并依据你的教材授课。
 
-[Matty](https://www.producthunt.com/products/matty-2) · Product Hunt
+[GentleMail](https://www.producthunt.com/products/gentlemail) · Product Hunt
 
-> Matty 是今天在 Product Hunt 上发布的开源桌面与网页端聊天客户端。
+> GentleMail 是一个开源邮件平台，可直接部署在你自己的 Cloudflare 账户上。
 
-[Recupra](https://www.producthunt.com/products/recupra) · Product Hunt
+[Browser use Permission Layer for agents](https://www.producthunt.com/products/browser-use-permission-layer-for-agents) · Product Hunt
 
-> Recupra：帮诊所追回因空置号源而流失的收入。
+> Browser use Permission Layer 为智能体浏览器操作增加权限层，降低使用风险。
 
-[Claude Opus 5.6](https://www.producthunt.com/products/claude) · Product Hunt
+[Things MCP](https://www.producthunt.com/products/things) · Product Hunt
 
-> Anthropic 在 Product Hunt 发布 Claude Opus 5.6，面向编码、设计与 3D 构建。
+> Things MCP 让 AI 助手直接帮你整理 Things 里的待办事项。
 
 
 ## 🇨🇳 中文独立开发 · V2EX 分享创造
 
-[\[开源\] IPTV 组播源探测工具](https://www.v2ex.com/t/1266950) · 💬 0 回复
+[Minute Brick 上架 Google Play 了，求封闭测试小伙伴，感谢](https://www.v2ex.com/t/1267268) · 💬 0 回复
 
-> 开发者开源了一款 IPTV 组播源探测工具，可检测并筛选可用组播源。
+> 独立开发者宣布 Minute Brick 已上架 Google Play，正在招募封闭测试伙伴。
 
-[做了个 App 叫 PolyCast，可以用中文听国外的优质播客](https://www.v2ex.com/t/1266947) · 💬 0 回复
+[做了一款 100% 离线的 iPhone 相册整理与回忆 App「留一张」：4K 视频左右同屏对比压缩、本地 CLIP 找图、往年今日 4×2 桌面小组件（送 20 枚终身码）](https://www.v2ex.com/t/1267263) · 💬 9 回复
 
-> 独立开发者做了款叫 PolyCast 的 App，可以用中文收听国外优质播客。
+> 做了一款 100% 离线的 iPhone 相册整理与回忆 App「留一张」：4K 视频左右同屏对比压缩、本地 CLIP …
 
-[做了一个 Agent 上下文分享 skill](https://www.v2ex.com/t/1266934) · 💬 0 回复
+[我的播放器 Vivid Player 现在支持 macOS 了，送波码，欢迎取用](https://www.v2ex.com/t/1267241) · 💬 11 回复
 
-> 中文独立开发者在 V2EX 分享自制的 Agent 上下文分享 skill，用于共享上下文。
+> Vivid Player 播放器现已支持 macOS，作者发帖送兑换码，欢迎取用。
 
-[做了一款跨应用的划词软件，支持悬浮球、工具条、二级菜单、 PPT 排版、图片作为背景皮肤，支持 Windows 和 MAC，欢迎大家提意见](https://www.v2ex.com/t/1266932) · 💬 1 回复
+[赶在圣诞前，为了烧 token 做了个网页小游戏平台「火花」，欢迎体验](https://www.v2ex.com/t/1267240) · 💬 3 回复
 
-> 开发者分享跨应用划词软件，支持悬浮球、工具条、二级菜单与PPT排版，兼容Windows和Mac。
+> 独立开发者赶在圣诞前推出网页小游戏平台「火花」，自称为烧 token 而做，欢迎体验。
 
-[现在提交备案的游戏是不是数量暴增了，要等好久，刚做了个微信小游戏，备案等了一个多月。。](https://www.v2ex.com/t/1266929) · 💬 0 回复
+[做了个 iPhone 相册 App，想从随机翻到的一张合影，找回那天还拍了什么](https://www.v2ex.com/t/1267236) · 💬 1 回复
 
-> 开发者吐槽游戏备案数量暴增、排队漫长，自己刚做完微信小游戏，备案等了一个多月。
+> 独立开发者分享 iPhone 相册 App，可从随机翻到的一张合影找回当天还拍的其他照片。
 
 ## 📋 完整榜单
 
@@ -251,16 +251,16 @@ Orca 是一个 AI 编排器：把 Claude Code、Codex 等编码代理组织成�
 
 | # | 仓库 | 一句话定位 | 语言 | ⭐ | 今日 |
 | --- | --- | --- | --- | --- | --- |
-| 1 | [google/skills](https://github.com/google/skills) | Google 官方 Agent Skills 合集，一条 npx 命令即可安装到 AI 编… | `Python` | 26,837 | +117 |
-| 2 | [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | 阿里开源的 AI 代码审查 CLI，混合架构（确定性流水线 + LLM Agent），能给… | `Go` | 60,110 | +63 |
-| 3 | [twbs/bootstrap](https://github.com/twbs/bootstrap) | 最流行的 HTML、CSS、JavaScript 响应式前端框架，主干正在开发 Boots… | `JavaScript` | 175,477 | +22 |
-| 4 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 一个为 AI 编程助手注入设计智能的 Skills 工具，让 AI 生成的界面达到专业 U… | `Python` | 167,627 | +432 |
-| 5 | [fastrepl/anarlog](https://github.com/fastrepl/anarlog) | 本地优先、开源无机器人的AI会议记事本，Granola 的开源替代品 | `Rust` | 13,401 | +802 |
-| 6 | [earendil-works/pi](https://github.com/earendil-works/pi) | 一个极简、可扩展的 TypeScript AI agent 工具箱，覆盖统一 LLM AP… | `TypeScript` | 128,661 | +321 |
-| 7 | [Jakubantalik/transitions.dev](https://github.com/Jakubantalik/transitions.dev) | 可复制即用的 CSS 过渡动画库，附带 CLI 和 AI 编码助手技能包 | `HTML` | 7,602 | +127 |
-| 8 | [vitejs/vite](https://github.com/vitejs/vite) | Vite 是面向现代 Web 项目的下一代前端构建工具，主打即时启动与极速热更新。 | `TypeScript` | 84,862 | +42 |
-| 9 | [hacksider/Deep-Live-Cam](https://github.com/hacksider/Deep-Live-Cam) | 只需一张照片，就能实时换脸并一键生成视频深度伪造的开源工具。 | `Python` | 100,904 | +417 |
-| 10 | [stablyai/orca](https://github.com/stablyai/orca) | Orca 是一个 AI 编排器，让你用自己的订阅并行调度 Claude Code、Code… | `TypeScript` | 205,825 | +2,960 |
+| 1 | [mlflow/mlflow](https://github.com/mlflow/mlflow) | 开源 AI 工程平台，覆盖 Agent、LLM 与 ML 模型的追踪、评估、监控和提示词优… | `Python` | 29,753 | +14 |
+| 2 | [pydantic/pydantic](https://github.com/pydantic/pydantic) | 用 Python 类型提示做数据校验的库，快速且可扩展 | `Python` | 30,293 | +34 |
+| 3 | [apache/kafka](https://github.com/apache/kafka) | Apache Kafka：分布式事件流平台，支撑高吞吐数据管道与实时流分析 | `Java` | 34,496 | +17 |
+| 4 | [solidjs/solid](https://github.com/solidjs/solid) | Solid 是一个用细粒度响应式直接更新真实 DOM 的声明式 JavaScript UI… | `TypeScript` | 37,238 | +1 |
+| 5 | [sveltejs/svelte](https://github.com/sveltejs/svelte) | 把声明式组件编译成高效 JavaScript，并精准更新 DOM 的 Web 框架。 | `JavaScript` | 90,279 | +24 |
+| 6 | [golang/go](https://github.com/golang/go) | Go 语言官方仓库，一门让构建简单、可靠、高效软件变得容易的开源编程语言。 | `Go` | 138,445 | +45 |
+| 7 | [dmlc/xgboost](https://github.com/dmlc/xgboost) | 高效、灵活、可移植的分布式梯度提升树库，单机到集群用同一套代码。 | `C++` | 29,205 | +5 |
+| 8 | [vllm-project/vllm](https://github.com/vllm-project/vllm) | 开源高吞吐、省显存的 LLM 推理与部署引擎，让大模型服务变得快速且低成本 | `Python` | 99,464 | +55 |
+| 9 | [n8n-io/n8n](https://github.com/n8n-io/n8n) | 可自托管或云端的 fair-code 工作流自动化平台，原生支持构建和运营 AI 智能体。 | `TypeScript` | 215,246 | +139 |
+| 10 | [electron/electron](https://github.com/electron/electron) | 用 JavaScript、HTML 和 CSS 构建跨平台桌面应用的框架 | `C++` | 124,569 | +17 |
 
 <!-- TRENDING:END -->
 

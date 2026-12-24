@@ -259,6 +259,12 @@
     "last_seen": "2026-12-23",
     "summary": "Show HN：单张 RTX 3090 跑 Mistral 5 Nano（95B）达 107.9 tok/s。"
   },
+  "hn:50972864": {
+    "analyzed_at": "2026-12-24",
+    "first_seen": "2026-12-24",
+    "last_seen": "2026-12-24",
+    "summary": "ESP-DECT：在 5 美元的 ESP32-S3 上实现 DECT 基站，无需专用 DECT 芯片。"
+  },
   "hn:50975131": {
     "first_seen": "2026-12-21",
     "last_seen": "2026-12-21"
@@ -274,6 +280,18 @@
     "first_seen": "2026-12-23",
     "last_seen": "2026-12-23",
     "summary": "Show HN 发布 Distilled KokoroTTS：体积仅 0.7MB，实时语音合成速度达 600-1200 倍。"
+  },
+  "hn:51022963": {
+    "analyzed_at": "2026-12-24",
+    "first_seen": "2026-12-24",
+    "last_seen": "2026-12-24",
+    "summary": "Inferrax 是用 Rust 与 Metal 4.1 打造的 LLM 引擎，可在 23 GiB 显存中运行 95B MoE 模型。"
+  },
+  "hn:51026332": {
+    "analyzed_at": "2026-12-24",
+    "first_seen": "2026-12-24",
+    "last_seen": "2026-12-24",
+    "summary": "Show HN 新工具追踪 Hacker News 对各家 AI 实验室及其模型的情感倾向，获 399 分热议。"
   },
   "ph:1226465": {
     "analyzed_at": "2026-11-19",
@@ -943,6 +961,12 @@
     "first_seen": "2026-12-20",
     "last_seen": "2026-12-20"
   },
+  "ph:1350678": {
+    "analyzed_at": "2026-12-24",
+    "first_seen": "2026-12-24",
+    "last_seen": "2026-12-24",
+    "summary": "GentleMail 是一个开源邮件平台，可直接部署在你自己的 Cloudflare 账户上。"
+  },
   "ph:1350740": {
     "analyzed_at": "2026-12-12",
     "first_seen": "2026-12-12",
@@ -1215,6 +1239,12 @@
     "first_seen": "2026-12-20",
     "last_seen": "2026-12-20"
   },
+  "ph:1368467": {
+    "analyzed_at": "2026-12-24",
+    "first_seen": "2026-12-24",
+    "last_seen": "2026-12-24",
+    "summary": "YoLearn Live Tutor：AI 直播家教可实时对话、手绘演示，并依据你的教材授课。"
+  },
   "ph:1369872": {
     "first_seen": "2026-12-21",
     "last_seen": "2026-12-21"
@@ -1247,6 +1277,12 @@
     "last_seen": "2026-12-22",
     "summary": "Raycast Agents 在同一个 Mac 应用里运行 Claude Code 和 Codex。"
   },
+  "ph:1373612": {
+    "analyzed_at": "2026-12-24",
+    "first_seen": "2026-12-24",
+    "last_seen": "2026-12-24",
+    "summary": "Browser use Permission Layer 为智能体浏览器操作增加权限层，降低使用风险。"
+  },
   "ph:1374553": {
     "analyzed_at": "2026-12-23",
     "first_seen": "2026-12-23",
@@ -1264,6 +1300,18 @@
     "first_seen": "2026-12-23",
     "last_seen": "2026-12-23",
     "summary": "Anthropic 在 Product Hunt 发布 Claude Opus 5.6，面向编码、设计与 3D 构建。"
+  },
+  "ph:1377353": {
+    "analyzed_at": "2026-12-24",
+    "first_seen": "2026-12-24",
+    "last_seen": "2026-12-24",
+    "summary": "Things MCP 让 AI 助手直接帮你整理 Things 里的待办事项。"
+  },
+  "ph:1377833": {
+    "analyzed_at": "2026-12-24",
+    "first_seen": "2026-12-24",
+    "last_seen": "2026-12-24",
+    "summary": "Snugward 上架 Product Hunt：帮你扫描 Mac 上泄露的 API 密钥，并清理无用垃圾。"
   },
   "v2ex:1258346": {
     "analyzed_at": "2026-11-19",
@@ -2220,5 +2268,33 @@
     "first_seen": "2026-12-23",
     "last_seen": "2026-12-23",
     "summary": "开发者开源了一款 IPTV 组播源探测工具，可检测并筛选可用组播源。"
+  },
+  "v2ex:1267236": {
+    "analyzed_at": "2026-12-24",
+    "first_seen": "2026-12-24",
+    "last_seen": "2026-12-24",
+    "summary": "独立开发者分享 iPhone 相册 App，可从随机翻到的一张合影找回当天还拍的其他照片。"
+  },
+  "v2ex:1267240": {
+    "analyzed_at": "2026-12-24",
+    "first_seen": "2026-12-24",
+    "last_seen": "2026-12-24",
+    "summary": "独立开发者赶在圣诞前推出网页小游戏平台「火花」，自称为烧 token 而做，欢迎体验。"
+  },
+  "v2ex:1267241": {
+    "analyzed_at": "2026-12-24",
+    "first_seen": "2026-12-24",
+    "last_seen": "2026-12-24",
+    "summary": "Vivid Player 播放器现已支持 macOS，作者发帖送兑换码，欢迎取用。"
+  },
+  "v2ex:1267263": {
+    "first_seen": "2026-12-24",
+    "last_seen": "2026-12-24"
+  },
+  "v2ex:1267268": {
+    "analyzed_at": "2026-12-24",
+    "first_seen": "2026-12-24",
+    "last_seen": "2026-12-24",
+    "summary": "独立开发者宣布 Minute Brick 已上架 Google Play，正在招募封闭测试伙伴。"
   }
 }
