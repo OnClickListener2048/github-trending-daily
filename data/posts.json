@@ -293,6 +293,18 @@
     "last_seen": "2026-12-24",
     "summary": "Show HN 新工具追踪 Hacker News 对各家 AI 实验室及其模型的情感倾向，获 399 分热议。"
   },
+  "hn:51028540": {
+    "analyzed_at": "2026-12-25",
+    "first_seen": "2026-12-25",
+    "last_seen": "2026-12-25",
+    "summary": "Say Sans：把英语发音可视化，直观\"看见\"英语听起来是什么样。"
+  },
+  "hn:51035998": {
+    "analyzed_at": "2026-12-25",
+    "first_seen": "2026-12-25",
+    "last_seen": "2026-12-25",
+    "summary": "有开发者用 3D 重建 5.3 公里柏林墙，并还原其 1984 年涂鸦。"
+  },
   "ph:1226465": {
     "analyzed_at": "2026-11-19",
     "first_seen": "2026-11-19",
@@ -1313,6 +1325,36 @@
     "last_seen": "2026-12-24",
     "summary": "Snugward 上架 Product Hunt：帮你扫描 Mac 上泄露的 API 密钥，并清理无用垃圾。"
   },
+  "ph:1379328": {
+    "analyzed_at": "2026-12-25",
+    "first_seen": "2026-12-25",
+    "last_seen": "2026-12-25",
+    "summary": "Product Hunt 今日新品 21st：教你的编程智能体理解并遵循你的设计审美。"
+  },
+  "ph:1379387": {
+    "analyzed_at": "2026-12-25",
+    "first_seen": "2026-12-25",
+    "last_seen": "2026-12-25",
+    "summary": "Railway Express 在 Product Hunt 发布，让每个编程智能体都能拥有独立的云栈副本。"
+  },
+  "ph:1379389": {
+    "analyzed_at": "2026-12-25",
+    "first_seen": "2026-12-25",
+    "last_seen": "2026-12-25",
+    "summary": "n8n"
+  },
+  "ph:1379516": {
+    "analyzed_at": "2026-12-25",
+    "first_seen": "2026-12-25",
+    "last_seen": "2026-12-25",
+    "summary": "Fastdive：Mac 语音助手，能看你的屏幕并直接完成任务，今日 Product Hunt 上线。"
+  },
+  "ph:1379889": {
+    "analyzed_at": "2026-12-25",
+    "first_seen": "2026-12-25",
+    "last_seen": "2026-12-25",
+    "summary": "Skylight：面向 Windows、Mac 和 Linux 的最佳开源动态岛工具"
+  },
   "v2ex:1258346": {
     "analyzed_at": "2026-11-19",
     "first_seen": "2026-11-19",
@@ -2296,5 +2338,35 @@
     "first_seen": "2026-12-24",
     "last_seen": "2026-12-24",
     "summary": "独立开发者宣布 Minute Brick 已上架 Google Play，正在招募封闭测试伙伴。"
+  },
+  "v2ex:1267555": {
+    "analyzed_at": "2026-12-25",
+    "first_seen": "2026-12-25",
+    "last_seen": "2026-12-25",
+    "summary": "V2EX 独立开发者分享自制的\"只有不上班的人才用得上\"的神奇网站，主打非上班族使用场景。"
+  },
+  "v2ex:1267556": {
+    "analyzed_at": "2026-12-25",
+    "first_seen": "2026-12-25",
+    "last_seen": "2026-12-25",
+    "summary": "独立开发者用 muse 做了个塔罗牌抽牌网站，登录送积分，欢迎提意见。"
+  },
+  "v2ex:1267560": {
+    "analyzed_at": "2026-12-25",
+    "first_seen": "2026-12-25",
+    "last_seen": "2026-12-25",
+    "summary": "开发者自训"
+  },
+  "v2ex:1267577": {
+    "analyzed_at": "2026-12-25",
+    "first_seen": "2026-12-25",
+    "last_seen": "2026-12-25",
+    "summary": "V2EX独立开发者发帖，向网友分享自己做的两个被他称为“巨变态”的游戏。"
+  },
+  "v2ex:1267581": {
+    "analyzed_at": "2026-12-25",
+    "first_seen": "2026-12-25",
+    "last_seen": "2026-12-25",
+    "summary": "开源 Mac 机械键盘音效工具 KeyThock，内置木鱼、Lo-Fi、麻将等 8 种解压音效。"
   }
 }

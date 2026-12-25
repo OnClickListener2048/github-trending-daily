@@ -106,6 +106,23 @@
     "streak_days": 1,
     "summary": "自托管、模型无关的自主渗透测试平台，每个发现都带可验证证据。"
   },
+  "BerriAI/litellm": {
+    "analyzed_at": "2026-12-25",
+    "audience": "需要统一接入多家 LLM、做成本管控和多租户密钥管理的平台/后端与 AI 应用团队。",
+    "features": [
+      "统一接口：用 OpenAI 格式调用 OpenAI、Anthropic、Gemini、Bedrock、Azure、VertexAI、vLLM 等 100+ 提供商",
+      "双形态使用：Python SDK 直接集成，或部署 AI Gateway (Proxy Server) 作为组织级集中服务",
+      "成本治理：内置花费追踪、预算与虚拟密钥，支持团队级配额管理",
+      "可靠性与路由：负载均衡、故障切换，声称 1k RPS 下 8ms P95 延迟",
+      "安全护栏与日志：guardrails 策略控制，并记录请求/响应日志用于审计",
+      "全覆盖端点：/chat/completions、/responses、/embeddings、/images、/audio、/batches、/rerank、/messages 等"
+    ],
+    "first_seen": "2026-12-25",
+    "intro": "LiteLLM 是一个可自托管、企业级能力的开源 AI Gateway。它解决多家模型接入时的 SDK 差异、鉴权方式、请求格式和错误类型不统一问题：你可以把它当作 Python SDK 直接集成到代码里，或部署成集中式 Proxy Server 供整个团队使用。核心体验是“一行改成 OpenAI 格式就能换模型”，同时把虚拟密钥、花费追踪、护栏、负载均衡、日志和管理后台一起带上。官方给出的性能基准是 1k RPS 下 8ms P95 延迟，仓库提供 Render、Railway、AWS、GCP 等一键部署入口。",
+    "last_seen": "2026-12-25",
+    "streak_days": 1,
+    "summary": "开源 AI 网关与 Python SDK，用 OpenAI 格式调用 100+ LLM 并统一治理成本、路由与日志。"
+  },
   "BitterSecurity/Decepticon": {
     "analyzed_at": "2026-12-05",
     "audience": "红队成员、渗透测试人员与安全研究员，以及需要在隔离环境中演练攻防的安全团队。",
@@ -1128,9 +1145,21 @@
     "summary": "用 Java 实现各类算法的开源学习仓库，面向教学而非生产性能。"
   },
   "Thysrael/Horizon": {
+    "analyzed_at": "2026-12-25",
+    "audience": "想减少信息过载、希望每天用固定时间看完关键新闻的开发者与技术从业者。",
+    "features": [
+      "接入多个新闻源，持续抓取你关心的资讯（欢迎贡献新源）",
+      "用 AI 筛选、归类和总结新闻，过滤噪音只留重点",
+      "自动生成中英双语每日简报，中英文读者都能直接阅读",
+      "支持 Claude、GPT、Gemini、DeepSeek、豆包、MiniMax 等多种大模型，可自行切换",
+      "提供每日定时自动运行能力，挂上 GitHub Actions 即可每天自动更新",
+      "支持自托管部署，数据与信息源完全由自己掌控，并有在线文档与示例站点"
+    ],
     "first_seen": "2026-11-05",
-    "last_seen": "2026-11-05",
-    "streak_days": 1
+    "intro": "Horizon 是一个可以自己部署的 AI 新闻雷达。它先从你配置的多个新闻源抓取内容，再调用大模型完成筛选、归类和总结，最后每天生成一份中英文双语简报，让你只看真正值得看的部分。项目支持 Claude、GPT、Gemini、DeepSeek、豆包、MiniMax 等多种模型，你可以按成本和效果灵活切换；配合 GitHub Actions 的每日定时任务，也能做到无需手动操作、每天自动产出简报。",
+    "last_seen": "2026-12-25",
+    "streak_days": 1,
+    "summary": "用 AI 把散乱新闻源自动筛选并汇总成中英双语每日简报的自托管新闻雷达。"
   },
   "Tracer-Cloud/opensre": {
     "analyzed_at": "2026-11-19",
@@ -1506,6 +1535,23 @@
     "streak_days": 1,
     "summary": "Anthropic 官方开源插件集，把 Claude 变成各岗位的专员。"
   },
+  "anthropics/sandbox-runtime": {
+    "analyzed_at": "2026-12-25",
+    "audience": "需要给 AI Agent、MCP 服务器或本地脚本收紧权限的开发者与安全工程师。",
+    "features": [
+      "文件系统限制：读取默认全部放行，但可用 denyRead 拒绝访问较大范围，再用 allowRead 重新放行其中指定路径；写入默认全部禁止，必须通过 allowWrite 显式放行路径。",
+      "网络限制：默认断网，通过 allowedDomains 和 deniedDomains 配置域名白名单，流量经宿主上的代理转发。",
+      "Unix socket 限制：控制被沙箱进程对本地 IPC socket 的访问。",
+      "违规监控：在 macOS 上接入系统沙箱违规日志，实时告警。",
+      "使用方便：在 .mcp.json 的命令前加一层 srt 即可把 MCP 服务器关进沙箱，也能作为库嵌入自有程序。",
+      "跨平台：macOS 使用 Seatbelt 动态配置，Linux 使用 bubblewrap 和 network namespace，Windows 使用独立账户、WFP 出站过滤和写受限令牌。"
+    ],
+    "first_seen": "2026-12-25",
+    "intro": "srt 是 Anthropic 为 Claude Code 打造的研究预览版沙箱工具。它借助 macOS 的 sandbox-exec、Linux 的 bubblewrap 和 Windows 的账户级过滤，在操作系统层面为任意进程施加文件与网络双重隔离，不用启动容器。默认采用最小权限，只放行你显式允许的路径和域名，适合用来安全运行 Agent、本地 MCP 服务器和 bash 命令。安装后以 srt \"命令\" 执行，规则写在 ~/.srt-settings.json 中。",
+    "last_seen": "2026-12-25",
+    "streak_days": 1,
+    "summary": "在操作系统层为任意进程加文件与网络沙箱的轻量工具，无需容器。"
+  },
   "anthropics/skills": {
     "analyzed_at": "2026-11-10",
     "audience": "想给 Claude 定制可复用能力、或想学习 Skill 写法的开发者与团队。",
@@ -1519,8 +1565,8 @@
     ],
     "first_seen": "2026-11-08",
     "intro": "这是 Anthropic 公开的 Claude Skills 实现集合。Skill 就是一个文件夹，里面装有说明、脚本和资源，Claude 会在需要时动态加载它们，从而学会按可重复的方式完成特定任务，例如按公司品牌规范做文档、按组织流程分析数据，或自动化个人琐事。仓库收录了覆盖创意设计、开发技术、企业沟通和文档处理的示例技能，每个技能都自包含在独立文件夹中，并含一个 SKILL.md；开发者可从中获取灵感，或参考其中的模式。仓库还以 Apache 2.0 开源了支撑 Claude 文档能力的 docx、pdf、pptx、xlsx 技能，作为复杂生产级技能的参考。用法很简单：在 Claude Code 中把仓库注册为插件市场，再安装 document-skills 或 example-skills；在 Claude.ai 付费计划中已内置；也可通过 Claude API 使用。",
-    "last_seen": "2026-11-10",
-    "streak_days": 3,
+    "last_seen": "2026-12-25",
+    "streak_days": 1,
     "summary": "Anthropic 官方的 Agent Skills 示例库，教 Claude 可复用地完成专项任务。"
   },
   "antirez/ds4": {
@@ -2247,6 +2293,23 @@
     "streak_days": 1,
     "summary": "开源 LLM 网关与路由器，用一个兼容 OpenAI 的接口接入托管、BYOK 与本地模型"
   },
+  "f/prompts.chat": {
+    "analyzed_at": "2026-12-25",
+    "audience": "AI 使用者、提示词工程师，以及希望建立内部私有提示词库并支持合规自托管的企业团队。",
+    "features": [
+      "包含大量精选提示词，支持按网站分类浏览，并可获取 CSV、Markdown、Hugging Face 数据集等多种格式",
+      "网页端提交新提示词，提交后会自动同步回 GitHub 仓库，已有 180k+ star 的社区持续维护",
+      "完整自托管方案，组织可在内网部署并获得完全隐私保护",
+      "Bots 与 Bot Teams：可发现和分享常驻运行的 AI 智能体，以及它们之间转交工作的团队，支持投票、评论、安装指引和变更请求",
+      "免费交互式《提示工程之书》：31+ 章节，覆盖思维链、少样本学习、智能体、计算机使用、AI 辅助软件开发（vibe coding 与 agentic engineering），提供 17 种语言版本",
+      "Prompting for Kids：面向 8-14 岁儿童的交互式游戏化冒险内容"
+    ],
+    "first_seen": "2026-12-25",
+    "intro": "prompts.chat（前身是 Awesome ChatGPT Prompts）是一个开源提示词库，收录了面向 ChatGPT、Claude、Gemini、Llama、Mistral 等各类模型的精选提示词。它解决了“不知道怎么写提示词、好提示词散落各处”的问题：你可以直接在网站按分类浏览，也可以拉取 PROMPTS.md、prompts.csv 或 Hugging Face 数据集随项目一起使用。想在团队内部用？项目支持完整自托管，数据留在自己手里。贡献提示词只需在网页提交，会自动同步回仓库。除提示词外，它还包括开源 AI 智能体和智能体团队，以及一本 31+ 章、覆盖 17 种语言的免费交互式提示工程指南，面向 8-14 岁儿童的儿童版内容也没有落下。",
+    "last_seen": "2026-12-25",
+    "streak_days": 1,
+    "summary": "全球最大的开源 AI 提示词库，可浏览、贡献并私有化自托管部署。"
+  },
   "fastrepl/anarlog": {
     "analyzed_at": "2026-12-19",
     "audience": "需要隐私的会议记录用户与开发者：用 AI 做会议纪要，但不愿让机器人入会或上传录音的团队",
@@ -2535,6 +2598,23 @@
     "last_seen": "2026-11-10",
     "streak_days": 2,
     "summary": "Google DeepMind 维护的通用物理引擎，能快速、准确地仿真带接触的多关节刚体系统。"
+  },
+  "google-gemini/demolab": {
+    "analyzed_at": "2026-12-25",
+    "audience": "使用 Claude Code、Cursor 等编码 Agent 的前端与全栈开发者，以及需要深度调研和视觉化产出的团队。",
+    "features": [
+      "deep-research：派发并行子代理独立检索、核验一手来源并汇总成带引用报告；在数百次盲测中，评审更偏好使用该技能产出的结果（超过 90%）。",
+      "gemini-frontend-design：针对 Gemini 模型的设计偏好调校，覆盖首屏格式、布局、配色、字体、定制图像、文案与动效；评测中相比无技能提升 67%，相比热门第三方前端设计技能提升 75%。",
+      "nano-banana-parallax：基于 Gemini Nano Banana 3 的原生透明通道，用 Node.js + sharp 的 RGBA 管线和 Playwright 像素对比 QA，构建滚动驱动的 4K 多平面 2.5D 视差叙事网站。",
+      "research-visuals：deep-research 的配套技能，用 HTML/SVG 与 Nano Banana 3 生成减法式图表、示意图、硬件剖面、科学与编辑插图及地图，表格保持原生形式。",
+      "双技能联动：在 40 个主题的盲测多模态评审中，deep-research + research-visuals 相对单独使用 deep-research 并配 Mermaid 图表，在 80 次定向对比中赢下 78 次；遇到纯文本提示时，不生成任何视觉内容。",
+      "多客户端安装：支持 Vercel skills CLI、Context7 CLI、Antigravity AGY CLI，以及 Claude Code、Cursor、OpenAI Codex 的插件市场命令，可按单个技能安装或整包安装。"
+    ],
+    "first_seen": "2026-12-25",
+    "intro": "DemoLab 是 Gemini 团队开源的 Agent Skills 库，把设计方向、工作流与脚本封装成按需加载的技能，避免每条提示词都被塞满说明。共四个技能：deep-research 做多智能体调研并输出带引用的报告；gemini-frontend-design 负责网站与 Web 应用设计；nano-banana-parallax 生成滚动驱动的 4K 多层 2.5D 视差叙事站；research-visuals 把验证过的证据转成图表、插图与地图。可通过 Vercel/Context7 CLI 或 Claude Code、Cursor、Codex 等插件市场安装。",
+    "last_seen": "2026-12-25",
+    "streak_days": 1,
+    "summary": "Gemini 团队开源的四款 Agent Skills，涵盖深度调研、前端设计与 2.5D 视差叙事站。"
   },
   "google-gemini/gemini-skills": {
     "analyzed_at": "2026-12-18",
@@ -2943,9 +3023,21 @@
     "summary": "给编码助手装上本地 FFmpeg 视频编辑器，42 个工具自带机器可读契约"
   },
   "kalil0321/reverse-api-engineer": {
+    "analyzed_at": "2026-12-25",
+    "audience": "需要把没有公开 API 的网站变成可用客户端的开发者、数据采集与自动化脚本作者，以及用 Claude Code、Cursor 等代理写代码的工程师",
+    "features": [
+      "浏览器抓包生成 HAR，模型读流量并输出可运行 API 客户端",
+      "手动模式、Agent 模式、engineer 重跑生成三种模式，Shift+Tab 切换",
+      "支持 Python、JS、TS、Go、Java、C#、PHP、Ruby、C、PowerShell 多语言输出",
+      "Agent 模式支持 chrome-mcp（驱动你自己的 Chrome，保留登录态）与 Playwright MCP、Vercel agent-browser CLI",
+      "手动模式可选用独立 Chrome 配置（rae）或附加到自己已登录的 Chrome 窗口（mine）",
+      "生成产物包含 api_client、README、example_usage；可用 engineer <run_id> 基于旧抓包重新生成"
+    ],
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-21",
-    "streak_days": 1
+    "intro": "Reverse API Engineer 是一个 Python CLI 工具：你给出一个网站和一句目标（如\"抓取 Apple 所有招聘岗位\"），它用浏览器访问该站点——由你手动操作，或让 AI 代理自主操作——同时把网络流量录成 HAR 文件。随后由你配置的模型读取这些流量，自动生成可用的 API 客户端代码，支持 Python、JavaScript、TypeScript、Go、Java、C#、PHP、Ruby、C、PowerShell 等语言。再也不用打开 DevTools 翻请求、手动复制 cURL、再拼一个客户端出来。它还能作为 skill 装进 Claude Code、Codex、Cursor、OpenCode 等编码代理，让你直接用自然语言要一个客户端。",
+    "last_seen": "2026-12-25",
+    "streak_days": 1,
+    "summary": "把任意网站逆向成带类型定义的 API 客户端，支持人工浏览和 AI 代理自动抓包"
   },
   "karpathy/nanochat": {
     "first_seen": "2026-11-02",
@@ -3743,7 +3835,7 @@
     ],
     "first_seen": "2026-11-02",
     "intro": "T3 Code 是一个「agent harness 控制面」：它自己不训练模型，而是接管你电脑上已经装好并登录的编码智能体，让你在 iOS、Android、网页和 Electron 桌面端统一查看和控制它们运行。它解决的是 agent 只能在单机终端里跑、离开工位就断线的问题，并沿用你已有的 Claude Code、Codex、Cursor 等订阅，不必另买 API key。装一行 curl 脚本或 npx t3@latest 即可试用；运行 t3 会启动服务并打开本地 Web 应用，t3 service install 能让它常驻后台，再从手机远程接入。",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-25",
     "streak_days": 1,
     "summary": "T3 Code 是 agent 控制台，可用手机、网页或桌面端远程操控本机上的编码智能体。"
   },
@@ -3807,6 +3899,23 @@
     "last_seen": "2026-11-19",
     "streak_days": 1,
     "summary": "一份精选的 MCP 服务器目录，帮你快速找到能接进 AI 的工具"
+  },
+  "pydantic/monty": {
+    "analyzed_at": "2026-12-25",
+    "audience": "需要安全执行 AI 生成代码的 agent 框架开发者与平台工程师，尤其是对延迟敏感的 LLM 工具调用场景。",
+    "features": [
+      "启动快：从运行池中取沙箱实例耗时不到 1ms，官方文档称常见沙箱服务约需 1500ms",
+      "强隔离：沙箱内没有文件系统、环境变量和网络，外部访问只能通过你注入的函数与挂载点",
+      "宿主侧回调：像 nutrition 这样的外部函数在宿主上运行，沙箱内只能看到其返回值",
+      "多语言嵌入：提供 pydantic-monty（Python）、@pydantic/monty（JS/TS）、monty（Rust）三种包",
+      "可控的资源与状态：支持设置资源限制，并提供快照机制来管理执行状态",
+      "可观测的托管版：Pydantic Logfire 的 Agent Sandboxes 运行同一套 worker，并追踪每次执行"
+    ],
+    "first_seen": "2026-12-25",
+    "intro": "Monty 是一个用 Rust 实现的 Python 沙箱，用来执行 LLM 生成的代码，避免容器沙箱带来的延迟、复杂度和成本。从运行中的池里取一个沙箱实例，耗时不到 1ms；官方文档称，除官方托管的 Agent Sandboxes 约需 20ms 外，常见沙箱服务约需 1500ms。沙箱内不存在文件系统、环境变量和网络，它只能通过你传入的函数与挂载点与宿主交互，因此外部调用只在宿主侧执行，沙箱内只拿到返回值。它支持 Python 3.15 子集，可作为 Python、JavaScript/TypeScript 和 Rust 的依赖直接嵌入，已被 Pydantic AI 的 Code Mode 采用。",
+    "last_seen": "2026-12-25",
+    "streak_days": 1,
+    "summary": "用 Rust 编写的高性能 Python 沙箱，专为安全执行 AI 生成的代码而设计。"
   },
   "pydantic/pydantic": {
     "analyzed_at": "2026-12-24",
@@ -4786,6 +4895,23 @@
     "last_seen": "2026-12-17",
     "streak_days": 1,
     "summary": "一套 Markdown 组件，适配七种 AI 编程工具，含 94 个插件、199 个 agent 和 186 个 skill"
+  },
+  "x119/OpenIHU": {
+    "analyzed_at": "2026-12-25",
+    "audience": "沃尔沃 SPA/CMA 车主、应用开发者、逆向工程师、愿意在实车上测试的人以及设计师。",
+    "features": [
+      "全屏原生 CarPlay（748×840 竖屏），替代原厂的小窗口显示",
+      "把手机导航投到方向盘后的 DIM 仪表盘上",
+      "OpenIHU SDK：用于构建 Sensus 应用的工具链、库与示例应用（v0.1，模拟器验证）",
+      "全屏 CarPlay 教程与补丁脚本，在自己车机文件上运行并复现实车验证版本",
+      "为沃尔沃已下线的联网应用（Local Search、天气、Yelp、Internet Maps 等）提供替代方案",
+      "配套文档与工具，降低 Sensus 平台开发门槛，方便新应用接入"
+    ],
+    "first_seen": "2026-12-25",
+    "intro": "沃尔沃在旧版 SPA1 Sensus 车机上停掉了 Local Search、天气、Wikilocation、Yelp、Internet Maps 等联网应用，背后的 HERE 服务已下线，官方也明确不会补上。OpenIHU 就是一个非商业社区，自己动手把这些功能做回来，并开发 Sensus 原本没有的应用。仓库里提供 SDK（工具链、库和示例应用，v0.1，目前只在自研模拟器跑通）以及全屏 CarPlay 的教程和补丁脚本——脚本在你自己的车机文件上运行，可逐字节复现已实车验证的版本。项目不分发任何沃尔沃文件，改车机有风险，请先备份原厂文件。",
+    "last_seen": "2026-12-25",
+    "streak_days": 1,
+    "summary": "沃尔沃 SPA/CMA 车主的开源社区项目，为已停更的 Sensus 车机开发新应用与开发工具。"
   },
   "xtool-org/xtool": {
     "analyzed_at": "2026-11-12",

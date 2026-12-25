@@ -17,233 +17,229 @@
 
 <!-- TRENDING:START -->
 
-# 🔥 GitHub 每日 Trending · 2026-12-24
+# 🔥 GitHub 每日 Trending · 2026-12-25
 
 > 数据来源：[github.com/trending](https://github.com/trending?since=daily) · 每天 08:30（北京时间）自动推送 · 共 10 个仓库
 > 🎨 [打开精美 HTML 报告](https://onclicklistener2048.github.io/github-trending-daily/)（推荐浏览器查看）
 
 ## 🏆 今日精选（详细介绍）
 
-### 1. [mlflow/mlflow](https://github.com/mlflow/mlflow) — ⭐ 29,753（今日 +14）
+### 1. [google-gemini/demolab](https://github.com/google-gemini/demolab) — ⭐ 9,609（今日 +560）
 
-> 开源 AI 工程平台，覆盖 Agent、LLM 与 ML 模型的追踪、评估、监控和提示词优化。
+> Gemini 团队开源的四款 Agent Skills，涵盖深度调研、前端设计与 2.5D 视差叙事站。
 
-MLflow 是一个面向 Agent、LLM 和传统 ML 模型的开源 AI 工程平台，解决 AI 应用上线后难以调试、评估和监控的问题。用法很直接：先用 uvx mlflow server 启动服务，再设置 tracking URI，并调用 mlflow.openai.autolog() 自动记录调用，之后在 UI 中查看 trace、指标和评估结果。它同时提供 Prompt 注册与优化、AI Gateway，以及基于 OpenTelemetry 的观测能力，并支持 Docker、Kubernetes 或任意云自托管整套平台。
+DemoLab 是 Gemini 团队开源的 Agent Skills 库，把设计方向、工作流与脚本封装成按需加载的技能，避免每条提示词都被塞满说明。共四个技能：deep-research 做多智能体调研并输出带引用的报告；gemini-frontend-design 负责网站与 Web 应用设计；nano-banana-parallax 生成滚动驱动的 4K 多层 2.5D 视差叙事站；research-visuals 把验证过的证据转成图表、插图与地图。可通过 Vercel/Context7 CLI 或 Claude Code、Cursor、Codex 等插件市场安装。
 
-- ✨ LLM 与 Agent 全链路可观测性：基于 OpenTelemetry 采集完整 trace，兼容任意 LLM 提供商与 Agent 框架，并支持 MCP
-- ✨ 系统化评估：内置 50+ 指标与 LLM judge，也支持自定义评估，用于追踪质量并提前发现回归
-- ✨ 生产环境监控：持续观测线上应用的质量、成本与安全表现
-- ✨ Prompt 管理与优化：集中管理版本化的提示词，并对提示词进行自动优化调优
-- ✨ AI Gateway：统一管理模型访问权限与调用成本
-- ✨ 多语言 SDK 与开箱集成：提供 Python、TypeScript/JavaScript、Java SDK，通过 autolog 自动接入少量代码即可完成接入
-- 👥 适合谁：适合需要将 LLM 与 Agent 应用推向生产并持续迭代的 AI 工程师、平台团队和 MLOps 团队。
+- ✨ deep-research：派发并行子代理独立检索、核验一手来源并汇总成带引用报告；在数百次盲测中，评审更偏好使用该技能产出的结果（超过 90%）。
+- ✨ gemini-frontend-design：针对 Gemini 模型的设计偏好调校，覆盖首屏格式、布局、配色、字体、定制图像、文案与动效；评测中相比无技能提升 67%，相比热门第三方前端设计技能提升 75%。
+- ✨ nano-banana-parallax：基于 Gemini Nano Banana 3 的原生透明通道，用 Node.js + sharp 的 RGBA 管线和 Playwright 像素对比 QA，构建滚动驱动的 4K 多平面 2.5D 视差叙事网站。
+- ✨ research-visuals：deep-research 的配套技能，用 HTML/SVG 与 Nano Banana 3 生成减法式图表、示意图、硬件剖面、科学与编辑插图及地图，表格保持原生形式。
+- ✨ 双技能联动：在 40 个主题的盲测多模态评审中，deep-research + research-visuals 相对单独使用 deep-research 并配 Mermaid 图表，在 80 次定向对比中赢下 78 次；遇到纯文本提示时，不生成任何视觉内容。
+- ✨ 多客户端安装：支持 Vercel skills CLI、Context7 CLI、Antigravity AGY CLI，以及 Claude Code、Cursor、OpenAI Codex 的插件市场命令，可按单个技能安装或整包安装。
+- 👥 适合谁：使用 Claude Code、Cursor 等编码 Agent 的前端与全栈开发者，以及需要深度调研和视觉化产出的团队。
 
-`Python` · Fork 6,812 · 🔗 [官网](https://mlflow.org)
+`JavaScript` · Fork 602
 
-### 2. [pydantic/pydantic](https://github.com/pydantic/pydantic) — ⭐ 30,293（今日 +34）
+### 2. [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) — ⭐ 10,445（今日 +986）
 
-> 用 Python 类型提示做数据校验的库，快速且可扩展
+> 把任意网站逆向成带类型定义的 API 客户端，支持人工浏览和 AI 代理自动抓包
 
-Pydantic 让你用纯 Python 类型注解定义数据应该长什么样，然后自动完成解析与校验。你只需写一个继承 BaseModel 的类，声明字段类型和默认值，把外部传入的字典直接喂进去，它就会把 "123" 转成 int、把时间字符串转成 datetime、把字节串转成数字，类型不符时抛出清晰错误。它兼容 IDE、linter 和类型检查器，V2 是彻底重写版本，性能大幅提升，同时内置 V1 兼容层，便于渐进升级。
+Reverse API Engineer 是一个 Python CLI 工具：你给出一个网站和一句目标（如"抓取 Apple 所有招聘岗位"），它用浏览器访问该站点——由你手动操作，或让 AI 代理自主操作——同时把网络流量录成 HAR 文件。随后由你配置的模型读取这些流量，自动生成可用的 API 客户端代码，支持 Python、JavaScript、TypeScript、Go、Java、C#、PHP、Ruby、C、PowerShell 等语言。再也不用打开 DevTools 翻请求、手动复制 cURL、再拼一个客户端出来。它还能作为 skill 装进 Claude Code、Codex、Cursor、OpenCode 等编码代理，让你直接用自然语言要一个客户端。
 
-- ✨ 基于类型注解声明数据模型并自动校验
-- ✨ 自动类型转换：字符串转数字、时间字符串转 datetime、字节转数值等
-- ✨ 字段默认值与可选类型（如 datetime | None）声明
-- ✨ 校验失败时给出清晰报错信息
-- ✨ 与 IDE、linter、类型检查器良好协作
-- ✨ V2 重写带来的性能提升，并内置 V1 兼容层支持渐进式升级
-- 👥 适合谁：需要处理外部数据（API 请求、配置、JSON）的 Python 开发者
+- ✨ 浏览器抓包生成 HAR，模型读流量并输出可运行 API 客户端
+- ✨ 手动模式、Agent 模式、engineer 重跑生成三种模式，Shift+Tab 切换
+- ✨ 支持 Python、JS、TS、Go、Java、C#、PHP、Ruby、C、PowerShell 多语言输出
+- ✨ Agent 模式支持 chrome-mcp（驱动你自己的 Chrome，保留登录态）与 Playwright MCP、Vercel agent-browser CLI
+- ✨ 手动模式可选用独立 Chrome 配置（rae）或附加到自己已登录的 Chrome 窗口（mine）
+- ✨ 生成产物包含 api_client、README、example_usage；可用 engineer <run_id> 基于旧抓包重新生成
+- 👥 适合谁：需要把没有公开 API 的网站变成可用客户端的开发者、数据采集与自动化脚本作者，以及用 Claude Code、Cursor 等代理写代码的工程师
 
-`Python` · Fork 3,411 · 🔗 [官网](https://pydantic.dev/docs/validation)
+`Python` · Fork 972 · 🔗 [官网](https://reverseapi.dev)
 
-### 3. [apache/kafka](https://github.com/apache/kafka) — ⭐ 34,496（今日 +17）
+### 3. [f/prompts.chat](https://github.com/f/prompts.chat) — ⭐ 181,329（今日 +127）
 
-> Apache Kafka：分布式事件流平台，支撑高吞吐数据管道与实时流分析
+> 全球最大的开源 AI 提示词库，可浏览、贡献并私有化自托管部署。
 
-Apache Kafka 是开源的分布式事件流平台，被数千家公司用于构建高性能数据管道、流式分析、数据集成与关键业务应用。这个仓库是它的完整源码，含 broker、clients、streams 等模块，用 Gradle 构建：./gradlew jar 打包后按官网 Quickstart 启动；也可用 kafka-storage.sh 生成 cluster id、格式化存储，再由 kafka-server-start.sh 启动 broker，或直接 docker run apache/kafka:latest。需要 Java，项目用 17/25 构建测试，Scala 2.13 是唯一支持版本。
+prompts.chat（前身是 Awesome ChatGPT Prompts）是一个开源提示词库，收录了面向 ChatGPT、Claude、Gemini、Llama、Mistral 等各类模型的精选提示词。它解决了“不知道怎么写提示词、好提示词散落各处”的问题：你可以直接在网站按分类浏览，也可以拉取 PROMPTS.md、prompts.csv 或 Hugging Face 数据集随项目一起使用。想在团队内部用？项目支持完整自托管，数据留在自己手里。贡献提示词只需在网页提交，会自动同步回仓库。除提示词外，它还包括开源 AI 智能体和智能体团队，以及一本 31+ 章、覆盖 17 种语言的免费交互式提示工程指南，面向 8-14 岁儿童的儿童版内容也没有落下。
 
-- ✨ 完整源码仓库：包含 broker、clients、streams 等模块，覆盖数据管道、流式分析、数据集成等场景
-- ✨ Gradle 构建体系：./gradlew jar 生成 JAR，srcJar、javadocJar、scaladocJar、docsJar 按需产出
-- ✨ 多种启动方式：kafka-storage.sh format 初始化存储后由 kafka-server-start.sh 启动 broker，或 docker run -p 9092:9092 apache/kafka:latest
-- ✨ 测试运行：./gradlew test 跑单测与集成测试，可单独 unitTest/integrationTest，支持 --tests 精确到测试类或方法、--rerun-tasks 强制重跑
-- ✨ 可调测试行为：-Pkafka.test.run.flaky=true 运行标记为 flaky 的用例，-PmaxTestRetries / -PmaxTestRetryFailures 开启失败重试
-- ✨ 覆盖率与发布：reportCoverage 生成报告（core 用 scoverage，其他模块用 JaCoCo），releaseTarGz 产出二进制发布压缩包
-- 👥 适合谁：需要搭建数据管道、做实时流处理，或对 Kafka 做二次开发与源码调试的 Java 开发者和平台工程师
+- ✨ 包含大量精选提示词，支持按网站分类浏览，并可获取 CSV、Markdown、Hugging Face 数据集等多种格式
+- ✨ 网页端提交新提示词，提交后会自动同步回 GitHub 仓库，已有 180k+ star 的社区持续维护
+- ✨ 完整自托管方案，组织可在内网部署并获得完全隐私保护
+- ✨ Bots 与 Bot Teams：可发现和分享常驻运行的 AI 智能体，以及它们之间转交工作的团队，支持投票、评论、安装指引和变更请求
+- ✨ 免费交互式《提示工程之书》：31+ 章节，覆盖思维链、少样本学习、智能体、计算机使用、AI 辅助软件开发（vibe coding 与 agentic engineering），提供 17 种语言版本
+- ✨ Prompting for Kids：面向 8-14 岁儿童的交互式游戏化冒险内容
+- 👥 适合谁：AI 使用者、提示词工程师，以及希望建立内部私有提示词库并支持合规自托管的企业团队。
 
-`Java` · Fork 15,793 · 🔗 [官网](https://kafka.apache.org/)
+`MDX` · Fork 22,937 · 🔗 [官网](https://prompts.chat)
 
-### 4. [solidjs/solid](https://github.com/solidjs/solid) — ⭐ 37,238（今日 +1）
+### 4. [BerriAI/litellm](https://github.com/BerriAI/litellm) — ⭐ 65,847（今日 +75）
 
-> Solid 是一个用细粒度响应式直接更新真实 DOM 的声明式 JavaScript UI 库，不依赖虚拟 DOM。
+> 开源 AI 网关与 Python SDK，用 OpenAI 格式调用 100+ LLM 并统一治理成本、路由与日志。
 
-Solid 用编译器把 JSX 模板编译成真实的 DOM 操作，再用细粒度响应式精确更新数据变化所影响的那部分代码。它要解决的是虚拟 DOM diff 带来的运行时开销，以及组件反复重渲染带来的心智负担：组件函数只在挂载时执行一次，之后的更新精确到具体的 DOM 节点和表达式。用法上，用 createSignal、createMemo、createStore 声明状态，在 JSX 里读取即可自动建立依赖；更新会在微任务中批量执行，也可以调用 flush() 同步刷新。它通过 @solidjs/vite-plugin 接入 Vite，开箱即用，还支持流式 SSR 与渐进式水合。
+LiteLLM 是一个可自托管、企业级能力的开源 AI Gateway。它解决多家模型接入时的 SDK 差异、鉴权方式、请求格式和错误类型不统一问题：你可以把它当作 Python SDK 直接集成到代码里，或部署成集中式 Proxy Server 供整个团队使用。核心体验是“一行改成 OpenAI 格式就能换模型”，同时把虚拟密钥、花费追踪、护栏、负载均衡、日志和管理后台一起带上。官方给出的性能基准是 1k RPS 下 8ms P95 延迟，仓库提供 Render、Railway、AWS、GCP 等一键部署入口。
 
-- ✨ 细粒度响应式更新真实 DOM，没有虚拟 DOM diff
-- ✨ render-once 组件：组件函数只运行一次，更新精确到单个表达式
-- ✨ 声明式响应式原语：createSignal、createMemo、createStore，读取即自动追踪依赖
-- ✨ 微任务批量更新，并提供 flush() 用于同步互操作
-- ✨ 一等公民的异步支持：任意计算可返回 Promise/AsyncIterable，以 <Loading> 作为边界
-- ✨ 乐观 UI 原语 createOptimistic/createOptimisticStore 与结构化 action 变更
-- 👥 适合谁：适合追求极致运行时性能、喜欢 JSX 与 TypeScript、希望组件逻辑简单可预测的前端开发者。
+- ✨ 统一接口：用 OpenAI 格式调用 OpenAI、Anthropic、Gemini、Bedrock、Azure、VertexAI、vLLM 等 100+ 提供商
+- ✨ 双形态使用：Python SDK 直接集成，或部署 AI Gateway (Proxy Server) 作为组织级集中服务
+- ✨ 成本治理：内置花费追踪、预算与虚拟密钥，支持团队级配额管理
+- ✨ 可靠性与路由：负载均衡、故障切换，声称 1k RPS 下 8ms P95 延迟
+- ✨ 安全护栏与日志：guardrails 策略控制，并记录请求/响应日志用于审计
+- ✨ 全覆盖端点：/chat/completions、/responses、/embeddings、/images、/audio、/batches、/rerank、/messages 等
+- 👥 适合谁：需要统一接入多家 LLM、做成本管控和多租户密钥管理的平台/后端与 AI 应用团队。
 
-`TypeScript` · Fork 1,265 · 🔗 [官网](https://solidjs.com)
+`Python` · Fork 14,391 · 🔗 [官网](https://docs.litellm.ai/docs/)
 
-### 5. [sveltejs/svelte](https://github.com/sveltejs/svelte) — ⭐ 90,279（今日 +24）
+### 5. [anthropics/skills](https://github.com/anthropics/skills) — ⭐ 212,023（今日 +414）
 
-> 把声明式组件编译成高效 JavaScript，并精准更新 DOM 的 Web 框架。
+> Anthropic 官方的 Agent Skills 示例库，教 Claude 可复用地完成专项任务。
 
-Svelte 提供了一种构建 Web 应用的新方式：一个编译器，它接收你写的声明式组件，把这些组件转换成高效的 JavaScript，并在数据变化时精准地更新 DOM。它要解决的是传统前端框架把大量工作留到浏览器运行时、依赖运行时机制查找界面差异所带来的开销问题——Svelte 把这一步提前到构建阶段完成。使用上，你按组件的方式组织界面和逻辑，交给 Svelte 编译后产出可直接运行的前端代码。项目采用 MIT 许可，开发完全由志愿者社区推动。
+这是 Anthropic 公开的 Claude Skills 实现集合。Skill 就是一个文件夹，里面装有说明、脚本和资源，Claude 会在需要时动态加载它们，从而学会按可重复的方式完成特定任务，例如按公司品牌规范做文档、按组织流程分析数据，或自动化个人琐事。仓库收录了覆盖创意设计、开发技术、企业沟通和文档处理的示例技能，每个技能都自包含在独立文件夹中，并含一个 SKILL.md；开发者可从中获取灵感，或参考其中的模式。仓库还以 Apache 2.0 开源了支撑 Claude 文档能力的 docx、pdf、pptx、xlsx 技能，作为复杂生产级技能的参考。用法很简单：在 Claude Code 中把仓库注册为插件市场，再安装 document-skills 或 example-skills；在 Claude.ai 付费计划中已内置；也可通过 Claude API 使用。
 
-- ✨ 编译器式框架：在构建阶段将声明式组件转换为高效 JavaScript，而不是在浏览器里背着沉重的运行时
-- ✨ 精准更新 DOM（surgically updates the DOM），数据变化时只改动真正需要改的部分，无需整棵虚拟 DOM 比对
-- ✨ 声明式组件写法，界面与逻辑按组件组织，可读性和可维护性更好
-- ✨ MIT 许可的完全开源项目，代码与许可条款透明
-- ✨ 由志愿者社区驱动开发，可通过 Open Collective 资助，捐款用于托管等开发相关支出
-- ✨ 有公开的 roadmap 和 Contributing Guide（含 packages/svelte 包）方便了解进展与参与贡献
-- 👥 适合谁：希望减少运行时开销、愿意尝试编译式框架的前端开发者与 Web 应用团队。
+- ✨ Skill 机制：文件夹 + SKILL.md，Claude 按需动态加载
+- ✨ YAML frontmatter 仅需 name 与 description 两个字段
+- ✨ 按创意设计、开发技术、企业沟通、文档四类组织的示例技能集
+- ✨ 开源 docx / pdf / pptx / xlsx 文档创建与编辑技能，生产环境在用
+- ✨ Claude Code 插件市场一键安装 document-skills 或 example-skills
+- ✨ 提供 Agent Skills 规范文档与 template 模板起步
+- 👥 适合谁：想给 Claude 定制可复用能力、或想学习 Skill 写法的开发者与团队。
 
-`JavaScript` · Fork 5,442 · 🔗 [官网](https://svelte.dev)
+`Python` · Fork 24,714
 
-### 6. [golang/go](https://github.com/golang/go) — ⭐ 138,445（今日 +45）
+### 6. [pingdotgg/t3code](https://github.com/pingdotgg/t3code) — ⭐ 111,306（今日 +1,051）
 
-> Go 语言官方仓库，一门让构建简单、可靠、高效软件变得容易的开源编程语言。
+> T3 Code 是 agent 控制台，可用手机、网页或桌面端远程操控本机上的编码智能体。
 
-这是 Go 编程语言（Golang）的官方代码仓库，由 Go 团队和遍布全球的数千名贡献者共同维护。正如其定位，Go 旨在让开发者更容易构建简单、可靠、高效的软件。仓库的正式仓库托管在 go.googlesource.com/go，GitHub 上提供镜像。使用上，可直接从 go.dev/dl 下载官方二进制发行版并按 go.dev/doc/install 安装；若你的操作系统和架构没有对应的二进制包，则可参考 go.dev/doc/install/source 从源码安装。除特别说明外，Go 源码文件均以 BSD 风格许可证分发。
+T3 Code 是一个「agent harness 控制面」：它自己不训练模型，而是接管你电脑上已经装好并登录的编码智能体，让你在 iOS、Android、网页和 Electron 桌面端统一查看和控制它们运行。它解决的是 agent 只能在单机终端里跑、离开工位就断线的问题，并沿用你已有的 Claude Code、Codex、Cursor 等订阅，不必另买 API key。装一行 curl 脚本或 npx t3@latest 即可试用；运行 t3 会启动服务并打开本地 Web 应用，t3 service install 能让它常驻后台，再从手机远程接入。
 
-- ✨ 官方开源编程语言仓库，正式仓库位于 go.googlesource.com/go，GitHub 提供镜像
-- ✨ 官方二进制发行版可通过 go.dev/dl 下载，并按 go.dev/doc/install 安装
-- ✨ 支持按 go.dev/doc/install/source 指引从源码编译安装，覆盖没有二进制包的平台与架构
-- ✨ 源码默认采用 BSD 风格许可证，见仓库 LICENSE 文件
-- ✨ 由数千名贡献者共同开发，贡献前需阅读 go.dev/doc/contribute 指南
-- ✨ Issue 追踪器仅用于 bug 报告和提案，提问交流请参考 go.dev/wiki/Questions
-- 👥 适合谁：适合希望用 Go 构建简单、可靠、高效软件的开发者，以及想参与 Go 语言开发的贡献者。
+- ✨ 一个界面统管本机多个编码智能体：Claude Code、Codex、Cursor、Grok Build、OpenCode、Antigravity、fx
+- ✨ iOS、Android、Web、Electron 桌面四端覆盖，支持从手机或另一台机器远程访问
+- ✨ 复用你已有的订阅和 CLI 登录状态，前提是这些工具已在本机安装并认证
+- ✨ 安装轻量：一行 curl / PowerShell 脚本，或 npx t3@latest 免安装试用，t3 update 升级
+- ✨ 可注册为后台服务常驻运行，并支持通过 MCP 让外部 agent 接入
+- ✨ 提供权限模式、键盘快捷键、项目设置、外观偏好和多账号切换等细粒度控制
+- 👥 适合谁：已经在用 Claude Code、Codex 等命令行 agent 写代码，并希望多端或远程操控它们的开发者。
 
-`Go` · Fork 19,595 · 🔗 [官网](https://go.dev)
+`TypeScript` · Fork 18,394 · 🔗 [官网](https://t3.codes)
 
-### 7. [dmlc/xgboost](https://github.com/dmlc/xgboost) — ⭐ 29,205（今日 +5）
+### 7. [anthropics/sandbox-runtime](https://github.com/anthropics/sandbox-runtime) — ⭐ 8,488（今日 +435）
 
-> 高效、灵活、可移植的分布式梯度提升树库，单机到集群用同一套代码。
+> 在操作系统层为任意进程加文件与网络沙箱的轻量工具，无需容器。
 
-XGBoost 是基于梯度提升框架的并行树提升（GBDT/GBRT/GBM）库，用统一的接口解决分类、回归、排序等数据科学问题。它的核心优势是在大规模数据下依然又快又准：同一套代码既能在单机笔记本上训练，也能直接运行在 Kubernetes、Hadoop、SGE、Spark、PySpark、Dask 等分布式环境，处理数十亿级样本。提供 Python、R、Java、Scala、C 等多语言绑定，Conda/PyPI/CRAN 均可直接安装，从实验原型到生产部署都能沿用。采用 Apache-2 协议开源，持续获得活跃社区和 CI/测试基础设施的支持。
+srt 是 Anthropic 为 Claude Code 打造的研究预览版沙箱工具。它借助 macOS 的 sandbox-exec、Linux 的 bubblewrap 和 Windows 的账户级过滤，在操作系统层面为任意进程施加文件与网络双重隔离，不用启动容器。默认采用最小权限，只放行你显式允许的路径和域名，适合用来安全运行 Agent、本地 MCP 服务器和 bash 命令。安装后以 srt "命令" 执行，规则写在 ~/.srt-settings.json 中。
 
-- ✨ 并行树提升算法，支持 GBDT/GBRT/GBM 等多种梯度提升形态
-- ✨ 分类、回归、排序等通用机器学习任务，精度与速度兼顾
-- ✨ 单机与分布式统一：Kubernetes、Hadoop、Spark、PySpark、Dask、Flink 等环境运行同一份代码
-- ✨ Python、R、Java、Scala、C 等多语言绑定，覆盖主流数据科学栈
-- ✨ 可扩展到数十亿级样本的大规模训练
-- ✨ 与 Optuna 等超参数调优生态集成，并提供 Colab 教程示例
-- 👥 适合谁：处理表格或结构化数据、追求精度和训练速度的数据科学家、算法工程师及 MLOps 团队。
+- ✨ 文件系统限制：读取默认全部放行，但可用 denyRead 拒绝访问较大范围，再用 allowRead 重新放行其中指定路径；写入默认全部禁止，必须通过 allowWrite 显式放行路径。
+- ✨ 网络限制：默认断网，通过 allowedDomains 和 deniedDomains 配置域名白名单，流量经宿主上的代理转发。
+- ✨ Unix socket 限制：控制被沙箱进程对本地 IPC socket 的访问。
+- ✨ 违规监控：在 macOS 上接入系统沙箱违规日志，实时告警。
+- ✨ 使用方便：在 .mcp.json 的命令前加一层 srt 即可把 MCP 服务器关进沙箱，也能作为库嵌入自有程序。
+- ✨ 跨平台：macOS 使用 Seatbelt 动态配置，Linux 使用 bubblewrap 和 network namespace，Windows 使用独立账户、WFP 出站过滤和写受限令牌。
+- 👥 适合谁：需要给 AI Agent、MCP 服务器或本地脚本收紧权限的开发者与安全工程师。
 
-`C++` · Fork 9,049 · 🔗 [官网](https://xgboost.readthedocs.io/)
+`TypeScript` · Fork 760
 
-### 8. [vllm-project/vllm](https://github.com/vllm-project/vllm) — ⭐ 99,464（今日 +55）
+### 8. [pydantic/monty](https://github.com/pydantic/monty) — ⭐ 9,941（今日 +118）
 
-> 开源高吞吐、省显存的 LLM 推理与部署引擎，让大模型服务变得快速且低成本
+> 用 Rust 编写的高性能 Python 沙箱，专为安全执行 AI 生成的代码而设计。
 
-vLLM 是 UC Berkeley Sky Computing Lab 起源、由 2000 多名贡献者共建的开源 LLM 推理服务库，核心解决大模型部署时吞吐低、显存吃紧的问题：PagedAttention 分页管理 KV Cache，连续批处理与 chunked prefill 让请求流水线化。安装 uv pip install vllm 即可启动 OpenAI 兼容 API 服务，也能加载 Hugging Face 上的 200+ 模型架构，支持流式输出、结构化输出与多机并行推理。
+Monty 是一个用 Rust 实现的 Python 沙箱，用来执行 LLM 生成的代码，避免容器沙箱带来的延迟、复杂度和成本。从运行中的池里取一个沙箱实例，耗时不到 1ms；官方文档称，除官方托管的 Agent Sandboxes 约需 20ms 外，常见沙箱服务约需 1500ms。沙箱内不存在文件系统、环境变量和网络，它只能通过你传入的函数与挂载点与宿主交互，因此外部调用只在宿主侧执行，沙箱内只拿到返回值。它支持 Python 3.15 子集，可作为 Python、JavaScript/TypeScript 和 Rust 的依赖直接嵌入，已被 Pydantic AI 的 Code Mode 采用。
 
-- ✨ PagedAttention 高效管理注意力 K/V 显存，配连续批处理、chunked prefill 与前缀缓存提升吞吐
-- ✨ 覆盖 FP8、NVFP4、INT8/INT4、GPTQ/AWQ、GGUF 等多种量化方案，配合 FlashAttention、FlashInfer、CUTLASS 等优化内核
-- ✨ 支持张量、流水线、数据、专家与上下文并行，并可做 prefill/decode 分离式部署
-- ✨ 兼容 OpenAI API，另提供 Anthropic Messages API 与 gRPC，支持流式输出、工具调用与推理过程解析
-- ✨ 投机解码（n-gram、EAGLE 等）、结构化输出（xgrammar/guidance）与多 LoRA 服务
-- ✨ 硬件覆盖面广：NVIDIA/AMD/Intel GPU、x86/ARM/PowerPC CPU，以及 TPU、Gaudi、Ascend、Apple Silicon 等插件
-- 👥 适合谁：需要自建高性能模型服务的 AI 工程师、推理平台与基础设施团队，以及做 LLM 系统研究的研究者
+- ✨ 启动快：从运行池中取沙箱实例耗时不到 1ms，官方文档称常见沙箱服务约需 1500ms
+- ✨ 强隔离：沙箱内没有文件系统、环境变量和网络，外部访问只能通过你注入的函数与挂载点
+- ✨ 宿主侧回调：像 nutrition 这样的外部函数在宿主上运行，沙箱内只能看到其返回值
+- ✨ 多语言嵌入：提供 pydantic-monty（Python）、@pydantic/monty（JS/TS）、monty（Rust）三种包
+- ✨ 可控的资源与状态：支持设置资源限制，并提供快照机制来管理执行状态
+- ✨ 可观测的托管版：Pydantic Logfire 的 Agent Sandboxes 运行同一套 worker，并追踪每次执行
+- 👥 适合谁：需要安全执行 AI 生成代码的 agent 框架开发者与平台工程师，尤其是对延迟敏感的 LLM 工具调用场景。
 
-`Python` · Fork 26,733 · 🔗 [官网](https://vllm.ai)
+`Rust` · Fork 588 · 🔗 [官网](https://pydantic.dev/docs/monty/)
 
-### 9. [n8n-io/n8n](https://github.com/n8n-io/n8n) — ⭐ 215,246（今日 +139）
+### 9. [Thysrael/Horizon](https://github.com/Thysrael/Horizon) — ⭐ 17,229（今日 +361）
 
-> 可自托管或云端的 fair-code 工作流自动化平台，原生支持构建和运营 AI 智能体。
+> 用 AI 把散乱新闻源自动筛选并汇总成中英双语每日简报的自托管新闻雷达。
 
-n8n 是一个 fair-code（源码可见、可自托管、可扩展）的工作流自动化平台，把可视化画布和自定义代码结合起来。它要解决的是：AI 自动化从原型走向生产时，既能编排多步智能体、接入自有数据和模型，又能保留逻辑分支、人工审批和可观测性，而不是把业务流程绑死在某一家模型厂商上。用法很直接：有 Docker 就能用官方脚本或一条 docker run 命令在本地 5678 端口启动编辑器，也可以直接用云端版；在画布上拖拽节点搭建流程，需要时插入 JavaScript、Python 或 npm 包，再连接 1500+ 集成把 AI 接入现有系统。
+Horizon 是一个可以自己部署的 AI 新闻雷达。它先从你配置的多个新闻源抓取内容，再调用大模型完成筛选、归类和总结，最后每天生成一份中英文双语简报，让你只看真正值得看的部分。项目支持 Claude、GPT、Gemini、DeepSeek、豆包、MiniMax 等多种模型，你可以按成本和效果灵活切换；配合 GitHub Actions 的每日定时任务，也能做到无需手动操作、每天自动产出简报。
 
-- ✨ AI 原生：用自有数据、模型和工具构建并运营多步 AI 智能体与工作流
-- ✨ 模型不锁定：可接 OpenAI、Anthropic、Google 或开源模型，切换供应商无需改动架构
-- ✨ 从原型到生产：支持逻辑分支、工具调用、人工审批和完整可观测性
-- ✨ 可视化 + 代码：画布拖拽搭建，按需嵌入 JavaScript、Python 和 npm 包
-- ✨ 企业级能力：自托管部署，提供基于角色的访问控制、审计追踪，适配敏感数据
-- ✨ 生态丰富：1500+ 集成与 9000+ 工作流模板，快速对接现有系统
-- 👥 适合谁：需要把 AI 工作流落到生产、又想自托管掌控数据的开发者和自动化团队。
+- ✨ 接入多个新闻源，持续抓取你关心的资讯（欢迎贡献新源）
+- ✨ 用 AI 筛选、归类和总结新闻，过滤噪音只留重点
+- ✨ 自动生成中英双语每日简报，中英文读者都能直接阅读
+- ✨ 支持 Claude、GPT、Gemini、DeepSeek、豆包、MiniMax 等多种大模型，可自行切换
+- ✨ 提供每日定时自动运行能力，挂上 GitHub Actions 即可每天自动更新
+- ✨ 支持自托管部署，数据与信息源完全由自己掌控，并有在线文档与示例站点
+- 👥 适合谁：想减少信息过载、希望每天用固定时间看完关键新闻的开发者与技术从业者。
 
-`TypeScript` · Fork 61,973 · 🔗 [官网](https://n8n.io)
+`Python` · Fork 2,485 · 🔗 [官网](https://www.horizon1123.top)
 
-### 10. [electron/electron](https://github.com/electron/electron) — ⭐ 124,569（今日 +17）
+### 10. [x119/OpenIHU](https://github.com/x119/OpenIHU) — ⭐ 264（今日 +37）
 
-> 用 JavaScript、HTML 和 CSS 构建跨平台桌面应用的框架
+> 沃尔沃 SPA/CMA 车主的开源社区项目，为已停更的 Sensus 车机开发新应用与开发工具。
 
-Electron 是一个让你用 Web 技术写桌面程序的框架，底层基于 Node.js 和 Chromium。它解决的痛点是：不用为 macOS、Windows、Linux 各写一套原生界面，一套前端代码就能打包成三端桌面应用，同时还能通过 Node.js 调用本地文件、系统 API 等能力。Visual Studio Code 等大量应用都基于它构建。使用上，在项目里执行 npm install electron --save-dev 装开发依赖即可，每个版本都自带 mac、Windows、Linux 的预编译二进制。新手可以用 Electron Fiddle 跑小实验、试 API、切换 Electron 版本。
+沃尔沃在旧版 SPA1 Sensus 车机上停掉了 Local Search、天气、Wikilocation、Yelp、Internet Maps 等联网应用，背后的 HERE 服务已下线，官方也明确不会补上。OpenIHU 就是一个非商业社区，自己动手把这些功能做回来，并开发 Sensus 原本没有的应用。仓库里提供 SDK（工具链、库和示例应用，v0.1，目前只在自研模拟器跑通）以及全屏 CarPlay 的教程和补丁脚本——脚本在你自己的车机文件上运行，可逐字节复现已实车验证的版本。项目不分发任何沃尔沃文件，改车机有风险，请先备份原厂文件。
 
-- ✨ 一套 JS/HTML/CSS 代码同时支持 macOS、Windows 和 Linux 桌面
-- ✨ 内置 Node.js，可在桌面应用中直接做程序、文件、系统级操作
-- ✨ 基于 Chromium，Web 前端生态和调试工具直接可用
-- ✨ 每个版本提供预编译二进制，支持 Intel x64 与 Apple Silicon、arm64 等多架构
-- ✨ Electron Fiddle 提供示例代码、快速运行打包和小型实验环境
-- ✨ 官方文档多语言翻译（中、法、德、日、葡、俄、西）与国内镜像加速安装
-- 👥 适合谁：熟悉 Web 前端、需要把产品做成三端桌面应用的开发者与团队
+- ✨ 全屏原生 CarPlay（748×840 竖屏），替代原厂的小窗口显示
+- ✨ 把手机导航投到方向盘后的 DIM 仪表盘上
+- ✨ OpenIHU SDK：用于构建 Sensus 应用的工具链、库与示例应用（v0.1，模拟器验证）
+- ✨ 全屏 CarPlay 教程与补丁脚本，在自己车机文件上运行并复现实车验证版本
+- ✨ 为沃尔沃已下线的联网应用（Local Search、天气、Yelp、Internet Maps 等）提供替代方案
+- ✨ 配套文档与工具，降低 Sensus 平台开发门槛，方便新应用接入
+- 👥 适合谁：沃尔沃 SPA/CMA 车主、应用开发者、逆向工程师、愿意在实车上测试的人以及设计师。
 
-`C++` · Fork 18,011 · 🔗 [官网](https://electronjs.org)
+`Python` · Fork 54
 
 
 ## 🚀 Show HN 今日新品
 
-[Tracking HN sentiment on AI labs and their models](https://news.ycombinator.com/item?id=51026332) · ⬆️ 399 · 💬 190
+[I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti](https://news.ycombinator.com/item?id=51035998) · ⬆️ 250 · 💬 90
 
-> Show HN 新工具追踪 Hacker News 对各家 AI 实验室及其模型的情感倾向，获 399 分热议。
+> 有开发者用 3D 重建 5.3 公里柏林墙，并还原其 1984 年涂鸦。
 
-[Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB](https://news.ycombinator.com/item?id=51022963) · ⬆️ 316 · 💬 96
+[Say Sans – see how English sounds](https://news.ycombinator.com/item?id=51028540) · ⬆️ 207 · 💬 104
 
-> Inferrax 是用 Rust 与 Metal 4.1 打造的 LLM 引擎，可在 23 GiB 显存中运行 95B MoE 模型。
-
-[ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip](https://news.ycombinator.com/item?id=50972864) · ⬆️ 157 · 💬 52
-
-> ESP-DECT：在 5 美元的 ESP32-S3 上实现 DECT 基站，无需专用 DECT 芯片。
+> Say Sans：把英语发音可视化，直观"看见"英语听起来是什么样。
 
 
 ## 🧡 Product Hunt 今日榜
 
-[Snugward](https://www.producthunt.com/products/snugward) · Product Hunt
+[n8n Werk](https://www.producthunt.com/products/n8n-io) · Product Hunt
 
-> Snugward 上架 Product Hunt：帮你扫描 Mac 上泄露的 API 密钥，并清理无用垃圾。
+> n8n
 
-[YoLearn Live Tutor](https://www.producthunt.com/products/yolearn-voice-tutor) · Product Hunt
+[21st](https://www.producthunt.com/products/21st-dev-the-npm-for-design-engineers) · Product Hunt
 
-> YoLearn Live Tutor：AI 直播家教可实时对话、手绘演示，并依据你的教材授课。
+> Product Hunt 今日新品 21st：教你的编程智能体理解并遵循你的设计审美。
 
-[GentleMail](https://www.producthunt.com/products/gentlemail) · Product Hunt
+[Skylight](https://www.producthunt.com/products/skylight-5) · Product Hunt
 
-> GentleMail 是一个开源邮件平台，可直接部署在你自己的 Cloudflare 账户上。
+> Skylight：面向 Windows、Mac 和 Linux 的最佳开源动态岛工具
 
-[Browser use Permission Layer for agents](https://www.producthunt.com/products/browser-use-permission-layer-for-agents) · Product Hunt
+[Fastdive](https://www.producthunt.com/products/fastdive) · Product Hunt
 
-> Browser use Permission Layer 为智能体浏览器操作增加权限层，降低使用风险。
+> Fastdive：Mac 语音助手，能看你的屏幕并直接完成任务，今日 Product Hunt 上线。
 
-[Things MCP](https://www.producthunt.com/products/things) · Product Hunt
+[Railway Express](https://www.producthunt.com/products/railway-2) · Product Hunt
 
-> Things MCP 让 AI 助手直接帮你整理 Things 里的待办事项。
+> Railway Express 在 Product Hunt 发布，让每个编程智能体都能拥有独立的云栈副本。
 
 
 ## 🇨🇳 中文独立开发 · V2EX 分享创造
 
-[Minute Brick 上架 Google Play 了，求封闭测试小伙伴，感谢](https://www.v2ex.com/t/1267268) · 💬 0 回复
+[开源写了个 Mac 机械键盘音效工具 KeyThock，塞进木鱼/Lo-Fi/麻将音等 8 种解压玩法](https://www.v2ex.com/t/1267581) · 💬 0 回复
 
-> 独立开发者宣布 Minute Brick 已上架 Google Play，正在招募封闭测试伙伴。
+> 开源 Mac 机械键盘音效工具 KeyThock，内置木鱼、Lo-Fi、麻将等 8 种解压音效。
 
-[做了一款 100% 离线的 iPhone 相册整理与回忆 App「留一张」：4K 视频左右同屏对比压缩、本地 CLIP 找图、往年今日 4×2 桌面小组件（送 20 枚终身码）](https://www.v2ex.com/t/1267263) · 💬 9 回复
+[兄弟们我做了 2 个巨变态的游戏](https://www.v2ex.com/t/1267577) · 💬 1 回复
 
-> 做了一款 100% 离线的 iPhone 相册整理与回忆 App「留一张」：4K 视频左右同屏对比压缩、本地 CLIP …
+> V2EX独立开发者发帖，向网友分享自己做的两个被他称为“巨变态”的游戏。
 
-[我的播放器 Vivid Player 现在支持 macOS 了，送波码，欢迎取用](https://www.v2ex.com/t/1267241) · 💬 11 回复
+[为醋包了盘饺子：不想写正则切小说章节，干脆自己训了个 880 万参数的端侧小模型 WTV5（附免上传 TXT 转 EPUB / 分章网页工具）](https://www.v2ex.com/t/1267560) · 💬 2 回复
 
-> Vivid Player 播放器现已支持 macOS，作者发帖送兑换码，欢迎取用。
+> 开发者自训
 
-[赶在圣诞前，为了烧 token 做了个网页小游戏平台「火花」，欢迎体验](https://www.v2ex.com/t/1267240) · 💬 3 回复
+[使用 muse 蹬了一个抽塔罗牌的网站 ，登录送积分 ，欢迎提意见](https://www.v2ex.com/t/1267556) · 💬 0 回复
 
-> 独立开发者赶在圣诞前推出网页小游戏平台「火花」，自称为烧 token 而做，欢迎体验。
+> 独立开发者用 muse 做了个塔罗牌抽牌网站，登录送积分，欢迎提意见。
 
-[做了个 iPhone 相册 App，想从随机翻到的一张合影，找回那天还拍了什么](https://www.v2ex.com/t/1267236) · 💬 1 回复
+[一个神奇的网站，只有不上班的人才用的上](https://www.v2ex.com/t/1267555) · 💬 2 回复
 
-> 独立开发者分享 iPhone 相册 App，可从随机翻到的一张合影找回当天还拍的其他照片。
+> V2EX 独立开发者分享自制的"只有不上班的人才用得上"的神奇网站，主打非上班族使用场景。
 
 ## 📋 完整榜单
 
@@ -251,16 +247,16 @@ Electron 是一个让你用 Web 技术写桌面程序的框架，底层基于 No
 
 | # | 仓库 | 一句话定位 | 语言 | ⭐ | 今日 |
 | --- | --- | --- | --- | --- | --- |
-| 1 | [mlflow/mlflow](https://github.com/mlflow/mlflow) | 开源 AI 工程平台，覆盖 Agent、LLM 与 ML 模型的追踪、评估、监控和提示词优… | `Python` | 29,753 | +14 |
-| 2 | [pydantic/pydantic](https://github.com/pydantic/pydantic) | 用 Python 类型提示做数据校验的库，快速且可扩展 | `Python` | 30,293 | +34 |
-| 3 | [apache/kafka](https://github.com/apache/kafka) | Apache Kafka：分布式事件流平台，支撑高吞吐数据管道与实时流分析 | `Java` | 34,496 | +17 |
-| 4 | [solidjs/solid](https://github.com/solidjs/solid) | Solid 是一个用细粒度响应式直接更新真实 DOM 的声明式 JavaScript UI… | `TypeScript` | 37,238 | +1 |
-| 5 | [sveltejs/svelte](https://github.com/sveltejs/svelte) | 把声明式组件编译成高效 JavaScript，并精准更新 DOM 的 Web 框架。 | `JavaScript` | 90,279 | +24 |
-| 6 | [golang/go](https://github.com/golang/go) | Go 语言官方仓库，一门让构建简单、可靠、高效软件变得容易的开源编程语言。 | `Go` | 138,445 | +45 |
-| 7 | [dmlc/xgboost](https://github.com/dmlc/xgboost) | 高效、灵活、可移植的分布式梯度提升树库，单机到集群用同一套代码。 | `C++` | 29,205 | +5 |
-| 8 | [vllm-project/vllm](https://github.com/vllm-project/vllm) | 开源高吞吐、省显存的 LLM 推理与部署引擎，让大模型服务变得快速且低成本 | `Python` | 99,464 | +55 |
-| 9 | [n8n-io/n8n](https://github.com/n8n-io/n8n) | 可自托管或云端的 fair-code 工作流自动化平台，原生支持构建和运营 AI 智能体。 | `TypeScript` | 215,246 | +139 |
-| 10 | [electron/electron](https://github.com/electron/electron) | 用 JavaScript、HTML 和 CSS 构建跨平台桌面应用的框架 | `C++` | 124,569 | +17 |
+| 1 | [google-gemini/demolab](https://github.com/google-gemini/demolab) | Gemini 团队开源的四款 Agent Skills，涵盖深度调研、前端设计与 2.5D… | `JavaScript` | 9,609 | +560 |
+| 2 | [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) | 把任意网站逆向成带类型定义的 API 客户端，支持人工浏览和 AI 代理自动抓包 | `Python` | 10,445 | +986 |
+| 3 | [f/prompts.chat](https://github.com/f/prompts.chat) | 全球最大的开源 AI 提示词库，可浏览、贡献并私有化自托管部署。 | `MDX` | 181,329 | +127 |
+| 4 | [BerriAI/litellm](https://github.com/BerriAI/litellm) | 开源 AI 网关与 Python SDK，用 OpenAI 格式调用 100+ LLM 并… | `Python` | 65,847 | +75 |
+| 5 | [anthropics/skills](https://github.com/anthropics/skills) | Anthropic 官方的 Agent Skills 示例库，教 Claude 可复用地完… | `Python` | 212,023 | +414 |
+| 6 | [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | T3 Code 是 agent 控制台，可用手机、网页或桌面端远程操控本机上的编码智能体。 | `TypeScript` | 111,306 | +1,051 |
+| 7 | [anthropics/sandbox-runtime](https://github.com/anthropics/sandbox-runtime) | 在操作系统层为任意进程加文件与网络沙箱的轻量工具，无需容器。 | `TypeScript` | 8,488 | +435 |
+| 8 | [pydantic/monty](https://github.com/pydantic/monty) | 用 Rust 编写的高性能 Python 沙箱，专为安全执行 AI 生成的代码而设计。 | `Rust` | 9,941 | +118 |
+| 9 | [Thysrael/Horizon](https://github.com/Thysrael/Horizon) | 用 AI 把散乱新闻源自动筛选并汇总成中英双语每日简报的自托管新闻雷达。 | `Python` | 17,229 | +361 |
+| 10 | [x119/OpenIHU](https://github.com/x119/OpenIHU) | 沃尔沃 SPA/CMA 车主的开源社区项目，为已停更的 Sensus 车机开发新应用与开发… | `Python` | 264 | +37 |
 
 <!-- TRENDING:END -->
 
