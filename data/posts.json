@@ -281,6 +281,12 @@
     "last_seen": "2026-12-23",
     "summary": "Show HN 发布 Distilled KokoroTTS：体积仅 0.7MB，实时语音合成速度达 600-1200 倍。"
   },
+  "hn:51012583": {
+    "analyzed_at": "2026-12-26",
+    "first_seen": "2026-12-26",
+    "last_seen": "2026-12-26",
+    "summary": "Show HN 新作 PCP：只需一个链接，即可让任意 Web-LLM 读写你的资料。"
+  },
   "hn:51022963": {
     "analyzed_at": "2026-12-24",
     "first_seen": "2026-12-24",
@@ -298,6 +304,12 @@
     "first_seen": "2026-12-25",
     "last_seen": "2026-12-25",
     "summary": "Say Sans：把英语发音可视化，直观\"看见\"英语听起来是什么样。"
+  },
+  "hn:51034656": {
+    "analyzed_at": "2026-12-26",
+    "first_seen": "2026-12-26",
+    "last_seen": "2026-12-26",
+    "summary": "Wikimile 将维基百科探索游戏化，像宝可梦Go那样边走边发现附近词条。"
   },
   "hn:51035998": {
     "analyzed_at": "2026-12-25",
@@ -963,6 +975,12 @@
     "last_seen": "2026-12-16",
     "summary": "Karpo Land 今日上线 Product Hunt，是让 AI 智能体聊天、交易、构建和游玩的神奇乐园。"
   },
+  "ph:1349498": {
+    "analyzed_at": "2026-12-26",
+    "first_seen": "2026-12-26",
+    "last_seen": "2026-12-26",
+    "summary": "Creature Lab 能够把机器人摔倒的那次事故自动转成一条回归测试。"
+  },
   "ph:1349955": {
     "analyzed_at": "2026-12-09",
     "first_seen": "2026-12-09",
@@ -1183,6 +1201,12 @@
     "last_seen": "2026-12-17",
     "summary": "Product Hunt 今日新品 Validere：一款环境运营管理软件。"
   },
+  "ph:1363400": {
+    "analyzed_at": "2026-12-26",
+    "first_seen": "2026-12-26",
+    "last_seen": "2026-12-26",
+    "summary": "Product Hunt 今日新品 Hunted Space 3，打造你的产品发布大本营，提供早期数据统计、洞察与仪表盘。"
+  },
   "ph:1363736": {
     "analyzed_at": "2026-12-16",
     "first_seen": "2026-12-16",
@@ -1301,6 +1325,12 @@
     "last_seen": "2026-12-23",
     "summary": "Product Hunt 今日上线 Flytrap：一款面向 AI 黑客代理的开源防火墙。"
   },
+  "ph:1374987": {
+    "analyzed_at": "2026-12-26",
+    "first_seen": "2026-12-26",
+    "last_seen": "2026-12-26",
+    "summary": "Diffkind：捕获出错的 API 调用，并在 API 变更时自动生成草稿 PR。"
+  },
   "ph:1375017": {
     "analyzed_at": "2026-12-23",
     "first_seen": "2026-12-23",
@@ -1354,6 +1384,18 @@
     "first_seen": "2026-12-25",
     "last_seen": "2026-12-25",
     "summary": "Skylight：面向 Windows、Mac 和 Linux 的最佳开源动态岛工具"
+  },
+  "ph:1381362": {
+    "analyzed_at": "2026-12-26",
+    "first_seen": "2026-12-26",
+    "last_seen": "2026-12-26",
+    "summary": "HeyMint：一款驻留在 Mac 刘海区域的开源语音助手。"
+  },
+  "ph:1381637": {
+    "analyzed_at": "2026-12-26",
+    "first_seen": "2026-12-26",
+    "last_seen": "2026-12-26",
+    "summary": "Neutrino-2 今日登上 Product Hunt：4.8GB 即可运行的 Frontier 26B 推理模型。"
   },
   "v2ex:1258346": {
     "analyzed_at": "2026-11-19",
@@ -2368,5 +2410,35 @@
     "first_seen": "2026-12-25",
     "last_seen": "2026-12-25",
     "summary": "开源 Mac 机械键盘音效工具 KeyThock，内置木鱼、Lo-Fi、麻将等 8 种解压音效。"
+  },
+  "v2ex:1267762": {
+    "analyzed_at": "2026-12-26",
+    "first_seen": "2026-12-26",
+    "last_seen": "2026-12-26",
+    "summary": "开发者分享自用的桌面代理客户端 cantabox-gui，支持 clash 和 singbox。"
+  },
+  "v2ex:1267765": {
+    "analyzed_at": "2026-12-26",
+    "first_seen": "2026-12-26",
+    "last_seen": "2026-12-26",
+    "summary": "开发者因网友吐槽 PDF 转 Word 效果差，自制了免费开源、纯本地运行的转换工具。"
+  },
+  "v2ex:1267767": {
+    "analyzed_at": "2026-12-26",
+    "first_seen": "2026-12-26",
+    "last_seen": "2026-12-26",
+    "summary": "V2EX 帖分享先导出 Arc 工作区再搬到 Chrome，解决 Arc 无法登录的问题。"
+  },
+  "v2ex:1267770": {
+    "analyzed_at": "2026-12-26",
+    "first_seen": "2026-12-26",
+    "last_seen": "2026-12-26",
+    "summary": "Tether：一个跨平台工作台，把终端、SSH、SFTP 和数据库集成在一起，输入即可连接。"
+  },
+  "v2ex:1267778": {
+    "analyzed_at": "2026-12-26",
+    "first_seen": "2026-12-26",
+    "last_seen": "2026-12-26",
+    "summary": "V2EX 开发者发帖：Apple Watch 能解锁 Mac，为什么不能锁屏？"
   }
 }

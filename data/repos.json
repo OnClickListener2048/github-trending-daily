@@ -1,4 +1,21 @@
 {
+  "0x0funky/agent-sprite-forge": {
+    "analyzed_at": "2026-12-26",
+    "audience": "用 Agent 做 2D 游戏美术的独立开发者、做原型的小团队和游戏美术爱好者",
+    "features": [
+      "一张定稿母图即可产出整套动作精灵：待机、行走、奔跑循环，攻击、跳跃、受伤一次性动作，全部带真实时序",
+      "母图走你现有最好的图像路线，每个动作单独跑一段图生视频，再交给确定性 Python 工具处理，不靠碰运气",
+      "工具链负责抠像、对齐、按测量结果挑选循环、一次性动作重定时、HD 精修上色，并打包成 Godot、Aseprite 或网页可用资源",
+      "v1.0 新增三种可直接在浏览器里玩的成品：HD-2D Boss 战、带真实纵深的横版关卡、可自由行走的俯视活地图，每个都是单个 HTML 文件",
+      "支持地图生成，角色跑动速度按脚部接触点测量，放进场景里不会打滑",
+      "同时支持 Claude Code（插件）、Codex、Grok、Antigravity 等多种 Agent，并可选多家图像与视频服务路线"
+    ],
+    "first_seen": "2026-12-26",
+    "intro": "Agent Sprite Forge 是一组面向 Claude Code、Codex、Grok 和 Antigravity 的 Agent 技能：你说要一个角色，它就先用你手里最好的图像路线生成一张定稿母图，再为每个动作生成一段图生视频，最后由一套确定性的 Python 工具完成抠像、对齐、选循环、调速、画面精修与打包，直接导出给 Godot、Aseprite 或网页游戏使用。它解决的是 AI 生成美术“一张图好看但凑不成一套动画”的问题——一张定稿就能得到带真实时序的整套动作，v1.0 起还能生成三种可以直接在浏览器里玩的完整游戏。",
+    "last_seen": "2026-12-26",
+    "streak_days": 1,
+    "summary": "把一句话变成整套 2D 游戏精灵、地图乃至可玩网页游戏的 Agent 技能集"
+  },
   "0x4m4/hexstrike-ai": {
     "analyzed_at": "2026-12-19",
     "audience": "做渗透测试、漏洞挖掘、Bug Bounty、CTF 竞赛和安全研究的工程师与红队人员。",
@@ -353,6 +370,23 @@
     "last_seen": "2026-11-26",
     "streak_days": 1,
     "summary": "在 iPhone 上直接安装 SideStore 与 LiveContainer 的免费开源 iOS 应用，全程无需电脑。"
+  },
+  "Gamer92000/echo-dot-assist": {
+    "analyzed_at": "2026-12-26",
+    "audience": "手里有闲置 Echo、想自建本地语音助手的 Home Assistant 玩家，以及愿意动手解锁硬件的 DIY 爱好者",
+    "features": [
+      "保留原厂麦克风阵列、音频处理与唤醒词引擎，原生唤醒词照旧可用，也可换成任意 microWakeWord 或 openWakeWord 模型",
+      "hassmic 以 ESPHome 设备的形式被 Home Assistant 自动发现，不用写 YAML、不用装 add-on",
+      "语音助手从云端 Alexa 换成本地 Home Assistant Assist，定时器、播报、追问等功能都能正常使用",
+      "多台 Echo 就近应答由本地网络决定，不再依赖亚马逊云端",
+      "通过 Music Assistant 播放多房间音乐，Echo 还能用作蓝牙音箱和蓝牙代理",
+      "防火墙阻断亚马逊云连接，另有 Drop In 的本地替代方案；已支持 Echo Dot 2/3、Echo 2、Echo Show 5/8、Echo Input 等型号"
+    ],
+    "first_seen": "2026-12-26",
+    "intro": "echo-dot-assist 能把闲置或不想再用 Alexa 的 Echo 变成 Home Assistant 的本地语音卫星。它保留亚马逊的麦克风阵列、音频前端和唤醒词引擎，因此隔着房间或播放音乐时也能听清你说话，只把 Alexa 客户端替换为自行开发的 C 守护进程 hassmic。Home Assistant 会把它当作 ESPHome 设备自动发现，无需编写 YAML，也不用安装 add-on。多房间音乐通过 Music Assistant 播放，设备还能充当蓝牙音箱和蓝牙代理，全程不连接亚马逊云。刷机需要先用 R0rt1z2 的漏洞解锁引导加载程序并 root，每个型号都有独立教程，需手动完成。",
+    "last_seen": "2026-12-26",
+    "streak_days": 1,
+    "summary": "把闲置 Amazon Echo 改造成不连亚马逊云的 Home Assistant 本地语音卫星"
   },
   "Genymobile/scrcpy": {
     "analyzed_at": "2026-12-14",
@@ -1054,6 +1088,23 @@
     "streak_days": 1,
     "summary": "ICM 架构技能：把流程、想法或问题设计成文件夹即架构的 agent 工作区"
   },
+  "RxinnotRstar/Rxinns-video-museum": {
+    "analyzed_at": "2026-12-26",
+    "audience": "喜欢互联网老梗、想考古“失传视频”的网友，以及愿意按规范补档的投稿者。",
+    "features": [
+      "网页版视频博物馆：打开 GitHub Pages 站点，按目录选片直接播放，不用先下载整个仓库",
+      "GitHub Actions 自动生成目录索引：视频增删、移动、改名后索引自动同步，无需手动维护",
+      "按需加载原片：构建产物只有网页和目录索引，选中视频时才从仓库读取文件",
+      "分卷压缩包存放：用 001/002、part1.rar 等后缀绕开 GitHub 大文件限制，下载同名分卷后解压任意一卷即可",
+      "明确的收录标准：有梗、难以轻易见到、不触及法律政治红线，四条同时满足才收录",
+      "社区共建：欢迎通过 issue 或 PR 提交文件名修正、补充视频，也可通过 B 站私信或邮件联系作者"
+    ],
+    "first_seen": "2026-12-26",
+    "intro": "这是 Rxinns 从 2021 年开始维护的“视频博物馆”，专门收录那些曾在网上火过、成了梗、如今却难再找到的“失传视频”，比如东北往事、岛市老八这类。收录有明确门槛：必须是有梗的人或事物、难以在互联网上轻易见到、不碰法律政治红线，且作者认为可以收。仓库里存的是原片，视频提交到 main 后，GitHub Actions 会按实际文件路径自动更新目录，移动、改名、删除也会同步。访问者打开 GitHub Pages 站点，从目录选片即可播放；构建产物只含网页和目录索引，选中视频才从仓库按需读取原片，因此大文件用 001、002、part1.rar 这类分卷压缩包来规避上传限制。",
+    "last_seen": "2026-12-26",
+    "streak_days": 1,
+    "summary": "一个收录互联网“失传视频”的 GitHub 仓库，配网页目录按需播放原片，支持分卷补档。"
+  },
   "SnailSploit/Claude-Red": {
     "first_seen": "2026-12-21",
     "last_seen": "2026-12-21",
@@ -1361,7 +1412,7 @@
     ],
     "first_seen": "2026-11-17",
     "intro": "ECC 是一套面向 AI 编码代理的 harness 优化系统。它要解决的是：代理虽然能用，但每次都得重写提示、丢掉上下文、缺少安全边界。ECC 把技能（Skills）、直觉（Instincts）、记忆（Memory）、安全（Security）和“先调研后开发”的流程做成一层可安装的能力，并同时适配 Claude Code、Codex、Opencode、Cursor 等多种 harness。用法很轻：在 Claude Code 里跑引导式安装，或用原生插件命令装同一个 ecc@ecc 插件（两者别叠加）；另外还有 npm 包 ecc-universal、ecc-agentshield 和面向私有仓库的 GitHub App。项目为 MIT 许可，仓库本身永久免费。",
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-26",
     "streak_days": 1,
     "summary": "给 AI 编码代理提速的 harness 优化系统，把技能、记忆与安全打包成可装插件。"
   },
@@ -1676,6 +1727,23 @@
     "streak_days": 1,
     "summary": "Trivy 是 Aqua 开源的统一安全扫描器，一份工具覆盖漏洞、配置错误、密钥与 SBOM。"
   },
+  "armanlife/arman-vpn-client": {
+    "analyzed_at": "2026-12-26",
+    "audience": "想用 Firefox 免费流量在手机和电脑上翻墙或加密上网的个人用户，尤其是网络受限地区、不想要广告和付费订阅的人",
+    "features": [
+      "跨平台支持 Android、Windows、macOS、Linux，另适配 Android TV 遥控器操作",
+      "登录 Firefox 账号即可每月免费使用 50 GB 流量，无广告",
+      "服务器列表支持按国家选择并显示 ping 延迟，也可让应用自动挑选最优节点",
+      "支持 HTTP/1.1、HTTP/2、HTTP/3 三种协议隧道，连接快且稳定",
+      "用 Firefox 自身的 TLS 指纹（uTLS）发起连接，降低被识别和阻断的概率",
+      "抗封锁工具箱：TLS 分片、上游 SOCKS5 代理、自建中继服务器"
+    ],
+    "first_seen": "2026-12-26",
+    "intro": "Arman VPN 是一个第三方开源的 VPN 客户端，用你的 Firefox 账号登录即可获得每月 50 GB 免费流量，无需额外注册或付费。它把你的网络流量通过 Mozilla 服务器（底层跑在 Fastly 基础设施上）走 HTTP/1.1、HTTP/2、HTTP/3 加密隧道转发出去，手机、电脑都能用。装好客户端、登录账号、选一个服务器国家点连接就行，界面上还有 ping 测试帮你挑节点。网络封锁较严的地区，可以开启 TLS 分片、上游 SOCKS5 代理或自建中继服务器来绕过。项目明确声明与 Mozilla 无任何官方关联。",
+    "last_seen": "2026-12-26",
+    "streak_days": 1,
+    "summary": "用 Firefox 账号就能连的免费开源 VPN 客户端，流量经 Mozilla 服务器转发，覆盖四大平台"
+  },
   "ashhart/TensorFold": {
     "analyzed_at": "2026-11-13",
     "audience": "想在 Mac 或 NVIDIA 机器上自托管模型、又不想维护 Python 推理栈的开发者与小型团队。",
@@ -1845,6 +1913,40 @@
     "last_seen": "2026-12-02",
     "streak_days": 1,
     "summary": "给 AI 编码助手用的图表技能，一条命令产出编辑级设计的单文件 HTML+SVG 图表。"
+  },
+  "ccch1mneyyy/dsh-Go": {
+    "analyzed_at": "2026-12-26",
+    "audience": "想让编程 Agent 随身、在手机上随时开工，或用一台设备调度多台电脑上 Agent 的开发者。",
+    "features": [
+      "多端可用：Android 8+、iOS 15+、HarmonyOS 7+、Windows x64、macOS 13+、Linux x64 均有构建",
+      "多个 Agent 共用同一界面：DSH、Claude Code、Codex、Antigravity、Gemini CLI、OpenCode、Qwen Code、Goose、Pi 及自定义 ACP Agent",
+      "Model Channels：填一次 API Key，就能在兼容 Agent 之间共用；支持通过 SSH 连接未安装 DSH 的远程机器",
+      "Agent Hive：把手机、PC、Mac、Linux 服务器上的 Agent 放进同一张蜂巢地图，各 Agent 没有固定主从、地位平等；可以开房间，把任务拆到共享任务板上分工，或让各 Agent 独立思考，并支持按席位设置权限和集中管理待审批项",
+      "Live2D 陪伴房间：记忆保存在手机本地，可让陪伴角色在你电脑上开 Hive 房间并在结束时通知你；Porch 支持访客互寄明信片，另有 3D Whale Island 场景",
+      "主题与宠物系统：六种配色、壁纸着色、四种应用图标、三种图标风格，Deepy 与鲸鱼娘会陪着运行任务，并可出现在主屏；在 Simple mode 下可随时隐藏多余模块"
+    ],
+    "first_seen": "2026-12-26",
+    "intro": "DSH Go 是 DeepSeek Harness 的社区客户端，覆盖 Android、iOS、鸿蒙、Windows、macOS 和 Linux。你可以在手机上直接和 DSH 对话，也能在同一界面切换到 Claude Code、Codex、Antigravity、Gemini CLI 等其他 Agent；Model Channels 里填一次 API Key，即可在兼容 Agent 间共用。Agent Hive 还能把手机、PC、Mac 和 Linux 服务器上的 Agent 拉进一张蜂巢地图，让它们平等协作；另有 Live2D 陪伴房间等可选模块。",
+    "last_seen": "2026-12-26",
+    "streak_days": 1,
+    "summary": "把 DeepSeek Harness 和多个编程 Agent 装进口袋的多端客户端，手机本机运行也能遥控电脑。"
+  },
+  "ccch1mneyyy/dsh-TUI": {
+    "analyzed_at": "2026-12-26",
+    "audience": "重度使用终端的开发者、AI 编码代理用户，以及希望在多个模型后端间切换的人。",
+    "features": [
+      "分屏工作区与并排 diff 卡片，流式思考过程、可调宽度的 Ctrl+B 侧边面板（9 个内置面板）",
+      "多编码内核：/kernel 在 DSH、Claude、Codex 间切换，并支持 acp-agy、acp-opencode、acp-gemini、acp-qwen、acp-pi 等 ACP 代理",
+      "会话迁移：dsh-tui migrate 只读导入 Claude Code、Codex、OMP、zcode、Grok Build 的现有历史",
+      "主题系统：Mist Blue 与 Sakura Pink 两套家族，各含亮色、暗色、16 色 ANSI 版本，auto 跟随终端背景，支持 ~/.dsh-tui/themes/ 自定义 JSON 主题",
+      "Agent Teams 与任务时间线：/team 组织智能体协作，配合时间线插件和可点击的时间线轨道追踪任务",
+      "运维与自动化：dst -p 无头自动化 CLI、dsh-tui update 一次性对齐升级、doctor 预检、safe 诊断救援"
+    ],
+    "first_seen": "2026-12-26",
+    "intro": "dsh-TUI 是 DeepSeek Harness（DSH）的官方首推终端界面插件。它把原本朴素的命令行交互升级为精致的 TUI：流式展示思考过程、左右并排的 diff 卡片、可拖拽的侧边面板和实时 TPS 仪表盘，并且全部在终端内原生渲染。它不局限于一个模型后端，通过 /kernel 可在 DSH、Claude、Codex 之间切换，还能只读导入 Claude Code、Codex 等已有会话历史。安装只需用 npm 全局安装两个包，再执行 dsh-tui（别名 dst）；Windows 用户还有离线一键安装包。",
+    "last_seen": "2026-12-26",
+    "streak_days": 1,
+    "summary": "DSH 官方首推的终端 UI 插件：多内核、分屏工作区、像素鲸鱼、npm 一键装"
   },
   "chatwoot/chatwoot": {
     "analyzed_at": "2026-11-10",
@@ -2428,6 +2530,23 @@
     "last_seen": "2026-12-10",
     "streak_days": 1,
     "summary": "Salesforce 官方精选 AI Agent 技能库，让 AI 编程工具直接生成并部署 Salesforce 应用。"
+  },
+  "future-agi/future-agi": {
+    "analyzed_at": "2026-12-26",
+    "audience": "正在开发并上线 LLM 应用或 AI Agent、需要可观测性与评测闭环的开发者与 AI 工程团队。",
+    "features": [
+      "Trace：逐步追踪每次 Agent 运行，覆盖会话与用户、实时评测、即时评测、仪表盘、告警、Error Feed 与 Insights",
+      "Evaluate：Agent 评测、LLM 评测与代码评测，以及 Jev、复合评测、数据集、实验、标注和 CI 内评测",
+      "Simulate：围绕 Agent 构建测试环境，用场景与 persona 驱动文本和语音的模拟用户，还能从真实流量生成场景并调试失败",
+      "Improve（Epoch）：把修复方案当作完整运行来尝试并验证，保留胜出方案，破坏已通过用例的修复会被拒绝，无改善的修复被丢弃",
+      "Ship 与保护：上线前人工审批变更，由网关在运行时守护生产流量",
+      "自托管与多语言接入：Apache 2.0 协议，提供 Python/TypeScript/Java/Go/C# 追踪 SDK、平台 SDK 与 Gateway SDK"
+    ],
+    "first_seen": "2026-12-26",
+    "intro": "Future AGI 是一个开源自托管的一站式平台，围绕 LLM 与 AI Agent 应用做全链路评测与优化。它把线上真实运行轨迹接入 Trace 逐步记录，用 Agent/LLM/代码评测给每次运行打分并给出成败原因，再用模拟用户回放失败用例、验证修复方案，最后经网关与护栏护航上线，形成从 v1 到 v2 的自我改进闭环。支持 Docker 自托管部署，也提供 Python、TypeScript、Java、Go、C# 等多语言 SDK 快速接入。",
+    "last_seen": "2026-12-26",
+    "streak_days": 1,
+    "summary": "开源自托管的 LLM 与 AI Agent 评测、可观测与自我改进一体化平台。"
   },
   "garrytan/gbrain": {
     "analyzed_at": "2026-11-10",
@@ -3111,6 +3230,23 @@
     "last_seen": "2026-11-28",
     "streak_days": 1,
     "summary": "把多账号管理、协议转换与请求调度装进一个桌面端的本地 AI 中转站。"
+  },
+  "lemomo-ai/lemo-opuscar": {
+    "analyzed_at": "2026-12-26",
+    "audience": "用 Claude Code 做创作和内容的人：独立开发者、产品发布和科普视频作者、想低成本产出风格统一短片的创作者。",
+    "features": [
+      "99 种现成影片风格，按画面观感分成 15 个类别，每个风格都有代码制作的示范短片和独立页面",
+      "一条命令把风格库安装为 Claude Code 插件，之后在任何项目目录里用一句话出片，支持中英文风格名",
+      "每种风格附带 STYLE.md 提示词，另有 DIRECTOR.md 与 TECHNIQUE.md 两份指南，代理像小团队一样完成叙事、镜头、节奏与声音",
+      "全流程代码实现：逐帧渲染画面、用免费采样库写原创配乐、文本转语音旁白，不需要视频模型",
+      "可先出分镜确认关键镜头，支持指定时长、旁白、以及用自己的照片、音乐和声音素材",
+      "可以改风格或从空白新建，个人风格存在 ~/lemo-my-styles，更新和卸载插件都不会丢失"
+    ],
+    "first_seen": "2026-12-26",
+    "intro": "Lemo-Opuscar 是一套装在 Claude Code 里的影片风格库：99 种风格，每种由一段风格提示词（STYLE.md）和一支完全用代码做出来的示范短片组成。你从画廊里挑一种风格，用一句话说清想拍什么，代理就会照着导演和技术指南，用 canvas/WebGL 逐帧渲染画面、用免费采样库写配乐、用文本转语音解说，全程不调用视频生成模型。目标是让没有拍摄团队的人也能稳定产出有统一视觉与声音风格的短片，还能把某种风格改成自己的版本并长期保存。",
+    "last_seen": "2026-12-26",
+    "streak_days": 1,
+    "summary": "面向编码代理的 99 种代码影片风格工具箱，选风格、给故事，代理全代码出片。"
   },
   "louislam/uptime-kuma": {
     "analyzed_at": "2026-11-14",
@@ -4552,7 +4688,7 @@
     ],
     "first_seen": "2026-12-05",
     "intro": "OpenUI 围绕一种专为模型生成 UI 设计的紧凑语言 OpenUI Lang 构建：你先定义组件库，它据此生成系统提示词交给模型，模型以 OpenUI Lang 流式返回，渲染器在 token 到达的同时逐步渲染成真实界面。OpenUI Lang 比 JSON 少用最多 67% 的 token，因此响应更快、成本更低。框架无关的核心为 React、Vue、Svelte、Angular 提供官方运行时，React 还附带内置组件库和现成聊天界面。一条 npx create 命令即可拉起带流式与组件库的完整示例应用。",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-26",
     "streak_days": 1,
     "summary": "一个流式优先的生成式 UI 框架，用自带的 OpenUI Lang 让模型直接输出可渲染的界面。"
   },
