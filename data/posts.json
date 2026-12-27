@@ -317,6 +317,12 @@
     "last_seen": "2026-12-25",
     "summary": "有开发者用 3D 重建 5.3 公里柏林墙，并还原其 1984 年涂鸦。"
   },
+  "hn:51059526": {
+    "analyzed_at": "2026-12-27",
+    "first_seen": "2026-12-27",
+    "last_seen": "2026-12-27",
+    "summary": "用 esphome 和 LVGL 为 Home Assistant 打造触摸屏设备的新品发布帖"
+  },
   "ph:1226465": {
     "analyzed_at": "2026-11-19",
     "first_seen": "2026-11-19",
@@ -1343,6 +1349,12 @@
     "last_seen": "2026-12-23",
     "summary": "Anthropic 在 Product Hunt 发布 Claude Opus 5.6，面向编码、设计与 3D 构建。"
   },
+  "ph:1375472": {
+    "analyzed_at": "2026-12-27",
+    "first_seen": "2026-12-27",
+    "last_seen": "2026-12-27",
+    "summary": "GPT-6.2 Cyber：OpenAI 推出的安全模型，可用于漏洞利用、补丁和二进制文件分析。"
+  },
   "ph:1377353": {
     "analyzed_at": "2026-12-24",
     "first_seen": "2026-12-24",
@@ -1354,6 +1366,12 @@
     "first_seen": "2026-12-24",
     "last_seen": "2026-12-24",
     "summary": "Snugward 上架 Product Hunt：帮你扫描 Mac 上泄露的 API 密钥，并清理无用垃圾。"
+  },
+  "ph:1377989": {
+    "analyzed_at": "2026-12-27",
+    "first_seen": "2026-12-27",
+    "last_seen": "2026-12-27",
+    "summary": "Second Brain for AI 4.2 发布：一个开源记忆库，让 Claude、ChatGPT 与 Cursor 共享同一份记忆。"
   },
   "ph:1379328": {
     "analyzed_at": "2026-12-25",
@@ -1372,6 +1390,12 @@
     "first_seen": "2026-12-25",
     "last_seen": "2026-12-25",
     "summary": "n8n"
+  },
+  "ph:1379473": {
+    "analyzed_at": "2026-12-27",
+    "first_seen": "2026-12-27",
+    "last_seen": "2026-12-27",
+    "summary": "Product Hunt 今日上线 Vercel Racing Club，让你与领先 AI 模型训练的驾驶员同场竞速。"
   },
   "ph:1379516": {
     "analyzed_at": "2026-12-25",
@@ -1396,6 +1420,18 @@
     "first_seen": "2026-12-26",
     "last_seen": "2026-12-26",
     "summary": "Neutrino-2 今日登上 Product Hunt：4.8GB 即可运行的 Frontier 26B 推理模型。"
+  },
+  "ph:1382296": {
+    "analyzed_at": "2026-12-27",
+    "first_seen": "2026-12-27",
+    "last_seen": "2026-12-27",
+    "summary": "Google Flow Agent 今日在 Product Hunt 发布，可在单次对话中生成含配音和配乐的 60 秒视频。"
+  },
+  "ph:1382806": {
+    "analyzed_at": "2026-12-27",
+    "first_seen": "2026-12-27",
+    "last_seen": "2026-12-27",
+    "summary": "Google Stitch Skills 让 AI 编程助手具备 Google Stitch 的能力"
   },
   "v2ex:1258346": {
     "analyzed_at": "2026-11-19",
@@ -2440,5 +2476,35 @@
     "first_seen": "2026-12-26",
     "last_seen": "2026-12-26",
     "summary": "V2EX 开发者发帖：Apple Watch 能解锁 Mac，为什么不能锁屏？"
+  },
+  "v2ex:1267926": {
+    "analyzed_at": "2026-12-27",
+    "first_seen": "2026-12-27",
+    "last_seen": "2026-12-27",
+    "summary": "独立开发者分享自用 Hexo 主题 Pine，主打技术文档阅读体验。"
+  },
+  "v2ex:1267927": {
+    "analyzed_at": "2026-12-27",
+    "first_seen": "2026-12-27",
+    "last_seen": "2026-12-27",
+    "summary": "独立开发者用 Three.js 给《同福客栈》加新剧情，可绕到老邢背后看他结酒钱。"
+  },
+  "v2ex:1267930": {
+    "analyzed_at": "2026-12-27",
+    "first_seen": "2026-12-27",
+    "last_seen": "2026-12-27",
+    "summary": "独立开发者称借助 agent 编程后，觉得 esp32 这类开发板用起来很好玩。"
+  },
+  "v2ex:1267935": {
+    "analyzed_at": "2026-12-27",
+    "first_seen": "2026-12-27",
+    "last_seen": "2026-12-27",
+    "summary": "独立开发者做了纯浏览器端免费表情包文字生成器，含100+模板、无水印、可导出透明PNG。"
+  },
+  "v2ex:1267936": {
+    "analyzed_at": "2026-12-27",
+    "first_seen": "2026-12-27",
+    "last_seen": "2026-12-27",
+    "summary": "有开发者分享了自研的开源打字练习网站，能依据日常打字与练习表现自动出题。"
   }
 }

@@ -17,229 +17,225 @@
 
 <!-- TRENDING:START -->
 
-# 🔥 GitHub 每日 Trending · 2026-12-26
+# 🔥 GitHub 每日 Trending · 2026-12-27
 
 > 数据来源：[github.com/trending](https://github.com/trending?since=daily) · 每天 08:30（北京时间）自动推送 · 共 10 个仓库
 > 🎨 [打开精美 HTML 报告](https://onclicklistener2048.github.io/github-trending-daily/)（推荐浏览器查看）
 
 ## 🏆 今日精选（详细介绍）
 
-### 1. [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) — ⭐ 78,299（今日 +2,375）
+### 1. [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) — ⭐ 173,267（今日 +1,299）
 
-> 把 DeepSeek Harness 和多个编程 Agent 装进口袋的多端客户端，手机本机运行也能遥控电脑。
+> 一个为 AI 编程助手注入设计智能的 Skills 工具，让 AI 生成的界面达到专业 UI/UX 水准。
 
-DSH Go 是 DeepSeek Harness 的社区客户端，覆盖 Android、iOS、鸿蒙、Windows、macOS 和 Linux。你可以在手机上直接和 DSH 对话，也能在同一界面切换到 Claude Code、Codex、Antigravity、Gemini CLI 等其他 Agent；Model Channels 里填一次 API Key，即可在兼容 Agent 间共用。Agent Hive 还能把手机、PC、Mac 和 Linux 服务器上的 Agent 拉进一张蜂巢地图，让它们平等协作；另有 Live2D 陪伴房间等可选模块。
+UI UX Pro Max 是一套提供给 AI 编程助手（如 Claude、Cursor 等支持 skills 的 Agent）使用的设计智能技能包。它解决的问题很直接：AI 会写代码，但做出来的界面常常难看、配色混乱、布局业余。这个项目内置了 194 条推理规则和 80 种可检索的 UI 风格，当你要做某个产品或页面时，AI 会基于这些规则推理出合适的设计系统——包括布局模式、配色、字体、组件规范和交互细节，而不只是凭感觉写 CSS。它支持多平台与多框架（Web、移动端等），通过 npm 包 ui-ux-pro-max-cli 安装接入，v2.0 的核心是 Design System Generator，能在几秒内根据项目需求生成一套完整、量身定制的设计方案。
 
-- ✨ 多端可用：Android 8+、iOS 15+、HarmonyOS 7+、Windows x64、macOS 13+、Linux x64 均有构建
-- ✨ 多个 Agent 共用同一界面：DSH、Claude Code、Codex、Antigravity、Gemini CLI、OpenCode、Qwen Code、Goose、Pi 及自定义 ACP Agent
-- ✨ Model Channels：填一次 API Key，就能在兼容 Agent 之间共用；支持通过 SSH 连接未安装 DSH 的远程机器
-- ✨ Agent Hive：把手机、PC、Mac、Linux 服务器上的 Agent 放进同一张蜂巢地图，各 Agent 没有固定主从、地位平等；可以开房间，把任务拆到共享任务板上分工，或让各 Agent 独立思考，并支持按席位设置权限和集中管理待审批项
-- ✨ Live2D 陪伴房间：记忆保存在手机本地，可让陪伴角色在你电脑上开 Hive 房间并在结束时通知你；Porch 支持访客互寄明信片，另有 3D Whale Island 场景
-- ✨ 主题与宠物系统：六种配色、壁纸着色、四种应用图标、三种图标风格，Deepy 与鲸鱼娘会陪着运行任务，并可出现在主屏；在 Simple mode 下可随时隐藏多余模块
-- 👥 适合谁：想让编程 Agent 随身、在手机上随时开工，或用一台设备调度多台电脑上 Agent 的开发者。
+- ✨ Design System Generator：根据项目需求自动推理并生成完整设计系统，含布局模式、配色、字体与组件规范
+- ✨ 194 条设计推理规则，覆盖转化率优化、信任感营造、CTA 布局等实际设计决策
+- ✨ 80 种可检索 UI 风格库，让 AI 能按产品调性挑选并落地统一视觉风格
+- ✨ 面向多平台、多框架的 UI/UX 支持，不局限于单一前端技术栈
+- ✨ 以 AI Skill 形式集成进开发流程，在编码时直接产出专业级界面，而非事后返工
+- ✨ 通过 npm CLI 快速安装接入，并配有官方网站与多语言文档（含简体/繁体中文等十余种语言）
+- 👥 适合谁：适合用 AI 辅助写前端但苦于界面不够专业的开发者、独立开发者和快速做原型的团队。
 
-`Dart` · Fork 3,259 · 🔗 [官网](go.chimneys.ai)
+`Python` · Fork 17,973 · 🔗 [官网](https://www.uupm.cc/)
 
-### 2. [Gamer92000/echo-dot-assist](https://github.com/Gamer92000/echo-dot-assist) — ⭐ 3,842（今日 +281）
+### 2. [google/or-tools](https://github.com/google/or-tools) — ⭐ 15,464（今日 +207）
 
-> 把闲置 Amazon Echo 改造成不连亚马逊云的 Home Assistant 本地语音卫星
+> Google 开源的组合优化工具箱，内置约束规划、线性规划和车辆路径等求解器。
 
-echo-dot-assist 能把闲置或不想再用 Alexa 的 Echo 变成 Home Assistant 的本地语音卫星。它保留亚马逊的麦克风阵列、音频前端和唤醒词引擎，因此隔着房间或播放音乐时也能听清你说话，只把 Alexa 客户端替换为自行开发的 C 守护进程 hassmic。Home Assistant 会把它当作 ESPHome 设备自动发现，无需编写 YAML，也不用安装 add-on。多房间音乐通过 Music Assistant 播放，设备还能充当蓝牙音箱和蓝牙代理，全程不连接亚马逊云。刷机需要先用 R0rt1z2 的漏洞解锁引导加载程序并 root，每个型号都有独立教程，需手动完成。
+OR-Tools 是 Google 开源的组合优化套件，用来求解调度、路径规划、装箱、网络流等 NP 难问题。它用 C++ 实现，同时提供 Python、C#、Java 包装，可直接通过 PyPI、NuGet、Maven 安装，也支持用 Bazel 或 CMake 源码构建；测试覆盖 Ubuntu、macOS 与 Windows。上手推荐跟着官方开发者指南的教程走，或直接翻 examples 目录下的多语言示例与 Jupyter notebook。Apache 2.0 协议，仓库还包含 CONTRIBUTING 指引，方便贡献者走 CLA 流程。
 
-- ✨ 保留原厂麦克风阵列、音频处理与唤醒词引擎，原生唤醒词照旧可用，也可换成任意 microWakeWord 或 openWakeWord 模型
-- ✨ hassmic 以 ESPHome 设备的形式被 Home Assistant 自动发现，不用写 YAML、不用装 add-on
-- ✨ 语音助手从云端 Alexa 换成本地 Home Assistant Assist，定时器、播报、追问等功能都能正常使用
-- ✨ 多台 Echo 就近应答由本地网络决定，不再依赖亚马逊云端
-- ✨ 通过 Music Assistant 播放多房间音乐，Echo 还能用作蓝牙音箱和蓝牙代理
-- ✨ 防火墙阻断亚马逊云连接，另有 Drop In 的本地替代方案；已支持 Echo Dot 2/3、Echo 2、Echo Show 5/8、Echo Input 等型号
-- 👥 适合谁：手里有闲置 Echo、想自建本地语音助手的 Home Assistant 玩家，以及愿意动手解锁硬件的 DIY 爱好者
+- ✨ 约束规划求解器：CP* 与 CP-SAT
+- ✨ 线性规划求解器：单纯形法的 Glop 和一阶方法的 PDLP
+- ✨ MPSolver / MathOpt，可对接商业及其他开源混合整数求解器
+- ✨ 装箱、集合覆盖、背包等组合算法
+- ✨ 旅行商问题与车辆路径问题（TSP / VRP）的专用路由算法
+- ✨ 图算法：最短路、最小费用流、最大流、线性指派
+- 👥 适合谁：需要解决调度、路径规划、资源分配等组合优化问题的算法与运筹工程师，以及做研究的学生。
 
-`C` · Fork 348
+`C++` · Fork 2,696 · 🔗 [官网](https://developers.google.com/optimization/)
 
-### 3. [ccch1mneyyy/dsh-TUI](https://github.com/ccch1mneyyy/dsh-TUI) — ⭐ 9,734（今日 +83）
+### 3. [anthropics/claude-code-action](https://github.com/anthropics/claude-code-action) — ⭐ 11,081（今日 +253）
 
-> DSH 官方首推的终端 UI 插件：多内核、分屏工作区、像素鲸鱼、npm 一键装
+> 面向 GitHub PR 与 Issue 的 Claude Code 通用 Action，能回答问题、审查代码并直接改代码。
 
-dsh-TUI 是 DeepSeek Harness（DSH）的官方首推终端界面插件。它把原本朴素的命令行交互升级为精致的 TUI：流式展示思考过程、左右并排的 diff 卡片、可拖拽的侧边面板和实时 TPS 仪表盘，并且全部在终端内原生渲染。它不局限于一个模型后端，通过 /kernel 可在 DSH、Claude、Codex 之间切换，还能只读导入 Claude Code、Codex 等已有会话历史。安装只需用 npm 全局安装两个包，再执行 dsh-tui（别名 dst）；Windows 用户还有离线一键安装包。
+这是一个 GitHub Action，把 Claude Code 接入你的 PR 和 Issue 流程。它会根据工作流上下文自动判断何时启动：响应 @claude 提及、Issue 指派，或按显式提示执行自动化任务。Claude 可以回答代码与架构问题、审查 PR 改动并给建议，也能直接实现小修复、重构甚至新功能；过程中用可动态更新的勾选框展示进度。它支持 Anthropic 直连 API（API Key 或工作负载身份联邦）、Amazon Bedrock、Google Vertex AI 和 Microsoft Foundry 等多种鉴权方式，并且整个 Action 运行在你自己的 GitHub Runner 上。上手最快的方式是在终端打开 Claude Code 执行 /install-github-app，由它引导配置 GitHub App 和密钥（需要仓库管理员权限）。
 
-- ✨ 分屏工作区与并排 diff 卡片，流式思考过程、可调宽度的 Ctrl+B 侧边面板（9 个内置面板）
-- ✨ 多编码内核：/kernel 在 DSH、Claude、Codex 间切换，并支持 acp-agy、acp-opencode、acp-gemini、acp-qwen、acp-pi 等 ACP 代理
-- ✨ 会话迁移：dsh-tui migrate 只读导入 Claude Code、Codex、OMP、zcode、Grok Build 的现有历史
-- ✨ 主题系统：Mist Blue 与 Sakura Pink 两套家族，各含亮色、暗色、16 色 ANSI 版本，auto 跟随终端背景，支持 ~/.dsh-tui/themes/ 自定义 JSON 主题
-- ✨ Agent Teams 与任务时间线：/team 组织智能体协作，配合时间线插件和可点击的时间线轨道追踪任务
-- ✨ 运维与自动化：dst -p 无头自动化 CLI、dsh-tui update 一次性对齐升级、doctor 预检、safe 诊断救援
-- 👥 适合谁：重度使用终端的开发者、AI 编码代理用户，以及希望在多个模型后端间切换的人。
+- ✨ 智能模式检测：无需配置，按工作流上下文自动选择执行模式
+- ✨ 交互式代码助手：回答代码、架构与编程问题
+- ✨ PR 代码审查：分析改动并给出改进建议
+- ✨ 代码实现：可做简单修复、重构乃至新增功能
+- ✨ PR/Issue 深度集成：原生响应评论与 PR review
+- ✨ 灵活工具权限：可访问 GitHub API 与文件操作，并能通过配置扩展
+- 👥 适合谁：希望在 PR/Issue 流程里引入 AI 代码审查与自动改代码的团队和仓库维护者。
 
-`TypeScript` · Fork 478 · 🔗 [官网](https://tui.chimneys.ai/)
+`TypeScript` · Fork 2,423
 
-### 4. [armanlife/arman-vpn-client](https://github.com/armanlife/arman-vpn-client) — ⭐ 2,592（今日 +340）
+### 4. [alibaba/open-code-review](https://github.com/alibaba/open-code-review) — ⭐ 61,992（今日 +433）
 
-> 用 Firefox 账号就能连的免费开源 VPN 客户端，流量经 Mozilla 服务器转发，覆盖四大平台
+> 阿里开源的 AI 代码审查 CLI，混合架构（确定性流水线 + LLM Agent），能给出精确到行级的审查意见。
 
-Arman VPN 是一个第三方开源的 VPN 客户端，用你的 Firefox 账号登录即可获得每月 50 GB 免费流量，无需额外注册或付费。它把你的网络流量通过 Mozilla 服务器（底层跑在 Fastly 基础设施上）走 HTTP/1.1、HTTP/2、HTTP/3 加密隧道转发出去，手机、电脑都能用。装好客户端、登录账号、选一个服务器国家点连接就行，界面上还有 ping 测试帮你挑节点。网络封锁较严的地区，可以开启 TLS 分片、上游 SOCKS5 代理或自建中继服务器来绕过。项目明确声明与 Mozilla 无任何官方关联。
+Open Code Review 是阿里巴巴开源的 AI 代码审查命令行工具，源自其内部官方 AI 代码审查助手——两年间服务了数万名开发者、识别出数百万个代码缺陷，经过大规模验证后开源。它读取 Git diff，把变更文件交给可配置的 LLM，由一个具备工具调用能力的 Agent 生成结构化的行级审查评论：Agent 可以读取完整文件内容、搜索代码库、查看其他变更文件来获取上下文，做深度审查而不只停留在 diff 表面。除了 diff 审查，它还提供 ocr scan 命令审查整个文件，适合审计没有有效 diff 的陌生代码库或目录。使用门槛很低，配置好一个模型端点就能开始，兼容 OpenAI 与 Anthropic 接口。
 
-- ✨ 跨平台支持 Android、Windows、macOS、Linux，另适配 Android TV 遥控器操作
-- ✨ 登录 Firefox 账号即可每月免费使用 50 GB 流量，无广告
-- ✨ 服务器列表支持按国家选择并显示 ping 延迟，也可让应用自动挑选最优节点
-- ✨ 支持 HTTP/1.1、HTTP/2、HTTP/3 三种协议隧道，连接快且稳定
-- ✨ 用 Firefox 自身的 TLS 指纹（uTLS）发起连接，降低被识别和阻断的概率
-- ✨ 抗封锁工具箱：TLS 分片、上游 SOCKS5 代理、自建中继服务器
-- 👥 适合谁：想用 Firefox 免费流量在手机和电脑上翻墙或加密上网的个人用户，尤其是网络受限地区、不想要广告和付费订阅的人
+- ✨ 混合架构：确定性流水线负责覆盖与定位，LLM Agent 负责深度推理，兼顾审查速度与准确度
+- ✨ 行级精确的结构化评论，Agent 可读完整文件、搜索代码库、跨变更文件获取上下文，避免只看到 diff 片段
+- ✨ ocr scan 全文件审查模式，用于代码库审计或没有有意义 diff 的目录
+- ✨ 内置多语言规则集，覆盖 NPE、线程安全、XSS、SQL 注入等常见缺陷类型
+- ✨ 模型端点可配置，兼容 OpenAI 与 Anthropic 接口，无需绑定特定厂商
+- ✨ 支持 Claude Code、Codex、Cursor、Kimi Code 等 Agent 环境，覆盖 Windows、macOS、Linux，可通过 npm 安装
+- 👥 适合谁：需要把代码审查自动化接入日常开发或 CI 的团队与个人开发者，尤其是对误报噪音、API 成本和审查耗时敏感的工程团队。
 
-`Go` · Fork 166 · 🔗 [官网](https://t.me/ArmanVPNClient)
+`Go` · Fork 4,803 · 🔗 [官网](https://open-codereview.ai)
 
-### 5. [thesysdev/openui](https://github.com/thesysdev/openui) — ⭐ 26,202（今日 +354）
+### 5. [sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills) — ⭐ 7,403（今日 +71）
 
-> 一个流式优先的生成式 UI 框架，用自带的 OpenUI Lang 让模型直接输出可渲染的界面。
+> 为 Claude Code 和 Codex 提供 12 个 LinkedIn 创作与营销技能包
 
-OpenUI 围绕一种专为模型生成 UI 设计的紧凑语言 OpenUI Lang 构建：你先定义组件库，它据此生成系统提示词交给模型，模型以 OpenUI Lang 流式返回，渲染器在 token 到达的同时逐步渲染成真实界面。OpenUI Lang 比 JSON 少用最多 67% 的 token，因此响应更快、成本更低。框架无关的核心为 React、Vue、Svelte、Angular 提供官方运行时，React 还附带内置组件库和现成聊天界面。一条 npx create 命令即可拉起带流式与组件库的完整示例应用。
+这是一套开源的 Claude Skills 集合，包含 12 个技能，专门用来在终端里完成 LinkedIn 的内容工作：写帖子、写评论和回复、分析你的信息流，并帮你建立稳定的发布节奏。它解决的是 AI 生成内容机械、不像本人语气，以及发出去前没有把关的问题。这些技能会按你的语气起草内容，去掉 AI 套话，并且在任何内容真正发布前先等你确认。支持 Claude Code、Codex CLI、claude.ai、Claude Desktop、Hermes Agent 等，安装用插件市场命令或一条 npx skills add 即可，不需要写代码。
 
-- ✨ OpenUI Lang：紧凑、面向流式输出的结构化 UI 生成语言，比 JSON 省最多 67% token
-- ✨ 从组件库自动生成提示词，模型只能使用你允许的组件
-- ✨ 流式渲染器：在 React、Vue、Svelte、Angular 中随 token 到达渐进渲染
-- ✨ 内置图表、表单、表格、布局等组件库，可直接使用或扩展
-- ✨ React 预置聊天布局与 UI 原语，快速搭出完整对话体验
-- ✨ Headless 聊天状态、流式适配器与消息格式转换，方便接入自有 UI
-- 👥 适合谁：想把模型输出变成真实交互界面而非纯文本的前端与全栈开发者，尤其是做 AI 助手、Copilot 的团队。
+- ✨ 按你的口吻起草 LinkedIn 帖子和回复，预置 12 个可调用技能
+- ✨ 写容易被看到的评论，而不是泛泛的“说得好”
+- ✨ 分析你的 feed、帖子评论和互动人群，找出值得参与的话题
+- ✨ 梳理并建立可持续的发布节奏，告别想起来才发
+- ✨ 自动清理 AI 腔和套话，让内容读起来像真人写的
+- ✨ 发布前必须经你审批确认，不会自行发出内容
+- 👥 适合谁：在 LinkedIn 做个人品牌或内容营销的创始人、运营和顾问，不写代码也能用
 
-`TypeScript` · Fork 1,721 · 🔗 [官网](https://www.openui.com)
+`Python` · Fork 1,125 · 🔗 [官网](https://cccrafts.ai)
 
-### 6. [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) — ⭐ 7,543（今日 +142）
+### 6. [meta/astryx](https://github.com/meta/astryx) — ⭐ 37,909（今日 +183）
 
-> 把一句话变成整套 2D 游戏精灵、地图乃至可玩网页游戏的 Agent 技能集
+> Meta 开源的设计系统，含 150+ 组件，可深度定制，也面向 AI 编程助手
 
-Agent Sprite Forge 是一组面向 Claude Code、Codex、Grok 和 Antigravity 的 Agent 技能：你说要一个角色，它就先用你手里最好的图像路线生成一张定稿母图，再为每个动作生成一段图生视频，最后由一套确定性的 Python 工具完成抠像、对齐、选循环、调速、画面精修与打包，直接导出给 Godot、Aseprite 或网页游戏使用。它解决的是 AI 生成美术“一张图好看但凑不成一套动画”的问题——一张定稿就能得到带真实时序的整套动作，v1.0 起还能生成三种可以直接在浏览器里玩的完整游戏。
+Astryx 是一个在 Meta 内部发展八年、支撑 13000+ 应用的设计系统，现在以 MIT 协议开源。它把 150+ 无障碍组件、品牌级主题、暗色模式、现成模板和一个 CLI 打包成一套完整方案，解决的是组件库难以定制、样式被锁死、人和 AI 助手各用各的参考这几类问题。使用方式很简单：安装核心包、一个主题和 CLI，引入预构建 CSS，再用带类型的 React 组件，全程不需要配置构建插件或 PostCSS/Babel；组件内部实现可以直接导出，也可用 swizzle 把组件源码弹出到项目里。
 
-- ✨ 一张定稿母图即可产出整套动作精灵：待机、行走、奔跑循环，攻击、跳跃、受伤一次性动作，全部带真实时序
-- ✨ 母图走你现有最好的图像路线，每个动作单独跑一段图生视频，再交给确定性 Python 工具处理，不靠碰运气
-- ✨ 工具链负责抠像、对齐、按测量结果挑选循环、一次性动作重定时、HD 精修上色，并打包成 Godot、Aseprite 或网页可用资源
-- ✨ v1.0 新增三种可直接在浏览器里玩的成品：HD-2D Boss 战、带真实纵深的横版关卡、可自由行走的俯视活地图，每个都是单个 HTML 文件
-- ✨ 支持地图生成，角色跑动速度按脚部接触点测量，放进场景里不会打滑
-- ✨ 同时支持 Claude Code（插件）、Codex、Grok、Antigravity 等多种 Agent，并可选多家图像与视频服务路线
-- 👥 适合谁：用 Agent 做 2D 游戏美术的独立开发者、做原型的小团队和游戏美术爱好者
+- ✨ 150+ 无障碍 React 组件，覆盖常见界面需求
+- ✨ 品牌级主题与暗色模式，主题本质上是一组 CSS 自定义属性覆盖，不 fork 源码也能彻底换皮
+- ✨ 不锁定样式方案：组件用 StyleX 编写，但消费方可以用 Tailwind、CSS Modules 或普通 CSS 通过 className 覆盖
+- ✨ 开放内部实现：组件可在任意层级组合，需要时用 swizzle 把组件完整源码弹出到自己的项目中接管
+- ✨ CLI 工具链：查看组件文档、模板与脚手架、主题生成和 codemod，并可全局安装让编码助手随时调用
+- ✨ 自带七套现成主题（neutral、butter、chocolate、matcha、stone、gothic、y2k），开箱即用
+- 👥 适合谁：需要可深度定制、不锁定样式的 React 19 团队，尤其是希望人和 AI 助手共用同一套工具链的开发者
 
-`Python` · Fork 742
+`TypeScript` · Fork 2,879 · 🔗 [官网](http://astryx.atmeta.com)
 
-### 7. [RxinnotRstar/Rxinns-video-museum](https://github.com/RxinnotRstar/Rxinns-video-museum) — ⭐ 5,735（今日 +1,526）
+### 7. [opendatalab/MinerU](https://github.com/opendatalab/MinerU) — ⭐ 86,528（今日 +71）
 
-> 一个收录互联网“失传视频”的 GitHub 仓库，配网页目录按需播放原片，支持分卷补档。
+> 把 PDF、Office 等复杂文档转成 LLM 可用的 Markdown/JSON 的开源解析工具。
 
-这是 Rxinns 从 2021 年开始维护的“视频博物馆”，专门收录那些曾在网上火过、成了梗、如今却难再找到的“失传视频”，比如东北往事、岛市老八这类。收录有明确门槛：必须是有梗的人或事物、难以在互联网上轻易见到、不碰法律政治红线，且作者认为可以收。仓库里存的是原片，视频提交到 main 后，GitHub Actions 会按实际文件路径自动更新目录，移动、改名、删除也会同步。访问者打开 GitHub Pages 站点，从目录选片即可播放；构建产物只含网页和目录索引，选中视频才从仓库按需读取原片，因此大文件用 001、002、part1.rar 这类分卷压缩包来规避上传限制。
+MinerU 是一个文档解析工具，专门解决“复杂文件喂不进 LLM”的问题：PDF、Office 文档和扫描件往往带着多栏排版、表格、公式和插图，直接抽取出来是乱码。MinerU 把这类文档转换成干净的 Markdown 或结构化 JSON，并且支持对扫描件和文档图片执行 OCR。它以 Python 包形式发布在 PyPI 上，本地装好后即可批量处理，也可以直接使用官方网页版和 HuggingFace Demo 先试效果。转换结果保留页码与内容块信息，方便在长文档问答中定位和引用原始出处。
 
-- ✨ 网页版视频博物馆：打开 GitHub Pages 站点，按目录选片直接播放，不用先下载整个仓库
-- ✨ GitHub Actions 自动生成目录索引：视频增删、移动、改名后索引自动同步，无需手动维护
-- ✨ 按需加载原片：构建产物只有网页和目录索引，选中视频时才从仓库读取文件
-- ✨ 分卷压缩包存放：用 001/002、part1.rar 等后缀绕开 GitHub 大文件限制，下载同名分卷后解压任意一卷即可
-- ✨ 明确的收录标准：有梗、难以轻易见到、不触及法律政治红线，四条同时满足才收录
-- ✨ 社区共建：欢迎通过 issue 或 PR 提交文件名修正、补充视频，也可通过 B 站私信或邮件联系作者
-- 👥 适合谁：喜欢互联网老梗、想考古“失传视频”的网友，以及愿意按规范补档的投稿者。
+- ✨ 将 PDF、Office 文档转换为 LLM 友好的 Markdown 或结构化 JSON
+- ✨ 对扫描件和文档图片执行 OCR，识别其中的文字内容
+- ✨ 完整抽取正文文本、表格、数学公式和图片等元素
+- ✨ 输出保留页码与内容块标识，便于精确引用原文出处
+- ✨ 支持长文档分段读取，不必一次性把整篇塞进上下文
+- ✨ 提供 PyPI 上的 mineru 包，以及在线 Web App 和 HuggingFace Demo 供快速验证
+- 👥 适合谁：构建 RAG、Agent 应用的开发者，以及需要批量处理论文、财报、扫描件的 LLM 数据工程团队。
 
-`JavaScript` · Fork 358
+`Python` · Fork 7,071 · 🔗 [官网](https://opendatalab.github.io/MinerU/)
 
-### 8. [future-agi/future-agi](https://github.com/future-agi/future-agi) — ⭐ 5,915（今日 +1,180）
+### 8. [agegr/pi-web](https://github.com/agegr/pi-web) — ⭐ 9,373（今日 +157）
 
-> 开源自托管的 LLM 与 AI Agent 评测、可观测与自我改进一体化平台。
+> pi coding agent 的本地浏览器 UI，复用同一份配置与会话文件
 
-Future AGI 是一个开源自托管的一站式平台，围绕 LLM 与 AI Agent 应用做全链路评测与优化。它把线上真实运行轨迹接入 Trace 逐步记录，用 Agent/LLM/代码评测给每次运行打分并给出成败原因，再用模拟用户回放失败用例、验证修复方案，最后经网关与护栏护航上线，形成从 v1 到 v2 的自我改进闭环。支持 Docker 自托管部署，也提供 Python、TypeScript、Java、Go、C# 等多语言 SDK 快速接入。
+Pi Web 是 pi coding agent 的本地浏览器界面，直接读取 pi 的本地配置和会话文件，因此你可以在浏览器里浏览、恢复历史对话，发起新的 agent 回合，配置模型与资源，还能查看项目文件。它提供 macOS 和 Windows 桌面应用，下载即用；也可通过 npx @agegr/pi-web@latest 启动，默认打开 http://127.0.0.1:30141。命令行支持端口、主机名、免自动打开浏览器、密码保护和反向代理相关选项，也提供 Docker 镜像。
 
-- ✨ Trace：逐步追踪每次 Agent 运行，覆盖会话与用户、实时评测、即时评测、仪表盘、告警、Error Feed 与 Insights
-- ✨ Evaluate：Agent 评测、LLM 评测与代码评测，以及 Jev、复合评测、数据集、实验、标注和 CI 内评测
-- ✨ Simulate：围绕 Agent 构建测试环境，用场景与 persona 驱动文本和语音的模拟用户，还能从真实流量生成场景并调试失败
-- ✨ Improve（Epoch）：把修复方案当作完整运行来尝试并验证，保留胜出方案，破坏已通过用例的修复会被拒绝，无改善的修复被丢弃
-- ✨ Ship 与保护：上线前人工审批变更，由网关在运行时守护生产流量
-- ✨ 自托管与多语言接入：Apache 2.0 协议，提供 Python/TypeScript/Java/Go/C# 追踪 SDK、平台 SDK 与 Gateway SDK
-- 👥 适合谁：正在开发并上线 LLM 应用或 AI Agent、需要可观测性与评测闭环的开发者与 AI 工程团队。
+- ✨ 会话工作区：按项目分组的对话可浏览、恢复、重命名、导出、删除，并显示运行状态、上下文用量、成本与压缩详情
+- ✨ 两种分支方式：New session 从早期消息生成独立会话文件，Edit from here 在当前会话内建分支
+- ✨ 引用其他会话：在输入框输入 # 选择一段对话，把它的有界转录作为历史上下文带进当前消息
+- ✨ 项目文件工具：浏览与上传文件、查看 Git diff，预览源码、Markdown、图片、音频、PDF 和 DOCX，并自动刷新
+- ✨ Git worktree 切换：侧边栏可切换 checkout，同时让同一仓库的会话保持分组
+- ✨ Web 端配置：管理 provider 登录与 API key、模型、模型测试、插件包和 skills，无需离开界面
+- 👥 适合谁：已经在用 pi agent、想要图形化会话管理与项目文件视图的开发者
 
-`Python` · Fork 789 · 🔗 [官网](https://futureagi.com)
+`TypeScript` · Fork 1,423 · 🔗 [官网](https://agegr.github.io/pi-web/)
 
-### 9. [affaan-m/ECC](https://github.com/affaan-m/ECC) — ⭐ 329,110（今日 +910）
+### 9. [stablyai/orca](https://github.com/stablyai/orca) — ⭐ 215,664（今日 +1,969）
 
-> 给 AI 编码代理提速的 harness 优化系统，把技能、记忆与安全打包成可装插件。
+> Orca 是一个 AI 编排器，让你用自己的订阅并行调度 Claude Code、Codex 等编码代理。
 
-ECC 是一套面向 AI 编码代理的 harness 优化系统。它要解决的是：代理虽然能用，但每次都得重写提示、丢掉上下文、缺少安全边界。ECC 把技能（Skills）、直觉（Instincts）、记忆（Memory）、安全（Security）和“先调研后开发”的流程做成一层可安装的能力，并同时适配 Claude Code、Codex、Opencode、Cursor 等多种 harness。用法很轻：在 Claude Code 里跑引导式安装，或用原生插件命令装同一个 ecc@ecc 插件（两者别叠加）；另外还有 npm 包 ecc-universal、ecc-agentshield 和面向私有仓库的 GitHub App。项目为 MIT 许可，仓库本身永久免费。
+Orca 是一个 AI 编排器：把 Claude Code、Codex 等编码代理组织成一支“代理舰队”，每个代理跑在各自独立的 git worktree 里，互不干扰。它要解决的是代理能写代码、但没人管理它们的问题：任务怎么拆、多个代理怎么并行、结果怎么回收、人不在电脑前怎么办。你可以把大任务交给一个协调者代理，由它拆解并启动 worker 代理；同一段对话能在 Chat 界面和原生终端之间来回切换而不丢上下文；worktree 还能跑在 SSH 主机或云端 VM 上，合上笔记本代理照样干活。桌面端支持 macOS/Windows/Linux，另有 iOS 与 Android 移动端。
 
-- ✨ Skills 技能层：把常用工作流封装成代理可直接调用的技能，不用每次从零写提示
-- ✨ Instincts 直觉机制：让代理在合适场景自动触发既定行为，减少人工干预
-- ✨ Memory 记忆能力：在会话之间保留项目上下文，避免反复交代背景
-- ✨ Security 安全防护：通过 ecc-agentshield 为代理行为加一层安全检查
-- ✨ Research-first 开发流程：强调先调研、再动手的代理工作方式
-- ✨ 跨 harness 适配：同一套能力覆盖 Claude Code、Codex、Opencode、Cursor 等，并支持插件、npm 包与 GitHub App 多种安装方式
-- 👥 适合谁：使用 Claude Code、Cursor 等 AI 编码代理的个人开发者与团队。
+- ✨ Chat 与终端双形态：同一个代理会话可在 Chat UI 和原生 CLI 之间自由切换，上下文不丢失
+- ✨ 代理编排：把大任务交给协调者代理，它自动拆分、在各自 workspace 启动 worker 代理并汇总结果
+- ✨ 并行 worktree：任务快速拆进互相隔离的环境，多个代理同时推进互不踩脚
+- ✨ 任意环境运行：配对 Remote Orca Server、在任意 SSH 主机上工作，或给单个 worktree 分配云 VM，笔记本休眠也不中断
+- ✨ 移动端伴随：iOS/Android App 在代理需要你时推送通知，直接在聊天里回复，人不在工位也能推动任务（比如让它开 PR）
+- ✨ 审查与 Git 集成：查看 diff、在具体改动行上留批注回传给代理，还能用 diff 起草 commit 与 PR，并把失败的检查或 PR 评论回抛给代理修
+- 👥 适合谁：同时推进多个 AI 编码任务的独立开发者与小团队，尤其是重度使用 Claude Code、Codex 的人。
 
-`JavaScript` · Fork 47,967 · 🔗 [官网](https://ecc.tools)
+`TypeScript` · Fork 14,071 · 🔗 [官网](https://orca.dev)
 
-### 10. [lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) — ⭐ 33,375（今日 +369）
+### 10. [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) — ⭐ 54,137（今日 +1,148）
 
-> 面向编码代理的 99 种代码影片风格工具箱，选风格、给故事，代理全代码出片。
+> 自托管、模型无关的自主渗透测试平台，每个发现都带可验证证据。
 
-Lemo-Opuscar 是一套装在 Claude Code 里的影片风格库：99 种风格，每种由一段风格提示词（STYLE.md）和一支完全用代码做出来的示范短片组成。你从画廊里挑一种风格，用一句话说清想拍什么，代理就会照着导演和技术指南，用 canvas/WebGL 逐帧渲染画面、用免费采样库写配乐、用文本转语音解说，全程不调用视频生成模型。目标是让没有拍摄团队的人也能稳定产出有统一视觉与声音风格的短片，还能把某种风格改成自己的版本并长期保存。
+ARTEX 是一个自托管的 LLM 驱动渗透测试平台，它不只是给扫描器套一层聊天界面：规划器把目标拆成意图，worker 用真实工具执行，结果回写到资产图与探索图两张关联图谱中。所有发现都绑定抓取到的请求与响应作为证据，自主行动则受范围规则、审批门和预算约束。用 Docker Compose 三条命令即可启动，接入自己的 Anthropic/OpenAI 兼容端点或本地 Ollama。
 
-- ✨ 99 种现成影片风格，按画面观感分成 15 个类别，每个风格都有代码制作的示范短片和独立页面
-- ✨ 一条命令把风格库安装为 Claude Code 插件，之后在任何项目目录里用一句话出片，支持中英文风格名
-- ✨ 每种风格附带 STYLE.md 提示词，另有 DIRECTOR.md 与 TECHNIQUE.md 两份指南，代理像小团队一样完成叙事、镜头、节奏与声音
-- ✨ 全流程代码实现：逐帧渲染画面、用免费采样库写原创配乐、文本转语音旁白，不需要视频模型
-- ✨ 可先出分镜确认关键镜头，支持指定时长、旁白、以及用自己的照片、音乐和声音素材
-- ✨ 可以改风格或从空白新建，个人风格存在 ~/lemo-my-styles，更新和卸载插件都不会丢失
-- 👥 适合谁：用 Claude Code 做创作和内容的人：独立开发者、产品发布和科普视频作者、想低成本产出风格统一短片的创作者。
+- ✨ 闭环自主探索：目标分解、意图派发、worker 执行与结果回写形成循环，持续推进直到目标被证明，而不是停留在对话
+- ✨ 双图谱审计轨迹：共享资产图记录目标上存在什么，每任务探索图记录尝试过什么、产出了什么、为什么，两者用锚点关联
+- ✨ 带证据的发现：录制式 MITM 代理与浏览器扩展捕获真实流量，发现、证据引用和复测都绑定到具体的请求与响应
+- ✨ 自主但有刹车：人工在环审批、argv 前缀规则、范围与拒绝门、token 和轮次预算、目标噪声治理，以及对工具输出的提示注入隔离
+- ✨ 自托管且模型无关：单个 Go 二进制内嵌 Next.js 界面，配 PostgreSQL，可接自己的 Anthropic/OpenAI 兼容端点或本地 Ollama
+- ✨ 多模型 worker 轮换：按 LLM 配置链顺序把 worker 意图轮流分配到不同 provider，支持并发执行、故障转移与排除已耗尽配置
+- 👥 适合谁：安全团队、渗透测试人员与红队，以及希望把自动化渗透测试跑在自己基础设施上的开发者。
 
-`JavaScript` · Fork 4,410 · 🔗 [官网](https://lemomo-ai.github.io/lemo-opuscar/)
+`Go` · Fork 19,412
 
 
 ## 🚀 Show HN 今日新品
 
-[Give any Web-LLM read/write access to your stuff with just a link (PCP)](https://news.ycombinator.com/item?id=51012583) · ⬆️ 197 · 💬 7
+[Touch screens for Home Assistant – esphome / lvgl](https://news.ycombinator.com/item?id=51059526) · ⬆️ 238 · 💬 64
 
-> Show HN 新作 PCP：只需一个链接，即可让任意 Web-LLM 读写你的资料。
-
-[Wikimile: Pokémon Go for Wikipedia](https://news.ycombinator.com/item?id=51034656) · ⬆️ 98 · 💬 28
-
-> Wikimile 将维基百科探索游戏化，像宝可梦Go那样边走边发现附近词条。
+> 用 esphome 和 LVGL 为 Home Assistant 打造触摸屏设备的新品发布帖
 
 
 ## 🧡 Product Hunt 今日榜
 
-[Neutrino-2](https://www.producthunt.com/products/neutrino-2) · Product Hunt
+[Google Flow Agent](https://www.producthunt.com/products/google-flow) · Product Hunt
 
-> Neutrino-2 今日登上 Product Hunt：4.8GB 即可运行的 Frontier 26B 推理模型。
+> Google Flow Agent 今日在 Product Hunt 发布，可在单次对话中生成含配音和配乐的 60 秒视频。
 
-[HeyMint](https://www.producthunt.com/products/hey-mint) · Product Hunt
+[GPT-6.2 Cyber](https://www.producthunt.com/products/openai) · Product Hunt
 
-> HeyMint：一款驻留在 Mac 刘海区域的开源语音助手。
+> GPT-6.2 Cyber：OpenAI 推出的安全模型，可用于漏洞利用、补丁和二进制文件分析。
 
-[Hunted Space 3](https://www.producthunt.com/products/hunted-space) · Product Hunt
+[Google Stitch Skills](https://www.producthunt.com/products/stitch-by-google) · Product Hunt
 
-> Product Hunt 今日新品 Hunted Space 3，打造你的产品发布大本营，提供早期数据统计、洞察与仪表盘。
+> Google Stitch Skills 让 AI 编程助手具备 Google Stitch 的能力
 
-[Creature Lab](https://www.producthunt.com/products/creature-lab) · Product Hunt
+[Second Brain for AI 4.2](https://www.producthunt.com/products/second-brain-cloudflare) · Product Hunt
 
-> Creature Lab 能够把机器人摔倒的那次事故自动转成一条回归测试。
+> Second Brain for AI 4.2 发布：一个开源记忆库，让 Claude、ChatGPT 与 Cursor 共享同一份记忆。
 
-[Diffkind](https://www.producthunt.com/products/diffkind) · Product Hunt
+[Vercel Racing Club](https://www.producthunt.com/products/vercel) · Product Hunt
 
-> Diffkind：捕获出错的 API 调用，并在 API 变更时自动生成草稿 PR。
+> Product Hunt 今日上线 Vercel Racing Club，让你与领先 AI 模型训练的驾驶员同场竞速。
 
 
 ## 🇨🇳 中文独立开发 · V2EX 分享创造
 
-[Apple Watch 能解锁 Mac，为什么不能锁屏？](https://www.v2ex.com/t/1267778) · 💬 0 回复
+[做了个开源打字练习网站，可以根据平时打字和练习的表现自动出题](https://www.v2ex.com/t/1267936) · 💬 0 回复
 
-> V2EX 开发者发帖：Apple Watch 能解锁 Mac，为什么不能锁屏？
+> 有开发者分享了自研的开源打字练习网站，能依据日常打字与练习表现自动出题。
 
-[Tether — 想连啥，直接输入。跨平台终端 / SSH / SFTP / 数据库工作台](https://www.v2ex.com/t/1267770) · 💬 0 回复
+[做了个纯浏览器端的免费表情包文字生成器（100+ 模板 / 无水印 / 透明 PNG）](https://www.v2ex.com/t/1267935) · 💬 0 回复
 
-> Tether：一个跨平台工作台，把终端、SSH、SFTP 和数据库集成在一起，输入即可连接。
+> 独立开发者做了纯浏览器端免费表情包文字生成器，含100+模板、无水印、可导出透明PNG。
 
-[Arc 还装着却登录不了？先把工作区导出来，再搬到 Chrome](https://www.v2ex.com/t/1267767) · 💬 0 回复
+[有了 agent，感觉 esp32 这种小板子是真好玩啊](https://www.v2ex.com/t/1267930) · 💬 2 回复
 
-> V2EX 帖分享先导出 Arc 工作区再搬到 Chrome，解决 Arc 无法登录的问题。
+> 独立开发者称借助 agent 编程后，觉得 esp32 这类开发板用起来很好玩。
 
-[之前在看到有人吐槽 PDF 转 Word 效果太差，于是我自己做了一个，免费开源，纯本地运行](https://www.v2ex.com/t/1267765) · 💬 1 回复
+[上次 V 友提议给同福客栈加段剧情，这回能绕到老邢背后看他结酒钱了（Three.js）](https://www.v2ex.com/t/1267927) · 💬 1 回复
 
-> 开发者因网友吐槽 PDF 转 Word 效果差，自制了免费开源、纯本地运行的转换工具。
+> 独立开发者用 Three.js 给《同福客栈》加新剧情，可绕到老邢背后看他结酒钱。
 
-[分享一个自用桌面 clash/singbox 代理客户端 cantabox-gui](https://www.v2ex.com/t/1267762) · 💬 4 回复
+[分享一款自己在用的 Hexo 主题 Pine，偏向技术文档阅读体验](https://www.v2ex.com/t/1267926) · 💬 0 回复
 
-> 开发者分享自用的桌面代理客户端 cantabox-gui，支持 clash 和 singbox。
+> 独立开发者分享自用 Hexo 主题 Pine，主打技术文档阅读体验。
 
 ## 📋 完整榜单
 
@@ -247,16 +243,16 @@ Lemo-Opuscar 是一套装在 Claude Code 里的影片风格库：99 种风格，
 
 | # | 仓库 | 一句话定位 | 语言 | ⭐ | 今日 |
 | --- | --- | --- | --- | --- | --- |
-| 1 | [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | 把 DeepSeek Harness 和多个编程 Agent 装进口袋的多端客户端，手机本… | `Dart` | 78,299 | +2,375 |
-| 2 | [Gamer92000/echo-dot-assist](https://github.com/Gamer92000/echo-dot-assist) | 把闲置 Amazon Echo 改造成不连亚马逊云的 Home Assistant 本地语… | `C` | 3,842 | +281 |
-| 3 | [ccch1mneyyy/dsh-TUI](https://github.com/ccch1mneyyy/dsh-TUI) | DSH 官方首推的终端 UI 插件：多内核、分屏工作区、像素鲸鱼、npm 一键装 | `TypeScript` | 9,734 | +83 |
-| 4 | [armanlife/arman-vpn-client](https://github.com/armanlife/arman-vpn-client) | 用 Firefox 账号就能连的免费开源 VPN 客户端，流量经 Mozilla 服务器转… | `Go` | 2,592 | +340 |
-| 5 | [thesysdev/openui](https://github.com/thesysdev/openui) | 一个流式优先的生成式 UI 框架，用自带的 OpenUI Lang 让模型直接输出可渲染的… | `TypeScript` | 26,202 | +354 |
-| 6 | [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | 把一句话变成整套 2D 游戏精灵、地图乃至可玩网页游戏的 Agent 技能集 | `Python` | 7,543 | +142 |
-| 7 | [RxinnotRstar/Rxinns-video-museum](https://github.com/RxinnotRstar/Rxinns-video-museum) | 一个收录互联网“失传视频”的 GitHub 仓库，配网页目录按需播放原片，支持分卷补档。 | `JavaScript` | 5,735 | +1,526 |
-| 8 | [future-agi/future-agi](https://github.com/future-agi/future-agi) | 开源自托管的 LLM 与 AI Agent 评测、可观测与自我改进一体化平台。 | `Python` | 5,915 | +1,180 |
-| 9 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | 给 AI 编码代理提速的 harness 优化系统，把技能、记忆与安全打包成可装插件。 | `JavaScript` | 329,110 | +910 |
-| 10 | [lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) | 面向编码代理的 99 种代码影片风格工具箱，选风格、给故事，代理全代码出片。 | `JavaScript` | 33,375 | +369 |
+| 1 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 一个为 AI 编程助手注入设计智能的 Skills 工具，让 AI 生成的界面达到专业 U… | `Python` | 173,267 | +1,299 |
+| 2 | [google/or-tools](https://github.com/google/or-tools) | Google 开源的组合优化工具箱，内置约束规划、线性规划和车辆路径等求解器。 | `C++` | 15,464 | +207 |
+| 3 | [anthropics/claude-code-action](https://github.com/anthropics/claude-code-action) | 面向 GitHub PR 与 Issue 的 Claude Code 通用 Action，… | `TypeScript` | 11,081 | +253 |
+| 4 | [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | 阿里开源的 AI 代码审查 CLI，混合架构（确定性流水线 + LLM Agent），能给… | `Go` | 61,992 | +433 |
+| 5 | [sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills) | 为 Claude Code 和 Codex 提供 12 个 LinkedIn 创作与营销技… | `Python` | 7,403 | +71 |
+| 6 | [meta/astryx](https://github.com/meta/astryx) | Meta 开源的设计系统，含 150+ 组件，可深度定制，也面向 AI 编程助手 | `TypeScript` | 37,909 | +183 |
+| 7 | [opendatalab/MinerU](https://github.com/opendatalab/MinerU) | 把 PDF、Office 等复杂文档转成 LLM 可用的 Markdown/JSON 的开… | `Python` | 86,528 | +71 |
+| 8 | [agegr/pi-web](https://github.com/agegr/pi-web) | pi coding agent 的本地浏览器 UI，复用同一份配置与会话文件 | `TypeScript` | 9,373 | +157 |
+| 9 | [stablyai/orca](https://github.com/stablyai/orca) | Orca 是一个 AI 编排器，让你用自己的订阅并行调度 Claude Code、Code… | `TypeScript` | 215,664 | +1,969 |
+| 10 | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | 自托管、模型无关的自主渗透测试平台，每个发现都带可验证证据。 | `Go` | 54,137 | +1,148 |
 
 <!-- TRENDING:END -->
 
