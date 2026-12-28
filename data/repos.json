@@ -495,6 +495,23 @@
     "streak_days": 1,
     "summary": "本地优先、时间线可编辑、用结构化命令驱动 AI 剪辑的开源视频编辑器"
   },
+  "HeyPuter/everything": {
+    "analyzed_at": "2026-12-28",
+    "audience": "想找开源自托管办公与协作替代方案的开发者、团队，以及想参与重建软件的贡献者",
+    "features": [
+      "办公套件：Spreadsheet、Documents、Presentation、PDF、Notes 对标 Excel/Word/PowerPoint/Acrobat/OneNote",
+      "协作画板 Whiteboard 对标 Miro 与 FigJam，Meetings 对标 Zoom/Meet/Teams",
+      "数据与低代码：Records 对标 Airtable，AI Site Builder 对标 Lovable、Replit、v0",
+      "创意工具与工程工具覆盖 Photoshop、AutoCAD 等设计/绘图软件的开源重构",
+      "单体仓库内每个应用独立开发运行：npm install && npm run dev，要求 Node.js 22.12+",
+      "每个应用都提供在线 Demo 和源码目录双入口，可直接试用再决定读代码或自建"
+    ],
+    "first_seen": "2026-12-28",
+    "intro": "Everything Project 是一个野心很大的开源计划：把 Excel、Word、PowerPoint、Miro、Airtable、Photoshop、AutoCAD 这类专有软件，从头重写成免费开源的替代品。仓库是一个 mono-repository，按 Office、协作、创意工具、工程、效率、财务、商业、开发者工具、游戏等分类收录各个应用，每个应用都有独立的源码目录和在线试用地址。上手很简单：需要 Node.js 22.12 以上，克隆仓库后进入 src/[app-name]，npm install 再 npm run dev 就能跑起来，也可以直接打开对应的 puter.com 站点体验。",
+    "last_seen": "2026-12-28",
+    "streak_days": 1,
+    "summary": "把全球专有软件从零重建为免费开源替代品，全部收在一个单体仓库里"
+  },
   "HiveForensics-AI/knolo-core": {
     "first_seen": "2026-12-20",
     "last_seen": "2026-12-20",
@@ -918,6 +935,23 @@
     "streak_days": 1,
     "summary": "NVIDIA 开源的物理 AI 框架，用 PyTorch 构建、训练并扩展科学计算模型。"
   },
+  "NVIDIA/warp": {
+    "analyzed_at": "2026-12-28",
+    "audience": "做物理仿真、机器人、几何处理与可微仿真的研究者和工程师。",
+    "features": [
+      "@wp.kernel + wp.launch：把普通 Python 函数 JIT 编译为 CPU/GPU 内核",
+      "内置物理仿真、机器人、几何处理等丰富原语",
+      "可微 kernel，可与 PyTorch、JAX、Paddle 等框架组成机器学习流水线",
+      "自带 warp/examples 示例库与 Colab 教程 notebook（Ising 模型、Navier-Stokes、可微仿真等）",
+      "支持百万级粒子规模的仿真，如引力 N 体模拟二十行上手",
+      "跨平台 wheel 分发，Windows/Linux 支持 CUDA 加速，macOS 支持 CPU 执行"
+    ],
+    "first_seen": "2026-12-28",
+    "intro": "Warp 让开发者用普通 Python 函数编写 GPU 加速代码：加上 @wp.kernel 装饰器，函数就会被 JIT 编译成能在 CPU 或 CUDA 显卡上执行的 kernel，再用 wp.launch 启动。它内置大量物理仿真、机器人、几何处理原语，kernel 本身可微，可以直接接入 PyTorch、JAX、Paddle 的训练流程。官方示例用 20 行代码模拟一百万粒子的引力吸引，很适合不想写 CUDA C++、但又需要高性能仿真的场景。安装只需 pip install warp-lang（要求 Python 3.11+），另有 examples 可选依赖和 Colab 教程。",
+    "last_seen": "2026-12-28",
+    "streak_days": 1,
+    "summary": "NVIDIA 出品的 Python 框架：把普通 Python 函数 JIT 编译为可在 CPU 或 GPU 上运行的内核。"
+  },
   "NYLLON-SOFTWARE/SignuDoc": {
     "analyzed_at": "2026-11-28",
     "audience": "需要频繁收发合同、又在意成本与数据归属的中小团队、律所、代理机构和自托管爱好者。",
@@ -1002,6 +1036,23 @@
     "last_seen": "2026-11-10",
     "streak_days": 1,
     "summary": "无分词器的端到端TTS系统，支持30种语言、音色设计与高保真克隆"
+  },
+  "Panniantong/Agent-Reach": {
+    "analyzed_at": "2026-12-28",
+    "audience": "使用 Claude Code、Cursor、Codex 等本地 Agent，且需要读取小红书、B站、Reddit 等平台内容的开发者与内容研究者。",
+    "features": [
+      "一个 CLI 覆盖 14 个渠道：搜索并读取 Twitter、Reddit、YouTube、GitHub、B站、小红书等内容，统一调用入口，无需为每个平台单独配置 API",
+      "处理需要登录才能查看的内容：小红书笔记与高赞评论、社交平台动态、招聘 JD 等通用搜索抓不全的信息",
+      "提取视频与播客文字：拉取 B站、YouTube 字幕，并把 YouTube 视频和小宇宙播客的语音转成文字，方便 AI 按要点总结",
+      "对接中文社区与垂直数据：V2EX 帖子及完整回复、雪球行情、GitHub 仓库与 Issue 讨论，返回结构化信息而非搜索碎片",
+      "以自然语言驱动：把安装指令交给 Agent 即可完成安装和升级，之后用日常口语提问，不需要记住任何子命令",
+      "隐私与成本友好：MIT 开源完全免费、零 API 费用；只读不发帖，登录状态仅保存在本机，不上传也不读取密码库"
+    ],
+    "first_seen": "2026-12-28",
+    "intro": "Agent Reach 是一个开源 Python 工具，用来补足 AI Agent 的联网能力。通用网页搜索往往拿不到需要登录才能查看的内容（小红书笔记与评论、社交平台动态）；视频和播客里的干货（B站、YouTube 字幕、语音转文字）；以及中文社区和垂直站点的数据（V2EX、雪球、GitHub Issue 讨论）。它接入 Claude Code、Codex、Cursor、OpenClaw、WorkBuddy 等支持 MCP 或能执行本地命令的 Agent，装上后你不需要记任何命令，直接用自然语言提问即可；例如让它拉取某个 B站视频的字幕并总结要点，或对比 Reddit 和 V2EX 上对某工具的讨论。它为所有平台提供一个 CLI 入口，不收取 API 费用，登录状态只保留在本机，并且只读不发帖。不想本地安装的用户，也可以使用官方云端版，通过远程 MCP 或 HTTP API Key 接入网页端和手机端 Agent。",
+    "last_seen": "2026-12-28",
+    "streak_days": 1,
+    "summary": "给 AI Agent 装上访问全网的眼睛：用一个 CLI 工具读取并搜索主流社交与视频平台，无需支付 API 费用。"
   },
   "PathOfBuildingCommunity/PathOfBuilding-PoE2": {
     "analyzed_at": "2026-12-11",
@@ -1517,6 +1568,23 @@
     "last_seen": "2026-11-07",
     "streak_days": 1,
     "summary": "Angular 是面向现代 Web 开发者的跨平台开发平台，用 TypeScript 构建移动端和桌面端 Web 应用。"
+  },
+  "anhao/ai-pose-gallery-zh": {
+    "analyzed_at": "2026-12-28",
+    "audience": "AI 绘画创作者、角色设定与立绘工作者、ComfyUI 工作流玩家，以及需要大量人物与服装参考的插画师。",
+    "features": [
+      "四大参考图库合为本地图库：1,000 张原创角色卡（三视图 + 隐形人台服装拆解，13 个分类）、1,439 组姿势白模与配套深度图、3,224 套服装、1,499 位人像，共 7,162 条资产、14,022 张本地高清图，全量中英泰三语元数据与检索。",
+      "AI 角色合成台支持自由组合（人像 + 服装 + 姿势）与角色卡模式（角色卡 + 姿势，可选叠加换装）两种模式，两者各自保留已选素材；提供 12 种画风预设，姿势槽可实时切换白模与深度图，并支持导出 1800×1200 拼图 PNG。",
+      "直连 5 种 AI 图像协议：Google Gemini、OpenAI GPT Image、阿里云百炼 Qwen、火山方舟 Doubao 与本地 ComfyUI 工作流（支持 .api.json 模板导入导出、占位符注入与队列轮询），生成结果用 IndexedDB 本地持久化，切换页面不中断生图。",
+      "本身就是 ComfyUI 原生插件：git clone 到 custom_nodes 即可在画布内使用姿势、服装、人像、三合一角色配方 4 个节点，姿势与配方节点内置 use_depth 深度图切换可直接接 ControlNet Depth，附带 6,162 条中文可视化弹窗选图器。",
+      "零安装 Remote MCP 服务：基于 Cloudflare Workers 的 Streamable HTTP 端点，Codex、Claude Code、Cursor 等 Agent 无需克隆 6.8 GB 图库、无需 API Key，填一行 URL 就能双语检索 7,162+ 资产、看 WebP 缩略图并组装 Prompt。",
+      "角色卡创作台（/character-studio）提供 4 套专业设定卡版式；配合批量生成（单张 / 2 / 4 / 8 张，可暂停、取消、失败重试）、吸底悬浮生成栏与桌面端吸顶结果预览，以及支持上传、拖拽、剪贴板粘贴和 URL 的自定义附加参考图。"
+    ],
+    "first_seen": "2026-12-28",
+    "intro": "原站是日本作者ギア发布的姿势、服装、人像三个独立图库，元数据全是日文。这个仓库把三站合并成一个中英泰三语工作台，并新增 1,000 张原创角色设定卡，本地保存 14,022 张高清图，支持离线浏览与静态托管。它不只用于查图：选好人像、服装、姿势或角色卡后，自动组装中文结构化提示词，一键调用 Gemini、GPT Image、Qwen、Doubao 或本地 ComfyUI 出图；还可作为 ComfyUI 插件、Remote MCP 服务接入你的工作流。",
+    "last_seen": "2026-12-28",
+    "streak_days": 1,
+    "summary": "把角色卡、姿势、服装、人像四大 AI 绘画参考库合而为一的中文工作台，能自动组装提示词并直连出图模型与 ComfyUI。"
   },
   "anomalyco/hex": {
     "analyzed_at": "2026-11-04",
@@ -2928,7 +2996,7 @@
     ],
     "first_seen": "2026-12-13",
     "intro": "HyperFrames 是 HeyGen 开源的 AI 视频编辑器：用 HTML、CSS、JavaScript、媒体素材和可定位动画描述画面，最终确定性渲染为 MP4，无需 React。它解决的核心问题是——视频编辑通常离不开复杂时间轴软件，AI 代理也无法直接理解工程文件；而在这里，视频就是代码，你可以让 Claude Code、Codex、Cursor 直接改写某一帧上的文字、加快剪辑节奏或更换字幕。它提供四种使用方式：浏览器里的 Studio（免安装、免费 HeyGen 账号登录）、Mac/Windows/Linux 桌面应用、通过 skills 接入你自己的编码代理，以及直接调用 hyperframes CLI。",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-28",
     "streak_days": 1,
     "summary": "用 HTML/CSS/JS 写视频、再渲染成 MP4 的开源 AI 视频编辑器，专为 AI 编码代理设计。"
   },
@@ -3316,6 +3384,23 @@
     "streak_days": 1,
     "summary": "一款自托管的网站与服务可用性监控工具，界面现代、通知渠道丰富、部署简单。"
   },
+  "lusor-ai/lusor": {
+    "analyzed_at": "2026-12-28",
+    "audience": "做移动端 Agent、自动化测试与数据抓取的开发者，以及需要真实手机环境的 AI 应用团队",
+    "features": [
+      "用 `npx lusor-ai` 本地直连真机，Android 支持 Wi-Fi 无线调试、USB adb 和模拟器，无需 Mac 与账号",
+      "iPhone 支持隔离隧道 WDA、USB iproxy 与 iOS 模拟器，iOS 27 上可用 TestFlight 版应用直接 Wi-Fi 配对",
+      "`scrape` 命令可把应用界面读成 Markdown，不用模型 key 也能获取屏幕内容",
+      "确定性的 `phone.*` 脚本 + 代际快照引用 `{ ref, seq }`，界面变动时可回退到 AI agent",
+      "把 Playwright 通过 CDP 接到 Android 上的 Chrome，复用熟悉的浏览器自动化能力",
+      "远端 MCP 服务 `https://mcp.lusor.ai/mcp`，Claude、ChatGPT、Cursor、Codex 等 agent 可直接接入"
+    ],
+    "first_seen": "2026-12-28",
+    "intro": "Lusor 是一个开源项目，把 AI Agent 接到真实手机上。模拟器只能测试你自己编译的应用，而 Lusor 直接操控 iOS 或 Android 上运行的消费者应用：你可以用它 scrape 并抓取屏幕内容、执行确定性的 phone.* 脚本，也可以在界面变化时交给 AI agent 接管，还能通过 CDP 把 Playwright 连到 Android 上的 Chrome。接入方式很灵活：`npx lusor-ai` 本地 CLI 可以直连自己的手机，其中 Android 支持 Wi-Fi、USB 和模拟器，iPhone 需要 Mac + Xcode 或已配对的 WDA；也可以通过远端 MCP 地址或 `@lusor/sdk` 从代码调用；还可以用 Lusor Cloud 的真机，按月付费、无需自备硬件。本地跑不需要注册账号，录制视频需要显式加 `--record`。",
+    "last_seen": "2026-12-28",
+    "streak_days": 1,
+    "summary": "让 AI Agent 操作真实 iPhone 与 Android 的开源工具，支持本地设备和云端真机"
+  },
   "lz4/lz4": {
     "analyzed_at": "2026-11-06",
     "audience": "适合对吞吐和延迟敏感的开发者：缓存/存储、日志管道、网络协议、数据库、游戏与嵌入式等场景。",
@@ -3616,7 +3701,7 @@
     ],
     "first_seen": "2026-12-18",
     "intro": "REA 是一套开源的逆向工程工具集，通过本地 MCP 方式接入你的编程 Agent。你在 Agent 里问某个 App、游戏或网站的功能怎么实现，它就能检查原生二进制、JavaScript 与 Electron 应用、.NET 程序集和网站，讲清工作原理、给出证据，并帮你为自己的项目重做一个版本。分析全程在本机运行，结论都附带依据和局限。用 npx rea-agents setup 安装，配置前会先备份；同一套工具也能直接在终端里调用。",
-    "last_seen": "2026-12-18",
+    "last_seen": "2026-12-28",
     "streak_days": 1,
     "summary": "把逆向工程工具接进 AI 编程助手，让 Agent 拆解 App、游戏与网站的功能实现。"
   },
@@ -3862,6 +3947,23 @@
     "last_seen": "2026-12-14",
     "streak_days": 1,
     "summary": "Codex 官方 Agent Skills 目录仓库，现已废弃并迁移至 OpenAI Plugins 仓库"
+  },
+  "openai/whisper": {
+    "analyzed_at": "2026-12-28",
+    "audience": "需要做语音转写、字幕生成或多语言翻译的开发者、研究者与内容处理团队。",
+    "features": [
+      "多语言语音识别：一个模型覆盖多种语言，不同语言表现差异较大",
+      "语音翻译：可将非英语语音翻译成英文，需选用多语言模型（turbo 未针对翻译训练）",
+      "多任务统一：语种识别、语音活动检测等任务与转写共用同一模型",
+      "六档模型可选：tiny 到 large 共六种尺寸，另提供英文专用的 .en 版本以提升英文效果",
+      "命令行开箱即用：whisper audio.flac audio.mp3 audio.wav --model turbo 直接批量转写",
+      "安装与生态友好：支持 pip 安装或源码安装，附带 Colab 示例与模型卡文档"
+    ],
+    "first_seen": "2026-12-28",
+    "intro": "Whisper 是 OpenAI 开源的通用语音识别模型，基于 Transformer 序列到序列架构，在大规模多样化音频数据上训练，把多语言语音识别、语音翻译、语种识别和语音活动检测等任务统一成同一套 token 预测格式，从而用一个模型取代传统语音流水线中的多个环节。安装只需 pip install -U openai-whisper 并系统里有 ffmpeg，之后命令行执行 whisper audio.mp3 --model turbo 即可转写；模型从 tiny 到 large 共六档，可按显存和速度取舍。",
+    "last_seen": "2026-12-28",
+    "streak_days": 1,
+    "summary": "通用语音识别模型，支持多语言转写、翻译与语种识别，用一个模型替代传统语音处理流水线。"
   },
   "opendatalab/MinerU": {
     "analyzed_at": "2026-12-27",
@@ -4777,6 +4879,23 @@
     "streak_days": 1,
     "summary": "一个流式优先的生成式 UI 框架，用自带的 OpenUI Lang 让模型直接输出可渲染的界面。"
   },
+  "thisnick/agent-wechat": {
+    "analyzed_at": "2026-12-28",
+    "audience": "想把微信接入自动化脚本或 AI 智能体的开发者，以及需要在 Linux 桌面使用微信的开发者。",
+    "features": [
+      "桌面客户端 + wx CLI + HTTP/WebSocket API + OpenClaw AI 插件共享同一后端，行为一致",
+      "完整消息与富媒体支持：私聊群聊、引用@、接龙、拍一拍、名片、位置、公众号文章转 Markdown、原始图片视频、SILK 语音与文件转发",
+      "朋友圈与收藏：浏览相册、带隐私控制发帖、点赞评论、收藏笔记与标签管理",
+      "联系人与群管理：好友请求、备注标签、拉黑星标、建群与成员设置、置顶免打扰、自定义表情包",
+      "支付相关：跟踪转账和红包状态，接收或退回转账，查看并打开普通红包",
+      "兼容官方 Linux 微信 profile，可在关闭官方客户端时就地读写，或用 wx profiles 离线查看"
+    ],
+    "first_seen": "2026-12-28",
+    "intro": "Agent WeChat 是一个用 Rust 直接与微信协议通信的开源客户端，不依赖官方微信程序，也不做 GUI 点击或无障碍抓取，因此不会因微信更新而失效。它把同一套后端封装成桌面应用、wx 命令行、HTTP/WebSocket API 和 OpenClaw 插件，可以收发消息、处理图片视频语音等媒体、管理群与联系人、刷朋友圈和收藏、处理转账红包，甚至发起语音和视频通话。它支持就地读写官方 Linux 微信配置文件，也能独立运行。",
+    "last_seen": "2026-12-28",
+    "streak_days": 1,
+    "summary": "无需官方客户端的开源微信客户端，支持桌面、CLI、API 与 AI 智能体。"
+  },
   "tidain/YunX-Desktop": {
     "analyzed_at": "2026-11-11",
     "audience": "常从网盘分享、视频平台或磁力链接下载资源的 Windows 用户，以及需要高速批量下载、偏好开源工具的人。",
@@ -5184,6 +5303,23 @@
     "last_seen": "2026-12-18",
     "streak_days": 1,
     "summary": "AiToEarn 是面向一人公司的 AI 内容营销智能体，支持全球多平台内容发布并变现。"
+  },
+  "yushui2022/Moltskin-Browser": {
+    "analyzed_at": "2026-12-28",
+    "audience": "做多账号运营、跨境电商、广告投放的团队，以及需要隔离浏览器环境的 AI Agent 用户",
+    "features": [
+      "C++ 内核级指纹隔离：每个窗口独立的 OS/GPU/屏幕/字体/Canvas/WebAudio 指纹，WebRTC 防泄漏",
+      "智能代理池：粘贴 SOCKS5/HTTP 链接、Clash/Mihomo YAML 或端口段，支持前置代理链、动态 IP 轮换与出口 IP 重复告警",
+      "无扩展原生网页翻译：地址栏与右键翻译（替换/双语），本地 SQLite 缓存，流量走窗口绑定代理且不改动语言标识",
+      "批量操作与一键迁移：批量代理/标签/启动/缓存工具、扩展自动挂载、本地加密凭证库与 2FA 自动填充，支持 Excel/CSV/AdsPower/BitBrowser 导入",
+      "内置与外部 AI 控制：多供应商 API 切换、带人工审批门控的 Side Agent，以及 CLI、MCP 和 Playwright/browser-use 的 CDP 集成",
+      "100% 本地优先与永久免费：本地 FastAPI 守护进程 + SQLite WAL，密钥用系统钥匙串/DPAPI 加密，无云端账号、无遥测"
+    ],
+    "first_seen": "2026-12-28",
+    "intro": "Moltskin 是一个 MIT 开源、本地优先的反检测指纹浏览器，基于打过 C++ 补丁的 Chromium 159。每个浏览器窗口运行在独立配置目录中，拥有连贯的硬件/系统指纹、Cookie 和代理，解决多账号运营被风控关联、以及 AI 编码 Agent 需要隔离浏览器环境的问题。它既可以图形化批量管理账号，也能作为 Antigravity、Claude Code、Codex、Cursor、Playwright 的隔离浏览器后端；通过本地 FastAPI 守护进程、CLI 和 MCP 接入，全程无云端账号、无遥测。",
+    "last_seen": "2026-12-28",
+    "streak_days": 1,
+    "summary": "基于定制 Chromium 的开源反检测指纹浏览器，为多账号运营与 AI Agent 提供隔离环境"
   },
   "zed-industries/gpui": {
     "analyzed_at": "2026-12-10",

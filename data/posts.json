@@ -290,13 +290,13 @@
   "hn:51022963": {
     "analyzed_at": "2026-12-24",
     "first_seen": "2026-12-24",
-    "last_seen": "2026-12-24",
+    "last_seen": "2026-12-28",
     "summary": "Inferrax 是用 Rust 与 Metal 4.1 打造的 LLM 引擎，可在 23 GiB 显存中运行 95B MoE 模型。"
   },
   "hn:51026332": {
     "analyzed_at": "2026-12-24",
     "first_seen": "2026-12-24",
-    "last_seen": "2026-12-24",
+    "last_seen": "2026-12-28",
     "summary": "Show HN 新工具追踪 Hacker News 对各家 AI 实验室及其模型的情感倾向，获 399 分热议。"
   },
   "hn:51028540": {
@@ -1201,6 +1201,12 @@
     "last_seen": "2026-12-18",
     "summary": "Ateve 发布专为 AI 智能体打造的搜索工具，成本仅为 Exa 的一小部分。"
   },
+  "ph:1363354": {
+    "analyzed_at": "2026-12-28",
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28",
+    "summary": "Canva 在 Product Hunt 发布 Dream Lab，这是其重建的 AI 工作室，支持图像、视频与音频生成。"
+  },
   "ph:1363387": {
     "analyzed_at": "2026-12-17",
     "first_seen": "2026-12-17",
@@ -1432,6 +1438,30 @@
     "first_seen": "2026-12-27",
     "last_seen": "2026-12-27",
     "summary": "Google Stitch Skills 让 AI 编程助手具备 Google Stitch 的能力"
+  },
+  "ph:1383495": {
+    "analyzed_at": "2026-12-28",
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28",
+    "summary": "开源应用 T3 Code 发布 v0.1.18，让开发者在同一款应用中运行所有编程智能体。"
+  },
+  "ph:1383496": {
+    "analyzed_at": "2026-12-28",
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28",
+    "summary": "Product Hunt 今日发布 Reverse API Engineer，可将网站转为带类型的 API 客户端。"
+  },
+  "ph:1384790": {
+    "analyzed_at": "2026-12-28",
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28",
+    "summary": "Blood Browser 是用 Blood 语言从零编写的 26 MB 无头浏览器，今天在 Product Hunt 发布。"
+  },
+  "ph:1384887": {
+    "analyzed_at": "2026-12-28",
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28",
+    "summary": "Product Hunt 今日上线 Tower of HN：进入 Hacker News，用语音朗读评论内容。"
   },
   "v2ex:1258346": {
     "analyzed_at": "2026-11-19",
@@ -2506,5 +2536,35 @@
     "first_seen": "2026-12-27",
     "last_seen": "2026-12-27",
     "summary": "有开发者分享了自研的开源打字练习网站，能依据日常打字与练习表现自动出题。"
+  },
+  "v2ex:1268147": {
+    "analyzed_at": "2026-12-28",
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28",
+    "summary": "开发者因找不到完美导航，让AI做出 wimotek/nav，支持多桌面、专注模式、快捷键切换和"
+  },
+  "v2ex:1268170": {
+    "analyzed_at": "2026-12-28",
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28",
+    "summary": "V2EX 开发者分享自制多人在线对战游戏 Vibe，靠手速和网速决定胜负，邀请大家来玩。"
+  },
+  "v2ex:1268190": {
+    "analyzed_at": "2026-12-28",
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28",
+    "summary": "开发者分享决策App「要不」，不做转盘、不打卡、0广告，附兑换码求拍砖。"
+  },
+  "v2ex:1268197": {
+    "analyzed_at": "2026-12-28",
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28",
+    "summary": "开发者用 Rust 造施工进度"
+  },
+  "v2ex:1268202": {
+    "analyzed_at": "2026-12-28",
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28",
+    "summary": "中文独立开发者在V2EX分享居住布局诊断工具，已升级为2.5D像素微缩屋，并送20个兑换码求反馈。"
   }
 }

@@ -17,225 +17,229 @@
 
 <!-- TRENDING:START -->
 
-# 🔥 GitHub 每日 Trending · 2026-12-27
+# 🔥 GitHub 每日 Trending · 2026-12-28
 
 > 数据来源：[github.com/trending](https://github.com/trending?since=daily) · 每天 08:30（北京时间）自动推送 · 共 10 个仓库
 > 🎨 [打开精美 HTML 报告](https://onclicklistener2048.github.io/github-trending-daily/)（推荐浏览器查看）
 
 ## 🏆 今日精选（详细介绍）
 
-### 1. [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) — ⭐ 173,267（今日 +1,299）
+### 1. [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) — ⭐ 127,477（今日 +1,913）
 
-> 一个为 AI 编程助手注入设计智能的 Skills 工具，让 AI 生成的界面达到专业 UI/UX 水准。
+> 给 AI Agent 装上访问全网的眼睛：用一个 CLI 工具读取并搜索主流社交与视频平台，无需支付 API 费用。
 
-UI UX Pro Max 是一套提供给 AI 编程助手（如 Claude、Cursor 等支持 skills 的 Agent）使用的设计智能技能包。它解决的问题很直接：AI 会写代码，但做出来的界面常常难看、配色混乱、布局业余。这个项目内置了 194 条推理规则和 80 种可检索的 UI 风格，当你要做某个产品或页面时，AI 会基于这些规则推理出合适的设计系统——包括布局模式、配色、字体、组件规范和交互细节，而不只是凭感觉写 CSS。它支持多平台与多框架（Web、移动端等），通过 npm 包 ui-ux-pro-max-cli 安装接入，v2.0 的核心是 Design System Generator，能在几秒内根据项目需求生成一套完整、量身定制的设计方案。
+Agent Reach 是一个开源 Python 工具，用来补足 AI Agent 的联网能力。通用网页搜索往往拿不到需要登录才能查看的内容（小红书笔记与评论、社交平台动态）；视频和播客里的干货（B站、YouTube 字幕、语音转文字）；以及中文社区和垂直站点的数据（V2EX、雪球、GitHub Issue 讨论）。它接入 Claude Code、Codex、Cursor、OpenClaw、WorkBuddy 等支持 MCP 或能执行本地命令的 Agent，装上后你不需要记任何命令，直接用自然语言提问即可；例如让它拉取某个 B站视频的字幕并总结要点，或对比 Reddit 和 V2EX 上对某工具的讨论。它为所有平台提供一个 CLI 入口，不收取 API 费用，登录状态只保留在本机，并且只读不发帖。不想本地安装的用户，也可以使用官方云端版，通过远程 MCP 或 HTTP API Key 接入网页端和手机端 Agent。
 
-- ✨ Design System Generator：根据项目需求自动推理并生成完整设计系统，含布局模式、配色、字体与组件规范
-- ✨ 194 条设计推理规则，覆盖转化率优化、信任感营造、CTA 布局等实际设计决策
-- ✨ 80 种可检索 UI 风格库，让 AI 能按产品调性挑选并落地统一视觉风格
-- ✨ 面向多平台、多框架的 UI/UX 支持，不局限于单一前端技术栈
-- ✨ 以 AI Skill 形式集成进开发流程，在编码时直接产出专业级界面，而非事后返工
-- ✨ 通过 npm CLI 快速安装接入，并配有官方网站与多语言文档（含简体/繁体中文等十余种语言）
-- 👥 适合谁：适合用 AI 辅助写前端但苦于界面不够专业的开发者、独立开发者和快速做原型的团队。
+- ✨ 一个 CLI 覆盖 14 个渠道：搜索并读取 Twitter、Reddit、YouTube、GitHub、B站、小红书等内容，统一调用入口，无需为每个平台单独配置 API
+- ✨ 处理需要登录才能查看的内容：小红书笔记与高赞评论、社交平台动态、招聘 JD 等通用搜索抓不全的信息
+- ✨ 提取视频与播客文字：拉取 B站、YouTube 字幕，并把 YouTube 视频和小宇宙播客的语音转成文字，方便 AI 按要点总结
+- ✨ 对接中文社区与垂直数据：V2EX 帖子及完整回复、雪球行情、GitHub 仓库与 Issue 讨论，返回结构化信息而非搜索碎片
+- ✨ 以自然语言驱动：把安装指令交给 Agent 即可完成安装和升级，之后用日常口语提问，不需要记住任何子命令
+- ✨ 隐私与成本友好：MIT 开源完全免费、零 API 费用；只读不发帖，登录状态仅保存在本机，不上传也不读取密码库
+- 👥 适合谁：使用 Claude Code、Cursor、Codex 等本地 Agent，且需要读取小红书、B站、Reddit 等平台内容的开发者与内容研究者。
 
-`Python` · Fork 17,973 · 🔗 [官网](https://www.uupm.cc/)
+`Python` · Fork 11,540 · 🔗 [官网](https://agent-reach.ai)
 
-### 2. [google/or-tools](https://github.com/google/or-tools) — ⭐ 15,464（今日 +207）
+### 2. [openai/whisper](https://github.com/openai/whisper) — ⭐ 116,520（今日 +204）
 
-> Google 开源的组合优化工具箱，内置约束规划、线性规划和车辆路径等求解器。
+> 通用语音识别模型，支持多语言转写、翻译与语种识别，用一个模型替代传统语音处理流水线。
 
-OR-Tools 是 Google 开源的组合优化套件，用来求解调度、路径规划、装箱、网络流等 NP 难问题。它用 C++ 实现，同时提供 Python、C#、Java 包装，可直接通过 PyPI、NuGet、Maven 安装，也支持用 Bazel 或 CMake 源码构建；测试覆盖 Ubuntu、macOS 与 Windows。上手推荐跟着官方开发者指南的教程走，或直接翻 examples 目录下的多语言示例与 Jupyter notebook。Apache 2.0 协议，仓库还包含 CONTRIBUTING 指引，方便贡献者走 CLA 流程。
+Whisper 是 OpenAI 开源的通用语音识别模型，基于 Transformer 序列到序列架构，在大规模多样化音频数据上训练，把多语言语音识别、语音翻译、语种识别和语音活动检测等任务统一成同一套 token 预测格式，从而用一个模型取代传统语音流水线中的多个环节。安装只需 pip install -U openai-whisper 并系统里有 ffmpeg，之后命令行执行 whisper audio.mp3 --model turbo 即可转写；模型从 tiny 到 large 共六档，可按显存和速度取舍。
 
-- ✨ 约束规划求解器：CP* 与 CP-SAT
-- ✨ 线性规划求解器：单纯形法的 Glop 和一阶方法的 PDLP
-- ✨ MPSolver / MathOpt，可对接商业及其他开源混合整数求解器
-- ✨ 装箱、集合覆盖、背包等组合算法
-- ✨ 旅行商问题与车辆路径问题（TSP / VRP）的专用路由算法
-- ✨ 图算法：最短路、最小费用流、最大流、线性指派
-- 👥 适合谁：需要解决调度、路径规划、资源分配等组合优化问题的算法与运筹工程师，以及做研究的学生。
+- ✨ 多语言语音识别：一个模型覆盖多种语言，不同语言表现差异较大
+- ✨ 语音翻译：可将非英语语音翻译成英文，需选用多语言模型（turbo 未针对翻译训练）
+- ✨ 多任务统一：语种识别、语音活动检测等任务与转写共用同一模型
+- ✨ 六档模型可选：tiny 到 large 共六种尺寸，另提供英文专用的 .en 版本以提升英文效果
+- ✨ 命令行开箱即用：whisper audio.flac audio.mp3 audio.wav --model turbo 直接批量转写
+- ✨ 安装与生态友好：支持 pip 安装或源码安装，附带 Colab 示例与模型卡文档
+- 👥 适合谁：需要做语音转写、字幕生成或多语言翻译的开发者、研究者与内容处理团队。
 
-`C++` · Fork 2,696 · 🔗 [官网](https://developers.google.com/optimization/)
+`Python` · Fork 14,130
 
-### 3. [anthropics/claude-code-action](https://github.com/anthropics/claude-code-action) — ⭐ 11,081（今日 +253）
+### 3. [yushui2022/Moltskin-Browser](https://github.com/yushui2022/Moltskin-Browser) — ⭐ 1,413（今日 +227）
 
-> 面向 GitHub PR 与 Issue 的 Claude Code 通用 Action，能回答问题、审查代码并直接改代码。
+> 基于定制 Chromium 的开源反检测指纹浏览器，为多账号运营与 AI Agent 提供隔离环境
 
-这是一个 GitHub Action，把 Claude Code 接入你的 PR 和 Issue 流程。它会根据工作流上下文自动判断何时启动：响应 @claude 提及、Issue 指派，或按显式提示执行自动化任务。Claude 可以回答代码与架构问题、审查 PR 改动并给建议，也能直接实现小修复、重构甚至新功能；过程中用可动态更新的勾选框展示进度。它支持 Anthropic 直连 API（API Key 或工作负载身份联邦）、Amazon Bedrock、Google Vertex AI 和 Microsoft Foundry 等多种鉴权方式，并且整个 Action 运行在你自己的 GitHub Runner 上。上手最快的方式是在终端打开 Claude Code 执行 /install-github-app，由它引导配置 GitHub App 和密钥（需要仓库管理员权限）。
+Moltskin 是一个 MIT 开源、本地优先的反检测指纹浏览器，基于打过 C++ 补丁的 Chromium 159。每个浏览器窗口运行在独立配置目录中，拥有连贯的硬件/系统指纹、Cookie 和代理，解决多账号运营被风控关联、以及 AI 编码 Agent 需要隔离浏览器环境的问题。它既可以图形化批量管理账号，也能作为 Antigravity、Claude Code、Codex、Cursor、Playwright 的隔离浏览器后端；通过本地 FastAPI 守护进程、CLI 和 MCP 接入，全程无云端账号、无遥测。
 
-- ✨ 智能模式检测：无需配置，按工作流上下文自动选择执行模式
-- ✨ 交互式代码助手：回答代码、架构与编程问题
-- ✨ PR 代码审查：分析改动并给出改进建议
-- ✨ 代码实现：可做简单修复、重构乃至新增功能
-- ✨ PR/Issue 深度集成：原生响应评论与 PR review
-- ✨ 灵活工具权限：可访问 GitHub API 与文件操作，并能通过配置扩展
-- 👥 适合谁：希望在 PR/Issue 流程里引入 AI 代码审查与自动改代码的团队和仓库维护者。
+- ✨ C++ 内核级指纹隔离：每个窗口独立的 OS/GPU/屏幕/字体/Canvas/WebAudio 指纹，WebRTC 防泄漏
+- ✨ 智能代理池：粘贴 SOCKS5/HTTP 链接、Clash/Mihomo YAML 或端口段，支持前置代理链、动态 IP 轮换与出口 IP 重复告警
+- ✨ 无扩展原生网页翻译：地址栏与右键翻译（替换/双语），本地 SQLite 缓存，流量走窗口绑定代理且不改动语言标识
+- ✨ 批量操作与一键迁移：批量代理/标签/启动/缓存工具、扩展自动挂载、本地加密凭证库与 2FA 自动填充，支持 Excel/CSV/AdsPower/BitBrowser 导入
+- ✨ 内置与外部 AI 控制：多供应商 API 切换、带人工审批门控的 Side Agent，以及 CLI、MCP 和 Playwright/browser-use 的 CDP 集成
+- ✨ 100% 本地优先与永久免费：本地 FastAPI 守护进程 + SQLite WAL，密钥用系统钥匙串/DPAPI 加密，无云端账号、无遥测
+- 👥 适合谁：做多账号运营、跨境电商、广告投放的团队，以及需要隔离浏览器环境的 AI Agent 用户
 
-`TypeScript` · Fork 2,423
+`Python` · Fork 256 · 🔗 [官网](https://moltskin.org/zh/)
 
-### 4. [alibaba/open-code-review](https://github.com/alibaba/open-code-review) — ⭐ 61,992（今日 +433）
+### 4. [HeyPuter/everything](https://github.com/HeyPuter/everything) — ⭐ 15,261（今日 +1,529）
 
-> 阿里开源的 AI 代码审查 CLI，混合架构（确定性流水线 + LLM Agent），能给出精确到行级的审查意见。
+> 把全球专有软件从零重建为免费开源替代品，全部收在一个单体仓库里
 
-Open Code Review 是阿里巴巴开源的 AI 代码审查命令行工具，源自其内部官方 AI 代码审查助手——两年间服务了数万名开发者、识别出数百万个代码缺陷，经过大规模验证后开源。它读取 Git diff，把变更文件交给可配置的 LLM，由一个具备工具调用能力的 Agent 生成结构化的行级审查评论：Agent 可以读取完整文件内容、搜索代码库、查看其他变更文件来获取上下文，做深度审查而不只停留在 diff 表面。除了 diff 审查，它还提供 ocr scan 命令审查整个文件，适合审计没有有效 diff 的陌生代码库或目录。使用门槛很低，配置好一个模型端点就能开始，兼容 OpenAI 与 Anthropic 接口。
+Everything Project 是一个野心很大的开源计划：把 Excel、Word、PowerPoint、Miro、Airtable、Photoshop、AutoCAD 这类专有软件，从头重写成免费开源的替代品。仓库是一个 mono-repository，按 Office、协作、创意工具、工程、效率、财务、商业、开发者工具、游戏等分类收录各个应用，每个应用都有独立的源码目录和在线试用地址。上手很简单：需要 Node.js 22.12 以上，克隆仓库后进入 src/[app-name]，npm install 再 npm run dev 就能跑起来，也可以直接打开对应的 puter.com 站点体验。
 
-- ✨ 混合架构：确定性流水线负责覆盖与定位，LLM Agent 负责深度推理，兼顾审查速度与准确度
-- ✨ 行级精确的结构化评论，Agent 可读完整文件、搜索代码库、跨变更文件获取上下文，避免只看到 diff 片段
-- ✨ ocr scan 全文件审查模式，用于代码库审计或没有有意义 diff 的目录
-- ✨ 内置多语言规则集，覆盖 NPE、线程安全、XSS、SQL 注入等常见缺陷类型
-- ✨ 模型端点可配置，兼容 OpenAI 与 Anthropic 接口，无需绑定特定厂商
-- ✨ 支持 Claude Code、Codex、Cursor、Kimi Code 等 Agent 环境，覆盖 Windows、macOS、Linux，可通过 npm 安装
-- 👥 适合谁：需要把代码审查自动化接入日常开发或 CI 的团队与个人开发者，尤其是对误报噪音、API 成本和审查耗时敏感的工程团队。
+- ✨ 办公套件：Spreadsheet、Documents、Presentation、PDF、Notes 对标 Excel/Word/PowerPoint/Acrobat/OneNote
+- ✨ 协作画板 Whiteboard 对标 Miro 与 FigJam，Meetings 对标 Zoom/Meet/Teams
+- ✨ 数据与低代码：Records 对标 Airtable，AI Site Builder 对标 Lovable、Replit、v0
+- ✨ 创意工具与工程工具覆盖 Photoshop、AutoCAD 等设计/绘图软件的开源重构
+- ✨ 单体仓库内每个应用独立开发运行：npm install && npm run dev，要求 Node.js 22.12+
+- ✨ 每个应用都提供在线 Demo 和源码目录双入口，可直接试用再决定读代码或自建
+- 👥 适合谁：想找开源自托管办公与协作替代方案的开发者、团队，以及想参与重建软件的贡献者
 
-`Go` · Fork 4,803 · 🔗 [官网](https://open-codereview.ai)
+`JavaScript` · Fork 1,529
 
-### 5. [sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills) — ⭐ 7,403（今日 +71）
+### 5. [lusor-ai/lusor](https://github.com/lusor-ai/lusor) — ⭐ 2,006（今日 +58）
 
-> 为 Claude Code 和 Codex 提供 12 个 LinkedIn 创作与营销技能包
+> 让 AI Agent 操作真实 iPhone 与 Android 的开源工具，支持本地设备和云端真机
 
-这是一套开源的 Claude Skills 集合，包含 12 个技能，专门用来在终端里完成 LinkedIn 的内容工作：写帖子、写评论和回复、分析你的信息流，并帮你建立稳定的发布节奏。它解决的是 AI 生成内容机械、不像本人语气，以及发出去前没有把关的问题。这些技能会按你的语气起草内容，去掉 AI 套话，并且在任何内容真正发布前先等你确认。支持 Claude Code、Codex CLI、claude.ai、Claude Desktop、Hermes Agent 等，安装用插件市场命令或一条 npx skills add 即可，不需要写代码。
+Lusor 是一个开源项目，把 AI Agent 接到真实手机上。模拟器只能测试你自己编译的应用，而 Lusor 直接操控 iOS 或 Android 上运行的消费者应用：你可以用它 scrape 并抓取屏幕内容、执行确定性的 phone.* 脚本，也可以在界面变化时交给 AI agent 接管，还能通过 CDP 把 Playwright 连到 Android 上的 Chrome。接入方式很灵活：`npx lusor-ai` 本地 CLI 可以直连自己的手机，其中 Android 支持 Wi-Fi、USB 和模拟器，iPhone 需要 Mac + Xcode 或已配对的 WDA；也可以通过远端 MCP 地址或 `@lusor/sdk` 从代码调用；还可以用 Lusor Cloud 的真机，按月付费、无需自备硬件。本地跑不需要注册账号，录制视频需要显式加 `--record`。
 
-- ✨ 按你的口吻起草 LinkedIn 帖子和回复，预置 12 个可调用技能
-- ✨ 写容易被看到的评论，而不是泛泛的“说得好”
-- ✨ 分析你的 feed、帖子评论和互动人群，找出值得参与的话题
-- ✨ 梳理并建立可持续的发布节奏，告别想起来才发
-- ✨ 自动清理 AI 腔和套话，让内容读起来像真人写的
-- ✨ 发布前必须经你审批确认，不会自行发出内容
-- 👥 适合谁：在 LinkedIn 做个人品牌或内容营销的创始人、运营和顾问，不写代码也能用
+- ✨ 用 `npx lusor-ai` 本地直连真机，Android 支持 Wi-Fi 无线调试、USB adb 和模拟器，无需 Mac 与账号
+- ✨ iPhone 支持隔离隧道 WDA、USB iproxy 与 iOS 模拟器，iOS 27 上可用 TestFlight 版应用直接 Wi-Fi 配对
+- ✨ `scrape` 命令可把应用界面读成 Markdown，不用模型 key 也能获取屏幕内容
+- ✨ 确定性的 `phone.*` 脚本 + 代际快照引用 `{ ref, seq }`，界面变动时可回退到 AI agent
+- ✨ 把 Playwright 通过 CDP 接到 Android 上的 Chrome，复用熟悉的浏览器自动化能力
+- ✨ 远端 MCP 服务 `https://mcp.lusor.ai/mcp`，Claude、ChatGPT、Cursor、Codex 等 agent 可直接接入
+- 👥 适合谁：做移动端 Agent、自动化测试与数据抓取的开发者，以及需要真实手机环境的 AI 应用团队
 
-`Python` · Fork 1,125 · 🔗 [官网](https://cccrafts.ai)
+`TypeScript` · Fork 259 · 🔗 [官网](https://lusor.ai)
 
-### 6. [meta/astryx](https://github.com/meta/astryx) — ⭐ 37,909（今日 +183）
+### 6. [NVIDIA/warp](https://github.com/NVIDIA/warp) — ⭐ 8,231（今日 +230）
 
-> Meta 开源的设计系统，含 150+ 组件，可深度定制，也面向 AI 编程助手
+> NVIDIA 出品的 Python 框架：把普通 Python 函数 JIT 编译为可在 CPU 或 GPU 上运行的内核。
 
-Astryx 是一个在 Meta 内部发展八年、支撑 13000+ 应用的设计系统，现在以 MIT 协议开源。它把 150+ 无障碍组件、品牌级主题、暗色模式、现成模板和一个 CLI 打包成一套完整方案，解决的是组件库难以定制、样式被锁死、人和 AI 助手各用各的参考这几类问题。使用方式很简单：安装核心包、一个主题和 CLI，引入预构建 CSS，再用带类型的 React 组件，全程不需要配置构建插件或 PostCSS/Babel；组件内部实现可以直接导出，也可用 swizzle 把组件源码弹出到项目里。
+Warp 让开发者用普通 Python 函数编写 GPU 加速代码：加上 @wp.kernel 装饰器，函数就会被 JIT 编译成能在 CPU 或 CUDA 显卡上执行的 kernel，再用 wp.launch 启动。它内置大量物理仿真、机器人、几何处理原语，kernel 本身可微，可以直接接入 PyTorch、JAX、Paddle 的训练流程。官方示例用 20 行代码模拟一百万粒子的引力吸引，很适合不想写 CUDA C++、但又需要高性能仿真的场景。安装只需 pip install warp-lang（要求 Python 3.11+），另有 examples 可选依赖和 Colab 教程。
 
-- ✨ 150+ 无障碍 React 组件，覆盖常见界面需求
-- ✨ 品牌级主题与暗色模式，主题本质上是一组 CSS 自定义属性覆盖，不 fork 源码也能彻底换皮
-- ✨ 不锁定样式方案：组件用 StyleX 编写，但消费方可以用 Tailwind、CSS Modules 或普通 CSS 通过 className 覆盖
-- ✨ 开放内部实现：组件可在任意层级组合，需要时用 swizzle 把组件完整源码弹出到自己的项目中接管
-- ✨ CLI 工具链：查看组件文档、模板与脚手架、主题生成和 codemod，并可全局安装让编码助手随时调用
-- ✨ 自带七套现成主题（neutral、butter、chocolate、matcha、stone、gothic、y2k），开箱即用
-- 👥 适合谁：需要可深度定制、不锁定样式的 React 19 团队，尤其是希望人和 AI 助手共用同一套工具链的开发者
+- ✨ @wp.kernel + wp.launch：把普通 Python 函数 JIT 编译为 CPU/GPU 内核
+- ✨ 内置物理仿真、机器人、几何处理等丰富原语
+- ✨ 可微 kernel，可与 PyTorch、JAX、Paddle 等框架组成机器学习流水线
+- ✨ 自带 warp/examples 示例库与 Colab 教程 notebook（Ising 模型、Navier-Stokes、可微仿真等）
+- ✨ 支持百万级粒子规模的仿真，如引力 N 体模拟二十行上手
+- ✨ 跨平台 wheel 分发，Windows/Linux 支持 CUDA 加速，macOS 支持 CPU 执行
+- 👥 适合谁：做物理仿真、机器人、几何处理与可微仿真的研究者和工程师。
 
-`TypeScript` · Fork 2,879 · 🔗 [官网](http://astryx.atmeta.com)
+`Python` · Fork 845 · 🔗 [官网](https://nvidia.github.io/warp/stable/)
 
-### 7. [opendatalab/MinerU](https://github.com/opendatalab/MinerU) — ⭐ 86,528（今日 +71）
+### 7. [thisnick/agent-wechat](https://github.com/thisnick/agent-wechat) — ⭐ 2,631（今日 +1,183）
 
-> 把 PDF、Office 等复杂文档转成 LLM 可用的 Markdown/JSON 的开源解析工具。
+> 无需官方客户端的开源微信客户端，支持桌面、CLI、API 与 AI 智能体。
 
-MinerU 是一个文档解析工具，专门解决“复杂文件喂不进 LLM”的问题：PDF、Office 文档和扫描件往往带着多栏排版、表格、公式和插图，直接抽取出来是乱码。MinerU 把这类文档转换成干净的 Markdown 或结构化 JSON，并且支持对扫描件和文档图片执行 OCR。它以 Python 包形式发布在 PyPI 上，本地装好后即可批量处理，也可以直接使用官方网页版和 HuggingFace Demo 先试效果。转换结果保留页码与内容块信息，方便在长文档问答中定位和引用原始出处。
+Agent WeChat 是一个用 Rust 直接与微信协议通信的开源客户端，不依赖官方微信程序，也不做 GUI 点击或无障碍抓取，因此不会因微信更新而失效。它把同一套后端封装成桌面应用、wx 命令行、HTTP/WebSocket API 和 OpenClaw 插件，可以收发消息、处理图片视频语音等媒体、管理群与联系人、刷朋友圈和收藏、处理转账红包，甚至发起语音和视频通话。它支持就地读写官方 Linux 微信配置文件，也能独立运行。
 
-- ✨ 将 PDF、Office 文档转换为 LLM 友好的 Markdown 或结构化 JSON
-- ✨ 对扫描件和文档图片执行 OCR，识别其中的文字内容
-- ✨ 完整抽取正文文本、表格、数学公式和图片等元素
-- ✨ 输出保留页码与内容块标识，便于精确引用原文出处
-- ✨ 支持长文档分段读取，不必一次性把整篇塞进上下文
-- ✨ 提供 PyPI 上的 mineru 包，以及在线 Web App 和 HuggingFace Demo 供快速验证
-- 👥 适合谁：构建 RAG、Agent 应用的开发者，以及需要批量处理论文、财报、扫描件的 LLM 数据工程团队。
+- ✨ 桌面客户端 + wx CLI + HTTP/WebSocket API + OpenClaw AI 插件共享同一后端，行为一致
+- ✨ 完整消息与富媒体支持：私聊群聊、引用@、接龙、拍一拍、名片、位置、公众号文章转 Markdown、原始图片视频、SILK 语音与文件转发
+- ✨ 朋友圈与收藏：浏览相册、带隐私控制发帖、点赞评论、收藏笔记与标签管理
+- ✨ 联系人与群管理：好友请求、备注标签、拉黑星标、建群与成员设置、置顶免打扰、自定义表情包
+- ✨ 支付相关：跟踪转账和红包状态，接收或退回转账，查看并打开普通红包
+- ✨ 兼容官方 Linux 微信 profile，可在关闭官方客户端时就地读写，或用 wx profiles 离线查看
+- 👥 适合谁：想把微信接入自动化脚本或 AI 智能体的开发者，以及需要在 Linux 桌面使用微信的开发者。
 
-`Python` · Fork 7,071 · 🔗 [官网](https://opendatalab.github.io/MinerU/)
+`Rust` · Fork 1,247 · 🔗 [官网](https://thisnick.github.io/agent-wechat/)
 
-### 8. [agegr/pi-web](https://github.com/agegr/pi-web) — ⭐ 9,373（今日 +157）
+### 8. [morluto/rea](https://github.com/morluto/rea) — ⭐ 513,100（今日 +1,019）
 
-> pi coding agent 的本地浏览器 UI，复用同一份配置与会话文件
+> 把逆向工程工具接进 AI 编程助手，让 Agent 拆解 App、游戏与网站的功能实现。
 
-Pi Web 是 pi coding agent 的本地浏览器界面，直接读取 pi 的本地配置和会话文件，因此你可以在浏览器里浏览、恢复历史对话，发起新的 agent 回合，配置模型与资源，还能查看项目文件。它提供 macOS 和 Windows 桌面应用，下载即用；也可通过 npx @agegr/pi-web@latest 启动，默认打开 http://127.0.0.1:30141。命令行支持端口、主机名、免自动打开浏览器、密码保护和反向代理相关选项，也提供 Docker 镜像。
+REA 是一套开源的逆向工程工具集，通过本地 MCP 方式接入你的编程 Agent。你在 Agent 里问某个 App、游戏或网站的功能怎么实现，它就能检查原生二进制、JavaScript 与 Electron 应用、.NET 程序集和网站，讲清工作原理、给出证据，并帮你为自己的项目重做一个版本。分析全程在本机运行，结论都附带依据和局限。用 npx rea-agents setup 安装，配置前会先备份；同一套工具也能直接在终端里调用。
 
-- ✨ 会话工作区：按项目分组的对话可浏览、恢复、重命名、导出、删除，并显示运行状态、上下文用量、成本与压缩详情
-- ✨ 两种分支方式：New session 从早期消息生成独立会话文件，Edit from here 在当前会话内建分支
-- ✨ 引用其他会话：在输入框输入 # 选择一段对话，把它的有界转录作为历史上下文带进当前消息
-- ✨ 项目文件工具：浏览与上传文件、查看 Git diff，预览源码、Markdown、图片、音频、PDF 和 DOCX，并自动刷新
-- ✨ Git worktree 切换：侧边栏可切换 checkout，同时让同一仓库的会话保持分组
-- ✨ Web 端配置：管理 provider 登录与 API key、模型、模型测试、插件包和 skills，无需离开界面
-- 👥 适合谁：已经在用 pi agent、想要图形化会话管理与项目文件视图的开发者
+- ✨ 让 Agent 分析原生二进制、JS/Electron 应用、.NET 程序集与网站，输出带证据的解释
+- ✨ 对接 Hopper、Ghidra、IDA、Kuna 等反汇编与反编译工具，可在询问后自动安装 Hopper
+- ✨ 分析在本机完成，每条结论都标明证据来源与局限
+- ✨ 用 npx rea-agents setup 配置：选择 Agent、确认计划、重启即可，自动备份原有配置
+- ✨ 支持多种主流 Agent，也可手动注册 MCP server 或在终端直接使用
+- ✨ 提供恐龙游戏提速规则、Notion 复制链路等实战案例与入门指南
+- 👥 适合谁：想借鉴成熟产品功能、研究第三方应用实现方式的开发者，以及刚上手 AI Agent 和逆向工程的新手。
 
-`TypeScript` · Fork 1,423 · 🔗 [官网](https://agegr.github.io/pi-web/)
+`TypeScript` · Fork 121,685 · 🔗 [官网](https://rea.tools)
 
-### 9. [stablyai/orca](https://github.com/stablyai/orca) — ⭐ 215,664（今日 +1,969）
+### 9. [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) — ⭐ 115,180（今日 +606）
 
-> Orca 是一个 AI 编排器，让你用自己的订阅并行调度 Claude Code、Codex 等编码代理。
+> 用 HTML/CSS/JS 写视频、再渲染成 MP4 的开源 AI 视频编辑器，专为 AI 编码代理设计。
 
-Orca 是一个 AI 编排器：把 Claude Code、Codex 等编码代理组织成一支“代理舰队”，每个代理跑在各自独立的 git worktree 里，互不干扰。它要解决的是代理能写代码、但没人管理它们的问题：任务怎么拆、多个代理怎么并行、结果怎么回收、人不在电脑前怎么办。你可以把大任务交给一个协调者代理，由它拆解并启动 worker 代理；同一段对话能在 Chat 界面和原生终端之间来回切换而不丢上下文；worktree 还能跑在 SSH 主机或云端 VM 上，合上笔记本代理照样干活。桌面端支持 macOS/Windows/Linux，另有 iOS 与 Android 移动端。
+HyperFrames 是 HeyGen 开源的 AI 视频编辑器：用 HTML、CSS、JavaScript、媒体素材和可定位动画描述画面，最终确定性渲染为 MP4，无需 React。它解决的核心问题是——视频编辑通常离不开复杂时间轴软件，AI 代理也无法直接理解工程文件；而在这里，视频就是代码，你可以让 Claude Code、Codex、Cursor 直接改写某一帧上的文字、加快剪辑节奏或更换字幕。它提供四种使用方式：浏览器里的 Studio（免安装、免费 HeyGen 账号登录）、Mac/Windows/Linux 桌面应用、通过 skills 接入你自己的编码代理，以及直接调用 hyperframes CLI。
 
-- ✨ Chat 与终端双形态：同一个代理会话可在 Chat UI 和原生 CLI 之间自由切换，上下文不丢失
-- ✨ 代理编排：把大任务交给协调者代理，它自动拆分、在各自 workspace 启动 worker 代理并汇总结果
-- ✨ 并行 worktree：任务快速拆进互相隔离的环境，多个代理同时推进互不踩脚
-- ✨ 任意环境运行：配对 Remote Orca Server、在任意 SSH 主机上工作，或给单个 worktree 分配云 VM，笔记本休眠也不中断
-- ✨ 移动端伴随：iOS/Android App 在代理需要你时推送通知，直接在聊天里回复，人不在工位也能推动任务（比如让它开 PR）
-- ✨ 审查与 Git 集成：查看 diff、在具体改动行上留批注回传给代理，还能用 diff 起草 commit 与 PR，并把失败的检查或 PR 评论回抛给代理修
-- 👥 适合谁：同时推进多个 AI 编码任务的独立开发者与小团队，尤其是重度使用 Claude Code、Codex 的人。
+- ✨ 四种入口：浏览器 Studio、桌面应用、AI 编码代理 skills、命令行 CLI
+- ✨ 用 HTML/CSS/JS 加媒体素材和可定位动画组合画面，确定性渲染为 MP4
+- ✨ 自然语言编辑：请求加大标题、加快剪辑或换字幕时，只改对应局部而非整体重做
+- ✨ 支持自带素材剪辑，也支持复刻参考视频
+- ✨ 内置 HyperFrames agent，可在 Studio 中免写代码完成制作与修改
+- ✨ 提供组件目录（Catalog）、示例库（Showcase）和快速上手文档
+- 👥 适合谁：前端开发者、AI 编码代理用户，以及想用代码或自然语言做视频、不愿学传统剪辑软件的创作者。
 
-`TypeScript` · Fork 14,071 · 🔗 [官网](https://orca.dev)
+`TypeScript` · Fork 11,046 · 🔗 [官网](https://hyperframes.studio)
 
-### 10. [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) — ⭐ 54,137（今日 +1,148）
+### 10. [anhao/ai-pose-gallery-zh](https://github.com/anhao/ai-pose-gallery-zh) — ⭐ 12,279（今日 +492）
 
-> 自托管、模型无关的自主渗透测试平台，每个发现都带可验证证据。
+> 把角色卡、姿势、服装、人像四大 AI 绘画参考库合而为一的中文工作台，能自动组装提示词并直连出图模型与 ComfyUI。
 
-ARTEX 是一个自托管的 LLM 驱动渗透测试平台，它不只是给扫描器套一层聊天界面：规划器把目标拆成意图，worker 用真实工具执行，结果回写到资产图与探索图两张关联图谱中。所有发现都绑定抓取到的请求与响应作为证据，自主行动则受范围规则、审批门和预算约束。用 Docker Compose 三条命令即可启动，接入自己的 Anthropic/OpenAI 兼容端点或本地 Ollama。
+原站是日本作者ギア发布的姿势、服装、人像三个独立图库，元数据全是日文。这个仓库把三站合并成一个中英泰三语工作台，并新增 1,000 张原创角色设定卡，本地保存 14,022 张高清图，支持离线浏览与静态托管。它不只用于查图：选好人像、服装、姿势或角色卡后，自动组装中文结构化提示词，一键调用 Gemini、GPT Image、Qwen、Doubao 或本地 ComfyUI 出图；还可作为 ComfyUI 插件、Remote MCP 服务接入你的工作流。
 
-- ✨ 闭环自主探索：目标分解、意图派发、worker 执行与结果回写形成循环，持续推进直到目标被证明，而不是停留在对话
-- ✨ 双图谱审计轨迹：共享资产图记录目标上存在什么，每任务探索图记录尝试过什么、产出了什么、为什么，两者用锚点关联
-- ✨ 带证据的发现：录制式 MITM 代理与浏览器扩展捕获真实流量，发现、证据引用和复测都绑定到具体的请求与响应
-- ✨ 自主但有刹车：人工在环审批、argv 前缀规则、范围与拒绝门、token 和轮次预算、目标噪声治理，以及对工具输出的提示注入隔离
-- ✨ 自托管且模型无关：单个 Go 二进制内嵌 Next.js 界面，配 PostgreSQL，可接自己的 Anthropic/OpenAI 兼容端点或本地 Ollama
-- ✨ 多模型 worker 轮换：按 LLM 配置链顺序把 worker 意图轮流分配到不同 provider，支持并发执行、故障转移与排除已耗尽配置
-- 👥 适合谁：安全团队、渗透测试人员与红队，以及希望把自动化渗透测试跑在自己基础设施上的开发者。
+- ✨ 四大参考图库合为本地图库：1,000 张原创角色卡（三视图 + 隐形人台服装拆解，13 个分类）、1,439 组姿势白模与配套深度图、3,224 套服装、1,499 位人像，共 7,162 条资产、14,022 张本地高清图，全量中英泰三语元数据与检索。
+- ✨ AI 角色合成台支持自由组合（人像 + 服装 + 姿势）与角色卡模式（角色卡 + 姿势，可选叠加换装）两种模式，两者各自保留已选素材；提供 12 种画风预设，姿势槽可实时切换白模与深度图，并支持导出 1800×1200 拼图 PNG。
+- ✨ 直连 5 种 AI 图像协议：Google Gemini、OpenAI GPT Image、阿里云百炼 Qwen、火山方舟 Doubao 与本地 ComfyUI 工作流（支持 .api.json 模板导入导出、占位符注入与队列轮询），生成结果用 IndexedDB 本地持久化，切换页面不中断生图。
+- ✨ 本身就是 ComfyUI 原生插件：git clone 到 custom_nodes 即可在画布内使用姿势、服装、人像、三合一角色配方 4 个节点，姿势与配方节点内置 use_depth 深度图切换可直接接 ControlNet Depth，附带 6,162 条中文可视化弹窗选图器。
+- ✨ 零安装 Remote MCP 服务：基于 Cloudflare Workers 的 Streamable HTTP 端点，Codex、Claude Code、Cursor 等 Agent 无需克隆 6.8 GB 图库、无需 API Key，填一行 URL 就能双语检索 7,162+ 资产、看 WebP 缩略图并组装 Prompt。
+- ✨ 角色卡创作台（/character-studio）提供 4 套专业设定卡版式；配合批量生成（单张 / 2 / 4 / 8 张，可暂停、取消、失败重试）、吸底悬浮生成栏与桌面端吸顶结果预览，以及支持上传、拖拽、剪贴板粘贴和 URL 的自定义附加参考图。
+- 👥 适合谁：AI 绘画创作者、角色设定与立绘工作者、ComfyUI 工作流玩家，以及需要大量人物与服装参考的插画师。
 
-`Go` · Fork 19,412
+`TypeScript` · Fork 3,155 · 🔗 [官网](https://ai-pose-gallery.anhao.app)
 
 
 ## 🚀 Show HN 今日新品
 
-[Touch screens for Home Assistant – esphome / lvgl](https://news.ycombinator.com/item?id=51059526) · ⬆️ 238 · 💬 64
+[Tracking HN sentiment on AI labs and their models](https://news.ycombinator.com/item?id=51026332) · ⬆️ 497 · 💬 246
 
-> 用 esphome 和 LVGL 为 Home Assistant 打造触摸屏设备的新品发布帖
+> Show HN 新工具追踪 Hacker News 对各家 AI 实验室及其模型的情感倾向，获 399 分热议。
+
+[Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB](https://news.ycombinator.com/item?id=51022963) · ⬆️ 338 · 💬 109
+
+> Inferrax 是用 Rust 与 Metal 4.1 打造的 LLM 引擎，可在 23 GiB 显存中运行 95B MoE 模型。
 
 
 ## 🧡 Product Hunt 今日榜
 
-[Google Flow Agent](https://www.producthunt.com/products/google-flow) · Product Hunt
+[Blood Browser](https://www.producthunt.com/products/blood-browser) · Product Hunt
 
-> Google Flow Agent 今日在 Product Hunt 发布，可在单次对话中生成含配音和配乐的 60 秒视频。
+> Blood Browser 是用 Blood 语言从零编写的 26 MB 无头浏览器，今天在 Product Hunt 发布。
 
-[GPT-6.2 Cyber](https://www.producthunt.com/products/openai) · Product Hunt
+[Canva Dream Lab](https://www.producthunt.com/products/canva) · Product Hunt
 
-> GPT-6.2 Cyber：OpenAI 推出的安全模型，可用于漏洞利用、补丁和二进制文件分析。
+> Canva 在 Product Hunt 发布 Dream Lab，这是其重建的 AI 工作室，支持图像、视频与音频生成。
 
-[Google Stitch Skills](https://www.producthunt.com/products/stitch-by-google) · Product Hunt
+[T3 Code v0.1.18](https://www.producthunt.com/products/t3-code) · Product Hunt
 
-> Google Stitch Skills 让 AI 编程助手具备 Google Stitch 的能力
+> 开源应用 T3 Code 发布 v0.1.18，让开发者在同一款应用中运行所有编程智能体。
 
-[Second Brain for AI 4.2](https://www.producthunt.com/products/second-brain-cloudflare) · Product Hunt
+[Tower of HN](https://www.producthunt.com/products/tower-of-hn) · Product Hunt
 
-> Second Brain for AI 4.2 发布：一个开源记忆库，让 Claude、ChatGPT 与 Cursor 共享同一份记忆。
+> Product Hunt 今日上线 Tower of HN：进入 Hacker News，用语音朗读评论内容。
 
-[Vercel Racing Club](https://www.producthunt.com/products/vercel) · Product Hunt
+[Reverse API Engineer](https://www.producthunt.com/products/reverse-api-engineer) · Product Hunt
 
-> Product Hunt 今日上线 Vercel Racing Club，让你与领先 AI 模型训练的驾驶员同场竞速。
+> Product Hunt 今日发布 Reverse API Engineer，可将网站转为带类型的 API 客户端。
 
 
 ## 🇨🇳 中文独立开发 · V2EX 分享创造
 
-[做了个开源打字练习网站，可以根据平时打字和练习的表现自动出题](https://www.v2ex.com/t/1267936) · 💬 0 回复
+[上次发帖被 V 友实测后连肝了 10 天：居住布局诊断工具升级成 2.5D 像素微缩屋，再送 20 个兑换码求拍砖](https://www.v2ex.com/t/1268202) · 💬 0 回复
 
-> 有开发者分享了自研的开源打字练习网站，能依据日常打字与练习表现自动出题。
+> 中文独立开发者在V2EX分享居住布局诊断工具，已升级为2.5D像素微缩屋，并送20个兑换码求反馈。
 
-[做了个纯浏览器端的免费表情包文字生成器（100+ 模板 / 无水印 / 透明 PNG）](https://www.v2ex.com/t/1267935) · 💬 0 回复
+[造了个比较冷门的轮子：用 Rust 写了套施工进度横道图 + 国标双代号时标网络图工具，支持直读 Project (.mpp) 和 Excel 公式导 CAD](https://www.v2ex.com/t/1268197) · 💬 0 回复
 
-> 独立开发者做了纯浏览器端免费表情包文字生成器，含100+模板、无水印、可导出透明PNG。
+> 开发者用 Rust 造施工进度
 
-[有了 agent，感觉 esp32 这种小板子是真好玩啊](https://www.v2ex.com/t/1267930) · 💬 2 回复
+[\[分享创造\] 做了个不做转盘、不打卡、0 广告的决定 App「要不」，欢迎拍砖（附兑换码）](https://www.v2ex.com/t/1268190) · 💬 1 回复
 
-> 独立开发者称借助 agent 编程后，觉得 esp32 这类开发板用起来很好玩。
+> 开发者分享决策App「要不」，不做转盘、不打卡、0广告，附兑换码求拍砖。
 
-[上次 V 友提议给同福客栈加段剧情，这回能绕到老邢背后看他结酒钱了（Three.js）](https://www.v2ex.com/t/1267927) · 💬 1 回复
+[Vibe 了一个拼手速+网速的多人在线对战游戏，来一起玩](https://www.v2ex.com/t/1268170) · 💬 1 回复
 
-> 独立开发者用 Three.js 给《同福客栈》加新剧情，可绕到老邢背后看他结酒钱。
+> V2EX 开发者分享自制多人在线对战游戏 Vibe，靠手速和网速决定胜负，邀请大家来玩。
 
-[分享一款自己在用的 Hexo 主题 Pine，偏向技术文档阅读体验](https://www.v2ex.com/t/1267926) · 💬 0 回复
+[找不到一个完美的导航 让 AI 做了个导航 wimotek/nav 支持多桌面和专注模式 快捷键切换 还可以隔空投递](https://www.v2ex.com/t/1268147) · 💬 0 回复
 
-> 独立开发者分享自用 Hexo 主题 Pine，主打技术文档阅读体验。
+> 开发者因找不到完美导航，让AI做出 wimotek/nav，支持多桌面、专注模式、快捷键切换和
 
 ## 📋 完整榜单
 
@@ -243,16 +247,16 @@ ARTEX 是一个自托管的 LLM 驱动渗透测试平台，它不只是给扫描
 
 | # | 仓库 | 一句话定位 | 语言 | ⭐ | 今日 |
 | --- | --- | --- | --- | --- | --- |
-| 1 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 一个为 AI 编程助手注入设计智能的 Skills 工具，让 AI 生成的界面达到专业 U… | `Python` | 173,267 | +1,299 |
-| 2 | [google/or-tools](https://github.com/google/or-tools) | Google 开源的组合优化工具箱，内置约束规划、线性规划和车辆路径等求解器。 | `C++` | 15,464 | +207 |
-| 3 | [anthropics/claude-code-action](https://github.com/anthropics/claude-code-action) | 面向 GitHub PR 与 Issue 的 Claude Code 通用 Action，… | `TypeScript` | 11,081 | +253 |
-| 4 | [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | 阿里开源的 AI 代码审查 CLI，混合架构（确定性流水线 + LLM Agent），能给… | `Go` | 61,992 | +433 |
-| 5 | [sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills) | 为 Claude Code 和 Codex 提供 12 个 LinkedIn 创作与营销技… | `Python` | 7,403 | +71 |
-| 6 | [meta/astryx](https://github.com/meta/astryx) | Meta 开源的设计系统，含 150+ 组件，可深度定制，也面向 AI 编程助手 | `TypeScript` | 37,909 | +183 |
-| 7 | [opendatalab/MinerU](https://github.com/opendatalab/MinerU) | 把 PDF、Office 等复杂文档转成 LLM 可用的 Markdown/JSON 的开… | `Python` | 86,528 | +71 |
-| 8 | [agegr/pi-web](https://github.com/agegr/pi-web) | pi coding agent 的本地浏览器 UI，复用同一份配置与会话文件 | `TypeScript` | 9,373 | +157 |
-| 9 | [stablyai/orca](https://github.com/stablyai/orca) | Orca 是一个 AI 编排器，让你用自己的订阅并行调度 Claude Code、Code… | `TypeScript` | 215,664 | +1,969 |
-| 10 | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | 自托管、模型无关的自主渗透测试平台，每个发现都带可验证证据。 | `Go` | 54,137 | +1,148 |
+| 1 | [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | 给 AI Agent 装上访问全网的眼睛：用一个 CLI 工具读取并搜索主流社交与视频平台… | `Python` | 127,477 | +1,913 |
+| 2 | [openai/whisper](https://github.com/openai/whisper) | 通用语音识别模型，支持多语言转写、翻译与语种识别，用一个模型替代传统语音处理流水线。 | `Python` | 116,520 | +204 |
+| 3 | [yushui2022/Moltskin-Browser](https://github.com/yushui2022/Moltskin-Browser) | 基于定制 Chromium 的开源反检测指纹浏览器，为多账号运营与 AI Agent 提供… | `Python` | 1,413 | +227 |
+| 4 | [HeyPuter/everything](https://github.com/HeyPuter/everything) | 把全球专有软件从零重建为免费开源替代品，全部收在一个单体仓库里 | `JavaScript` | 15,261 | +1,529 |
+| 5 | [lusor-ai/lusor](https://github.com/lusor-ai/lusor) | 让 AI Agent 操作真实 iPhone 与 Android 的开源工具，支持本地设备… | `TypeScript` | 2,006 | +58 |
+| 6 | [NVIDIA/warp](https://github.com/NVIDIA/warp) | NVIDIA 出品的 Python 框架：把普通 Python 函数 JIT 编译为可在 … | `Python` | 8,231 | +230 |
+| 7 | [thisnick/agent-wechat](https://github.com/thisnick/agent-wechat) | 无需官方客户端的开源微信客户端，支持桌面、CLI、API 与 AI 智能体。 | `Rust` | 2,631 | +1,183 |
+| 8 | [morluto/rea](https://github.com/morluto/rea) | 把逆向工程工具接进 AI 编程助手，让 Agent 拆解 App、游戏与网站的功能实现。 | `TypeScript` | 513,100 | +1,019 |
+| 9 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | 用 HTML/CSS/JS 写视频、再渲染成 MP4 的开源 AI 视频编辑器，专为 AI… | `TypeScript` | 115,180 | +606 |
+| 10 | [anhao/ai-pose-gallery-zh](https://github.com/anhao/ai-pose-gallery-zh) | 把角色卡、姿势、服装、人像四大 AI 绘画参考库合而为一的中文工作台，能自动组装提示词并直… | `TypeScript` | 12,279 | +492 |
 
 <!-- TRENDING:END -->
 
