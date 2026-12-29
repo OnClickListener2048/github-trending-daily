@@ -153,7 +153,7 @@
     ],
     "first_seen": "2026-12-05",
     "intro": "Decepticon 是一个开源的自主红队 Agent：它把攻击性安全作业从“跑个 nmap 再写份报告”推进到可持续编排的自动化流程。它要解决的核心问题是，红队工具链太零散、环境搭建太重、上下文中断后无法继续。安装只需执行一条 curl 脚本（Windows 用 PowerShell 或 WSL2），随后用 decepticon onboard 向导选好模型供应商、填入 API Key 与模型配置，就能进入终端 CLI 开始作业。默认启动会拉起核心管理平面，专家级工作负载（BloodHound CE、Sliver C2、REA/Ghidra 等）由编排器按需调起。CLI 里用 / 浏览命令、Tab 补全，支持 Red 与 Blue 模式切换、Plan 模式、会话保存与恢复；不想自建也可以用官方云端版。",
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-29",
     "streak_days": 1,
     "summary": "面向红队的自主 AI 攻击代理，用一条命令拉起 Docker 全套环境，在终端 CLI 直接开打。"
   },
@@ -190,6 +190,11 @@
     "last_seen": "2026-12-09",
     "streak_days": 1,
     "summary": "把 Chrome DevTools 的调试与性能分析能力接入 AI 编程助手，让 agent 能操控真实浏览器。"
+  },
+  "Companion-Inc/feynman": {
+    "first_seen": "2026-12-29",
+    "last_seen": "2026-12-29",
+    "streak_days": 1
   },
   "ConardLi/garden-skills": {
     "first_seen": "2026-11-06",
@@ -229,6 +234,11 @@
     "last_seen": "2026-11-06",
     "streak_days": 5,
     "summary": "Scrapling 是一个 Python 爬虫框架，把请求、浏览器渲染、解析与并发爬取合为一体。"
+  },
+  "DaxPerera/after-effects-mcp": {
+    "first_seen": "2026-12-29",
+    "last_seen": "2026-12-29",
+    "streak_days": 1
   },
   "DeanChensj/jiangshan-map": {
     "analyzed_at": "2026-11-10",
@@ -567,6 +577,11 @@
     "last_seen": "2026-12-05",
     "streak_days": 1,
     "summary": "开源安全基础设施平台，统一管理密钥、证书、特权访问与 AI Agent 访问。"
+  },
+  "Jakeschincariol/youtube-agent-skill": {
+    "first_seen": "2026-12-29",
+    "last_seen": "2026-12-29",
+    "streak_days": 1
   },
   "Jakubantalik/transitions.dev": {
     "analyzed_at": "2026-12-23",
@@ -1033,7 +1048,7 @@
     ],
     "first_seen": "2026-11-10",
     "intro": "VoxCPM 是一个 tokenizer-free 的文本转语音系统，采用扩散自回归架构直接生成连续语音表征，跳过离散 token 化，让合成结果更自然、更有表现力。最新版 VoxCPM2 是 2B 参数模型，基于 MiniCPM-4 骨干，用超过 200 万小时多语种语音数据训练，支持 30 种语言（含四川话、粤语等中文方言）、音色设计、可控/极致克隆与 48kHz 输出。它提供 Python API、CLI、Web Demo 以及基于 vLLM 的生产部署方式，权重与代码以 Apache-2.0 开源，可商用，也支持 SFT 与 LoRA 微调。",
-    "last_seen": "2026-11-10",
+    "last_seen": "2026-12-29",
     "streak_days": 1,
     "summary": "无分词器的端到端TTS系统，支持30种语言、音色设计与高保真克隆"
   },
@@ -1259,7 +1274,7 @@
     ],
     "first_seen": "2026-11-05",
     "intro": "Horizon 是一个可以自己部署的 AI 新闻雷达。它先从你配置的多个新闻源抓取内容，再调用大模型完成筛选、归类和总结，最后每天生成一份中英文双语简报，让你只看真正值得看的部分。项目支持 Claude、GPT、Gemini、DeepSeek、豆包、MiniMax 等多种模型，你可以按成本和效果灵活切换；配合 GitHub Actions 的每日定时任务，也能做到无需手动操作、每天自动产出简报。",
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-29",
     "streak_days": 1,
     "summary": "用 AI 把散乱新闻源自动筛选并汇总成中英双语每日简报的自托管新闻雷达。"
   },
@@ -2833,7 +2848,7 @@
     ],
     "first_seen": "2026-12-25",
     "intro": "DemoLab 是 Gemini 团队开源的 Agent Skills 库，把设计方向、工作流与脚本封装成按需加载的技能，避免每条提示词都被塞满说明。共四个技能：deep-research 做多智能体调研并输出带引用的报告；gemini-frontend-design 负责网站与 Web 应用设计；nano-banana-parallax 生成滚动驱动的 4K 多层 2.5D 视差叙事站；research-visuals 把验证过的证据转成图表、插图与地图。可通过 Vercel/Context7 CLI 或 Claude Code、Cursor、Codex 等插件市场安装。",
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-29",
     "streak_days": 1,
     "summary": "Gemini 团队开源的四款 Agent Skills，涵盖深度调研、前端设计与 2.5D 视差叙事站。"
   },
@@ -2896,6 +2911,11 @@
   "google/GNM": {
     "first_seen": "2026-12-20",
     "last_seen": "2026-12-20",
+    "streak_days": 1
+  },
+  "google/filament": {
+    "first_seen": "2026-12-29",
+    "last_seen": "2026-12-29",
     "streak_days": 1
   },
   "google/or-tools": {
@@ -3273,7 +3293,7 @@
     ],
     "first_seen": "2026-12-21",
     "intro": "Reverse API Engineer 是一个 Python CLI 工具：你给出一个网站和一句目标（如\"抓取 Apple 所有招聘岗位\"），它用浏览器访问该站点——由你手动操作，或让 AI 代理自主操作——同时把网络流量录成 HAR 文件。随后由你配置的模型读取这些流量，自动生成可用的 API 客户端代码，支持 Python、JavaScript、TypeScript、Go、Java、C#、PHP、Ruby、C、PowerShell 等语言。再也不用打开 DevTools 翻请求、手动复制 cURL、再拼一个客户端出来。它还能作为 skill 装进 Claude Code、Codex、Cursor、OpenCode 等编码代理，让你直接用自然语言要一个客户端。",
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-29",
     "streak_days": 1,
     "summary": "把任意网站逆向成带类型定义的 API 客户端，支持人工浏览和 AI 代理自动抓包"
   },
@@ -4841,7 +4861,7 @@
     ],
     "first_seen": "2026-11-16",
     "intro": "FreeLLMAPI 解决的是「免费额度很多，但用起来很麻烦」的问题：各家 AI 实验室每月送几百万 token，单独看都像玩具，87 家叠加起来约等于每月 101 亿 token 的可用推理能力，但要接 87 个 SDK、盯 87 份限流规则，在 87 个地方处理失败。它把这些免费层连同你自定义的 OpenAI 兼容 chat / embedding / image / audio 端点，收拢到一个 /v1 接口后面。任何 OpenAI 客户端只要把 base URL 指向它就能用：路由器为每次请求挑当前最合适的模型，某个 provider 被限流就自动切到下一个，并按每个 key 记录用量，确保不越过任何一家免费层的上限。API key 加密存储。支持 macOS / Windows 桌面端、Docker 自托管和移动端，模型目录通过签名 feed 自动更新，无需 git pull。",
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-29",
     "streak_days": 1,
     "summary": "聚合 87 家免费 LLM 的额度，统一到一个 OpenAI 兼容 /v1 接口。"
   },

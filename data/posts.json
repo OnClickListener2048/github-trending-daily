@@ -302,7 +302,7 @@
   "hn:51028540": {
     "analyzed_at": "2026-12-25",
     "first_seen": "2026-12-25",
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-29",
     "summary": "Say Sans：把英语发音可视化，直观\"看见\"英语听起来是什么样。"
   },
   "hn:51034656": {
@@ -314,7 +314,7 @@
   "hn:51035998": {
     "analyzed_at": "2026-12-25",
     "first_seen": "2026-12-25",
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-29",
     "summary": "有开发者用 3D 重建 5.3 公里柏林墙，并还原其 1984 年涂鸦。"
   },
   "hn:51059526": {
@@ -328,6 +328,12 @@
     "first_seen": "2026-11-19",
     "last_seen": "2026-11-19",
     "summary": "Ableten Hybrid AI Travel Planner 发布，让团队成员在同一张地图上协同规划行程。"
+  },
+  "ph:1259002": {
+    "analyzed_at": "2026-12-29",
+    "first_seen": "2026-12-29",
+    "last_seen": "2026-12-29",
+    "summary": "AIWriteBook 可让你用自己的风格写作、编辑、排版并发行书籍。"
   },
   "ph:1261658": {
     "analyzed_at": "2026-12-13",
@@ -1279,6 +1285,10 @@
     "last_seen": "2026-12-19",
     "summary": "Inflow AI 今日在 Product Hunt 发布，可为每个文本输入框提供结合上下文的 AI 输出。"
   },
+  "ph:1367567": {
+    "first_seen": "2026-12-29",
+    "last_seen": "2026-12-29"
+  },
   "ph:1367776": {
     "first_seen": "2026-12-20",
     "last_seen": "2026-12-20"
@@ -1292,6 +1302,12 @@
     "first_seen": "2026-12-24",
     "last_seen": "2026-12-24",
     "summary": "YoLearn Live Tutor：AI 直播家教可实时对话、手绘演示，并依据你的教材授课。"
+  },
+  "ph:1369654": {
+    "analyzed_at": "2026-12-29",
+    "first_seen": "2026-12-29",
+    "last_seen": "2026-12-29",
+    "summary": "AI Engineering from Scratch 推出"
   },
   "ph:1369872": {
     "first_seen": "2026-12-21",
@@ -1360,6 +1376,18 @@
     "first_seen": "2026-12-27",
     "last_seen": "2026-12-27",
     "summary": "GPT-6.2 Cyber：OpenAI 推出的安全模型，可用于漏洞利用、补丁和二进制文件分析。"
+  },
+  "ph:1375497": {
+    "analyzed_at": "2026-12-29",
+    "first_seen": "2026-12-29",
+    "last_seen": "2026-12-29",
+    "summary": "Product Hunt 今日新品 Lanes by Polylane：用自主智能体持续改进你的软件。"
+  },
+  "ph:1376384": {
+    "analyzed_at": "2026-12-29",
+    "first_seen": "2026-12-29",
+    "last_seen": "2026-12-29",
+    "summary": "Conjuro把客户通话转为任务再生成发票，确保不漏计费。"
   },
   "ph:1377353": {
     "analyzed_at": "2026-12-24",
@@ -2566,5 +2594,35 @@
     "first_seen": "2026-12-28",
     "last_seen": "2026-12-28",
     "summary": "中文独立开发者在V2EX分享居住布局诊断工具，已升级为2.5D像素微缩屋，并送20个兑换码求反馈。"
+  },
+  "v2ex:1268496": {
+    "analyzed_at": "2026-12-29",
+    "first_seen": "2026-12-29",
+    "last_seen": "2026-12-29",
+    "summary": "独立开发者在V2EX分享作品：让Windows上的Agent自由操控iPhone回微信、买咖啡，发帖送码。"
+  },
+  "v2ex:1268497": {
+    "analyzed_at": "2026-12-29",
+    "first_seen": "2026-12-29",
+    "last_seen": "2026-12-29",
+    "summary": "被裁后独立开发书签插件的开发者在V2EX发帖送码，盼赚点收入过渡。"
+  },
+  "v2ex:1268500": {
+    "analyzed_at": "2026-12-29",
+    "first_seen": "2026-12-29",
+    "last_seen": "2026-12-29",
+    "summary": "开发者用 AI 翻译了 220 本美国公版书，并搭建了一个中英对照阅读站。"
+  },
+  "v2ex:1268511": {
+    "analyzed_at": "2026-12-29",
+    "first_seen": "2026-12-29",
+    "last_seen": "2026-12-29",
+    "summary": "独立开发者在 V2EX 分享了一个可自动保存公众号文章的网站，欢迎有需要的人试用。"
+  },
+  "v2ex:1268518": {
+    "analyzed_at": "2026-12-29",
+    "first_seen": "2026-12-29",
+    "last_seen": "2026-12-29",
+    "summary": "开发者将待办管理做成 Agent Skills，可直接让 AI 接管并管理你的待办事项。"
   }
 }
