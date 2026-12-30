@@ -323,6 +323,24 @@
     "last_seen": "2026-12-27",
     "summary": "用 esphome 和 LVGL 为 Home Assistant 打造触摸屏设备的新品发布帖"
   },
+  "hn:51094636": {
+    "analyzed_at": "2026-12-30",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "summary": "Hacker News 新品发布：Stem Fission 是一款新的音乐源分离模型，引发 46 条讨论。"
+  },
+  "hn:51104266": {
+    "analyzed_at": "2026-12-30",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "summary": "Kanti TTS 开源神经语音合成模型仅254KB，纯CPU即可运行。"
+  },
+  "hn:51104864": {
+    "analyzed_at": "2026-12-30",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "summary": "Show HN：有人把 Windows 3.1 移植到 WebAssembly，无需模拟器或虚拟机。"
+  },
   "ph:1226465": {
     "analyzed_at": "2026-11-19",
     "first_seen": "2026-11-19",
@@ -1267,6 +1285,12 @@
     "last_seen": "2026-12-18",
     "summary": "Caramel-2 是今日在 Product Hunt 发布的免费开源语音模型，听起来非常接近真人。"
   },
+  "ph:1365994": {
+    "analyzed_at": "2026-12-30",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "summary": "Perplexity Guardian 1 Decider 发布：一款单次扫描即可为威胁打分的快速安全模型"
+  },
   "ph:1366624": {
     "analyzed_at": "2026-12-22",
     "first_seen": "2026-12-22",
@@ -1461,6 +1485,12 @@
     "last_seen": "2026-12-27",
     "summary": "Google Flow Agent 今日在 Product Hunt 发布，可在单次对话中生成含配音和配乐的 60 秒视频。"
   },
+  "ph:1382693": {
+    "analyzed_at": "2026-12-30",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "summary": "Product Hunt 今日新品 Wee Woo：为你的 MacBook 当安全守卫的软件。"
+  },
   "ph:1382806": {
     "analyzed_at": "2026-12-27",
     "first_seen": "2026-12-27",
@@ -1490,6 +1520,24 @@
     "first_seen": "2026-12-28",
     "last_seen": "2026-12-28",
     "summary": "Product Hunt 今日上线 Tower of HN：进入 Hacker News，用语音朗读评论内容。"
+  },
+  "ph:1385550": {
+    "analyzed_at": "2026-12-30",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "summary": "Dinghy Chat 今日发布，是 Crisp 与 Intercom 的简洁开源替代品。"
+  },
+  "ph:1387637": {
+    "analyzed_at": "2026-12-30",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "summary": "Cloudy 发布：仅 567 KB，把 Cloudflare Workers 放进 Mac 菜单栏，随时管理。"
+  },
+  "ph:1388722": {
+    "analyzed_at": "2026-12-30",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "summary": "英伟达在Product Hunt发布开源AI代理NVIDIA Open Computer Agent，可实现安全的计算机自动化操作。"
   },
   "v2ex:1258346": {
     "analyzed_at": "2026-11-19",
@@ -2624,5 +2672,35 @@
     "first_seen": "2026-12-29",
     "last_seen": "2026-12-29",
     "summary": "开发者将待办管理做成 Agent Skills，可直接让 AI 接管并管理你的待办事项。"
+  },
+  "v2ex:1268774": {
+    "analyzed_at": "2026-12-30",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "summary": "独立开发者开源纯 Rust 跨平台 Office 渲染引擎 oxpage，附零后端 WASM 在线演示。"
+  },
+  "v2ex:1268781": {
+    "analyzed_at": "2026-12-30",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "summary": "独立开发者发布支持语音输入和实时字幕的Mac翻译工作台并送终身License，称不想再用沉浸式翻译。"
+  },
+  "v2ex:1268784": {
+    "analyzed_at": "2026-12-30",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "summary": "开发者在网页上做出 ZFS 模拟器，可直接操作 zpool，熟悉 ZFS 日常操作。"
+  },
+  "v2ex:1268786": {
+    "analyzed_at": "2026-12-30",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "summary": "独立开发者发布签页集 Tabfolio，一款把书签变成新标签页的浏览器扩展。"
+  },
+  "v2ex:1268788": {
+    "analyzed_at": "2026-12-30",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "summary": "这位独立开发者做了个网页，给小镇定一条怪规矩，方块人就自动演给你看。"
   }
 }

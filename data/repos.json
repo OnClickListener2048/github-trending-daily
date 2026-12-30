@@ -12,7 +12,7 @@
     ],
     "first_seen": "2026-12-26",
     "intro": "Agent Sprite Forge 是一组面向 Claude Code、Codex、Grok 和 Antigravity 的 Agent 技能：你说要一个角色，它就先用你手里最好的图像路线生成一张定稿母图，再为每个动作生成一段图生视频，最后由一套确定性的 Python 工具完成抠像、对齐、选循环、调速、画面精修与打包，直接导出给 Godot、Aseprite 或网页游戏使用。它解决的是 AI 生成美术“一张图好看但凑不成一套动画”的问题——一张定稿就能得到带真实时序的整套动作，v1.0 起还能生成三种可以直接在浏览器里玩的完整游戏。",
-    "last_seen": "2026-12-26",
+    "last_seen": "2026-12-30",
     "streak_days": 1,
     "summary": "把一句话变成整套 2D 游戏精灵、地图乃至可玩网页游戏的 Agent 技能集"
   },
@@ -1014,7 +1014,7 @@
     ],
     "first_seen": "2026-12-06",
     "intro": "Strata 是一个免费开源的本地 AI 推理引擎与桌面应用，目标很直接：不用云账号、不用联网、不买新硬件，就在自己电脑上跑起大模型。它提供 Windows、Linux、macOS 三端安装包，装好后选一个模型就能开始聊天，首次启动会自动下载匹配你显卡的推理引擎。硬件覆盖 Intel、AMD、Nvidia 和 Apple 芯片，官方还针对不同显存准备了 Compact、Balanced、Ultra 等多档模型包，小到 6 GiB 显卡或 16 GiB 内存的 Mac 也能起步。除此之外还有终端版本，方便接入自己喜欢的编码工具。",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-30",
     "streak_days": 1,
     "summary": "开源本地大模型运行引擎，一键安装即可在普通电脑上离线聊天、写代码、处理图片。"
   },
@@ -1031,7 +1031,7 @@
     ],
     "first_seen": "2026-12-10",
     "intro": "Hermes Agent 是 Nous Research 打造的开源 AI agent，最大特点是有内置的「学习闭环」：完成复杂任务后自动总结出技能，使用中不断自我改进，主动提醒自己沉淀知识，还能检索自己过去的会话记录，并借助 Honcho 建立对你的长期理解。它不绑定在你的笔记本上——可以跑在 5 美元 VPS、GPU 集群或按需唤醒的 serverless 环境里，环境空闲时休眠、几乎不花钱，你则可以从 Telegram 等平台远程指挥它。模型不锁定，用 hermes model 一条命令就能在 Nous Portal、OpenRouter、OpenAI 或自建端点之间切换，无需改代码。",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-30",
     "streak_days": 1,
     "summary": "自带学习闭环、能自我进化的 AI agent，可跑在云端，通过 Telegram 等随时对话。"
   },
@@ -1478,7 +1478,7 @@
     ],
     "first_seen": "2026-11-17",
     "intro": "ECC 是一套面向 AI 编码代理的 harness 优化系统。它要解决的是：代理虽然能用，但每次都得重写提示、丢掉上下文、缺少安全边界。ECC 把技能（Skills）、直觉（Instincts）、记忆（Memory）、安全（Security）和“先调研后开发”的流程做成一层可安装的能力，并同时适配 Claude Code、Codex、Opencode、Cursor 等多种 harness。用法很轻：在 Claude Code 里跑引导式安装，或用原生插件命令装同一个 ecc@ecc 插件（两者别叠加）；另外还有 npm 包 ecc-universal、ecc-agentshield 和面向私有仓库的 GitHub App。项目为 MIT 许可，仓库本身永久免费。",
-    "last_seen": "2026-12-26",
+    "last_seen": "2026-12-30",
     "streak_days": 1,
     "summary": "给 AI 编码代理提速的 harness 优化系统，把技能、记忆与安全打包成可装插件。"
   },
@@ -3127,6 +3127,23 @@
     "last_seen": "2026-12-20",
     "streak_days": 1
   },
+  "infiniflow/ragflow": {
+    "analyzed_at": "2026-12-30",
+    "audience": "需要构建企业级 RAG 与 Agent 应用的开发者、AI 工程师和数据平台团队。",
+    "features": [
+      "\"Quality in, quality out\"：基于深度文档理解处理格式复杂的非结构化数据，并对超长上下文做精准检索",
+      "模板化切分：切分过程智能且可解释，提供多种模板可选",
+      "知识编译（Knowledge Compilation）：在文档和数据集两个层级生成 Wiki、图谱、树、PageIndex、思维导图、时间线和 Skills",
+      "Agentic RAG：支持 Low、Medium、High、Ultra 四档思考模式，并附带预置 Agent 模板",
+      "多数据源接入与增量同步，包括通过 sitemap 抓取网站内容、接入 Google BigQuery 数据源",
+      "云端服务与本地 Docker 部署两种使用方式，提供完整文档与开放路线图"
+    ],
+    "first_seen": "2026-12-30",
+    "intro": "RAGFlow 是一个开源检索增强生成（RAG）引擎，把 RAG 与 Agent 能力结合起来，充当大模型的上下文基础设施。它主要解决非结构化数据难以用好、文档格式复杂导致检索质量差的问题：通过深度文档理解做知识抽取，用可解释的模板化切分把内容整理成可靠的知识块，再让开发者用预置 Agent 模板搭出可直接上线的 AI 系统。既可以试官方云服务 cloud.ragflow.io，也可以用 Docker 在本地一键部署，文档提供中文、英文、日文等十余种语言版本。",
+    "last_seen": "2026-12-30",
+    "streak_days": 1,
+    "summary": "开源 RAG 引擎，融合 Agent 能力，为 LLM 构建高质量上下文层。"
+  },
   "jamwithai/production-agentic-rag-course": {
     "analyzed_at": "2026-12-16",
     "audience": "具备 Python 基础、想系统掌握生产级 RAG 的开发者与动手型学习者",
@@ -3536,7 +3553,7 @@
     ],
     "first_seen": "2026-11-02",
     "intro": "这是 Matt Pocock 每天实际使用的一套 agent skills，目标是用它们做真正的工程开发，而不是让 AI 随意生成代码（俗称 vibe coding）。README 明确指出 GSD、BMAD、Spec-Kit 这类方案虽然想帮忙，但通过接管流程夺走了开发者的控制权，出了问题也难以排查；这些技能则反过来追求小而可改、可自由组合，并且不绑定任何模型。安装上支持 Claude Code、Codex、GitHub Copilot、Gemini CLI，也能通过 npx skills 装到 cursor、opencode、devin、windsurf、amp 等代理里；插件方式会自动更新，也可以复制成可编辑文件手动维护。装完在每个仓库跑一次 /setup-matt-pocock-skills，告诉它你用哪个 issue tracker、triage 打什么标签、文档存哪里，就能开工。",
-    "last_seen": "2026-12-20",
+    "last_seen": "2026-12-30",
     "streak_days": 1,
     "summary": "从 Matt Pocock 日常使用的 .agents 目录整理的、小巧可组合的 AI 编码代理技能集"
   },
@@ -4110,7 +4127,7 @@
     ],
     "first_seen": "2026-11-18",
     "intro": "Impeccable 是给 AI 编码工具用的界面设计技能包。执行 npx impeccable install 后，在 Claude Code、Cursor、Codex CLI 等 20 多种工具里用 /impeccable 斜杠命令调用。它针对一个很具体的问题：让 Agent 做页面，得到的往往是奶油底色、细衬线标题、紫色到蓝色渐变、卡片套卡片这类跨模型跨项目重复出现的「安全默认值」。它的解法是把「让它跳一点」这种模糊诉求换成 bolder、quieter、polish、critique 这样的明确动词，再用 init 生成的 PRODUCT.md 交代产品定位，让每次改动都有依据。",
-    "last_seen": "2026-12-19",
+    "last_seen": "2026-12-30",
     "streak_days": 1,
     "summary": "给编码 Agent 装上设计词汇表：用具体命令引导、评审并拦截 AI 味界面。"
   },
@@ -4148,6 +4165,23 @@
     "streak_days": 1,
     "summary": "PHP 的官方解释器源码仓库，包含语言运行时、内置扩展与完整测试套件。"
   },
+  "physicsdolphin/nv-uefi-unlocker": {
+    "analyzed_at": "2026-12-30",
+    "audience": "适合希望提升 GeForce 显卡 AI 推理和训练吞吐、又不想刷写 VBIOS 的开发者与发烧友。",
+    "features": [
+      "UEFI 预驱动阶段解锁，无需刷写 VBIOS，断电即恢复原状",
+      "针对 Tensor 核心解锁，实测 FP16/BF16/TF32 吞吐最高约 2.6 倍，FP8 约 1.9 倍",
+      "覆盖 GTX 16、RTX 20/30/40 全系，兼容台式机、笔记本以及 eGPU 场景",
+      "可从启动介质直接运行，完成后自动引导 Windows、Linux、黑苹果等系统",
+      "支持解锁 SS、ReBAR、TPC 等能力，并附带诊断与回锁机制",
+      "提供逐卡兼容性矩阵、理论算力上限天梯图和丰富的社区实测记录"
+    ],
+    "first_seen": "2026-12-30",
+    "intro": "这是一个基于 Rust 开发的 UEFI 预驱动层工具，专门用于解除 NVIDIA GeForce 显卡被限制的 Tensor 计算性能（包括 SS、ReBAR、TPC 等）。它不需要刷写 VBIOS，只要从 U 盘启动并执行解锁，之后就能自动进入 Windows、Linux、Hackintosh 或任何支持 EFI 启动的系统；只要断电或重启，就会恢复到原来的状态，因此风险可控。工具支持 GTX 16、RTX 20/30/40 等主流系列，并已提供兼容性矩阵、FAQ 和大量社区实测算力数据可供参考。",
+    "last_seen": "2026-12-30",
+    "streak_days": 1,
+    "summary": "在 UEFI 驱动加载前解锁 NVIDIA 显卡 Tensor 算力限制的启动工具"
+  },
   "pingdotgg/t3code": {
     "analyzed_at": "2026-11-03",
     "audience": "已经在用 Claude Code、Codex 等命令行 agent 写代码，并希望多端或远程操控它们的开发者。",
@@ -4161,7 +4195,7 @@
     ],
     "first_seen": "2026-11-02",
     "intro": "T3 Code 是一个「agent harness 控制面」：它自己不训练模型，而是接管你电脑上已经装好并登录的编码智能体，让你在 iOS、Android、网页和 Electron 桌面端统一查看和控制它们运行。它解决的是 agent 只能在单机终端里跑、离开工位就断线的问题，并沿用你已有的 Claude Code、Codex、Cursor 等订阅，不必另买 API key。装一行 curl 脚本或 npx t3@latest 即可试用；运行 t3 会启动服务并打开本地 Web 应用，t3 service install 能让它常驻后台，再从手机远程接入。",
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-30",
     "streak_days": 1,
     "summary": "T3 Code 是 agent 控制台，可用手机、网页或桌面端远程操控本机上的编码智能体。"
   },
@@ -4616,6 +4650,23 @@
     "last_seen": "2026-11-10",
     "streak_days": 3,
     "summary": "跨 400+ 社交网络按用户名批量追踪账号的开源命令行工具"
+  },
+  "shinyobjectz/raea": {
+    "analyzed_at": "2026-12-30",
+    "audience": "做批量广告和社媒内容的创作者、动效设计师，以及用 AI agent 写代码的开发者。",
+    "features": [
+      "一份代码搞定视频、动效、3D 和游戏，用 agent 熟悉的 Solid 和 Three.js 写场景",
+      "按台词剪辑：raea 识别谁说哪句，agent 直接选台词而非时间码，改剪后字幕自动跟随",
+      "一次剪辑生成所有版本：开场、卖点、时长、比例共享剪辑关系，改一处就能同步到全部",
+      "自动去重渲染：同一素材在不同版本中被复用，批量广告大幅减少实际渲染帧数",
+      "`raea serve` 在浏览器里预览并通过修改评论与 agent 对话，标注画面并指出当前版本",
+      "可选 `rays: true` 开启光追，覆盖反射、玻璃、软阴影与颜色溢出，Slang 编写一次，适配 Mac 光追硬件或 WebGPU"
+    ],
+    "first_seen": "2026-12-30",
+    "intro": "raea（Render Anything Engine）把视频、广告、动效、3D 和游戏统一成一份 TypeScript 场景代码。画面用 Solid 和 Three.js 描述，AI agent 负责编辑，你只需要说改什么。它解决的是批量广告物料重复渲染的问题：同一段素材套不同开场、价格和尺寸时，引擎会自动复用已渲染的部分；12 条广告只需渲染 12,084 帧中的 2,062 帧。安装一条命令即可完成，免费且不需要账号，渲染完全在本地显卡上运行，甚至不需要浏览器。",
+    "last_seen": "2026-12-30",
+    "streak_days": 1,
+    "summary": "TypeScript 写的渲染引擎，让 AI agent 帮你做视频、动效、3D 和游戏，本地 GPU 出片。"
   },
   "shiyu-coder/Kronos": {
     "analyzed_at": "2026-11-03",
