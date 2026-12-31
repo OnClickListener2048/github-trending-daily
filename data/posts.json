@@ -320,7 +320,7 @@
   "hn:51059526": {
     "analyzed_at": "2026-12-27",
     "first_seen": "2026-12-27",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-31",
     "summary": "用 esphome 和 LVGL 为 Home Assistant 打造触摸屏设备的新品发布帖"
   },
   "hn:51094636": {
@@ -328,6 +328,18 @@
     "first_seen": "2026-12-30",
     "last_seen": "2026-12-30",
     "summary": "Hacker News 新品发布：Stem Fission 是一款新的音乐源分离模型，引发 46 条讨论。"
+  },
+  "hn:51099219": {
+    "analyzed_at": "2026-12-31",
+    "first_seen": "2026-12-31",
+    "last_seen": "2026-12-31",
+    "summary": "Show HN 发布墨尔本 3D 城市模型，真实的有轨电车、火车和公交实时运行。"
+  },
+  "hn:51102137": {
+    "analyzed_at": "2026-12-31",
+    "first_seen": "2026-12-31",
+    "last_seen": "2026-12-31",
+    "summary": "Trapman：为 ARTEX 等 AI 攻击智能体打造的无限蜜罐迷宫，HN 上获 191 分热议。"
   },
   "hn:51104266": {
     "analyzed_at": "2026-12-30",
@@ -1539,6 +1551,36 @@
     "last_seen": "2026-12-30",
     "summary": "英伟达在Product Hunt发布开源AI代理NVIDIA Open Computer Agent，可实现安全的计算机自动化操作。"
   },
+  "ph:1388999": {
+    "analyzed_at": "2026-12-31",
+    "first_seen": "2026-12-31",
+    "last_seen": "2026-12-31",
+    "summary": "GitHub Copilot Automations 登陆 JetBrains，可在 IDE 内定时执行重复性 AI 编码任务。"
+  },
+  "ph:1389964": {
+    "analyzed_at": "2026-12-31",
+    "first_seen": "2026-12-31",
+    "last_seen": "2026-12-31",
+    "summary": "Left on README 上线：追踪你如何对待编程代理，以及它们的花费。"
+  },
+  "ph:1390441": {
+    "analyzed_at": "2026-12-31",
+    "first_seen": "2026-12-31",
+    "last_seen": "2026-12-31",
+    "summary": "Bloodmotion：无需浏览器即可把 HTML 转成视频的开源软件。"
+  },
+  "ph:1390446": {
+    "analyzed_at": "2026-12-31",
+    "first_seen": "2026-12-31",
+    "last_seen": "2026-12-31",
+    "summary": "Tesser：为每个编码智能体和worktree提供专属云端虚拟机。"
+  },
+  "ph:1390754": {
+    "analyzed_at": "2026-12-31",
+    "first_seen": "2026-12-31",
+    "last_seen": "2026-12-31",
+    "summary": "Product Hunt 今日新品 Wislet：把天气呈现为一座小巧、会动的 3D 岛屿。"
+  },
   "v2ex:1258346": {
     "analyzed_at": "2026-11-19",
     "first_seen": "2026-11-19",
@@ -2702,5 +2744,33 @@
     "first_seen": "2026-12-30",
     "last_seen": "2026-12-30",
     "summary": "这位独立开发者做了个网页，给小镇定一条怪规矩，方块人就自动演给你看。"
+  },
+  "v2ex:1269069": {
+    "first_seen": "2026-12-31",
+    "last_seen": "2026-12-31"
+  },
+  "v2ex:1269071": {
+    "analyzed_at": "2026-12-31",
+    "first_seen": "2026-12-31",
+    "last_seen": "2026-12-31",
+    "summary": "独立开发者在 V2EX 分享自制的 2027 年独一无二日历，可为自己定制。"
+  },
+  "v2ex:1269075": {
+    "analyzed_at": "2026-12-31",
+    "first_seen": "2026-12-31",
+    "last_seen": "2026-12-31",
+    "summary": "有开发者在 V2EX 分享一款完全离线友好的输入法，同时支持 Android 和 iOS。"
+  },
+  "v2ex:1269076": {
+    "analyzed_at": "2026-12-31",
+    "first_seen": "2026-12-31",
+    "last_seen": "2026-12-31",
+    "summary": "中文独立开发者开源了一本书，讲解 Agent 外层的 Harness，并附两套可运行实验。"
+  },
+  "v2ex:1269079": {
+    "analyzed_at": "2026-12-31",
+    "first_seen": "2026-12-31",
+    "last_seen": "2026-12-31",
+    "summary": "独立开发者在 V2EX 分享自制的 3D 俯视角搜打撤游戏，欢迎各位提意见。"
   }
 }
