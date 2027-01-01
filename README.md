@@ -17,233 +17,225 @@
 
 <!-- TRENDING:START -->
 
-# 🔥 GitHub 每日 Trending · 2026-12-31
+# 🔥 GitHub 每日 Trending · 2027-01-01
 
 > 数据来源：[github.com/trending](https://github.com/trending?since=daily) · 每天 08:30（北京时间）自动推送 · 共 10 个仓库
 > 🎨 [打开精美 HTML 报告](https://onclicklistener2048.github.io/github-trending-daily/)（推荐浏览器查看）
 
 ## 🏆 今日精选（详细介绍）
 
-### 1. [cursor/plugins](https://github.com/cursor/plugins) — ⭐ 33,272（今日 +2,574）
+### 1. [KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon) — ⭐ 56,113（今日 +207）
 
-> Cursor 官方插件仓库，把开发工作流和 SaaS 工具接入 AI 编辑器
+> 自主式 AI 渗透测试工具：先读源码找攻击路径，再用真实漏洞利用验证 Web 应用与 API 漏洞。
 
-这是 Cursor 官方维护的插件集合，每个插件都是仓库根目录下的独立文件夹，并带有自己的 .cursor-plugin/plugin.json 清单，可以单独安装和使用。它解决的核心问题是：AI 编程助手通常只了解本地代码，却无法访问 PR 评审、云任务编排、Google Workspace、Salesforce 等真实工作流，而 Cursor 把这些能力封装成了可复用的插件。使用方式很直接：在插件目录中找到需要的能力并启用它，再通过 agent 技能、命令或 CLI 在对话里调用。目前已覆盖教学、代码审查、并行云端 agent 编排、SDK 开发，以及一大批第三方 SaaS 集成。
+Shannon 是 Keygraph 开源的自主 AI 渗透测试代理，用来补上“一年一次渗透测试、其余 364 天裸奔上线”的空档。它会先分析你 Web 应用及其后端 API 的源码，推断可能的攻击向量，然后借助浏览器自动化和命令行工具，对运行中的应用发起真实攻击，验证漏洞是否真的可利用。它坚持“没有可用的漏洞利用，就不写进报告”，因此报告里的每一条都带有可复现的 PoC，而不是一堆待人工核实的告警。使用上很轻：在命令行里跑 npx @keygraph/shannon@latest，交互式启动器会带你完成配置并跑完第一次渗透测试。
 
-- ✨ Thermos 深度分支审查：针对安全性和正确性进行审计，采用严苛的代码质量评分标准，并行调度多个子 agent，并可选用 merge-ready PR 流程
-- ✨ Orchestrate 把大型任务拆分给并行的云端 agent，并包含 planner、worker、verifier 和结构化交接
-- ✨ Cursor Team Kit 提供 CI、代码评审、发版、本地自动化和验证等团队内部工作流
-- ✨ Create Plugin 用来搭建和校验新的 agent 插件；Teaching 提供技能映射、练习计划和学习复盘
-- ✨ Continual Learning 把对话记录增量写入 AGENTS.md 长期记忆；Ralph Loop 实现自引用式迭代 AI 循环
-- ✨ 大量第三方集成：GitHub、Playwright、Gmail、Google Drive、Calendar、Docs、Sheets、Slides、Salesforce、HubSpot、Zoom、Gong、Ashby 等，可直接操作真实业务数据
-- 👥 适合谁：使用 Cursor 的开发者、需要把 AI agent 接入团队工作流和 SaaS 工具的工程团队
+- ✨ 源码分析驱动的攻击路径识别：先读代码推断攻击向量，再决定打哪里，而不是盲目扫描
+- ✨ 真实漏洞利用验证：用浏览器自动化和命令行工具对运行中的应用与 API 发起实际攻击，拿到 PoC 才算数
+- ✨ 只报告可复现漏洞：没有可用 exploit 的发现不会进最终报告，显著减少误报噪音
+- ✨ 本地命令行运行的完整开源代理：一条 npx 命令启动，交互式引导完成配置和首次渗透测试
+- ✨ CI/CD 集成：提供 GitHub Actions 等方式，可以把渗透测试挂到每次构建或发布上
+- ✨ 灵活的模型与部署选项：支持自带密钥（BYOK）、自托管，并可直接扫描 Git worktree，还能为慢速模型端点调整扫描限制、在开扫前检查 OpenAI 访问权限
+- 👥 适合谁：适合频繁迭代 Web 应用与 API 的开发团队、安全工程师和需要持续做渗透测试的 DevSecOps 团队。
 
-`TypeScript` · Fork 3,534
+`TypeScript` · Fork 6,624 · 🔗 [官网](https://keygraph.io/)
 
-### 2. [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) — ⭐ 70,138（今日 +313）
+### 2. [soxoj/maigret](https://github.com/soxoj/maigret) — ⭐ 43,139（今日 +152）
 
-> 为 AI 编程助手提供营销技能库，覆盖 CRO、文案、SEO、分析与增长。
+> Maigret 只需一个用户名，就能在近 6000 个网站上查找该用户名对应的账号，并汇总成一份完整的人物档案。
 
-这是一套面向 AI 代理的营销技能集合，本质是一批 Markdown 技能文件，让 Claude Code、Codex、Cursor、Windsurf 等支持 Agent Skills 规范的编码助手在遇到营销任务时，自动套用正确的框架和最佳实践。它解决的是技术型营销人和创始人用 AI 做营销时缺乏专业方法论的问题：所有技能都以 product-marketing 为基础，先读懂你的产品、受众与定位，再展开 SEO 审计、转化优化、冷邮件撰写、A/B 测试分析、推荐计划等具体工作。安装到项目后，代理会自行识别任务类型并调用相应技能，还可按引导流程连接营销工具账号，拿到真实的只读数据，而不必凭猜测下结论。
+Maigret 是一个用 Python 编写的 OSINT（开源情报）工具，用于账号调查。你只要给它一个用户名，它就会在约 5900 个网站上逐一检查这个用户名是否已被注册，并从可以访问的页面和站点 API 中提取昵称、简介、头像、其他关联账号等信息，最终输出可下载的报告。它不需要任何 API key，默认扫描流量排名前 500 的站点，加上 -a 参数即可全量扫描，也可以用标签按类别或国家缩小范围。安装只需一条 pip 命令，命令行、Python 库、Web 界面和 Telegram 机器人等多种用法都支持。
 
-- ✨ product-marketing 基础技能，为所有其他技能提供产品、受众与定位上下文
-- ✨ SEO 与内容方向：seo-audit、ai-seo、site-architecture、programmatic SEO
-- ✨ CRO 方向：转化优化、注册流程、新手引导、弹窗设计
-- ✨ 内容与文案：copywriting、copy-editing、cold-email、邮件撰写
-- ✨ 付费与度量：广告、广告创意、A/B 测试、analytics 分析
-- ✨ 增长与留存：推荐计划、免费工具、流失预防，以及 revops、销售赋能、定价、发布、营销创意与心理、用户研究等 GTM 与策略技能
-- 👥 适合谁：技术型营销人、增长工程师和需要用 AI 代理执行营销任务的创始人。
+- ✨ 覆盖 5900 个站点，默认检查前 500 个，支持用 -a 全量扫描、用 --tags 按类别和国家筛选
+- ✨ 能从个人主页和站点 API 抓取账号资料，并提取指向其他账号的链接
+- ✨ 利用发现的用户名和其他 ID 进行递归搜索，继续扩大线索
+- ✨ 可嵌入 Python 项目，直接 import maigret 以编程方式调用
+- ✨ 能检测并部分绕过封锁、审查和 CAPTCHA，支持 Tor 与 I2P 站点及域名查询
+- ✨ 提供 Web 界面，以关系图展示结果并下载报告；每次运行自动更新站点库，离线时回退到内置数据库
+- 👥 适合谁：适合 OSINT 研究者、安全与取证人员、记者、招聘或风控人员，以及调查网络账号归属的开发者。
 
-`JavaScript` · Fork 10,500 · 🔗 [官网](https://marketing-skills.com)
+`Python` · Fork 3,587 · 🔗 [官网](https://maigret.app/gh)
 
-### 3. [opendatalab/MinerU](https://github.com/opendatalab/MinerU) — ⭐ 90,018（今日 +403）
+### 3. [hatchet-dev/hatchet](https://github.com/hatchet-dev/hatchet) — ⭐ 8,847（今日 +35）
 
-> 把 PDF、Office 等复杂文档转成 LLM 可用的 Markdown/JSON 的开源解析工具。
+> Hatchet 是一个用 Go 编写的任务编排引擎，用于后台任务、AI Agent 和持久化工作流。
 
-MinerU 是一个文档解析工具，专门解决“复杂文件喂不进 LLM”的问题：PDF、Office 文档和扫描件往往带着多栏排版、表格、公式和插图，直接抽取出来是乱码。MinerU 把这类文档转换成干净的 Markdown 或结构化 JSON，并且支持对扫描件和文档图片执行 OCR。它以 Python 包形式发布在 PyPI 上，本地装好后即可批量处理，也可以直接使用官方网页版和 HuggingFace Demo 先试效果。转换结果保留页码与内容块信息，方便在长文档问答中定位和引用原始出处。
+Hatchet 是一个面向后台任务、AI Agent 和长时工作流的编排平台，支持 Python、TypeScript、Go、Ruby 编写的应用，可以通过云端服务使用，也可以自托管。它提供完整的队列、自动重试、持久化执行、实时监控、告警和日志能力；由于把 Postgres 用作任务运行时和可观测性的持久化层，它部署起来比较省心。它能解决任务容易失败、需要重试、等待事件、按优先级排队以及横向扩容的问题，常见用法是定义任务函数或 DAG，再通过事件、Webhook、Cron、计划触发来运行。
 
-- ✨ 将 PDF、Office 文档转换为 LLM 友好的 Markdown 或结构化 JSON
-- ✨ 对扫描件和文档图片执行 OCR，识别其中的文字内容
-- ✨ 完整抽取正文文本、表格、数学公式和图片等元素
-- ✨ 输出保留页码与内容块标识，便于精确引用原文出处
-- ✨ 支持长文档分段读取，不必一次性把整篇塞进上下文
-- ✨ 提供 PyPI 上的 mineru 包，以及在线 Web App 和 HuggingFace Demo 供快速验证
-- 👥 适合谁：构建 RAG、Agent 应用的开发者，以及需要批量处理论文、财报、扫描件的 LLM 数据工程团队。
+- ✨ 后台任务：支持 fire-and-forget 和 fire-and-wait 两种模式，并可订阅运行结果
+- ✨ 灵活的重试策略，支持指数退避
+- ✨ Cron 定时任务与未来计划运行
+- ✨ 基于 worker labels 和 worker affinity 的任务路由与加权调度
+- ✨ 事件驱动触发、事件监听器与 Webhook 触发
+- ✨ 持久化任务、DAG，以及 durable sleep、event waits 等暂停/恢复能力
+- 👥 适合谁：适合需要可靠运行后台任务、AI Agent 或长周期工作流的后端与平台开发团队，尤其是希望自托管、用 Postgres 支撑全部状态的团队。
 
-`Python` · Fork 7,243 · 🔗 [官网](https://opendatalab.github.io/MinerU/)
+`Go` · Fork 603 · 🔗 [官网](https://hatchet.run)
 
-### 4. [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) — ⭐ 226,684（今日 +515）
+### 4. [bytedance/deer-flow](https://github.com/bytedance/deer-flow) — ⭐ 88,427（今日 +376）
 
-> 把任意网页和文档转成 LLM 可用的干净数据，并提供搜索、抓取、交互和 550+ 数据源的一站式知识基础设施。
+> 开源的超级 Agent 运行框架，编排子代理、记忆与沙箱，搞定长周期任务。
 
-Firecrawl 是一个面向 AI 应用和智能体的网页数据层：你给它一个 URL 或者一句搜索词，它返回干净的 Markdown、结构化 JSON 或截图，省掉代理轮换、JS 渲染、限流这些脏活。README 强调它覆盖 96% 的网页（包括重 JS 的站点），P95 延迟约 3.4 秒，输出对 LLM 友好，能少烧 token。除了单页抓取，它还支持整站爬取、URL 发现、批量异步抓取、内容变更监控，以及用 Actions 先点击、滚动、输入再抽取，甚至用 AI 提示词在页面上继续操作。既可以开源自托管，也可以直接用托管服务，Python、Node、cURL、CLI 都提供一行调用的入口。
+DeerFlow 是字节跳动开源的长周期 SuperAgent harness，用沙箱、记忆、工具、技能、子代理和消息网关，把需要跑几分钟到几小时的任务真正做完——深度研究、写代码、做演示文稿都行。2.0 是基于 LangGraph/LangChain 的彻底重写版，不是要你拼装的框架，而是开箱即用、也能拆开改的运行时。执行 make setup 约两分钟完成配置，用 Docker 或本地 dev 启动，然后打开 localhost:2026 即可使用。
 
-- ✨ Search：搜索网页并直接返回结果页的完整内容（markdown），省去二次抓取
-- ✨ Scrape：把任意 URL 转成 Markdown、HTML、截图或结构化 JSON，自带代理、JS 渲染和限流处理
-- ✨ Interact：先抓页面再用 AI 提示词或代码与页面交互，Actions 支持点击、滚动、输入、等待、按键
-- ✨ Crawl 与 Map：一次请求爬完整站所有 URL，或快速发现站点全部链接
-- ✨ Batch Scrape 与 Monitor：异步批量抓取上千 URL，并在网页内容变化时收到通知
-- ✨ Parse 与 Alexandria：把 PDF、DOCX 等文档解析成 Markdown/JSON，并通过 Firecrawl Cloud 接入 550+ 数据提供商
-- 👥 适合谁：适合做 AI Agent、RAG、知识库和数据采集的开发者与团队，需要稳定网页数据的后端与全栈工程师。
+- ✨ 子代理编排与任务规划：把复杂长任务拆成多步，派生多个子代理协同推进
+- ✨ 沙箱感知执行：代码与命令在隔离沙箱里运行，Docker 一键拉取镜像并启动服务
+- ✨ 内置文件系统、记忆与可扩展技能（skills），让 agent 跨步骤保留上下文、按需加载能力
+- ✨ 接入多模型与工具生态，已集成 BytePlus InfoQuest 智能搜索与爬取工具集
+- ✨ 自带 Web 界面与消息网关，启动后访问 http://localhost:2026 直接对话和查看过程
+- ✨ 上手体验省心：make setup 交互式向导写配置、make doctor 揪出占位 API key，还能把安装说明一句话丢给 Claude Code、Codex、Cursor 等编码 agent 自动完成克隆与引导
+- 👥 适合谁：想落地长周期自动化 Agent 的开发者、研究者，以及做数据管线、内容工作流的团队。
 
-`TypeScript` · Fork 11,821 · 🔗 [官网](https://firecrawl.dev)
+`Python` · Fork 12,668 · 🔗 [官网](https://deerflow.tech)
 
-### 5. [obra/superpowers](https://github.com/obra/superpowers) — ⭐ 346,293（今日 +541）
+### 5. [OpenBMB/MiniCPM-o](https://github.com/OpenBMB/MiniCPM-o) — ⭐ 28,141（今日 +213）
 
-> 为编码代理准备的一套完整软件开发方法论，让 AI 先问清需求再动手写代码
+> 首个原生全双工全模态智能体模型，能边看边听边说边思考边行动
 
-Superpowers 是一套构建在可组合技能之上的软件开发方法论，安装后会自动作用于你的编码代理。它不会立刻写代码，而是先退后一步问你真正想解决什么问题，把需求梳理成规格，并分块展示给你确认。设计通过后，它会生成一份实施计划，细到没有项目背景、不重视测试的初级工程师也能照着执行，并强调真正的红绿 TDD、YAGNI 和 DRY。你确认开始后，它进入子代理驱动开发流程：逐项推进任务，检查并评审每个子代理的产出，常常能自主按计划工作数小时而不偏离。技能会自动触发，你不需要额外操作。
+MiniCPM-o 5.5 是 OpenBMB 开源的 35B-A3B MoE 全双工全模态智能体模型。它解决了传统语音模型「你说完我才答、工具一跑就听不见」的问题：在持续处理实时视频与音频的同时，完成说话、推理和工具调用，并在用户打断或改变意图时立刻调整。可用官方平台/API 直接体验，也可通过 vLLM、SGLang-Omni、llama.cpp-omni 本地部署，配套 DuFlex 定制交互流程与 CPM-o Desktop 桌面端。
 
-- ✨ 技能自动触发：代理在对话开始就加载 using-superpowers 技能，无需手动调用
-- ✨ 先澄清需求再编码：通过对话梳理出规格说明，并切成足够短、能真正读完的片段给你确认
-- ✨ 可执行的实施计划：细化到初级工程师能照做，同时强调红绿 TDD、YAGNI 与 DRY
-- ✨ 子代理驱动开发：每个工程任务交给子代理执行，主代理检查评审后继续推进
-- ✨ 长时间自主工作：可连续数小时按既定计划推进而不跑偏
-- ✨ 广泛的 harness 覆盖：Claude Code、Codex App/CLI、Cursor、Gemini CLI、GitHub Copilot CLI、Devin CLI、Factory Droid、Grok Build CLI、Kimi Code、OpenCode、Qwen Code 等均有对应安装方式
-- 👥 适合谁：希望让 AI 编码代理按严谨工程流程交付、而不只是补全代码的个人开发者与团队
+- ✨ 原生全双工全模态工具调用：OmniAgent-Flow 用时分复用把视频、音频、语音、推理与工具调用排在同一时间线上，工具运行期间仍持续观看和对话
+- ✨ 开源全双工全模态 SOTA：Omni-StreamingEval 76.6、FDB v1.5 86.4、FDB v3 60.0，百 B 以下全模态模型中最强，同时保留通用视觉语言与推理能力
+- ✨ DuFlex 可定制全双工交互：通过轻量 harness 调整多模态上下文、提示词和工具，决定监控什么、何时开口、何时静默、输出语音还是结构化 UI
+- ✨ 前后台并行执行：作为实时全双工前端，把电脑操作（CUA）和长程任务委托给后台模型与 Agent，借助 AgentBus 与 Codex、Claude Code 等共享内存协作
+- ✨ 端侧低延迟推理：在 M4 iPad 上本地实时运行，LES 2.0 覆盖 prefill 与 decoding，内存占用降低 82%（42.4→7.58 GiB），P95 决策延迟降至 0.88 秒
+- ✨ 广泛的硬件与推理生态：Day 0 支持华为昇腾、Intel、AMD、沐曦、后摩、算力等，开箱即用 vLLM、vLLM-Omni、SGLang-Omni、llama.cpp-omni
+- 👥 适合谁：做实时语音/视频交互、全双工助手和端侧多模态应用的开发者与研究者
 
-`Shell` · Fork 30,679
+`Python` · Fork 2,215
 
-### 6. [togg53192-cmd/jailbreaks](https://github.com/togg53192-cmd/jailbreaks) — ⭐ 33,315（今日 +1,164）
+### 6. [morluto/rea](https://github.com/morluto/rea) — ⭐ 518,606（今日 +1,416）
 
-> 收录 68 份覆盖 22 家模型厂商的提示词文件，包含系统提示、人格设定与工作区策略规范。
+> 把逆向工程工具接进 AI 编程助手，让 Agent 拆解 App、游戏与网站的功能实现。
 
-这是一个按厂商与模型分类整理的提示词仓库，收录覆盖 Claude、Gemini、Grok、GLM、DeepSeek、Kimi、Qwen、Gemma、GPT-OSS 以及 OpenCode Zen 免费模型在内的 68 份文件。所有文件都保持完整可粘贴，而不是只给出片段或摘要，内容涵盖系统提示、人格设定、内容策略、工作区配置文件、AGENTS.md 和 Ollama Modelfile。使用时，可按目录找到对应模型，再把文件内容复制到系统提示、AGENTS.md 或模型配置中。作者说明，这些材料用于研究指令层级、人格框架与策略覆盖如何影响模型行为，也可用于研究如何提高模型抗提示注入的能力。
+REA 是一套开源的逆向工程工具集，通过本地 MCP 方式接入你的编程 Agent。你在 Agent 里问某个 App、游戏或网站的功能怎么实现，它就能检查原生二进制、JavaScript 与 Electron 应用、.NET 程序集和网站，讲清工作原理、给出证据，并帮你为自己的项目重做一个版本。分析全程在本机运行，结论都附带依据和局限。用 npx rea-agents setup 安装，配置前会先备份；同一套工具也能直接在终端里调用。
 
-- ✨ 收录 68 份提示词文件，覆盖 22 家模型厂商
-- ✨ 文件按厂商和模型分目录组织，便于按目标模型检索
-- ✨ 每份文件完整交付，可直接粘贴使用，不含摘要或截断片段
-- ✨ 包含系统提示、人格锁定、内容策略、工作区运行策略等多种类型
-- ✨ 提供 AGENTS.md 可直接放入的版本和 Ollama Modelfile 配置
-- ✨ Markdown 表格按模型列出文件与类型，并支持通过 PR 贡献
-- 👥 适合谁：研究提示词注入和指令层级行为的研究者、开发者，以及需要编写 AGENTS.md、工作区策略的 AI 工程师，尤其是红队与模型安全方向。
+- ✨ 让 Agent 分析原生二进制、JS/Electron 应用、.NET 程序集与网站，输出带证据的解释
+- ✨ 对接 Hopper、Ghidra、IDA、Kuna 等反汇编与反编译工具，可在询问后自动安装 Hopper
+- ✨ 分析在本机完成，每条结论都标明证据来源与局限
+- ✨ 用 npx rea-agents setup 配置：选择 Agent、确认计划、重启即可，自动备份原有配置
+- ✨ 支持多种主流 Agent，也可手动注册 MCP server 或在终端直接使用
+- ✨ 提供恐龙游戏提速规则、Notion 复制链路等实战案例与入门指南
+- 👥 适合谁：想借鉴成熟产品功能、研究第三方应用实现方式的开发者，以及刚上手 AI Agent 和逆向工程的新手。
 
-Fork 6,863
+`TypeScript` · Fork 122,443 · 🔗 [官网](https://rea.tools)
 
-### 7. [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) — ⭐ 60,165（今日 +1,678）
+### 7. [HeyPuter/everything](https://github.com/HeyPuter/everything) — ⭐ 19,372（今日 +513）
 
-> 自托管、模型无关的自主渗透测试平台，每个发现都带可验证证据。
+> 把全球专有软件从零重建为免费开源替代品，全部收在一个单体仓库里
 
-ARTEX 是一个自托管的 LLM 驱动渗透测试平台，它不只是给扫描器套一层聊天界面：规划器把目标拆成意图，worker 用真实工具执行，结果回写到资产图与探索图两张关联图谱中。所有发现都绑定抓取到的请求与响应作为证据，自主行动则受范围规则、审批门和预算约束。用 Docker Compose 三条命令即可启动，接入自己的 Anthropic/OpenAI 兼容端点或本地 Ollama。
+Everything Project 是一个野心很大的开源计划：把 Excel、Word、PowerPoint、Miro、Airtable、Photoshop、AutoCAD 这类专有软件，从头重写成免费开源的替代品。仓库是一个 mono-repository，按 Office、协作、创意工具、工程、效率、财务、商业、开发者工具、游戏等分类收录各个应用，每个应用都有独立的源码目录和在线试用地址。上手很简单：需要 Node.js 22.12 以上，克隆仓库后进入 src/[app-name]，npm install 再 npm run dev 就能跑起来，也可以直接打开对应的 puter.com 站点体验。
 
-- ✨ 闭环自主探索：目标分解、意图派发、worker 执行与结果回写形成循环，持续推进直到目标被证明，而不是停留在对话
-- ✨ 双图谱审计轨迹：共享资产图记录目标上存在什么，每任务探索图记录尝试过什么、产出了什么、为什么，两者用锚点关联
-- ✨ 带证据的发现：录制式 MITM 代理与浏览器扩展捕获真实流量，发现、证据引用和复测都绑定到具体的请求与响应
-- ✨ 自主但有刹车：人工在环审批、argv 前缀规则、范围与拒绝门、token 和轮次预算、目标噪声治理，以及对工具输出的提示注入隔离
-- ✨ 自托管且模型无关：单个 Go 二进制内嵌 Next.js 界面，配 PostgreSQL，可接自己的 Anthropic/OpenAI 兼容端点或本地 Ollama
-- ✨ 多模型 worker 轮换：按 LLM 配置链顺序把 worker 意图轮流分配到不同 provider，支持并发执行、故障转移与排除已耗尽配置
-- 👥 适合谁：安全团队、渗透测试人员与红队，以及希望把自动化渗透测试跑在自己基础设施上的开发者。
+- ✨ 办公套件：Spreadsheet、Documents、Presentation、PDF、Notes 对标 Excel/Word/PowerPoint/Acrobat/OneNote
+- ✨ 协作画板 Whiteboard 对标 Miro 与 FigJam，Meetings 对标 Zoom/Meet/Teams
+- ✨ 数据与低代码：Records 对标 Airtable，AI Site Builder 对标 Lovable、Replit、v0
+- ✨ 创意工具与工程工具覆盖 Photoshop、AutoCAD 等设计/绘图软件的开源重构
+- ✨ 单体仓库内每个应用独立开发运行：npm install && npm run dev，要求 Node.js 22.12+
+- ✨ 每个应用都提供在线 Demo 和源码目录双入口，可直接试用再决定读代码或自建
+- 👥 适合谁：想找开源自托管办公与协作替代方案的开发者、团队，以及想参与重建软件的贡献者
 
-`Go` · Fork 21,667
+`JavaScript` · Fork 1,838
 
-### 8. [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) — ⭐ 222,846（今日 +832）
+### 8. [yushui2022/Moltskin-Browser](https://github.com/yushui2022/Moltskin-Browser) — ⭐ 3,258（今日 +503）
 
-> 给 AI 编程助手加上“最懒资深开发”的思维，让它少写代码但不少写安全。
+> 基于定制 Chromium 的开源反检测指纹浏览器，为多账号运营与 AI Agent 提供隔离环境
 
-Ponytail 是一个给 AI 编程 Agent 使用的技能包（skill），相当于把团队里那位扎马尾、话不多、五十行变一行的老工程师装进你的 Agent。它要解决的是 AI 编码助手常见的过度工程：为了一个日期选择器手搓 335 行日历，或者随手引入新依赖。Ponytail 让 Agent 先看仓库里已有什么、平台已自带什么，只写任务真正需要的那部分。它的原则不是“最少 token”，而是绝不砍掉校验、错误处理、安全与可访问性——代码小是因为必要，不是因为高尔夫式删减。README 给出的对照基准显示：代码量 -53%、耗时 -41%、成本 -26%、token -45%，同时 98% 的风险逻辑带测试（不用时为 68%），还附有 20 个 Agent 的兼容说明。
+Moltskin 是一个 MIT 开源、本地优先的反检测指纹浏览器，基于打过 C++ 补丁的 Chromium 159。每个浏览器窗口运行在独立配置目录中，拥有连贯的硬件/系统指纹、Cookie 和代理，解决多账号运营被风控关联、以及 AI 编码 Agent 需要隔离浏览器环境的问题。它既可以图形化批量管理账号，也能作为 Antigravity、Claude Code、Codex、Cursor、Playwright 的隔离浏览器后端；通过本地 FastAPI 守护进程、CLI 和 MCP 接入，全程无云端账号、无遥测。
 
-- ✨ 懒人式复用优先：先检查仓库现有组件和浏览器原生能力，10 行替代手搓的 335 行日期选择器
-- ✨ 克制引入依赖：不为一件事装一个库，能拼装现有能力就不新增包
-- ✨ 不牺牲正确性：校验、错误处理、安全、可访问性一律保留，只删冗余
-- ✨ 自带测试倾向：基准中 98% 的风险逻辑附带测试，Agent 自写测试能拦住 66% 的注入 bug（对照组 46%）
-- ✨ 可量化的收益：官方基准 39 个任务（含真实 FastAPI + React 仓库），代码 -53%、时间 -41%、成本 -26%、token -45%
-- ✨ 安全任务全通过：SQL 注入、路径穿越、伪造 token、限流、畸形 CSV、缓存 6 类场景 30 次运行全数通过
-- 👥 适合谁：日常用 AI Agent 写业务代码、受够了过度工程和多余依赖的开发者与团队。
+- ✨ C++ 内核级指纹隔离：每个窗口独立的 OS/GPU/屏幕/字体/Canvas/WebAudio 指纹，WebRTC 防泄漏
+- ✨ 智能代理池：粘贴 SOCKS5/HTTP 链接、Clash/Mihomo YAML 或端口段，支持前置代理链、动态 IP 轮换与出口 IP 重复告警
+- ✨ 无扩展原生网页翻译：地址栏与右键翻译（替换/双语），本地 SQLite 缓存，流量走窗口绑定代理且不改动语言标识
+- ✨ 批量操作与一键迁移：批量代理/标签/启动/缓存工具、扩展自动挂载、本地加密凭证库与 2FA 自动填充，支持 Excel/CSV/AdsPower/BitBrowser 导入
+- ✨ 内置与外部 AI 控制：多供应商 API 切换、带人工审批门控的 Side Agent，以及 CLI、MCP 和 Playwright/browser-use 的 CDP 集成
+- ✨ 100% 本地优先与永久免费：本地 FastAPI 守护进程 + SQLite WAL，密钥用系统钥匙串/DPAPI 加密，无云端账号、无遥测
+- 👥 适合谁：做多账号运营、跨境电商、广告投放的团队，以及需要隔离浏览器环境的 AI Agent 用户
 
-`JavaScript` · Fork 13,289 · 🔗 [官网](https://ponytail.dev)
+`Python` · Fork 493 · 🔗 [官网](https://moltskin.org/zh/)
 
-### 9. [heydamir/unslop](https://github.com/heydamir/unslop) — ⭐ 35,738（今日 +403）
+### 9. [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) — ⭐ 136,015（今日 +491）
 
-> 一个把 AI 生成的「屎感」界面改成有设计感界面的 Claude 技能。
+> 为编码 Agent 提供设计品味的技能包，让 AI 产出的网页具有具体的视觉风格。
 
-unslop 是一个给 Claude Code、Codex 和 Google Antigravity 用的技能。它专门处理「vibecoded」的界面，也就是 AI 生成感很重的那种：紫色渐变、发光、emoji 标签、夸张文案、间距不齐。它会先审一遍屏幕，列出所有 slop 证据，再根据你的产品定一个视觉方向，然后像设计师做 redline review 一样分轮修复间距、颜色、图标、文案、字体、布局、细节、视觉和动效；不绑定 Next.js、React、Vue、Svelte、Tailwind 或纯 HTML/CSS，仪表盘、App、落地页都能用，甚至只给一个线上链接也能改。
+Taste Skill 是一组面向编码 Agent 的 Agent Skills，用来解决 AI 生成的页面千篇一律、缺乏美术指导的问题。你只需提供一段需求说明和手上的素材，Agent 就会自行确定版式、撰写文案，并在浏览器中检查成品效果。安装只需一行命令：npx skills add Leonxlnx/taste-skill --skill design-taste-frontend；项目还包含 taste-copywriting 等技能，官方提供了 Tracewell、Rimshot、Late Rally、Haus August 等桌面端和手机端示例。
 
-- ✨ 先发审计报告，逐条列出界面里的 slop 痕迹和所在位置，改之前先给方向让你把关
-- ✨ 定义视觉方向：角色感、世界观、一两个主打色时刻和一个签名细节，全部从你的产品里推出来
-- ✨ 按固定顺序分轮修复：间距、色彩、图标、文案、字体、排版、细节、视觉素材、动效
-- ✨ 视觉素材建议用真实产品截图代替光滑的抽象光斑，需要场景或物体时可接 fal、Replicate、OpenAI images、Higgsfield 生成，生成前展示 prompt 并确认付费
-- ✨ 生成不到 10 秒的方形 story 视频，展示屏幕一步步被 unslop 的过程，方便直接发社交平台
-- ✨ 支持三种安装方式：Claude Code 插件市场（可设 local/project 作用域）、Codex 的 skill-installer 或手动复制、Antigravity 技能目录
-- 👥 适合谁：用 AI 快速搭出界面、但想让它看起来像设计师做过的前端、独立开发者和产品团队。
+- ✨ 根据需求说明和素材自动确定版式与视觉方向，不套用通用 AI 模板
+- ✨ 包含 taste-copywriting 技能，让版式和文案一起产出
+- ✨ 在浏览器中检查：生成完成后，Agent 会实际打开页面，核对渲染效果
+- ✨ 以参考图驱动美术指导，并同时覆盖桌面端与手机端布局
+- ✨ 一行命令即可安装：npx skills add Leonxlnx/taste-skill --skill design-taste-frontend
+- ✨ 配套 TasteCode 桌面应用，把 Taste Skill 做成内置设计 Agent 的开源工具
+- 👥 适合谁：适合用编码 Agent 制作落地页、作品集和仪表盘的前端开发者与独立创作者。
 
-`JavaScript` · Fork 2,415
+`JavaScript` · Fork 9,257 · 🔗 [官网](https://tasteskill.dev)
 
-### 10. [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) — ⭐ 98,168（今日 +367）
+### 10. [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) — ⭐ 103,927（今日 +444）
 
-> 把423家AI提供商的免费额度聚合成一个OpenAI兼容端点的开源网关
+> 本地 AI 路由网关：接入免费模型、已有账号与自有 API Key，让多个工具共用一套配置。
 
-OmniRoute 是一个 OpenAI 兼容的 AI 网关：它把几十家提供商的免费额度、你自己的付费 key，以及任何自定义 OpenAI 兼容端点，统统收进一个 /v1 接口后面。手撸免费层要对接几十个 SDK、记住几十套限流规则，还完全不知道额度剩多少——它替你解决这些：每个请求自动选路，某家触限就切下一家，所有配额都被跟踪并显示在 dashboard 上。密钥在本机加密保存。用 npm、Docker 或桌面二进制几分钟跑起来，然后把 Claude Code、Codex、Cursor、Cline、Copilot 的 base URL 指过来即可。MIT 开源，目录数据不设付费墙。
+OFM（Our Free Model）是一个跑在本地设备上的 AI 路由网关兼 Agent 客户端接管工具。它复用各家客户端已有的登录态，把 170+ 家模型额度、你手里的账号和自备 API Key 集中起来，对外统一成 OpenAI / Anthropic 接口，让 Codex、Claude Code 等工具不必各自配一遍。使用方式有三种：装 Windows x64 或 macOS 桌面安装包；在仓库根目录跑 npm run start:standalone 启动独立服务，默认 18900 端口、数据在 ~/.our-free-model；或把 npm 包作为插件装进 dsh web。
 
-- ✨ 单一 OpenAI 兼容 /v1 端点聚合 423 家提供商（66 家带免费额度、284 个免费模型），同时可挂自有付费 key 与自定义端点
-- ✨ 智能路由 + 配额感知自动故障转移，某家打到上限就无缝切到下一家，支持 22 种路由策略
-- ✨ 免费额度账本：323 条免费目录行、30 个公开配额池，dashboard 实时显示已用与剩余 token
-- ✨ 提示压缩（RTK + Caveman 叠加）平均省约 89%（15–95%），让同样的配额撑更久
-- ✨ API key 本地加密存储，不经过第三方
-- ✨ npm、Docker、macOS/Windows/Linux 二进制多路安装，开箱接入 Claude Code、Codex、Cursor、Cline、Copilot
-- 👥 适合谁：想把多家免费额度叠起来用、又不想在几十个 SDK 和限流之间来回折腾的开发者
+- ✨ 统一网关：对外提供 OpenAI / Anthropic 兼容接口，多个工具共用同一份配置
+- ✨ 复用登录态：接管各家客户端已有登录态，一键接入 170+ 家模型额度
+- ✨ 多账号路由：多账号调度、自动签到、余额查询与请求报表统一管理
+- ✨ 智能决策：按任务自动选择模型，并支持长期记忆
+- ✨ 本地模型部署：一键选择并部署开源对话 / TTS / 生图 / 视频模型，多种推理引擎可选
+- ✨ 多种安装形态：Windows 桌面包、macOS 社区构建、独立本地服务、DSH 插件包
+- 👥 适合谁：想让多个 AI 工具共用一套模型配置、手里有多个免费额度或账号的开发者。
 
-`TypeScript` · Fork 15,775 · 🔗 [官网](https://omniroute.online)
+`JavaScript` · Fork 3,055
 
 
 ## 🚀 Show HN 今日新品
 
-[Touch screens for Home Assistant – esphome / lvgl](https://news.ycombinator.com/item?id=51059526) · ⬆️ 262 · 💬 69
+[Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP](https://news.ycombinator.com/item?id=51129845) · ⬆️ 209 · 💬 41
 
-> 用 esphome 和 LVGL 为 Home Assistant 打造触摸屏设备的新品发布帖
-
-[Trapman – Endless honeypot maze for AI attack agents like ARTEX](https://news.ycombinator.com/item?id=51102137) · ⬆️ 191 · 💬 52
-
-> Trapman：为 ARTEX 等 AI 攻击智能体打造的无限蜜罐迷宫，HN 上获 191 分热议。
-
-[Melbourne in 3D, with its real trams, trains and buses moving live](https://news.ycombinator.com/item?id=51099219) · ⬆️ 144 · 💬 61
-
-> Show HN 发布墨尔本 3D 城市模型，真实的有轨电车、火车和公交实时运行。
+> Picgrep 是一款图片版 ripgrep，支持 cat{2} on sofa、-dog 等查询，并集成 OCR 与 CLIP。
 
 
 ## 🧡 Product Hunt 今日榜
 
-[Bloodmotion](https://www.producthunt.com/products/bloodmotion) · Product Hunt
+[0security](https://www.producthunt.com/products/0security) · Product Hunt
 
-> Bloodmotion：无需浏览器即可把 HTML 转成视频的开源软件。
+> 0security 是一款开源 AI 代理产品，可以自动发现并修复安全漏洞。
 
-[Wislet](https://www.producthunt.com/products/wislet) · Product Hunt
+[Notion Custom Blocks](https://www.producthunt.com/products/notion) · Product Hunt
 
-> Product Hunt 今日新品 Wislet：把天气呈现为一座小巧、会动的 3D 岛屿。
+> Notion Custom Blocks 上架 Product Hunt：在 Notion 内用描述就能搭建自己的工具。
 
-[Tesser](https://www.producthunt.com/products/tesser-2) · Product Hunt
+[Unsloth Creative Studio](https://www.producthunt.com/products/unsloth) · Product Hunt
 
-> Tesser：为每个编码智能体和worktree提供专属云端虚拟机。
+> Unsloth Creative Studio 发布：用本地 AI 生成图像、视频和音频。
 
-[Left on README](https://www.producthunt.com/products/left-on-readme) · Product Hunt
+[ActionMeshV2 by Meta](https://www.producthunt.com/products/meta) · Product Hunt
 
-> Left on README 上线：追踪你如何对待编程代理，以及它们的花费。
+> Meta 的 ActionMeshV2 可将一段视频转成可动的 3D 模型。
 
-[GitHub Copilot Automations for JetBrains](https://www.producthunt.com/products/github-copilot) · Product Hunt
+[Stem Fission by Meta](https://www.producthunt.com/products/meta) · Product Hunt
 
-> GitHub Copilot Automations 登陆 JetBrains，可在 IDE 内定时执行重复性 AI 编码任务。
+> Meta 在 Product Hunt 发布 Stem Fission，可将任意歌曲拆分为人声、鼓、贝斯及其余音轨。
 
 
 ## 🇨🇳 中文独立开发 · V2EX 分享创造
 
-[做个 3d 俯视角的搜打撤，欢迎来提点意见](https://www.v2ex.com/t/1269079) · 💬 0 回复
+[\[元旦限免 48h\] 自己用 iOS 26 原生 AlarmKit + Vision 骨骼检测写的俯卧撑/深蹲闹钟 FitAlarm 2.0，永久 Pro（原价 ¥168）免费领](https://www.v2ex.com/t/1269261) · 💬 0 回复
 
-> 独立开发者在 V2EX 分享自制的 3D 俯视角搜打撤游戏，欢迎各位提意见。
+> V2EX 开发者称：FitAlarm 2.0 用 iOS 26 原生 AlarmKit 和 Vision 骨骼检测，做俯卧撑/深蹲闹钟，元旦限免 48 小时，原价 ¥168 的永久 Pro 免费领。
 
-[写了本开源书讲 Agent 外面那层 Harness，附两套能跑的实验](https://www.v2ex.com/t/1269076) · 💬 0 回复
+[得益于 TinyASR 的开源， 我把它做成了一个本地的语音输入工具， 飞鸟速记，流式/超快/本地推理](https://www.v2ex.com/t/1269260) · 💬 0 回复
 
-> 中文独立开发者开源了一本书，讲解 Agent 外层的 Harness，并附两套可运行实验。
+> 开发者基于开源 TinyASR 打造本地语音输入工具飞鸟速记，实现流式、超快的本地推理。
 
-[尝试做了个完全离线友好的输入法，支持 Android 和 iOS](https://www.v2ex.com/t/1269075) · 💬 0 回复
+[\[开源\] Browser Station — 基于 Docker 的自托管远程浏览器工作站，支持多浏览器隔离、状态持久化和实时画面传输](https://www.v2ex.com/t/1269259) · 💬 1 回复
 
-> 有开发者在 V2EX 分享一款完全离线友好的输入法，同时支持 Android 和 iOS。
+> Browser Station 开源：基于 Docker 的自托管远程浏览器工作站，支持多浏览器隔离、状态持久化与实时画面传输。
 
-[2026 年的最后一天，给自己做一本独一无二的 2027 年日历吧](https://www.v2ex.com/t/1269071) · 💬 0 回复
+[换个 AI，又要重新介绍一遍自己？我做了一个开源的个人记忆库](https://www.v2ex.com/t/1269255) · 💬 0 回复
 
-> 独立开发者在 V2EX 分享自制的 2027 年独一无二日历，可为自己定制。
+> 独立开发者针对换 AI 就要重新自我介绍的问题，做了开源个人记忆库。
 
-[扫完国内外 80 个科技官网的 AI 爬虫就绪度：37% 国内大厂首页是空壳 SPA，全场第一反而是 TiDB（附开源数据集）](https://www.v2ex.com/t/1269069) · 💬 0 回复
+[Nauterm：紧跟 OpenSSH 10.7，支持后量子密码学的轻量级 SSH 客户端](https://www.v2ex.com/t/1269244) · 💬 0 回复
 
-> 扫完国内外 80 个科技官网的 AI 爬虫就绪度：37% 国内大厂首页是空壳 SPA，全场第一反而是 TiDB（附开源数…
+> Nauterm：紧跟 OpenSSH 10.7，支持后量子密码学的轻量级 SSH 客户端
 
 ## 📋 完整榜单
 
@@ -251,16 +243,16 @@ OmniRoute 是一个 OpenAI 兼容的 AI 网关：它把几十家提供商的免�
 
 | # | 仓库 | 一句话定位 | 语言 | ⭐ | 今日 |
 | --- | --- | --- | --- | --- | --- |
-| 1 | [cursor/plugins](https://github.com/cursor/plugins) | Cursor 官方插件仓库，把开发工作流和 SaaS 工具接入 AI 编辑器 | `TypeScript` | 33,272 | +2,574 |
-| 2 | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | 为 AI 编程助手提供营销技能库，覆盖 CRO、文案、SEO、分析与增长。 | `JavaScript` | 70,138 | +313 |
-| 3 | [opendatalab/MinerU](https://github.com/opendatalab/MinerU) | 把 PDF、Office 等复杂文档转成 LLM 可用的 Markdown/JSON 的开… | `Python` | 90,018 | +403 |
-| 4 | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | 把任意网页和文档转成 LLM 可用的干净数据，并提供搜索、抓取、交互和 550+ 数据源的… | `TypeScript` | 226,684 | +515 |
-| 5 | [obra/superpowers](https://github.com/obra/superpowers) | 为编码代理准备的一套完整软件开发方法论，让 AI 先问清需求再动手写代码 | `Shell` | 346,293 | +541 |
-| 6 | [togg53192-cmd/jailbreaks](https://github.com/togg53192-cmd/jailbreaks) | 收录 68 份覆盖 22 家模型厂商的提示词文件，包含系统提示、人格设定与工作区策略规范。 | — | 33,315 | +1,164 |
-| 7 | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | 自托管、模型无关的自主渗透测试平台，每个发现都带可验证证据。 | `Go` | 60,165 | +1,678 |
-| 8 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | 给 AI 编程助手加上“最懒资深开发”的思维，让它少写代码但不少写安全。 | `JavaScript` | 222,846 | +832 |
-| 9 | [heydamir/unslop](https://github.com/heydamir/unslop) | 一个把 AI 生成的「屎感」界面改成有设计感界面的 Claude 技能。 | `JavaScript` | 35,738 | +403 |
-| 10 | [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) | 把423家AI提供商的免费额度聚合成一个OpenAI兼容端点的开源网关 | `TypeScript` | 98,168 | +367 |
+| 1 | [KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon) | 自主式 AI 渗透测试工具：先读源码找攻击路径，再用真实漏洞利用验证 Web 应用与 AP… | `TypeScript` | 56,113 | +207 |
+| 2 | [soxoj/maigret](https://github.com/soxoj/maigret) | Maigret 只需一个用户名，就能在近 6000 个网站上查找该用户名对应的账号，并汇总… | `Python` | 43,139 | +152 |
+| 3 | [hatchet-dev/hatchet](https://github.com/hatchet-dev/hatchet) | Hatchet 是一个用 Go 编写的任务编排引擎，用于后台任务、AI Agent 和持久… | `Go` | 8,847 | +35 |
+| 4 | [bytedance/deer-flow](https://github.com/bytedance/deer-flow) | 开源的超级 Agent 运行框架，编排子代理、记忆与沙箱，搞定长周期任务。 | `Python` | 88,427 | +376 |
+| 5 | [OpenBMB/MiniCPM-o](https://github.com/OpenBMB/MiniCPM-o) | 首个原生全双工全模态智能体模型，能边看边听边说边思考边行动 | `Python` | 28,141 | +213 |
+| 6 | [morluto/rea](https://github.com/morluto/rea) | 把逆向工程工具接进 AI 编程助手，让 Agent 拆解 App、游戏与网站的功能实现。 | `TypeScript` | 518,606 | +1,416 |
+| 7 | [HeyPuter/everything](https://github.com/HeyPuter/everything) | 把全球专有软件从零重建为免费开源替代品，全部收在一个单体仓库里 | `JavaScript` | 19,372 | +513 |
+| 8 | [yushui2022/Moltskin-Browser](https://github.com/yushui2022/Moltskin-Browser) | 基于定制 Chromium 的开源反检测指纹浏览器，为多账号运营与 AI Agent 提供… | `Python` | 3,258 | +503 |
+| 9 | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | 为编码 Agent 提供设计品味的技能包，让 AI 产出的网页具有具体的视觉风格。 | `JavaScript` | 136,015 | +491 |
+| 10 | [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) | 本地 AI 路由网关：接入免费模型、已有账号与自有 API Key，让多个工具共用一套配置… | `JavaScript` | 103,927 | +444 |
 
 <!-- TRENDING:END -->
 

@@ -291,6 +291,23 @@
     "streak_days": 3,
     "summary": "把单次 Claude Code 会话变成 49 个 AI 角色组成的游戏开发工作室"
   },
+  "Ebony-Vinyl/dsh-our-free-model": {
+    "analyzed_at": "2027-01-01",
+    "audience": "想让多个 AI 工具共用一套模型配置、手里有多个免费额度或账号的开发者。",
+    "features": [
+      "统一网关：对外提供 OpenAI / Anthropic 兼容接口，多个工具共用同一份配置",
+      "复用登录态：接管各家客户端已有登录态，一键接入 170+ 家模型额度",
+      "多账号路由：多账号调度、自动签到、余额查询与请求报表统一管理",
+      "智能决策：按任务自动选择模型，并支持长期记忆",
+      "本地模型部署：一键选择并部署开源对话 / TTS / 生图 / 视频模型，多种推理引擎可选",
+      "多种安装形态：Windows 桌面包、macOS 社区构建、独立本地服务、DSH 插件包"
+    ],
+    "first_seen": "2027-01-01",
+    "intro": "OFM（Our Free Model）是一个跑在本地设备上的 AI 路由网关兼 Agent 客户端接管工具。它复用各家客户端已有的登录态，把 170+ 家模型额度、你手里的账号和自备 API Key 集中起来，对外统一成 OpenAI / Anthropic 接口，让 Codex、Claude Code 等工具不必各自配一遍。使用方式有三种：装 Windows x64 或 macOS 桌面安装包；在仓库根目录跑 npm run start:standalone 启动独立服务，默认 18900 端口、数据在 ~/.our-free-model；或把 npm 包作为插件装进 dsh web。",
+    "last_seen": "2027-01-01",
+    "streak_days": 1,
+    "summary": "本地 AI 路由网关：接入免费模型、已有账号与自有 API Key，让多个工具共用一套配置。"
+  },
   "FareedKhan-dev/kimi-k3-in-c": {
     "first_seen": "2026-11-05",
     "last_seen": "2026-11-05",
@@ -518,7 +535,7 @@
     ],
     "first_seen": "2026-12-28",
     "intro": "Everything Project 是一个野心很大的开源计划：把 Excel、Word、PowerPoint、Miro、Airtable、Photoshop、AutoCAD 这类专有软件，从头重写成免费开源的替代品。仓库是一个 mono-repository，按 Office、协作、创意工具、工程、效率、财务、商业、开发者工具、游戏等分类收录各个应用，每个应用都有独立的源码目录和在线试用地址。上手很简单：需要 Node.js 22.12 以上，克隆仓库后进入 src/[app-name]，npm install 再 npm run dev 就能跑起来，也可以直接打开对应的 puter.com 站点体验。",
-    "last_seen": "2026-12-28",
+    "last_seen": "2027-01-01",
     "streak_days": 1,
     "summary": "把全球专有软件从零重建为免费开源替代品，全部收在一个单体仓库里"
   },
@@ -669,7 +686,7 @@
     ],
     "first_seen": "2026-12-13",
     "intro": "Shannon 是 Keygraph 开源的自主 AI 渗透测试代理，用来补上“一年一次渗透测试、其余 364 天裸奔上线”的空档。它会先分析你 Web 应用及其后端 API 的源码，推断可能的攻击向量，然后借助浏览器自动化和命令行工具，对运行中的应用发起真实攻击，验证漏洞是否真的可利用。它坚持“没有可用的漏洞利用，就不写进报告”，因此报告里的每一条都带有可复现的 PoC，而不是一堆待人工核实的告警。使用上很轻：在命令行里跑 npx @keygraph/shannon@latest，交互式启动器会带你完成配置并跑完第一次渗透测试。",
-    "last_seen": "2026-12-13",
+    "last_seen": "2027-01-01",
     "streak_days": 1,
     "summary": "自主式 AI 渗透测试工具：先读源码找攻击路径，再用真实漏洞利用验证 Web 应用与 API 漏洞。"
   },
@@ -720,7 +737,7 @@
     ],
     "first_seen": "2026-12-19",
     "intro": "Taste Skill 是一组面向编码 Agent 的 Agent Skills，用来解决 AI 生成的页面千篇一律、缺乏美术指导的问题。你只需提供一段需求说明和手上的素材，Agent 就会自行确定版式、撰写文案，并在浏览器中检查成品效果。安装只需一行命令：npx skills add Leonxlnx/taste-skill --skill design-taste-frontend；项目还包含 taste-copywriting 等技能，官方提供了 Tracewell、Rimshot、Late Rally、Haus August 等桌面端和手机端示例。",
-    "last_seen": "2026-12-19",
+    "last_seen": "2027-01-01",
     "streak_days": 1,
     "summary": "为编码 Agent 提供设计品味的技能包，让 AI 产出的网页具有具体的视觉风格。"
   },
@@ -1034,6 +1051,23 @@
     "last_seen": "2026-12-30",
     "streak_days": 1,
     "summary": "自带学习闭环、能自我进化的 AI agent，可跑在云端，通过 Telegram 等随时对话。"
+  },
+  "OpenBMB/MiniCPM-o": {
+    "analyzed_at": "2027-01-01",
+    "audience": "做实时语音/视频交互、全双工助手和端侧多模态应用的开发者与研究者",
+    "features": [
+      "原生全双工全模态工具调用：OmniAgent-Flow 用时分复用把视频、音频、语音、推理与工具调用排在同一时间线上，工具运行期间仍持续观看和对话",
+      "开源全双工全模态 SOTA：Omni-StreamingEval 76.6、FDB v1.5 86.4、FDB v3 60.0，百 B 以下全模态模型中最强，同时保留通用视觉语言与推理能力",
+      "DuFlex 可定制全双工交互：通过轻量 harness 调整多模态上下文、提示词和工具，决定监控什么、何时开口、何时静默、输出语音还是结构化 UI",
+      "前后台并行执行：作为实时全双工前端，把电脑操作（CUA）和长程任务委托给后台模型与 Agent，借助 AgentBus 与 Codex、Claude Code 等共享内存协作",
+      "端侧低延迟推理：在 M4 iPad 上本地实时运行，LES 2.0 覆盖 prefill 与 decoding，内存占用降低 82%（42.4→7.58 GiB），P95 决策延迟降至 0.88 秒",
+      "广泛的硬件与推理生态：Day 0 支持华为昇腾、Intel、AMD、沐曦、后摩、算力等，开箱即用 vLLM、vLLM-Omni、SGLang-Omni、llama.cpp-omni"
+    ],
+    "first_seen": "2027-01-01",
+    "intro": "MiniCPM-o 5.5 是 OpenBMB 开源的 35B-A3B MoE 全双工全模态智能体模型。它解决了传统语音模型「你说完我才答、工具一跑就听不见」的问题：在持续处理实时视频与音频的同时，完成说话、推理和工具调用，并在用户打断或改变意图时立刻调整。可用官方平台/API 直接体验，也可通过 vLLM、SGLang-Omni、llama.cpp-omni 本地部署，配套 DuFlex 定制交互流程与 CPM-o Desktop 桌面端。",
+    "last_seen": "2027-01-01",
+    "streak_days": 1,
+    "summary": "首个原生全双工全模态智能体模型，能边看边听边说边思考边行动"
   },
   "OpenBMB/VoxCPM": {
     "analyzed_at": "2026-11-10",
@@ -2014,6 +2048,23 @@
     "streak_days": 1,
     "summary": "把 PS5 可执行文件自动重链接为 Linux、Windows 原生程序的转换工具"
   },
+  "bytedance/deer-flow": {
+    "analyzed_at": "2027-01-01",
+    "audience": "想落地长周期自动化 Agent 的开发者、研究者，以及做数据管线、内容工作流的团队。",
+    "features": [
+      "子代理编排与任务规划：把复杂长任务拆成多步，派生多个子代理协同推进",
+      "沙箱感知执行：代码与命令在隔离沙箱里运行，Docker 一键拉取镜像并启动服务",
+      "内置文件系统、记忆与可扩展技能（skills），让 agent 跨步骤保留上下文、按需加载能力",
+      "接入多模型与工具生态，已集成 BytePlus InfoQuest 智能搜索与爬取工具集",
+      "自带 Web 界面与消息网关，启动后访问 http://localhost:2026 直接对话和查看过程",
+      "上手体验省心：make setup 交互式向导写配置、make doctor 揪出占位 API key，还能把安装说明一句话丢给 Claude Code、Codex、Cursor 等编码 agent 自动完成克隆与引导"
+    ],
+    "first_seen": "2027-01-01",
+    "intro": "DeerFlow 是字节跳动开源的长周期 SuperAgent harness，用沙箱、记忆、工具、技能、子代理和消息网关，把需要跑几分钟到几小时的任务真正做完——深度研究、写代码、做演示文稿都行。2.0 是基于 LangGraph/LangChain 的彻底重写版，不是要你拼装的框架，而是开箱即用、也能拆开改的运行时。执行 make setup 约两分钟完成配置，用 Docker 或本地 dev 启动，然后打开 localhost:2026 即可使用。",
+    "last_seen": "2027-01-01",
+    "streak_days": 1,
+    "summary": "开源的超级 Agent 运行框架，编排子代理、记忆与沙箱，搞定长周期任务。"
+  },
   "cathrynlavery/diagram-design": {
     "analyzed_at": "2026-11-19",
     "audience": "需要在文档、演示或 PR 里放架构图、流程图，又不想折腾设计工具的开发者与技术写作者。",
@@ -2986,6 +3037,23 @@
     "streak_days": 1,
     "summary": "输入主题或关键词，即可自动生成脚本、素材、字幕与配乐，并合成高清短视频的一站式 AI 工具。"
   },
+  "hatchet-dev/hatchet": {
+    "analyzed_at": "2027-01-01",
+    "audience": "适合需要可靠运行后台任务、AI Agent 或长周期工作流的后端与平台开发团队，尤其是希望自托管、用 Postgres 支撑全部状态的团队。",
+    "features": [
+      "后台任务：支持 fire-and-forget 和 fire-and-wait 两种模式，并可订阅运行结果",
+      "灵活的重试策略，支持指数退避",
+      "Cron 定时任务与未来计划运行",
+      "基于 worker labels 和 worker affinity 的任务路由与加权调度",
+      "事件驱动触发、事件监听器与 Webhook 触发",
+      "持久化任务、DAG，以及 durable sleep、event waits 等暂停/恢复能力"
+    ],
+    "first_seen": "2027-01-01",
+    "intro": "Hatchet 是一个面向后台任务、AI Agent 和长时工作流的编排平台，支持 Python、TypeScript、Go、Ruby 编写的应用，可以通过云端服务使用，也可以自托管。它提供完整的队列、自动重试、持久化执行、实时监控、告警和日志能力；由于把 Postgres 用作任务运行时和可观测性的持久化层，它部署起来比较省心。它能解决任务容易失败、需要重试、等待事件、按优先级排队以及横向扩容的问题，常见用法是定义任务函数或 DAG，再通过事件、Webhook、Cron、计划触发来运行。",
+    "last_seen": "2027-01-01",
+    "streak_days": 1,
+    "summary": "Hatchet 是一个用 Go 编写的任务编排引擎，用于后台任务、AI Agent 和持久化工作流。"
+  },
   "helm/helm": {
     "analyzed_at": "2026-12-08",
     "audience": "需要在 Kubernetes 上部署、分发和版本化管理应用的开发者、运维与平台工程师。",
@@ -3755,7 +3823,7 @@
     ],
     "first_seen": "2026-12-18",
     "intro": "REA 是一套开源的逆向工程工具集，通过本地 MCP 方式接入你的编程 Agent。你在 Agent 里问某个 App、游戏或网站的功能怎么实现，它就能检查原生二进制、JavaScript 与 Electron 应用、.NET 程序集和网站，讲清工作原理、给出证据，并帮你为自己的项目重做一个版本。分析全程在本机运行，结论都附带依据和局限。用 npx rea-agents setup 安装，配置前会先备份；同一套工具也能直接在终端里调用。",
-    "last_seen": "2026-12-28",
+    "last_seen": "2027-01-01",
     "streak_days": 1,
     "summary": "把逆向工程工具接进 AI 编程助手，让 Agent 拆解 App、游戏与网站的功能实现。"
   },
@@ -4737,7 +4805,7 @@
     ],
     "first_seen": "2026-11-12",
     "intro": "Maigret 是一个用 Python 编写的 OSINT（开源情报）工具，用于账号调查。你只要给它一个用户名，它就会在约 5900 个网站上逐一检查这个用户名是否已被注册，并从可以访问的页面和站点 API 中提取昵称、简介、头像、其他关联账号等信息，最终输出可下载的报告。它不需要任何 API key，默认扫描流量排名前 500 的站点，加上 -a 参数即可全量扫描，也可以用标签按类别或国家缩小范围。安装只需一条 pip 命令，命令行、Python 库、Web 界面和 Telegram 机器人等多种用法都支持。",
-    "last_seen": "2026-11-12",
+    "last_seen": "2027-01-01",
     "streak_days": 1,
     "summary": "Maigret 只需一个用户名，就能在近 6000 个网站上查找该用户名对应的账号，并汇总成一份完整的人物档案。"
   },
@@ -5422,7 +5490,7 @@
     ],
     "first_seen": "2026-12-28",
     "intro": "Moltskin 是一个 MIT 开源、本地优先的反检测指纹浏览器，基于打过 C++ 补丁的 Chromium 159。每个浏览器窗口运行在独立配置目录中，拥有连贯的硬件/系统指纹、Cookie 和代理，解决多账号运营被风控关联、以及 AI 编码 Agent 需要隔离浏览器环境的问题。它既可以图形化批量管理账号，也能作为 Antigravity、Claude Code、Codex、Cursor、Playwright 的隔离浏览器后端；通过本地 FastAPI 守护进程、CLI 和 MCP 接入，全程无云端账号、无遥测。",
-    "last_seen": "2026-12-28",
+    "last_seen": "2027-01-01",
     "streak_days": 1,
     "summary": "基于定制 Chromium 的开源反检测指纹浏览器，为多账号运营与 AI Agent 提供隔离环境"
   },

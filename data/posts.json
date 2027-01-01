@@ -353,6 +353,12 @@
     "last_seen": "2026-12-30",
     "summary": "Show HN：有人把 Windows 3.1 移植到 WebAssembly，无需模拟器或虚拟机。"
   },
+  "hn:51129845": {
+    "analyzed_at": "2027-01-01",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "summary": "Picgrep 是一款图片版 ripgrep，支持 cat{2} on sofa、-dog 等查询，并集成 OCR 与 CLIP。"
+  },
   "ph:1226465": {
     "analyzed_at": "2026-11-19",
     "first_seen": "2026-11-19",
@@ -1521,6 +1527,12 @@
     "last_seen": "2026-12-28",
     "summary": "Product Hunt 今日发布 Reverse API Engineer，可将网站转为带类型的 API 客户端。"
   },
+  "ph:1384029": {
+    "analyzed_at": "2027-01-01",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "summary": "Notion Custom Blocks 上架 Product Hunt：在 Notion 内用描述就能搭建自己的工具。"
+  },
   "ph:1384790": {
     "analyzed_at": "2026-12-28",
     "first_seen": "2026-12-28",
@@ -1557,6 +1569,12 @@
     "last_seen": "2026-12-31",
     "summary": "GitHub Copilot Automations 登陆 JetBrains，可在 IDE 内定时执行重复性 AI 编码任务。"
   },
+  "ph:1389507": {
+    "analyzed_at": "2027-01-01",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "summary": "Meta 的 ActionMeshV2 可将一段视频转成可动的 3D 模型。"
+  },
   "ph:1389964": {
     "analyzed_at": "2026-12-31",
     "first_seen": "2026-12-31",
@@ -1580,6 +1598,24 @@
     "first_seen": "2026-12-31",
     "last_seen": "2026-12-31",
     "summary": "Product Hunt 今日新品 Wislet：把天气呈现为一座小巧、会动的 3D 岛屿。"
+  },
+  "ph:1391715": {
+    "analyzed_at": "2027-01-01",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "summary": "Meta 在 Product Hunt 发布 Stem Fission，可将任意歌曲拆分为人声、鼓、贝斯及其余音轨。"
+  },
+  "ph:1392298": {
+    "analyzed_at": "2027-01-01",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "summary": "0security 是一款开源 AI 代理产品，可以自动发现并修复安全漏洞。"
+  },
+  "ph:1393047": {
+    "analyzed_at": "2027-01-01",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "summary": "Unsloth Creative Studio 发布：用本地 AI 生成图像、视频和音频。"
   },
   "v2ex:1258346": {
     "analyzed_at": "2026-11-19",
@@ -2772,5 +2808,33 @@
     "first_seen": "2026-12-31",
     "last_seen": "2026-12-31",
     "summary": "独立开发者在 V2EX 分享自制的 3D 俯视角搜打撤游戏，欢迎各位提意见。"
+  },
+  "v2ex:1269244": {
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01"
+  },
+  "v2ex:1269255": {
+    "analyzed_at": "2027-01-01",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "summary": "独立开发者针对换 AI 就要重新自我介绍的问题，做了开源个人记忆库。"
+  },
+  "v2ex:1269259": {
+    "analyzed_at": "2027-01-01",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "summary": "Browser Station 开源：基于 Docker 的自托管远程浏览器工作站，支持多浏览器隔离、状态持久化与实时画面传输。"
+  },
+  "v2ex:1269260": {
+    "analyzed_at": "2027-01-01",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "summary": "开发者基于开源 TinyASR 打造本地语音输入工具飞鸟速记，实现流式、超快的本地推理。"
+  },
+  "v2ex:1269261": {
+    "analyzed_at": "2027-01-01",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "summary": "V2EX 开发者称：FitAlarm 2.0 用 iOS 26 原生 AlarmKit 和 Vision 骨骼检测，做俯卧撑/深蹲闹钟，元旦限免 48 小时，原价 ¥168 的永久 Pro 免费领。"
   }
 }
