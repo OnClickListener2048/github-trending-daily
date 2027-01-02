@@ -359,6 +359,12 @@
     "last_seen": "2027-01-01",
     "summary": "Picgrep 是一款图片版 ripgrep，支持 cat{2} on sofa、-dog 等查询，并集成 OCR 与 CLIP。"
   },
+  "hn:51146566": {
+    "analyzed_at": "2027-01-02",
+    "first_seen": "2027-01-02",
+    "last_seen": "2027-01-02",
+    "summary": "OoOpsie：乱序执行流水线模拟器与可交互探查工具，Hacker News 获 213 分。"
+  },
   "ph:1226465": {
     "analyzed_at": "2026-11-19",
     "first_seen": "2026-11-19",
@@ -1557,6 +1563,12 @@
     "last_seen": "2026-12-30",
     "summary": "Cloudy 发布：仅 567 KB，把 Cloudflare Workers 放进 Mac 菜单栏，随时管理。"
   },
+  "ph:1388130": {
+    "analyzed_at": "2027-01-02",
+    "first_seen": "2027-01-02",
+    "last_seen": "2027-01-02",
+    "summary": "Claude Live Translation 在 Product Hunt 上线，把一部手机变成双向语音翻译器。"
+  },
   "ph:1388722": {
     "analyzed_at": "2026-12-30",
     "first_seen": "2026-12-30",
@@ -1574,6 +1586,12 @@
     "first_seen": "2027-01-01",
     "last_seen": "2027-01-01",
     "summary": "Meta 的 ActionMeshV2 可将一段视频转成可动的 3D 模型。"
+  },
+  "ph:1389876": {
+    "analyzed_at": "2027-01-02",
+    "first_seen": "2027-01-02",
+    "last_seen": "2027-01-02",
+    "summary": "Sturdy：一款主打在生产环境中不会崩溃的工作流自动化工具，今天在 Product Hunt 发布。"
   },
   "ph:1389964": {
     "analyzed_at": "2026-12-31",
@@ -1616,6 +1634,24 @@
     "first_seen": "2027-01-01",
     "last_seen": "2027-01-01",
     "summary": "Unsloth Creative Studio 发布：用本地 AI 生成图像、视频和音频。"
+  },
+  "ph:1393804": {
+    "analyzed_at": "2027-01-02",
+    "first_seen": "2027-01-02",
+    "last_seen": "2027-01-02",
+    "summary": "Autumn 发布：开源的 Skydive 替代品，用语音控制 Windows。"
+  },
+  "ph:1393887": {
+    "analyzed_at": "2027-01-02",
+    "first_seen": "2027-01-02",
+    "last_seen": "2027-01-02",
+    "summary": "StarVessel 是一款编码智能体，能展示每次模型请求的具体输入内容。"
+  },
+  "ph:1394072": {
+    "analyzed_at": "2027-01-02",
+    "first_seen": "2027-01-02",
+    "last_seen": "2027-01-02",
+    "summary": "Lucebox：把编程智能体放到你桌下的一台小盒子上运行。"
   },
   "v2ex:1258346": {
     "analyzed_at": "2026-11-19",
@@ -2836,5 +2872,35 @@
     "first_seen": "2027-01-01",
     "last_seen": "2027-01-01",
     "summary": "V2EX 开发者称：FitAlarm 2.0 用 iOS 26 原生 AlarmKit 和 Vision 骨骼检测，做俯卧撑/深蹲闹钟，元旦限免 48 小时，原价 ¥168 的永久 Pro 免费领。"
+  },
+  "v2ex:1269396": {
+    "analyzed_at": "2027-01-02",
+    "first_seen": "2027-01-02",
+    "last_seen": "2027-01-02",
+    "summary": "中文独立开发者发布确定性引擎驱动的单人TRPG跑团产品「雪鸦」公开demo，免注册即玩。"
+  },
+  "v2ex:1269404": {
+    "analyzed_at": "2027-01-02",
+    "first_seen": "2027-01-02",
+    "last_seen": "2027-01-02",
+    "summary": "独立开发者分享压缩工具 8-Zip，宣称其速度比 7-zip 略快一点。"
+  },
+  "v2ex:1269406": {
+    "analyzed_at": "2027-01-02",
+    "first_seen": "2027-01-02",
+    "last_seen": "2027-01-02",
+    "summary": "开发者分享开源中文桌面助手，请大家试一条能被打断的口令。"
+  },
+  "v2ex:1269408": {
+    "analyzed_at": "2027-01-02",
+    "first_seen": "2027-01-02",
+    "last_seen": "2027-01-02",
+    "summary": "独立开发者因手机开热点烧到50.7°C被强杀两次，写了480 KB原生Mac菜单栏工具HushDock。"
+  },
+  "v2ex:1269410": {
+    "analyzed_at": "2027-01-02",
+    "first_seen": "2027-01-02",
+    "last_seen": "2027-01-02",
+    "summary": "开发者开源了 Windows 原生 Clash 客户端，GUI 仅约 180 KiB。"
   }
 }
